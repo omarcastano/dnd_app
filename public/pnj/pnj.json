@@ -241,17 +241,18 @@
       "nombre": "Aelwen la Trovadora",
       "nivel": 1,
       "oficio": "Trovadora",
-      "descripcion": "Elfa de belleza serena, cabello larguísimo y vestido amplio que flota al moverse. Toca un arpa de mano y sus canciones dejan la taberna en silencio.",
+      "descripcion": "Elfa de belleza serena, cabello larguísimo y vestido amplio. Toca un arpa de mano que deja la taberna en silencio.",
+      "narracion": "narraciones/aelwen-la-trovadora.mp3",
       "saludo": "Bienvenidos, viajeros. Sentaos y escuchad: esta arpa ha sonado en cortes élficas. Pero no interrumpáis mi canción, que eso no lo perdono.",
       "ultimas_palabras": "Mi arpa… se rompe la cuerda… y se acaba la canción…",
       "reaccion": {
         "nombre": "Nana élfica",
-        "descripcion": "Si el grupo la ataca antes de que ella ataque, toca una nana: quien la atacó primero se duerme y pierde su siguiente turno (despierta si recibe daño)."
+        "descripcion": "Si la atacan antes de que ella ataque, toca una nana: el atacante se duerme y pierde su siguiente turno (despierta si recibe daño)."
       },
       "trato": {
         "via": "Recitarle unos versos",
         "tirada": false,
-        "descripcion": "Si un jugador le recita una rima inventada que le guste (decide el máster), deja de pelear y toca una balada: cada jugador recupera 1 de vida."
+        "descripcion": "Si un jugador le recita una rima inventada que le guste (decide el máster), deja de pelear: cada jugador recupera 1 de vida."
       },
       "ataques": [
         {
@@ -276,7 +277,8 @@
       "nombre": "Tormund",
       "nivel": 1,
       "oficio": "Viejo pescador",
-      "descripcion": "Viejo zorro de pelaje canoso, con traje elegante, gorra de lana y anzuelos en la solapa. Pescador de la costa norte, de joven cuidó el faro del cabo.",
+      "descripcion": "Viejo zorro canoso, con traje elegante, gorra de lana y anzuelos en la solapa. De joven cuidó el faro del cabo.",
+      "narracion": "narraciones/tormund.mp3",
       "saludo": "¡Brrr, qué frío hace en esta costa! Pasad, muchachos, que el viejo Tormund ha pescado más tormentas que peces. ¿Alguno sabe atar un buen nudo?",
       "ultimas_palabras": "¡Ay… me hundo como un ancla vieja… cuidadme el faro!",
       "reaccion": {
@@ -284,8 +286,8 @@
         "descripcion": "La primera vez que dos jugadores le atacan en la misma ronda, lanza su red sobre el segundo: ese ataque se enreda y falla."
       },
       "trato": {
-        "via": "Destreza: atar un nudo marinero",
-        "descripcion": "Si el nudo aguanta, se ríe, deja de pelear y regala su anzuelo de la suerte: quien lo lleve puede repetir una tirada, una sola vez."
+        "via": "Destreza: atar un nudo",
+        "descripcion": "Si el nudo aguanta, deja de pelear y regala su anzuelo de la suerte: quien lo lleve repite una tirada, una sola vez."
       },
       "ataques": [
         {
@@ -310,17 +312,18 @@
       "nombre": "Grumbo el Trol",
       "nivel": 1,
       "oficio": "Cobrador del puente",
-      "descripcion": "Trol gordo y jorobado, con sombrero de copa y una camisa corta que deja ver su barriga. Cobra peaje en el puente y se cree todo un caballero.",
+      "descripcion": "Trol gordo y jorobado, con chistera y la barriga al aire. Cobra peaje en el puente y se cree todo un caballero.",
+      "narracion": "narraciones/grumbo-el-trol.mp3",
       "saludo": "¡Alto ahí! Nadie cruza el puente de Grumbo sin pagar. Pero Grumbo es un caballero: si acertáis su adivinanza, pasáis gratis.",
       "ultimas_palabras": "¡Ooogh! ¡Mi sombrero… mi puente… Grumbo se va al agua!",
       "reaccion": {
         "nombre": "Peaje obligatorio",
-        "descripcion": "La primera vez que un jugador intenta huir o pasar de largo, le corta el paso con la barriga: recibe 2 de daño que la armadura no reduce y vuelve a su sitio."
+        "descripcion": "Si un jugador intenta huir o pasar de largo, le cierra el paso con la barriga: recibe 2 de daño que la armadura no reduce."
       },
       "trato": {
         "via": "Acertar su adivinanza",
         "tirada": false,
-        "descripcion": "El máster plantea una adivinanza; si el grupo acierta a la primera, deja de pelear y regala su queso apestoso: 1 comida que cura 3."
+        "descripcion": "Si el grupo acierta a la primera la adivinanza del máster, deja de pelear y regala su queso: 1 comida que cura 3."
       },
       "ataques": [
         {
@@ -330,7 +333,7 @@
         },
         {
           "golpe": "fuerte",
-          "nombre": "Aplastón de barriga",
+          "nombre": "Barrigazo",
           "subtitulo": "Ataque fuerte"
         }
       ],
@@ -345,16 +348,17 @@
       "nombre": "Anselmo el Flautista",
       "nivel": 1,
       "oficio": "Flautista",
-      "descripcion": "Humano de pelo largo, con sombrero de punta y pluma, mochila y espada al cinto. Recorre los caminos tocando su flauta a cambio de una cena.",
+      "descripcion": "Humano de pelo largo, sombrero de punta con pluma, mochila y espada. Toca la flauta por los caminos a cambio de cena.",
+      "narracion": "narraciones/anselmo-el-flautista.mp3",
       "saludo": "¡Salud, amigos del camino! Anselmo, flautista y espadachín, para serviros. ¿Quién se anima a bailar? Mi flauta no deja a nadie quieto.",
       "ultimas_palabras": "¡Ay… mi flauta… tocadme algo… en mi entierro!",
       "reaccion": {
         "nombre": "Flauta de las ratas",
-        "descripcion": "La primera vez que un jugador usa contra él una habilidad de su carta, toca una nota aguda y salen ratas: ese jugador y el más cercano reciben 1 de daño que la armadura no reduce."
+        "descripcion": "Si un jugador usa contra él una habilidad de su carta, llama a las ratas: él y el más cercano reciben 1 de daño que la armadura no reduce."
       },
       "trato": {
         "via": "Acrobacias: bailar a su son",
-        "descripcion": "Si el jugador baila sin perder el paso, deja de pelear y saca de la mochila pan de viaje: 1 comida que cura 2."
+        "descripcion": "Si el jugador baila sin perder el paso, deja de pelear y regala pan de viaje: 1 comida que cura 2."
       },
       "ataques": [
         {
@@ -364,7 +368,7 @@
         },
         {
           "golpe": "fuerte",
-          "nombre": "Estocada del caminante",
+          "nombre": "Estocada",
           "subtitulo": "Ataque fuerte"
         }
       ],
@@ -379,16 +383,17 @@
       "nombre": "Tobías el Asustadizo",
       "nivel": 1,
       "oficio": "Mozo de carnicería",
-      "descripcion": "Humano flaco y despeinado, de ropa raída y cara de susto, con un cuchillo de carnicero y una daga. Tiembla tanto que solo pelea si lo acorralan.",
+      "descripcion": "Humano flaco de ropa raída y cara de susto, con cuchillo de carnicero y daga. Solo pelea si lo acorralan.",
+      "narracion": "narraciones/tobias-el-asustadizo.mp3",
       "saludo": "¡Atrás, atrás! ¡No os acerquéis! Yo solo iba a por carne para el carnicero… ¡pero llevo dos cuchillos y no sé usarlos!",
       "ultimas_palabras": "¡Ay, madre… ya sabía yo que no tenía que salir de casa!",
       "reaccion": {
         "nombre": "Pánico ciego",
-        "descripcion": "La primera vez que tres jugadores están a la vez junto a él, lanza cuchilladas a ciegas: el que más vida tenga de ellos recibe 2 de daño que la armadura no reduce."
+        "descripcion": "Si tres jugadores están a la vez junto a él, lanza cuchilladas a ciegas: el de más vida recibe 2 de daño que la armadura no reduce."
       },
       "trato": {
         "via": "Medicina: calmar su susto",
-        "descripcion": "Si se le calma, suelta las armas y regala su cuchillo de carnicero: quien lo coja hace +1 de daño en su primer ataque del próximo combate."
+        "descripcion": "Si se le calma, se rinde y regala su cuchillo: quien lo lleve hace +1 de daño en su primer ataque del próximo combate."
       },
       "ataques": [
         {
@@ -398,7 +403,7 @@
         },
         {
           "golpe": "fuerte",
-          "nombre": "Cuchillo y daga a la vez",
+          "nombre": "Doble tajo",
           "subtitulo": "Ataque fuerte"
         }
       ],
@@ -412,6 +417,548 @@
       },
       "sonido": "sonidos/tobias-el-asustadizo-voz.wav",
       "sonido_muerte": "sonidos/tobias-el-asustadizo-muerte.mp3"
+    },
+    {
+      "id": "marena-la-viajera",
+      "nombre": "Marena la Viajera",
+      "nivel": 1,
+      "oficio": "Exploradora",
+      "descripcion": "Humana curtida de mochila enorme, botas gastadas y espada al cinto. Va de paso y no quiere líos.",
+      "narracion": "narraciones/marena-la-viajera.mp3",
+      "saludo": "Solo estoy de paso, amigos. Una noche bajo techo y mañana sigo el camino. No busco pelea… pero mi espada sabe encontrarla.",
+      "ultimas_palabras": "Tantos caminos recorridos… y acabo en el suelo de una taberna.",
+      "reaccion": {
+        "nombre": "Réplica de espada",
+        "descripcion": "La primera vez que un jugador falla un ataque contra ella, le devuelve un tajo: 2 de daño que la armadura no reduce."
+      },
+      "trato": {
+        "via": "Trueque: darle 1 comida",
+        "tirada": false,
+        "descripcion": "Si se le da 1 comida, deja de pelear y regala su brújula: su dueño suma +2 a la iniciativa del próximo combate."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Tajo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Estocada viajera",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "En un bolsillo de la mochila guarda la bolsa con lo ahorrado para el viaje."
+      },
+      "sonido": "sonidos/marena-la-viajera-voz.wav",
+      "sonido_muerte": "sonidos/marena-la-viajera-muerte.mp3"
+    },
+    {
+      "id": "lili",
+      "nombre": "Lili",
+      "nivel": 1,
+      "oficio": "Niña traviesa",
+      "descripcion": "Niña de ocho años con vestido, moño y las manos a la espalda. Siempre esconde algo y nunca dice qué.",
+      "narracion": "narraciones/lili.mp3",
+      "saludo": "¡Hola! ¿Queréis saber qué tengo en las manos? ¡Es un secreto! Si adivináis la mano buena os lo enseño… y si no, ¡patada!",
+      "ultimas_palabras": "¡Mamááá! ¡Me han hecho llorar! ¡Me voy a mi casa!",
+      "reaccion": {
+        "nombre": "Lágrimas de cocodrilo",
+        "descripcion": "Si un jugador le acierta con 16 o más, rompe a llorar: todo el grupo tiene −1 en su siguiente tirada (les da pena)."
+      },
+      "trato": {
+        "via": "Adivinar la mano",
+        "tirada": false,
+        "descripcion": "Un jugador elige mano (el máster decide en secreto). Si acierta, deja de pelear y le da una manzana: comida que cura 2."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Pellizco",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Espinillazo",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "objetos": {
+          "0": 50,
+          "1": 40,
+          "2": 10
+        },
+        "texto": "En la mano escondida aprieta unas monedas que cogió del mostrador."
+      },
+      "sonido": "sonidos/lili-voz.wav",
+      "sonido_muerte": "sonidos/lili-muerte.mp3"
+    },
+    {
+      "id": "doctor-corvino",
+      "nombre": "Doctor Corvino",
+      "nivel": 2,
+      "oficio": "Médico de la peste",
+      "descripcion": "Médico de la peste con máscara de pico, sombrero de ala ancha y maletín. Solo cura a quien paga.",
+      "narracion": "narraciones/doctor-corvino.mp3",
+      "saludo": "Ah, pacientes nuevos. Toses, fiebres, granos… lo curo todo. Mis remedios no son baratos, pero la muerte sale más cara.",
+      "ultimas_palabras": "Mi maletín… mis remedios… para esto no hay cura.",
+      "reaccion": {
+        "nombre": "Sangría",
+        "descripcion": "La primera vez que un jugador baja de la mitad de su vida, le sangra: recibe 2 de daño sin armadura y Corvino se cura 2."
+      },
+      "trato": {
+        "via": "Engaño: fingirse enfermo",
+        "descripcion": "Si se lo cree, deja de pelear y receta un tónico: 1 bebida que cura 2 y quita veneno o miedo."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Picotazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Bisturí",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "En el maletín, entre frascos, guarda la bolsa con lo que cobró por sus curas."
+      },
+      "sonido": "sonidos/doctor-corvino-voz.wav",
+      "sonido_muerte": "sonidos/doctor-corvino-muerte.mp3"
+    },
+    {
+      "id": "rufo-el-zorro",
+      "nombre": "Rufo el Zorro",
+      "nivel": 2,
+      "oficio": "Contrabandista",
+      "descripcion": "Zorro joven y chulo, gabardina abierta y pecho al aire. Vende de todo y no pregunta de dónde sale.",
+      "narracion": "narraciones/rufo-el-zorro.mp3",
+      "saludo": "Psst, forasteros. Botas, dagas, quesos, lo que queráis, y sin preguntas. Pero las manos donde yo las vea, ¿eh?",
+      "ultimas_palabras": "¡Mi gabardina nueva! ¡Me la habéis agujereado, salvajes!",
+      "reaccion": {
+        "nombre": "Ladrón de bocados",
+        "descripcion": "La primera vez que un jugador come o bebe en combate, se lo arrebata: esa comida o bebida se pierde sin curar."
+      },
+      "trato": {
+        "via": "Intimidación",
+        "descripcion": "Si se asusta, deja de pelear y hace precio de amigo: 1 moneda menos en la siguiente compra al tabernero."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Navajazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Zarpazo",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "objetos": {
+          "0": 10,
+          "1": 35,
+          "2": 35,
+          "3": 20
+        },
+        "texto": "En el forro de la gabardina esconde la bolsa con las ganancias del contrabando."
+      },
+      "sonido": "sonidos/rufo-el-zorro-voz.wav",
+      "sonido_muerte": "sonidos/rufo-el-zorro-muerte.mp3"
+    },
+    {
+      "id": "ramiro-el-cocinero",
+      "nombre": "Ramiro el Cocinero",
+      "nivel": 2,
+      "oficio": "Cocinero",
+      "descripcion": "Cocinero de gorro alto con sartén y olla, y un cuchillo de carnicero a la espalda.",
+      "narracion": "narraciones/ramiro-el-cocinero.mp3",
+      "saludo": "¡Fuera de mi cocina! Aquí entra el que trae hambre, no el que trae espadas. ¿Queréis guiso? Pues sentaos… o probad mi sartén.",
+      "ultimas_palabras": "¡Mi guiso… se me quema el guiso!",
+      "reaccion": {
+        "nombre": "Sartén escudo",
+        "descripcion": "La primera vez que le atacan a distancia (flecha, piedra o arma lanzada), para el golpe con la sartén: no le hace daño."
+      },
+      "trato": {
+        "via": "Aguantar su guindilla",
+        "descripcion": "Si aguanta sin llorar, deja de pelear y llena la fiambrera: 1 guiso que cura 4."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Ollazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Sartenazo",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Del delantal le cuelga la bolsa con lo que le pagan por cada plato."
+      },
+      "sonido": "sonidos/ramiro-el-cocinero-voz.wav",
+      "sonido_muerte": "sonidos/ramiro-el-cocinero-muerte.mp3"
+    },
+    {
+      "id": "pimpo-el-erudito",
+      "nombre": "Pimpo el Erudito",
+      "nivel": 3,
+      "oficio": "Goblin explorador",
+      "descripcion": "Goblin de anteojos con un libro abierto y una mochila más alta que él. Lo apunta todo, hasta cómo le pegan.",
+      "narracion": "narraciones/pimpo-el-erudito.mp3",
+      "saludo": "¡Oh, oh, aventureros de verdad! Quietos, que os apunto en mi libro. ¿Venís a pelear? Mejor, así anoto cómo lo hacéis.",
+      "ultimas_palabras": "¡Mi libro… nadie… terminará mi libro!",
+      "reaccion": {
+        "nombre": "Ya lo anoté",
+        "descripcion": "Si un jugador le ataca dos turnos seguidos, ya conoce su estilo: ese segundo ataque tiene −3."
+      },
+      "trato": {
+        "via": "Inteligencia: completar su mapa",
+        "descripcion": "Si le ayudan con el mapa, deja de pelear y saca de su mochila 1 dado de la tienda."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Librazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Mochilazo",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "objetos": {
+          "1": 40,
+          "2": 60
+        },
+        "texto": "Entre los mil bolsillos de la mochila guarda las monedas de sus viajes."
+      },
+      "sonido": "sonidos/pimpo-el-erudito-voz.wav",
+      "sonido_muerte": "sonidos/pimpo-el-erudito-muerte.mp3"
+    },
+    {
+      "id": "maese-evaristo",
+      "nombre": "Maese Evaristo",
+      "nivel": 3,
+      "oficio": "Sabio investigador",
+      "descripcion": "Sabio de gafas, ropa fina y pelo bien cortado, con libros en una mano y un pergamino en la otra.",
+      "narracion": "narraciones/maese-evaristo.mp3",
+      "saludo": "Ejem. Interrumpís mi investigación. Si traéis una pregunta, pedid cita. Si traéis espadas, os aviso: he leído sobre vosotros.",
+      "ultimas_palabras": "¡Imposible… no estaba… en mis libros!",
+      "reaccion": {
+        "nombre": "Nota al margen",
+        "descripcion": "Si el grupo falla un trato con él, apunta el error: quien lo intentó tiene −2 en sus dos siguientes tiradas."
+      },
+      "trato": {
+        "via": "Contarle algo que no sepa",
+        "tirada": false,
+        "descripcion": "Si le cuentan un dato curioso que no sabía (decide el máster), da un pergamino de curación: cura 3."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Pergaminazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Plumazo",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "En el estuche de los pergaminos guarda la bolsa con el pago de sus alumnos."
+      },
+      "sonido": "sonidos/maese-evaristo-voz.wav",
+      "sonido_muerte": "sonidos/maese-evaristo-muerte.mp3"
+    },
+    {
+      "id": "hilda-yunquefuerte",
+      "nombre": "Hilda Yunquefuerte",
+      "nivel": 3,
+      "oficio": "Herrera",
+      "descripcion": "Enana herrera de moño y delantal de cuero, con martillo, escudo y su yunque al lado. Pelea igual que forja.",
+      "narracion": "narraciones/hilda-yunquefuerte.mp3",
+      "saludo": "¡Cuidado con el yunque! Si venís a comprar, os forjo lo que queráis. Si venís a pelear, os dejo como una herradura.",
+      "ultimas_palabras": "¡Mi forja… que no se apague… mi forja!",
+      "reaccion": {
+        "nombre": "Abolladura",
+        "descripcion": "La primera vez que la golpea un jugador con armadura, se la abolla: reduce 2 menos hasta el final del combate."
+      },
+      "trato": {
+        "via": "Atletismo: darle al fuelle",
+        "descripcion": "Si aguanta el fuelle, deja de pelear y afila un arma: +1 de daño en todo el próximo combate."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Martillazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Escudazo",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Bajo el delantal de cuero lleva la bolsa con lo que cobró por sus encargos."
+      },
+      "sonido": "sonidos/hilda-yunquefuerte-voz.wav",
+      "sonido_muerte": "sonidos/hilda-yunquefuerte-muerte.mp3"
+    },
+    {
+      "id": "fray-anacleto",
+      "nombre": "Fray Anacleto",
+      "nivel": 3,
+      "oficio": "Monje",
+      "descripcion": "Monje de tonsura y hábito marrón, con un libro de rezos en la mano. Habla bajito y reza por todos.",
+      "narracion": "narraciones/fray-anacleto.mp3",
+      "saludo": "Paz y bien, hijos míos. En esta casa se reza y se come sopa. Dejad las armas en la puerta, que el Señor lo ve todo.",
+      "ultimas_palabras": "¡Señor… perdónalos… que no saben pegar!",
+      "reaccion": {
+        "nombre": "Responso",
+        "descripcion": "Si un jugador cae a 0 de vida, reza por su alma y Anacleto recupera 3 de vida."
+      },
+      "trato": {
+        "via": "Confesar un pecado",
+        "tirada": false,
+        "descripcion": "Si el pecado le convence (decide el máster), le bendice: el próximo golpe fuerte que reciba será básico."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Rosariazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Coscorrón",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "En la manga del hábito esconde la limosna de la semana."
+      },
+      "sonido": "sonidos/fray-anacleto-voz.wav",
+      "sonido_muerte": "sonidos/fray-anacleto-muerte.mp3"
+    },
+    {
+      "id": "hermano-bruno",
+      "nombre": "Hermano Bruno",
+      "nivel": 3,
+      "oficio": "Monje guerrero",
+      "descripcion": "Monje guerrero de pelo corto y ropa de entrenar, con una jarra de cerveza. Pega con puños y pies de piedra.",
+      "narracion": "narraciones/hermano-bruno.mp3",
+      "saludo": "¡Ja! Por fin alguien con ganas de entrenar. Dejad que me termine la cerveza… o no, ¡pelearé con la jarra en la mano!",
+      "ultimas_palabras": "¡Buen golpe… me rindo… cuidad mi cerveza!",
+      "reaccion": {
+        "nombre": "Llave de muñeca",
+        "descripcion": "Si le atacan con un arma de la tienda, la arranca: su dueño pelea sin ella hasta gastar un turno en recogerla."
+      },
+      "trato": {
+        "via": "Echarle un pulso de verdad",
+        "tirada": false,
+        "descripcion": "Si un jugador le gana el pulso al máster, deja de pelear y le enseña a encajar: −2 al primer golpe recibido."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Puñetazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Patada voladora",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Atada al cinturón de tela lleva la bolsa con lo que gana en los combates de feria."
+      },
+      "sonido": "sonidos/hermano-bruno-voz.wav",
+      "sonido_muerte": "sonidos/hermano-bruno-muerte.mp3"
+    },
+    {
+      "id": "aldebran-el-mago",
+      "nombre": "Aldebrán el Mago",
+      "nivel": 4,
+      "oficio": "Mago",
+      "descripcion": "Mago de túnica larga, barba blanca y gorro alto, con libro y varita. Lanza chispas y fuego.",
+      "saludo": "Vaya, vaya… visitantes en mi torre. Hablad rápido, que tengo un hechizo a medias. Y no toquéis nada, que algunas cosas muerden.",
+      "ultimas_palabras": "¡Mi libro… mis hechizos… esto no estaba escrito!",
+      "reaccion": {
+        "nombre": "Disipar",
+        "descripcion": "La primera vez que un jugador suma un dado de la tienda a un ataque contra él, lo disipa: ese dado no suma."
+      },
+      "trato": {
+        "via": "Arcanos: leer una runa de su libro",
+        "descripcion": "Si la lee bien, deja de pelear y encanta una armadura: reduce 1 más en el próximo combate."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Chispa arcana",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Llamarada",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "En un bolsillo de la túnica guarda la bolsa con lo que cobra por sus encantamientos."
+      },
+      "sonido": "sonidos/aldebran-el-mago-voz.wav",
+      "sonido_muerte": "sonidos/aldebran-el-mago-muerte.mp3"
+    },
+    {
+      "id": "durgan-martillo-de-fe",
+      "nombre": "Durgan Martillo de Fe",
+      "nivel": 4,
+      "oficio": "Paladín",
+      "descripcion": "Enano paladín de armadura brillante y casco alado, con maza gigante y espada al cinto. Pega con fe.",
+      "saludo": "¡Alto, viajeros! Durgan, paladín de la Forja Sagrada. Si sois gente de bien, pasad en paz. Si no, mi maza os enseñará a rezar.",
+      "ultimas_palabras": "¡Mi fe… no se rompe… solo mis huesos!",
+      "reaccion": {
+        "nombre": "Fe de hierro",
+        "descripcion": "La primera ronda en que el grupo le hace 8 o más de daño en total, reza al terminar la ronda: recupera 3 de vida."
+      },
+      "trato": {
+        "via": "Prestar un juramento",
+        "tirada": false,
+        "descripcion": "Si un jugador jura en voz alta algo heroico que le guste (decide el máster), impone las manos: cura 3."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Maza bendita",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Trueno sagrado",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Del cinto, junto a la espada, le cuelga la bolsa con las ofrendas del templo."
+      },
+      "sonido": "sonidos/durgan-martillo-de-fe-voz.wav",
+      "sonido_muerte": "sonidos/durgan-martillo-de-fe-muerte.mp3"
+    },
+    {
+      "id": "capitan-leoncio",
+      "nombre": "Capitán Leoncio",
+      "nivel": 4,
+      "oficio": "Guardia imperial",
+      "descripcion": "Guardia imperial de porte de caballero, armadura de la guardia y lanza enorme. Ataca desde lejos.",
+      "saludo": "¡Alto en nombre del Emperador! Armas a la vista y nada de prisas, que mi lanza llega más lejos que vuestras piernas.",
+      "ultimas_palabras": "¡Por el Emperador… que alguien… releve mi guardia!",
+      "reaccion": {
+        "nombre": "¡Al ladrón!",
+        "descripcion": "Si un jugador intenta robarle, el robo falla y le da con el asta: 2 de daño que la armadura no reduce."
+      },
+      "trato": {
+        "via": "Formar firmes",
+        "tirada": false,
+        "descripcion": "Si todo el grupo se pone en pie y le saluda, les escolta: para el primer golpe del próximo combate."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Lanzada",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Ensarte",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Bajo la hombrera lleva la bolsa con la paga de la guardia."
+      },
+      "sonido": "sonidos/capitan-leoncio-voz.wav",
+      "sonido_muerte": "sonidos/capitan-leoncio-muerte.mp3"
+    },
+    {
+      "id": "barbanegra-el-corsario",
+      "nombre": "Barbanegra el Corsario",
+      "nivel": 4,
+      "oficio": "Corsario",
+      "descripcion": "Pirata de barba negra larguísima, pañuelo en la cabeza, camisa abierta y sable curvo. Ríe al pelear.",
+      "saludo": "¡Ja, ja! ¡Marineros de agua dulce! Barbanegra no busca pelea… busca ron. Quien me encuentre la botella, cobra en oro pirata.",
+      "ultimas_palabras": "¡Mi ron… mi barco… que me tiren al mar!",
+      "reaccion": {
+        "nombre": "Pistoletazo",
+        "descripcion": "La primera vez que un jugador acaba su turno sin atacarle, le dispara: 2 de daño que la armadura no reduce."
+      },
+      "trato": {
+        "via": "Percepción: hallar su ron escondido",
+        "descripcion": "Si lo encuentra, deja de pelear, brinda y le paga 2 monedas de oro pirata."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Sablazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Abordaje",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "En la faja de la cintura esconde una bolsa de doblones."
+      },
+      "sonido": "sonidos/barbanegra-el-corsario-voz.wav",
+      "sonido_muerte": "sonidos/barbanegra-el-corsario-muerte.mp3"
+    },
+    {
+      "id": "lady-elanor",
+      "nombre": "Lady Elanor",
+      "nivel": 4,
+      "oficio": "Noble élfica",
+      "descripcion": "Elfa de la realeza, de vestido regio, capa inmensa y cabello larguísimo. Mira a todos desde arriba.",
+      "saludo": "¿Quién osa acercarse sin anunciarse? Soy Lady Elanor, de la casa de las estrellas. Decid vuestro nombre… y hacedlo con respeto.",
+      "ultimas_palabras": "Las estrellas… me llaman… a casa…",
+      "reaccion": {
+        "nombre": "Desaire real",
+        "descripcion": "La primera vez que un jugador la ataca sin haberle dicho antes su nombre en voz alta, ese ataque falla."
+      },
+      "trato": {
+        "via": "Etiqueta: saludarla como a una reina",
+        "descripcion": "Si lo hace bien, deja de pelear y regala su broche: su dueño no sufre miedo en el próximo combate."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Bofetada real",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Luz estelar",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Bajo la capa lleva una bolsita de seda con monedas de la corte."
+      },
+      "sonido": "sonidos/lady-elanor-voz.wav",
+      "sonido_muerte": "sonidos/lady-elanor-muerte.mp3"
     }
   ]
 }

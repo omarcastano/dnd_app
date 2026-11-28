@@ -1,6 +1,6 @@
 ---
 name: crear-personaje
-description: Crea una clase de personaje completa para el juego de D&D de La Taberna (JSON, imágenes generadas con ComfyUI/SDXL local, narraciones de audio con Qwen3-TTS local, efectos, registro en el catálogo (pestaña Héroes)), usando la clase Druida como plantilla exacta. Úsala cuando el usuario pida crear/añadir un personaje, clase o héroe nuevo, ya sea desde una descripción detallada o desde una imagen de referencia.
+description: Crea una clase de personaje completa para el juego de D&D de La Taberna (JSON, imágenes generadas con Gemini (Antigravity) o, de respaldo, Qwen-Image local, narraciones de audio con Qwen3-TTS local, efectos, registro en el catálogo (pestaña Héroes)), usando la clase Druida como plantilla exacta. Úsala cuando el usuario pida crear/añadir un personaje, clase o héroe nuevo, ya sea desde una descripción detallada o desde una imagen de referencia.
 ---
 
 # Crear una clase de personaje
@@ -142,6 +142,9 @@ Total esperado: **18** (24 con tres roles). Rutas por convención (las resuelve 
 `slug` = minúsculas, sin tildes, no alfanumérico → `-`. Todo `.webp`. Los iconos y portadas son circulares con alfa (el script ya aplica la máscara). **Los iconos se ven diminutos (~28 px en la carta): un solo símbolo grande, siluetas gruesas, cero detalle, nada de texto.** Nunca prompts complejos para `habilidad`/`portada`.
 
 ### Generación: ComfyUI local, SDXL
+
+> **Generador desde 2026-11-28**: `generar_imagen.py` usa Gemini vía Antigravity (por defecto, con la foto de `referencia` como imagen de referencia) y, si falla, Qwen-Image 2512 local (`--modelo qwen`, img2img con `fuerza`). SDXL y Z-Image quedaron descartados por fallar demasiado: lo que aquí se diga de SDXL ya no aplica. Genera pocas imágenes (1-3 por imagen final) y quédate con la primera que cumpla.
+
 - ComfyUI v0.46.0 en `~/ia/ComfyUI` (solo código y modelo; las dependencias de Python están en el `pyproject.toml` del proyecto, nunca en `~/ia`), escuchando en `http://127.0.0.1:8188`; modelo **Stable Diffusion XL Base 1.0** (`sd_xl_base_1.0.safetensors`, en `models/checkpoints`). No uses otro modelo ni servicio externo.
 - **Antes de generar, asegura el despliegue** con `bash .claude/skills/crear-personaje/scripts/asegurar_comfyui.sh` (protocolo, códigos y `--instalar` en la sección 0). Arranca ComfyUI desde `~/ia/ComfyUI` con el `.venv/bin/python` del proyecto (log en `~/ia/comfyui.log`). Nunca sustituyas el modelo por otro ni por un servicio externo.
 - Usa `scripts/generar_imagen.py` (añade el estilo del tipo y convierte/redimensiona/enmascara a .webp). Prompts en **inglés**, descriptivos. Estilo y negativos por defecto ya están en el script; tú solo describes el sujeto.

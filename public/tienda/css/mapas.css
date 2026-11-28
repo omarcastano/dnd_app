@@ -616,7 +616,7 @@
   .mapas-mesa-ayuda { flex-basis: 100%; margin: 0; text-align: center; font-size: 12px; color: #d4af5a; }
   .mapas-mesa-deslizar { display: none; }
   .mapas-mesa-fichas { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 18px 28px; }
-  .mapas-bestia { display: flex; flex-direction: column; align-items: center; width: min(340px, 100%); }
+  .mapas-bestia { display: flex; flex-direction: column; align-items: center; width: min(360px, 100%); }
   .mapas-bestia .jugadores { display: none; }
   .mapas-bestia .titulo-enemigo { margin-top: 4px; }
   .mapas-bestia .panel-vida { margin-bottom: 10px; }
@@ -629,7 +629,7 @@
     .mapas-mesa-deslizar { display: inline; }
     .mapas-mesa-fichas { flex-wrap: nowrap; justify-content: flex-start; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
     .mapas-mesa-fichas::-webkit-scrollbar { display: none; }
-    .mapas-bestia { flex: 0 0 100%; width: 100%; padding: 0 12px; scroll-snap-align: center; scroll-snap-stop: always; }
+    .mapas-bestia { flex: 0 0 100%; width: 100%; padding: 0 16px; scroll-snap-align: center; scroll-snap-stop: always; }
     /* Ficha compacta: vida y «Reiniciar» en una fila, para que la carta entera quepa en la misma pantalla */
     .mapas-bestia .titulo-enemigo { margin: 0 0 4px; font-size: 19px; }
     .mapas-bestia .panel-vida { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 8px 12px; padding: 8px 12px; max-width: 100%; margin-bottom: 8px; }

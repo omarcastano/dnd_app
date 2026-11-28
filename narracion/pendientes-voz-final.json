@@ -566,6 +566,18 @@
    "texto": "Llegáis a la prisión por un pasillo de piedra iluminado por antorchas temblorosas. A ambos lados se abren celdas con camastros vacíos y cadenas que aún se balancean. El aire es frío y huele a óxido y a heno podrido. Más allá, un enorme rastrillo de hierro con sus ruedas de cadena separa las celdas del patio, y en un rincón se esconde el cuarto del alcaide. Una celda está abierta. Al fondo del pasillo, alguien arrastra unas cadenas, y una risa ronca resuena entre los muros."
   },
   {
+   "ruta": "public/pnj/narraciones/aelwen-la-trovadora.mp3",
+   "id": "aelwen-la-trovadora",
+   "texto": "Elfa de belleza serena, cabello larguísimo y vestido amplio. Toca un arpa de mano que deja la taberna en silencio.  Reacción, Nana élfica. Si la atacan antes de que ella ataque, toca una nana: el atacante se duerme y pierde su siguiente turno (despierta si recibe daño). Trato, Recitarle unos versos. Si un jugador le recita una rima inventada que le guste (decide el máster), deja de pelear: cada jugador recupera uno de vida.",
+   "sonido": "public/pnj/sonidos/aelwen-la-trovadora-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/anselmo-el-flautista.mp3",
+   "id": "anselmo-el-flautista",
+   "texto": "Humano de pelo largo, sombrero de punta con pluma, mochila y espada. Toca la flauta por los caminos a cambio de cena.  Reacción, Flauta de las ratas. Si un jugador usa contra él una habilidad de su carta, llama a las ratas: él y el más cercano reciben uno de daño que la armadura no reduce. Trato, Acrobacias: bailar a su son. Si el jugador baila sin perder el paso, deja de pelear y regala pan de viaje: una comida que cura dos.",
+   "sonido": "public/pnj/sonidos/anselmo-el-flautista-voz.wav"
+  },
+  {
    "ruta": "public/pnj/narraciones/brunilda-barbacobre.mp3",
    "id": "brunilda-barbacobre",
    "texto": "Enana robusta de trenzas cobrizas y mejillas pecosas, con capa roja. Nunca suelta su jarra y presume de no haber perdido jamás un reto de beber.  Reacción, Trago de valor. La primera vez que baja de la mitad de su vida, se bebe la jarra de un trago y recupera dos de vida. Trato, Reto de beber. Un jugador le aguanta jarra a jarra. Si gana, deja de pelear y le regala su cantimplora de cerveza: una bebida que cura tres.",
@@ -578,16 +590,94 @@
    "sonido": "public/pnj/sonidos/canela-la-juglaresa-voz.wav"
   },
   {
+   "ruta": "public/pnj/narraciones/doctor-corvino.mp3",
+   "id": "doctor-corvino",
+   "texto": "Médico de la peste con máscara de pico, sombrero de ala ancha y maletín. Solo cura a quien paga.  Reacción, Sangría. La primera vez que un jugador baja de la mitad de su vida, le sangra: recibe dos de daño sin armadura y Corvino se cura dos. Trato, Engaño: fingirse enfermo. Si se lo cree, deja de pelear y receta un tónico: una bebida que cura dos y quita veneno o miedo.",
+   "sonido": "public/pnj/sonidos/doctor-corvino-voz.wav"
+  },
+  {
    "ruta": "public/pnj/narraciones/fortunato-el-trilero.mp3",
    "id": "fortunato-el-trilero",
    "texto": "Enano de piel verde y orejas puntiagudas, con chistera enorme y chaleco elegante. Monta juegos de azar en la cantina.  Reacción, Manos rápidas. La primera vez que un jugador saca de uno a cuatro al atacarle, le roba una moneda (o una comida o bebida); la devuelve si cae. Trato, Los tres vasos. Un héroe apuesta una moneda (máximo, una vez) y tira un dado de veinte: veinte gana el triple; de once a diecinueve, el doble; de dos a diez la pierde; uno, todas sus monedas. Si gana, no pelea.",
    "sonido": "public/pnj/sonidos/fortunato-el-trilero-voz.wav"
   },
   {
+   "ruta": "public/pnj/narraciones/fray-anacleto.mp3",
+   "id": "fray-anacleto",
+   "texto": "Monje de tonsura y hábito marrón, con un libro de rezos en la mano. Habla bajito y reza por todos.  Reacción, Responso. Si un jugador cae a cero de vida, reza por su alma y Anacleto recupera tres de vida. Trato, Confesar un pecado. Si el pecado le convence (decide el máster), le bendice: el próximo golpe fuerte que reciba será básico.",
+   "sonido": "public/pnj/sonidos/fray-anacleto-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/grumbo-el-trol.mp3",
+   "id": "grumbo-el-trol",
+   "texto": "Trol gordo y jorobado, con chistera y la barriga al aire. Cobra peaje en el puente y se cree todo un caballero.  Reacción, Peaje obligatorio. Si un jugador intenta huir o pasar de largo, le cierra el paso con la barriga: recibe dos de daño que la armadura no reduce. Trato, Acertar su adivinanza. Si el grupo acierta a la primera la adivinanza del máster, deja de pelear y regala su queso: una comida que cura tres.",
+   "sonido": "public/pnj/sonidos/grumbo-el-trol-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/hermano-bruno.mp3",
+   "id": "hermano-bruno",
+   "texto": "Monje guerrero de pelo corto y ropa de entrenar, con una jarra de cerveza. Pega con puños y pies de piedra.  Reacción, Llave de muñeca. Si le atacan con un arma de la tienda, la arranca: su dueño pelea sin ella hasta gastar un turno en recogerla. Trato, Echarle un pulso de verdad. Si un jugador le gana el pulso al máster, deja de pelear y le enseña a encajar: menos dos al primer golpe recibido.",
+   "sonido": "public/pnj/sonidos/hermano-bruno-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/hilda-yunquefuerte.mp3",
+   "id": "hilda-yunquefuerte",
+   "texto": "Enana herrera de moño y delantal de cuero, con martillo, escudo y su yunque al lado. Pelea igual que forja.  Reacción, Abolladura. La primera vez que la golpea un jugador con armadura, se la abolla: reduce dos menos hasta el final del combate. Trato, Atletismo: darle al fuelle. Si aguanta el fuelle, deja de pelear y afila un arma: más uno de daño en todo el próximo combate.",
+   "sonido": "public/pnj/sonidos/hilda-yunquefuerte-voz.wav"
+  },
+  {
    "ruta": "public/pnj/narraciones/isolda-la-mesera.mp3",
    "id": "isolda-la-mesera",
    "texto": "Humana joven, rubia, de ojos azules y trenzas, con falda y botas de cuero. Sirve las mesas de la taberna con una sonrisa y nadie se le va sin pagar.  Reacción, Bandeja por delante. La primera vez que le aciertan un golpe, se cubre con la bandeja: ese golpe le hace dos de daño menos. Trato, Contarle un chiste. Si el chiste la hace reír (decide el máster), deja de pelear y trae de la cocina un cuenco de estofado: el grupo gana una comida que cura dos.",
    "sonido": "public/pnj/sonidos/isolda-la-mesera-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/lili.mp3",
+   "id": "lili",
+   "texto": "Niña de ocho años con vestido, moño y las manos a la espalda. Siempre esconde algo y nunca dice qué.  Reacción, Lágrimas de cocodrilo. Si un jugador le acierta con dieciséis o más, rompe a llorar: todo el grupo tiene menos uno en su siguiente tirada (les da pena). Trato, Adivinar la mano. Un jugador elige mano (el máster decide en secreto). Si acierta, deja de pelear y le da una manzana: comida que cura dos.",
+   "sonido": "public/pnj/sonidos/lili-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/maese-evaristo.mp3",
+   "id": "maese-evaristo",
+   "texto": "Sabio de gafas, ropa fina y pelo bien cortado, con libros en una mano y un pergamino en la otra.  Reacción, Nota al margen. Si el grupo falla un trato con él, apunta el error: quien lo intentó tiene menos dos en sus dos siguientes tiradas. Trato, Contarle algo que no sepa. Si le cuentan un dato curioso que no sabía (decide el máster), da un pergamino de curación: cura tres.",
+   "sonido": "public/pnj/sonidos/maese-evaristo-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/marena-la-viajera.mp3",
+   "id": "marena-la-viajera",
+   "texto": "Humana curtida de mochila enorme, botas gastadas y espada al cinto. Va de paso y no quiere líos.  Reacción, Réplica de espada. La primera vez que un jugador falla un ataque contra ella, le devuelve un tajo: dos de daño que la armadura no reduce. Trato, Trueque: darle una comida. Si se le da una comida, deja de pelear y regala su brújula: su dueño suma más dos a la iniciativa del próximo combate.",
+   "sonido": "public/pnj/sonidos/marena-la-viajera-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/pimpo-el-erudito.mp3",
+   "id": "pimpo-el-erudito",
+   "texto": "Goblin de anteojos con un libro abierto y una mochila más alta que él. Lo apunta todo, hasta cómo le pegan.  Reacción, Ya lo anoté. Si un jugador le ataca dos turnos seguidos, ya conoce su estilo: ese segundo ataque tiene menos tres. Trato, Inteligencia: completar su mapa. Si le ayudan con el mapa, deja de pelear y saca de su mochila un dado de la tienda.",
+   "sonido": "public/pnj/sonidos/pimpo-el-erudito-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/ramiro-el-cocinero.mp3",
+   "id": "ramiro-el-cocinero",
+   "texto": "Cocinero de gorro alto con sartén y olla, y un cuchillo de carnicero a la espalda.  Reacción, Sartén escudo. La primera vez que le atacan a distancia (flecha, piedra o arma lanzada), para el golpe con la sartén: no le hace daño. Trato, Aguantar su guindilla. Si aguanta sin llorar, deja de pelear y llena la fiambrera: un guiso que cura cuatro.",
+   "sonido": "public/pnj/sonidos/ramiro-el-cocinero-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/rufo-el-zorro.mp3",
+   "id": "rufo-el-zorro",
+   "texto": "Zorro joven y chulo, gabardina abierta y pecho al aire. Vende de todo y no pregunta de dónde sale.  Reacción, Ladrón de bocados. La primera vez que un jugador come o bebe en combate, se lo arrebata: esa comida o bebida se pierde sin curar. Trato, Intimidación. Si se asusta, deja de pelear y hace precio de amigo: una moneda menos en la siguiente compra al tabernero.",
+   "sonido": "public/pnj/sonidos/rufo-el-zorro-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/tobias-el-asustadizo.mp3",
+   "id": "tobias-el-asustadizo",
+   "texto": "Humano flaco de ropa raída y cara de susto, con cuchillo de carnicero y daga. Solo pelea si lo acorralan.  Reacción, Pánico ciego. Si tres jugadores están a la vez junto a él, lanza cuchilladas a ciegas: el de más vida recibe dos de daño que la armadura no reduce. Trato, Medicina: calmar su susto. Si se le calma, se rinde y regala su cuchillo: quien lo lleve hace más uno de daño en su primer ataque del próximo combate.",
+   "sonido": "public/pnj/sonidos/tobias-el-asustadizo-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/tormund.mp3",
+   "id": "tormund",
+   "texto": "Viejo zorro canoso, con traje elegante, gorra de lana y anzuelos en la solapa. De joven cuidó el faro del cabo.  Reacción, Red de pescador. La primera vez que dos jugadores le atacan en la misma ronda, lanza su red sobre el segundo: ese ataque se enreda y falla. Trato, Destreza: atar un nudo. Si el nudo aguanta, deja de pelear y regala su anzuelo de la suerte: quien lo lleve repite una tirada, una sola vez.",
+   "sonido": "public/pnj/sonidos/tormund-voz.wav"
   }
  ]
 }

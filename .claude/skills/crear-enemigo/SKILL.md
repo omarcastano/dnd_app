@@ -1,6 +1,6 @@
 ---
 name: crear-enemigo
-description: Crea un enemigo (bestia) para el Bestiario de La Taberna a partir de un nivel (1-7), un nombre y una foto de la figura. Genera varias imágenes con ComfyUI/SDXL local y elige la más parecida a la foto, toma vida, daño, botín y robo del Pícaro de la tabla de niveles de public/enemigos/enemigos.json, diseña ataques y habilidades (veneno, sangrado, miedo…), busca sus dos sonidos libres de derechos CC0 (efecto al inicio de la narración y quejido de muerte) y los prepara con pedalboard, genera la narración con Qwen3-TTS y lo deja en el catálogo. Úsala cuando el usuario pida crear/añadir un enemigo, bicho, monstruo o bestia.
+description: Crea un enemigo (bestia) para el Bestiario de La Taberna a partir de un nivel (1-7), un nombre y una foto de la figura. Genera varias imágenes con Gemini (Antigravity) o, de respaldo, Qwen-Image local y elige la más parecida a la foto, toma vida, daño, botín y robo del Pícaro de la tabla de niveles de public/enemigos/enemigos.json, diseña ataques y habilidades (veneno, sangrado, miedo…), busca sus dos sonidos libres de derechos CC0 (efecto al inicio de la narración y quejido de muerte) y los prepara con pedalboard, genera la narración con Qwen3-TTS y lo deja en el catálogo. Úsala cuando el usuario pida crear/añadir un enemigo, bicho, monstruo o bestia.
 ---
 
 # Crear un enemigo (Bestiario)
@@ -76,6 +76,9 @@ Lee `public/enemigos/enemigos.json` (enemigos ya hechos: **no repitas nombres de
 - **Tipo** (`tipo`): «Bestia», «No-muerto», «Humanoide»… (sale en el frente: «Bestia ◆ Nivel I»).
 
 ## 3. Imágenes (ComfyUI + SDXL local; no hay ControlNet ni IP-Adapter, solo img2img)
+
+> **Generador desde 2026-11-28**: `generar_imagen.py` usa Gemini vía Antigravity (por defecto, con la foto de `referencia` como imagen de referencia) y, si falla, Qwen-Image 2512 local (`--modelo qwen`, img2img con `fuerza`). SDXL y Z-Image quedaron descartados por fallar demasiado: lo que aquí se diga de SDXL ya no aplica. Genera pocas imágenes (1-3 por imagen final) y quédate con la primera que cumpla.
+
 Orden: **1) imágenes, 2) sonidos de la bestia (4b), 3) narración (5)**. Imágenes (ComfyUI) y narración (Qwen3-TTS) usan la GPU de 12 GB y nunca van a la vez (ver `crear-personaje` sec. 0); los sonidos son archivos libres y no usan GPU. Usa el scratchpad para todo lo temporal.
 1. `bash .claude/skills/crear-personaje/scripts/asegurar_comfyui.sh` (puede tardar minutos: se mueve a segundo plano; espera con `curl http://127.0.0.1:8188/system_stats`, no repitas el comando). **Si falta ComfyUI/SDXL (código 2): pídele permiso al usuario (descarga de varios GB) y reejecuta con `--instalar`.** Otros códigos: lee el mensaje y `~/ia/comfyui.log`; no cambies de modelo ni uses servicios externos.
 2. **Mira la foto con Read** y recórtala a la figura (PIL, ~730×670 px alrededor del bicho; sin el fondo de escritorio). Con dos ángulos, úsalos ambos. Anota los rasgos distintivos (la cresta de espinas del lobo era lo más importante: describe **esos rasgos en el prompt**).

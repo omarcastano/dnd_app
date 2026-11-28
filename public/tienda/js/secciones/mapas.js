@@ -361,19 +361,9 @@ export async function initMapas() {
     const fichas = mesa.querySelector('.mapas-mesa-fichas');
     if (!bestiario.niveles) { fichas.innerHTML = '<p class="mapas-bestia-falta">No se pudo cargar el Bestiario.</p>'; return; }
     const d = { niveles: bestiario.niveles, fichas: bestiario.enemigos };
-    // En el móvil la bestia entera (ficha y carta) cabe en una pantalla: tras montar se mide lo que ocupa todo lo demás
-    // (pestañas fijas, cabecera de la mesa, título y panel de la ficha, flechas) y la carta se escala al hueco que queda
-    let escalaMovil = null;
-    const escala = () => (innerWidth < MOVIL_MESA ? escalaMovil ?? Math.min(1, (innerWidth - 48) / 306) : 0.72).toFixed(3);
-    const ajustarMovil = () => {
-      if (innerWidth >= MOVIL_MESA) return;
-      const z = fichas.firstElementChild; const carta = z?.querySelector('.carta-sel');
-      if (!carta) return;
-      const pestanas = document.querySelector('.tab-btn')?.closest('nav')?.offsetHeight ?? 0;
-      const resto = mesa.querySelector('.mapas-mesa-cabecera').offsetHeight + (z.offsetHeight - carta.getBoundingClientRect().height) + (mesa.querySelector('.mapas-mesa-paso')?.offsetHeight ?? 0) + 40;
-      escalaMovil = Math.max(0.45, Math.min(1, (innerWidth - 48) / 306, (innerHeight - pestanas - resto) / 572));
-      mesa.style.setProperty('--escala-bestiario', escalaMovil.toFixed(3));
-    };
+    // La carta ocupa todo el ancho de la mesa: en el móvil puede pasar del tamaño original;
+    // en escritorio, un poco más grande que en el Bestiario. Si no cabe en alto, se baja con el scroll.
+    const escala = () => Math.min(innerWidth < MOVIL_MESA ? 1.3 : 1.1, (fichas.clientWidth - 32) / 306).toFixed(3);
     const montar = () => {
       const guardados = Number(leerGuardado(CLAVE_JUGADORES));
       const jugadores = JUGADORES.includes(guardados) ? guardados : 4;
@@ -386,7 +376,6 @@ export async function initMapas() {
       });
     };
     montar();
-    ajustarMovil();
     // Carrusel (móvil): contador «1 / 2», puntos y flechas según la bestia que quede centrada
     const zonas = [...fichas.children];
     const actual = () => { const c = fichas.scrollLeft + fichas.clientWidth / 2; return zonas.reduce((m, z, i) => (Math.abs(z.offsetLeft + z.offsetWidth / 2 - c) < Math.abs(zonas[m].offsetLeft + zonas[m].offsetWidth / 2 - c) ? i : m), 0); };
