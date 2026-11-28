@@ -122,6 +122,296 @@
       },
       "sonido": "sonidos/isolda-la-mesera-voz.wav",
       "sonido_muerte": "sonidos/isolda-la-mesera-muerte.mp3"
+    },
+    {
+      "id": "fortunato-el-trilero",
+      "nombre": "Fortunato el Trilero",
+      "nivel": 1,
+      "oficio": "Trilero",
+      "descripcion": "Enano de piel verde y orejas puntiagudas, con chistera enorme y chaleco elegante. Monta juegos de azar en la cantina.",
+      "narracion": "narraciones/fortunato-el-trilero.mp3",
+      "saludo": "¡Pasen, pasen, valientes! Tres vasos, una bolita y una moneda. ¿Quién tiene el valor de probar suerte con Fortunato?",
+      "ultimas_palabras": "¡Ay… la banca siempre gana… menos hoy!",
+      "reaccion": {
+        "nombre": "Manos rápidas",
+        "descripcion": "La primera vez que un jugador saca 1-4 al atacarle, le roba 1 moneda (o 1 comida o bebida); la devuelve si cae."
+      },
+      "trato": {
+        "via": "Los tres vasos",
+        "tirada": false,
+        "descripcion": "Un héroe apuesta 1 moneda (máximo, una vez) y tira 1d20: 20 gana el triple; 11-19, el doble; 2-10 la pierde; 1, todas sus monedas. Si gana, no pelea."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Bastonazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Chistera trucada",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "objetos": {
+          "0": 10,
+          "1": 50,
+          "2": 40
+        },
+        "texto": "Dentro de la chistera esconde la bolsa con las apuestas de la noche."
+      },
+      "sonido": "sonidos/fortunato-el-trilero-voz.wav",
+      "sonido_muerte": "sonidos/fortunato-el-trilero-muerte.mp3"
+    },
+    {
+      "id": "brunilda-barbacobre",
+      "nombre": "Brunilda Barbacobre",
+      "nivel": 1,
+      "oficio": "Campeona de jarras",
+      "encuadre": "30% 20%",
+      "descripcion": "Enana robusta de trenzas cobrizas y mejillas pecosas, con capa roja. Nunca suelta su jarra y presume de no haber perdido jamás un reto de beber.",
+      "narracion": "narraciones/brunilda-barbacobre.mp3",
+      "saludo": "¡Eh, vosotros, los de la puerta! ¿Quién se atreve a beber conmigo? El que aguante más jarras que Brunilda se lleva mi cantimplora.",
+      "ultimas_palabras": "¡Uf… esta ronda… la pagáis vosotros!",
+      "reaccion": {
+        "nombre": "Trago de valor",
+        "descripcion": "La primera vez que baja de la mitad de su vida, se bebe la jarra de un trago y recupera 2 de vida."
+      },
+      "trato": {
+        "via": "Reto de beber",
+        "descripcion": "Un jugador le aguanta jarra a jarra. Si gana, deja de pelear y le regala su cantimplora de cerveza: 1 bebida que cura 3."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Cabezazo enano",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Brindis a la cabeza",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Bajo la capa le cuelga la bolsa con lo que guardaba para pagar las rondas."
+      },
+      "sonido": "sonidos/brunilda-barbacobre-voz.wav",
+      "sonido_muerte": "sonidos/brunilda-barbacobre-muerte.mp3"
+    },
+    {
+      "id": "canela-la-juglaresa",
+      "nombre": "Canela la Juglaresa",
+      "nivel": 1,
+      "oficio": "Juglaresa",
+      "descripcion": "Zorra de pelaje canela, con vestido rojo y pañoleta en la cabeza. Va de taberna en taberna cantando con su viejo laúd.",
+      "narracion": "narraciones/canela-la-juglaresa.mp3",
+      "saludo": "¡Buenas noches, viajeros! ¿Os toco algo alegre? Una moneda por canción, y si os sabéis el estribillo, cantad conmigo.",
+      "ultimas_palabras": "¡Ay, mi laúd… se acabó… la última canción!",
+      "reaccion": {
+        "nombre": "Acorde desafinado",
+        "descripcion": "La primera vez que alguien del grupo cura a un compañero, rasga un acorde chirriante: esa curación es 2 menor."
+      },
+      "trato": {
+        "via": "Cantar con ella",
+        "tirada": false,
+        "descripcion": "Si un jugador canta el estribillo con ella (decide el máster), deja de pelear: cada jugador tiene +1 en su primera tirada del próximo combate."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Golpe de laúd",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Mordisco zorruno",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "De la cintura le cuelga la bolsita con las monedas que le echan por cada canción."
+      },
+      "sonido": "sonidos/canela-la-juglaresa-voz.wav",
+      "sonido_muerte": "sonidos/canela-la-juglaresa-muerte.mp3"
+    },
+    {
+      "id": "aelwen-la-trovadora",
+      "nombre": "Aelwen la Trovadora",
+      "nivel": 1,
+      "oficio": "Trovadora",
+      "descripcion": "Elfa de belleza serena, cabello larguísimo y vestido amplio que flota al moverse. Toca un arpa de mano y sus canciones dejan la taberna en silencio.",
+      "saludo": "Bienvenidos, viajeros. Sentaos y escuchad: esta arpa ha sonado en cortes élficas. Pero no interrumpáis mi canción, que eso no lo perdono.",
+      "ultimas_palabras": "Mi arpa… se rompe la cuerda… y se acaba la canción…",
+      "reaccion": {
+        "nombre": "Nana élfica",
+        "descripcion": "Si el grupo la ataca antes de que ella ataque, toca una nana: quien la atacó primero se duerme y pierde su siguiente turno (despierta si recibe daño)."
+      },
+      "trato": {
+        "via": "Recitarle unos versos",
+        "tirada": false,
+        "descripcion": "Si un jugador le recita una rima inventada que le guste (decide el máster), deja de pelear y toca una balada: cada jugador recupera 1 de vida."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Golpe de arpa",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Nota cortante",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "De su cinturón trenzado cuelga la bolsita con lo que le pagan por cada balada."
+      },
+      "sonido": "sonidos/aelwen-la-trovadora-voz.wav",
+      "sonido_muerte": "sonidos/aelwen-la-trovadora-muerte.mp3"
+    },
+    {
+      "id": "tormund",
+      "nombre": "Tormund",
+      "nivel": 1,
+      "oficio": "Viejo pescador",
+      "descripcion": "Viejo zorro de pelaje canoso, con traje elegante, gorra de lana y anzuelos en la solapa. Pescador de la costa norte, de joven cuidó el faro del cabo.",
+      "saludo": "¡Brrr, qué frío hace en esta costa! Pasad, muchachos, que el viejo Tormund ha pescado más tormentas que peces. ¿Alguno sabe atar un buen nudo?",
+      "ultimas_palabras": "¡Ay… me hundo como un ancla vieja… cuidadme el faro!",
+      "reaccion": {
+        "nombre": "Red de pescador",
+        "descripcion": "La primera vez que dos jugadores le atacan en la misma ronda, lanza su red sobre el segundo: ese ataque se enreda y falla."
+      },
+      "trato": {
+        "via": "Destreza: atar un nudo marinero",
+        "descripcion": "Si el nudo aguanta, se ríe, deja de pelear y regala su anzuelo de la suerte: quien lo lleve puede repetir una tirada, una sola vez."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Garfio de pesca",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Remazo marinero",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "En el bolsillo del chaleco guarda una bolsa de cuero con el sello del pez."
+      },
+      "sonido": "sonidos/tormund-voz.wav",
+      "sonido_muerte": "sonidos/tormund-muerte.mp3"
+    },
+    {
+      "id": "grumbo-el-trol",
+      "nombre": "Grumbo el Trol",
+      "nivel": 1,
+      "oficio": "Cobrador del puente",
+      "descripcion": "Trol gordo y jorobado, con sombrero de copa y una camisa corta que deja ver su barriga. Cobra peaje en el puente y se cree todo un caballero.",
+      "saludo": "¡Alto ahí! Nadie cruza el puente de Grumbo sin pagar. Pero Grumbo es un caballero: si acertáis su adivinanza, pasáis gratis.",
+      "ultimas_palabras": "¡Ooogh! ¡Mi sombrero… mi puente… Grumbo se va al agua!",
+      "reaccion": {
+        "nombre": "Peaje obligatorio",
+        "descripcion": "La primera vez que un jugador intenta huir o pasar de largo, le corta el paso con la barriga: recibe 2 de daño que la armadura no reduce y vuelve a su sitio."
+      },
+      "trato": {
+        "via": "Acertar su adivinanza",
+        "tirada": false,
+        "descripcion": "El máster plantea una adivinanza; si el grupo acierta a la primera, deja de pelear y regala su queso apestoso: 1 comida que cura 3."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Manotazo de trol",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Aplastón de barriga",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Dentro del sombrero de copa guarda las monedas del peaje."
+      },
+      "sonido": "sonidos/grumbo-el-trol-voz.wav",
+      "sonido_muerte": "sonidos/grumbo-el-trol-muerte.mp3"
+    },
+    {
+      "id": "anselmo-el-flautista",
+      "nombre": "Anselmo el Flautista",
+      "nivel": 1,
+      "oficio": "Flautista",
+      "descripcion": "Humano de pelo largo, con sombrero de punta y pluma, mochila y espada al cinto. Recorre los caminos tocando su flauta a cambio de una cena.",
+      "saludo": "¡Salud, amigos del camino! Anselmo, flautista y espadachín, para serviros. ¿Quién se anima a bailar? Mi flauta no deja a nadie quieto.",
+      "ultimas_palabras": "¡Ay… mi flauta… tocadme algo… en mi entierro!",
+      "reaccion": {
+        "nombre": "Flauta de las ratas",
+        "descripcion": "La primera vez que un jugador usa contra él una habilidad de su carta, toca una nota aguda y salen ratas: ese jugador y el más cercano reciben 1 de daño que la armadura no reduce."
+      },
+      "trato": {
+        "via": "Acrobacias: bailar a su son",
+        "descripcion": "Si el jugador baila sin perder el paso, deja de pelear y saca de la mochila pan de viaje: 1 comida que cura 2."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Flautazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Estocada del caminante",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "De la mochila asoma la bolsa con lo que le pagaron en la última posada."
+      },
+      "sonido": "sonidos/anselmo-el-flautista-voz.wav",
+      "sonido_muerte": "sonidos/anselmo-el-flautista-muerte.mp3"
+    },
+    {
+      "id": "tobias-el-asustadizo",
+      "nombre": "Tobías el Asustadizo",
+      "nivel": 1,
+      "oficio": "Mozo de carnicería",
+      "descripcion": "Humano flaco y despeinado, de ropa raída y cara de susto, con un cuchillo de carnicero y una daga. Tiembla tanto que solo pelea si lo acorralan.",
+      "saludo": "¡Atrás, atrás! ¡No os acerquéis! Yo solo iba a por carne para el carnicero… ¡pero llevo dos cuchillos y no sé usarlos!",
+      "ultimas_palabras": "¡Ay, madre… ya sabía yo que no tenía que salir de casa!",
+      "reaccion": {
+        "nombre": "Pánico ciego",
+        "descripcion": "La primera vez que tres jugadores están a la vez junto a él, lanza cuchilladas a ciegas: el que más vida tenga de ellos recibe 2 de daño que la armadura no reduce."
+      },
+      "trato": {
+        "via": "Medicina: calmar su susto",
+        "descripcion": "Si se le calma, suelta las armas y regala su cuchillo de carnicero: quien lo coja hace +1 de daño en su primer ataque del próximo combate."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Tajo tembloroso",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Cuchillo y daga a la vez",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "objetos": {
+          "0": 45,
+          "1": 45,
+          "2": 10
+        },
+        "texto": "En el delantal manchado lleva unas monedas sueltas del encargo del carnicero."
+      },
+      "sonido": "sonidos/tobias-el-asustadizo-voz.wav",
+      "sonido_muerte": "sonidos/tobias-el-asustadizo-muerte.mp3"
     }
   ]
 }

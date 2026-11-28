@@ -566,6 +566,24 @@
    "texto": "Llegáis a la prisión por un pasillo de piedra iluminado por antorchas temblorosas. A ambos lados se abren celdas con camastros vacíos y cadenas que aún se balancean. El aire es frío y huele a óxido y a heno podrido. Más allá, un enorme rastrillo de hierro con sus ruedas de cadena separa las celdas del patio, y en un rincón se esconde el cuarto del alcaide. Una celda está abierta. Al fondo del pasillo, alguien arrastra unas cadenas, y una risa ronca resuena entre los muros."
   },
   {
+   "ruta": "public/pnj/narraciones/brunilda-barbacobre.mp3",
+   "id": "brunilda-barbacobre",
+   "texto": "Enana robusta de trenzas cobrizas y mejillas pecosas, con capa roja. Nunca suelta su jarra y presume de no haber perdido jamás un reto de beber.  Reacción, Trago de valor. La primera vez que baja de la mitad de su vida, se bebe la jarra de un trago y recupera dos de vida. Trato, Reto de beber. Un jugador le aguanta jarra a jarra. Si gana, deja de pelear y le regala su cantimplora de cerveza: una bebida que cura tres.",
+   "sonido": "public/pnj/sonidos/brunilda-barbacobre-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/canela-la-juglaresa.mp3",
+   "id": "canela-la-juglaresa",
+   "texto": "Zorra de pelaje canela, con vestido rojo y pañoleta en la cabeza. Va de taberna en taberna cantando con su viejo laúd.  Reacción, Acorde desafinado. La primera vez que alguien del grupo cura a un compañero, rasga un acorde chirriante: esa curación es dos menor. Trato, Cantar con ella. Si un jugador canta el estribillo con ella (decide el máster), deja de pelear: cada jugador tiene más uno en su primera tirada del próximo combate.",
+   "sonido": "public/pnj/sonidos/canela-la-juglaresa-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/fortunato-el-trilero.mp3",
+   "id": "fortunato-el-trilero",
+   "texto": "Enano de piel verde y orejas puntiagudas, con chistera enorme y chaleco elegante. Monta juegos de azar en la cantina.  Reacción, Manos rápidas. La primera vez que un jugador saca de uno a cuatro al atacarle, le roba una moneda (o una comida o bebida); la devuelve si cae. Trato, Los tres vasos. Un héroe apuesta una moneda (máximo, una vez) y tira un dado de veinte: veinte gana el triple; de once a diecinueve, el doble; de dos a diez la pierde; uno, todas sus monedas. Si gana, no pelea.",
+   "sonido": "public/pnj/sonidos/fortunato-el-trilero-voz.wav"
+  },
+  {
    "ruta": "public/pnj/narraciones/isolda-la-mesera.mp3",
    "id": "isolda-la-mesera",
    "texto": "Humana joven, rubia, de ojos azules y trenzas, con falda y botas de cuero. Sirve las mesas de la taberna con una sonrisa y nadie se le va sin pagar.  Reacción, Bandeja por delante. La primera vez que le aciertan un golpe, se cubre con la bandeja: ese golpe le hace dos de daño menos. Trato, Contarle un chiste. Si el chiste la hace reír (decide el máster), deja de pelear y trae de la cocina un cuenco de estofado: el grupo gana una comida que cura dos.",
