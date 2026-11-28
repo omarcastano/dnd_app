@@ -182,6 +182,8 @@ def generar_gemini(item):
                   and not f.name.startswith('referencia')]
         if not hechas:
             print(f'  ✗ gemini no devolvió imagen para {Path(item["salida"]).name}: {salida_agy.strip()[-200:]}', flush=True)
+            if any(x in salida_agy for x in ('RESOURCE_EXHAUSTED', 'quota exceeded', 'exhausted your capacity')):
+                return 'cuota'
             return False
         guardar(Image.open(max(hechas, key=lambda f: f.stat().st_mtime)), t, ruta_salida(item), 'gemini')
         return True
@@ -227,12 +229,13 @@ def con_gemini(items):
                 break
             hecho = next(as_completed(futuros))
             it = futuros.pop(hecho)
-            if hecho.result():
+            res = hecho.result()
+            if res is True:
                 seguidos = 0
             else:
-                fallidos.append(it); seguidos += 1
+                fallidos.append(it); seguidos += 2 if res == 'cuota' else 1
                 if seguidos >= 2 and not cerrar:
-                    print('Gemini falló 2 veces seguidas (¿cuota agotada?): lo que queda va con qwen.', flush=True)
+                    print('Gemini sin cuota (o 2 fallos seguidos): lo que queda va con qwen.', flush=True)
                     cerrar = True
         fallidos += pendientes
     con_qwen(fallidos)
