@@ -1,9 +1,85 @@
 import { groups } from "../datos/tienda.js";
 
+const MONEDA = '<i class="fa-solid fa-coins tienda-moneda" aria-hidden="true"></i>';
+const limpio = (t) => String(t).replace(/<[^>]*>/g, "").trim();
+
 function stockClass(n) {
   if (n <= 2) return "stock-low";
   if (n <= 5) return "stock-med";
   return "stock-high";
+}
+
+const stock = (n) => `<span class="card-stock ${stockClass(n)}">×${n}</span>`;
+const precio = (n) => `<span class="tienda-precio">${n} ${MONEDA}</span>`;
+
+// Cómo se pinta cada columna según su cabecera (la primera es el nombre).
+const FORMATO = {
+  Unidades: stock,
+  Precio: precio,
+  Cura: (v) => typeof v === "number" ? `<span class="tienda-valor tienda-cura">+${v}</span>` : `<span class="tienda-valor tienda-misterio">?</span>`,
+  Daño: (v) => `<span class="tienda-valor tienda-dano">+${v}</span>`,
+  Reduce: (v) => `<span class="tienda-valor tienda-reduce">−${v}</span>`,
+  Manos: (v) => `<span class="tienda-manos" title="${v === 1 ? "1 mano" : `${v} manos`}">${'<i class="fa-solid fa-hand"></i>'.repeat(v)}</span>`
+};
+
+const reglasHtml = (reglas = []) => `
+  <ul class="tienda-reglas">
+    ${reglas.map(r => `
+      <li class="tienda-regla${r.tono === "aviso" ? " tienda-regla-aviso" : ""}">
+        <i class="fa-solid fa-${r.icono}" aria-hidden="true"></i>
+        <div><strong>${r.titulo}</strong><p>${r.texto}</p></div>
+      </li>`).join("")}
+  </ul>`;
+
+function tablaHtml(group) {
+  return `
+    <table class="loot-table food-table">
+      <thead>
+        <tr>${group.headers.map((h, i) => `<th class="${i ? "num-cell" : ""}">${h}</th>`).join("")}</tr>
+      </thead>
+      <tbody>
+        ${group.table.map(row => `
+          <tr>${row.map((v, i) => i
+            ? `<td class="num-cell">${(FORMATO[group.headers[i]] || String)(v)}</td>`
+            : `<td class="loot-cell">${v}</td>`).join("")}</tr>`).join("")}
+      </tbody>
+    </table>`;
+}
+
+// d4 = triángulo, d6 = cuadrado (como en Cofres).
+const FORMA_DADO = {
+  4: '<polygon points="50,8 94,88 6,88"/>',
+  6: '<rect x="12" y="12" width="76" height="76" rx="10"/>'
+};
+const dadoSvg = (caras, color) => `
+  <svg class="tienda-dado-forma" viewBox="0 0 100 100" aria-hidden="true" style="--dado-color:${color}">
+    ${FORMA_DADO[caras]}<text x="50" y="${caras === 4 ? 72 : 62}">d${caras}</text>
+  </svg>`;
+
+function dadosHtml(group) {
+  return `
+    <div class="tienda-dados">
+      ${group.tipos.map(tipo => {
+        const filas = group.table.filter(([nombre]) => limpio(nombre).toLowerCase().startsWith(`dado de ${tipo.nombre.toLowerCase()}`));
+        return `
+          <article class="tienda-dado" style="--dado-color:${tipo.color}">
+            <header><i class="fa-solid fa-${tipo.icono}" aria-hidden="true"></i><h4>Dado de ${tipo.nombre.toLowerCase()}</h4></header>
+            <p>${tipo.texto}</p>
+            <div class="tienda-dado-ofertas">
+              ${filas.map(([nombre, unidades, coste]) => {
+                const caras = Number(limpio(nombre).match(/d(\d+)$/)?.[1]);
+                return `
+                  <div class="tienda-dado-oferta">
+                    ${dadoSvg(caras, tipo.color)}
+                    <span class="tienda-dado-suma">+1 a +${caras}</span>
+                    ${precio(coste)}
+                    ${stock(unidades)}
+                  </div>`;
+              }).join("")}
+            </div>
+          </article>`;
+      }).join("")}
+    </div>`;
 }
 
 function groupCard(group) {
@@ -21,35 +97,9 @@ function groupCard(group) {
     </div>
     <div class="card-body">
       <div class="card-content">
-        ${group.note ? `<p class="card-desc">${group.note}</p>` : ""}
-        ${group.table ? `
-          <table class="loot-table food-table">
-            <thead>
-              <tr>
-                ${(group.headers || ["Nombre", "Unidades", "Precio (monedas)", "Curacion (pts)"]).map((h, i) => `<th class="${i ? "num-cell" : ""}">${h}</th>`).join("")}
-              </tr>
-            </thead>
-            <tbody>
-              ${group.table.map(row => `
-                <tr>
-                  ${row.map((value, i) => `<td class="${i ? "num-cell" : "loot-cell"}">${value}</td>`).join("")}
-                </tr>`).join("")}
-            </tbody>
-          </table>` : ""}
-        ${group.items.map(item => `
-          <div class="item-row">
-            <div class="item-head">
-              <span class="card-icon">${item.icon}</span>
-              <span class="card-name">${item.name}</span>
-              <span class="card-price">${item.price}</span>
-              <span class="card-stock ${stockClass(item.stock)}">x${item.stock}</span>
-            </div>
-            <p class="card-desc">${item.desc}</p>
-            <div class="card-effect effect-${item.effectType}">
-              <strong>Efecto</strong>
-              ${item.effect}
-            </div>
-          </div>`).join("")}
+        ${group.lema ? `<p class="tienda-lema">${group.lema}</p>` : ""}
+        ${reglasHtml(group.reglas)}
+        ${group.vista === "dados" ? dadosHtml(group) : tablaHtml(group)}
       </div>
     </div>`;
   return card;

@@ -76,18 +76,6 @@
     margin-left: 8px;
   }
 
-  .card-price {
-    background: linear-gradient(180deg, #3d2a12, #28190a);
-    color: var(--oro-claro);
-    padding: 3px 12px;
-    border-radius: 20px;
-    font-family: var(--fuente-encabezado);
-    font-size: 0.85rem;
-    font-weight: 700;
-    white-space: nowrap;
-    border: 1px solid var(--oro-oscuro);
-  }
-
   .card-stock {
     font-size: 0.85rem;
     color: var(--texto-tenue);
@@ -115,23 +103,7 @@
   }
 
   .card.open .card-body { max-height: 500px; }
-  .card.group-card.open .card-body { max-height: 1200px; }
-
-  .item-row {
-    padding: 14px 0;
-    border-top: 1px solid rgba(217, 169, 63, 0.15);
-  }
-
-  .item-row:first-child { border-top: none; }
-
-  .item-head {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 8px;
-  }
-
-  .item-head .card-name { flex: 1; }
+  .card.group-card.open .card-body { max-height: 2600px; }
 
   .food-table .num-cell { text-align: right; }
 
@@ -163,35 +135,155 @@
     border-top: 1px solid rgba(217, 169, 63, 0.25);
   }
 
-  .card-desc {
-    font-size: 1.02rem;
-    line-height: 1.6;
-    color: var(--texto);
-    margin-top: 14px;
-    margin-bottom: 16px;
+
+  /* Frase de entrada de cada grupo */
+  .tienda-lema {
+    margin: 16px 0 12px;
+    font-family: var(--fuente-sabor);
+    font-style: italic;
+    font-size: 1.15rem;
+    line-height: 1.45;
+    color: var(--oro-claro);
   }
 
-  .card-effect {
-    background: rgba(0, 0, 0, 0.3);
-    border-left: 3px solid var(--oro);
-    padding: 10px 14px;
+  /* Normas: bloques cortos con icono y título */
+  .tienda-reglas {
+    list-style: none;
+    margin: 0 0 18px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+  }
+
+  .tienda-regla {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 10px 12px;
+    background: rgba(0, 0, 0, 0.28);
+    border-left: 3px solid var(--oro-oscuro);
     border-radius: 0 4px 4px 0;
-    font-size: 1rem;
+  }
+
+  .tienda-regla > i {
+    flex-shrink: 0;
+    width: 1.4em;
+    margin-top: 3px;
+    text-align: center;
+    color: var(--oro);
+  }
+
+  .tienda-regla strong {
+    display: block;
+    margin-bottom: 2px;
+    font-family: var(--fuente-encabezado);
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--oro);
+  }
+
+  .tienda-regla p {
+    margin: 0;
+    font-size: 0.98rem;
     line-height: 1.5;
     color: var(--texto);
   }
 
-  .card-effect strong {
-    color: var(--oro);
-    font-family: var(--fuente-encabezado);
-    font-size: 0.78rem;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    display: block;
-    margin-bottom: 4px;
+  .tienda-regla b { color: var(--oro-claro); }
+
+  .tienda-regla-aviso { border-left-color: var(--sangre); }
+  .tienda-regla-aviso > i,
+  .tienda-regla-aviso strong { color: var(--rubi); }
+
+  /* Celdas de la tabla */
+  .food-table td { vertical-align: middle; }
+  .tienda-precio { white-space: nowrap; color: var(--oro-claro); font-weight: 700; }
+  .tienda-moneda { color: var(--oro); font-size: 0.85em; }
+  .tienda-valor { font-weight: 700; white-space: nowrap; }
+  .tienda-cura { color: var(--esmeralda); }
+  .tienda-dano { color: var(--rubi); }
+  .tienda-reduce { color: var(--hielo); }
+  .tienda-misterio { color: var(--oro); }
+  .tienda-manos { color: var(--texto-tenue); white-space: nowrap; letter-spacing: 2px; }
+
+  /* Vitrina de dados: un bloque por tipo con su d4 y su d6 */
+  .tienda-dados {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 12px;
   }
 
-  .effect-positive { border-left-color: var(--esmeralda); }
-  .effect-negative { border-left-color: var(--sangre); }
-  .effect-mixed { border-left-color: var(--oro); }
+  .tienda-dado {
+    display: flex;
+    flex-direction: column;
+    padding: 14px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid color-mix(in srgb, var(--dado-color) 45%, transparent);
+    border-top: 3px solid var(--dado-color);
+    border-radius: 4px;
+  }
+
+  .tienda-dado header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--dado-color);
+  }
+
+  .tienda-dado h4 {
+    margin: 0;
+    font-family: var(--fuente-encabezado);
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    color: var(--oro);
+  }
+
+  .tienda-dado > p {
+    flex: 1;
+    margin: 8px 0 12px;
+    font-size: 0.96rem;
+    line-height: 1.5;
+    color: var(--texto);
+  }
+
+  .tienda-dado-ofertas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .tienda-dado-oferta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 10px 6px;
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(217, 169, 63, 0.2);
+    border-radius: 4px;
+  }
+
+  .tienda-dado-forma {
+    width: 46px;
+    height: 46px;
+  }
+
+  .tienda-dado-forma :is(polygon, rect) {
+    fill: color-mix(in srgb, var(--dado-color) 22%, #1a1009);
+    stroke: var(--dado-color);
+    stroke-width: 5;
+    stroke-linejoin: round;
+  }
+
+  .tienda-dado-forma text {
+    fill: var(--oro-claro);
+    font-family: var(--fuente-encabezado);
+    font-size: 26px;
+    font-weight: 700;
+    text-anchor: middle;
+  }
+
+  .tienda-dado-suma { font-size: 0.85rem; color: var(--texto-tenue); }
 }

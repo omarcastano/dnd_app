@@ -1,8 +1,19 @@
+// Mercancía de la taberna.
+// `table` es la fuente de verdad de precios y unidades: la leen también el botín de bestias/PNJ
+// (personajes/app/combate.js) y el simulador (simulacion/simular.py), así que cada fila mantiene
+// su forma: [nombre, unidades, precio, valor, (manos)].
+// `lema` es la frase de entrada y `reglas` las normas, cada una con su icono y un título corto.
 export const groups = [
   {
     name: "Comida",
     icon: '<i class="fa-solid fa-utensils" style="color:var(--cobre)"></i>',
-    note: "Puedes comer dentro y fuera de combate.<br><br>En combate, comer gasta tu turno: en vez de tirar para atacar, te curas.",
+    lema: "Comer es la forma de recuperar vida. Fuera de las habilidades de sanación, no hay otra.",
+    reglas: [
+      { icono: "clock", titulo: "Cuándo", texto: "Puedes comer dentro y fuera de combate." },
+      { icono: "hourglass-half", titulo: "En combate", texto: "Comer ocupa tu turno: ese turno no atacas, te curas." },
+      { icono: "circle-question", titulo: "Sushi mágico", texto: "Nadie sabe cuánto cura hasta que se lo come." }
+    ],
+    headers: ["Comida", "Unidades", "Precio", "Cura"],
     table: [
       ["Tarta de fresa", 4, 3, 2],
       ["Huevos fritos", 3, 4, 3],
@@ -16,8 +27,13 @@ export const groups = [
   {
     name: "Bebidas",
     icon: '<i class="fa-solid fa-beer-mug-empty" style="color:var(--oro)"></i>',
-    note: "Puedes beber dentro y fuera de combate.<br><br>En combate, beber gasta tu turno: en vez de tirar para atacar, te curas.<br><br><strong>Con alcohol:</strong><br>• Si la bebes en combate, durante 2 turnos tienes −3 en tus tiradas de ataque.<br>• Si la bebes fuera de combate, en el siguiente combate empiezas Embriagado los primeros 2 turnos (−3 en tus tiradas de ataque).",
-    headers: ["Bebida", "Unidades", "Precio (monedas)", "Curacion (pts)"],
+    lema: "Beber también cura, igual que comer. La de alcohol cura más, pero se sube a la cabeza.",
+    reglas: [
+      { icono: "clock", titulo: "Cuándo", texto: "Puedes beber dentro y fuera de combate." },
+      { icono: "hourglass-half", titulo: "En combate", texto: "Beber ocupa tu turno: ese turno no atacas, te curas." },
+      { icono: "face-dizzy", titulo: "Embriagado", tono: "aviso", texto: "La bebida con alcohol te deja <b>−3 en tus tiradas de ataque durante 2 turnos</b>. Si la bebes en combate, cuenta desde ese momento; si la bebes fuera, te dura los 2 primeros turnos del siguiente combate." }
+    ],
+    headers: ["Bebida", "Unidades", "Precio", "Cura"],
     table: [
       ["Con alcohol", 8, 4, 4],
       ["Sin alcohol", 8, 3, 2]
@@ -27,8 +43,13 @@ export const groups = [
   {
     name: "Armas",
     icon: '<i class="fa-solid fa-khanda" style="color:var(--sangre)"></i>',
-    note: "Puedes llevar hasta 2 armas, una en cada mano.<br><br>Armas cortas: ocupan 1 mano, así que puedes llevar 2.<br>Armas de 2 manos: ocupan las dos manos, así que no puedes llevar otra arma.<br><br>El daño de cada arma se suma a todas tus habilidades, si no fallas el ataque.",
-    headers: ["Arma", "Unidades", "Precio (monedas)", "Daño (+)", "Manos"],
+    lema: "Cada arma suma daño a todo lo que golpeas.",
+    reglas: [
+      { icono: "hand", titulo: "Dos manos", texto: "Tienes 2 manos. Un arma de <b>1 mano</b> te deja la otra libre para una segunda arma; una de <b>2 manos</b> las ocupa las dos y no puedes llevar otra." },
+      { icono: "burst", titulo: "Daño", texto: "Cuando aciertas un ataque, sumas el daño (+) de las armas que llevas al daño de tu habilidad. Si fallas, no suman nada." },
+      { icono: "scroll", titulo: "Tu clase", tono: "aviso", texto: "Solo puedes usar las armas que aparecen en la carta de tu clase. Mírala antes de comprar." }
+    ],
+    headers: ["Arma", "Unidades", "Precio", "Daño", "Manos"],
     table: [
       ["Espada corta", 7, 4, 1, 1],
       ["Espada larga", 1, 5, 2, 1],
@@ -45,8 +66,13 @@ export const groups = [
   {
     name: "Armaduras",
     icon: '<i class="fa-solid fa-user-shield" style="color:var(--hielo)"></i>',
-    note: "Solo puedes llevar una armadura.<br><br>Cada armadura reduce el daño que recibes de cada golpe en la cantidad indicada.<br>Un golpe acertado siempre hace al menos 1 de daño.",
-    headers: ["Armadura", "Unidades", "Precio (monedas)", "Reduce (puntos)"],
+    lema: "La armadura te quita daño de cada golpe que recibes.",
+    reglas: [
+      { icono: "user-shield", titulo: "Solo una", texto: "Puedes llevar una sola armadura a la vez (el escudo cuenta como armadura)." },
+      { icono: "shield-halved", titulo: "Cómo protege", texto: "A cada golpe que te dan le restas los puntos de tu armadura. Un golpe que acierta siempre hace <b>al menos 1</b> de daño." },
+      { icono: "scroll", titulo: "Tu clase", tono: "aviso", texto: "El escudo solo lo pueden llevar las clases que lo tienen en su carta." }
+    ],
+    headers: ["Armadura", "Unidades", "Precio", "Reduce"],
     table: [
       ['<i class="fa-solid fa-shield-halved" style="color:var(--hielo)"></i> Escudo', 2, 5, 6],
       ['<svg viewBox="0 0 64 64" width="28" height="28"><path d="M32 8 L48 20 L50 44 L42 54 L22 54 L14 44 L16 20 Z" fill="none" stroke="#8e6b3e" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 20 L32 14 L40 20" fill="none" stroke="#8e6b3e" stroke-width="2.5" stroke-linejoin="round"/><line x1="32" y1="14" x2="32" y2="48" stroke="#8e6b3e" stroke-width="2" opacity="0.5"/><line x1="18" y1="32" x2="46" y2="32" stroke="#8e6b3e" stroke-width="2" opacity="0.5"/></svg> Pechera', 4, 7, 5],
@@ -57,12 +83,27 @@ export const groups = [
   {
     name: "Dados",
     icon: '<i class="fa-solid fa-dice" style="color:var(--rubi)"></i>',
-    note: "Los dados de 1d4 se suman a la tirada que les corresponde.<br><br>Por ejemplo: si sacas 3 en el d20 y 4 en el 1d4, tienes 7 en total.<br><br>El dado de sanacion se usa al curarte con comida o bebida. El de destreza sirve para abrir cofres y robar al tabernero, y se suma a tu tirada de iniciativa al empezar el combate (quién ataca primero).",
-    headers: ["Dado", "Unidades", "Precio (monedas)", "Sirve para"],
+    vista: "dados",
+    lema: "Un dado extra que tiras junto al d20 y sumas a la tirada.",
+    reglas: [
+      { icono: "plus", titulo: "Cómo se usa", texto: "Tiras el d20 y, a la vez, tu dado. Sumas los dos. Ejemplo: sacas <b>12</b> en el d20 y <b>3</b> en el d4 → tienes <b>15</b>." },
+      { icono: "dice", titulo: "d4 o d6", texto: "El <b>d4</b> suma de 1 a 4 y es más barato. El <b>d6</b> suma de 1 a 6 y cuesta más. Los dos existen en los tres tipos." },
+      { icono: "scale-balanced", titulo: "Precios", texto: "Los de ataque y destreza cuestan más porque los usa cualquiera; el de sanación solo sirve a quien cura." }
+    ],
+    // Cada tipo explica a qué tirada se suma; sus filas de `table` empiezan por «Dado de <tipo>».
+    tipos: [
+      { id: "ataque", nombre: "Ataque", color: "var(--rubi)", icono: "hand-fist", texto: "Se suma a tus tiradas de ataque y al resto de tus habilidades, menos las de curar." },
+      { id: "sanacion", nombre: "Sanación", color: "var(--esmeralda)", icono: "heart-pulse", texto: "Se suma a la tirada de tus habilidades de curar. No suma al comer ni al beber." },
+      { id: "destreza", nombre: "Destreza", color: "var(--hielo)", icono: "hand-sparkles", texto: "Se suma al abrir cofres, al intentar robar al tabernero y a la iniciativa (quién ataca primero)." }
+    ],
+    headers: ["Dado", "Unidades", "Precio", "Sirve para"],
     table: [
-      ['<i class="fa-solid fa-dice" style="color:var(--rubi)"></i> Dado de ataque', 5, 3, "Ataque"],
-      ['<i class="fa-solid fa-dice" style="color:var(--esmeralda)"></i> Dado de sanacion', 4, 3, "Curar"],
-      ['<i class="fa-solid fa-dice" style="color:var(--hielo)"></i> Dado de destreza', 4, 3, "Destreza"]
+      ["Dado de ataque d4", 5, 4, "Ataque"],
+      ["Dado de ataque d6", 2, 6, "Ataque"],
+      ["Dado de sanación d4", 4, 3, "Curar"],
+      ["Dado de sanación d6", 2, 5, "Curar"],
+      ["Dado de destreza d4", 4, 4, "Destreza"],
+      ["Dado de destreza d6", 2, 6, "Destreza"]
     ],
     items: []
   }

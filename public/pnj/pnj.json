@@ -794,6 +794,7 @@
       "nivel": 4,
       "oficio": "Mago",
       "descripcion": "Mago de túnica larga, barba blanca y gorro alto, con libro y varita. Lanza chispas y fuego.",
+      "narracion": "narraciones/aldebran-el-mago.mp3",
       "saludo": "Vaya, vaya… visitantes en mi torre. Hablad rápido, que tengo un hechizo a medias. Y no toquéis nada, que algunas cosas muerden.",
       "ultimas_palabras": "¡Mi libro… mis hechizos… esto no estaba escrito!",
       "reaccion": {
@@ -801,7 +802,7 @@
         "descripcion": "La primera vez que un jugador suma un dado de la tienda a un ataque contra él, lo disipa: ese dado no suma."
       },
       "trato": {
-        "via": "Arcanos: leer una runa de su libro",
+        "via": "Arcanos: leer su runa",
         "descripcion": "Si la lee bien, deja de pelear y encanta una armadura: reduce 1 más en el próximo combate."
       },
       "ataques": [
@@ -828,6 +829,7 @@
       "nivel": 4,
       "oficio": "Paladín",
       "descripcion": "Enano paladín de armadura brillante y casco alado, con maza gigante y espada al cinto. Pega con fe.",
+      "narracion": "narraciones/durgan-martillo-de-fe.mp3",
       "saludo": "¡Alto, viajeros! Durgan, paladín de la Forja Sagrada. Si sois gente de bien, pasad en paz. Si no, mi maza os enseñará a rezar.",
       "ultimas_palabras": "¡Mi fe… no se rompe… solo mis huesos!",
       "reaccion": {
@@ -863,6 +865,7 @@
       "nivel": 4,
       "oficio": "Guardia imperial",
       "descripcion": "Guardia imperial de porte de caballero, armadura de la guardia y lanza enorme. Ataca desde lejos.",
+      "narracion": "narraciones/capitan-leoncio.mp3",
       "saludo": "¡Alto en nombre del Emperador! Armas a la vista y nada de prisas, que mi lanza llega más lejos que vuestras piernas.",
       "ultimas_palabras": "¡Por el Emperador… que alguien… releve mi guardia!",
       "reaccion": {
@@ -898,6 +901,7 @@
       "nivel": 4,
       "oficio": "Corsario",
       "descripcion": "Pirata de barba negra larguísima, pañuelo en la cabeza, camisa abierta y sable curvo. Ríe al pelear.",
+      "narracion": "narraciones/barbanegra-el-corsario.mp3",
       "saludo": "¡Ja, ja! ¡Marineros de agua dulce! Barbanegra no busca pelea… busca ron. Quien me encuentre la botella, cobra en oro pirata.",
       "ultimas_palabras": "¡Mi ron… mi barco… que me tiren al mar!",
       "reaccion": {
@@ -932,6 +936,7 @@
       "nivel": 4,
       "oficio": "Noble élfica",
       "descripcion": "Elfa de la realeza, de vestido regio, capa inmensa y cabello larguísimo. Mira a todos desde arriba.",
+      "narracion": "narraciones/lady-elanor.mp3",
       "saludo": "¿Quién osa acercarse sin anunciarse? Soy Lady Elanor, de la casa de las estrellas. Decid vuestro nombre… y hacedlo con respeto.",
       "ultimas_palabras": "Las estrellas… me llaman… a casa…",
       "reaccion": {
@@ -939,7 +944,7 @@
         "descripcion": "La primera vez que un jugador la ataca sin haberle dicho antes su nombre en voz alta, ese ataque falla."
       },
       "trato": {
-        "via": "Etiqueta: saludarla como a una reina",
+        "via": "Etiqueta: saludo regio",
         "descripcion": "Si lo hace bien, deja de pelear y regala su broche: su dueño no sufre miedo en el próximo combate."
       },
       "ataques": [
@@ -959,6 +964,219 @@
       },
       "sonido": "sonidos/lady-elanor-voz.wav",
       "sonido_muerte": "sonidos/lady-elanor-muerte.mp3"
+    },
+    {
+      "id": "morgana-la-archimaga",
+      "nombre": "Morgana la Archimaga",
+      "nivel": 5,
+      "oficio": "Archimaga",
+      "descripcion": "Humana de mirada fría en silla de ruedas, bastón en mano y grimorio en los pies. Nadie la ha vencido.",
+      "narracion": "narraciones/morgana-la-archimaga.mp3",
+      "saludo": "¿Os parece que esta silla me hace débil? Acercaos, entonces. Mi magia no necesita piernas para arrasar un ejército.",
+      "ultimas_palabras": "Imposible… mi magia… nunca me había fallado…",
+      "reaccion": {
+        "nombre": "Barrera arcana",
+        "descripcion": "La primera ronda en que tres jugadores le aciertan, alza una barrera: el resto de golpes de esa ronda no le hacen daño."
+      },
+      "trato": {
+        "via": "Deletrear al revés",
+        "tirada": false,
+        "descripcion": "Si alguien deletrea al revés la palabra del máster sin fallar, regala 1 poción que cura 4."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Rayo helado",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Meteoro",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Bajo el grimorio, en el regazo, guarda la bolsa con el pago de sus aprendices."
+      },
+      "sonido": "sonidos/morgana-la-archimaga-voz.wav",
+      "sonido_muerte": "sonidos/morgana-la-archimaga-muerte.mp3"
+    },
+    {
+      "id": "el-encapuchado",
+      "nombre": "El Encapuchado",
+      "nivel": 5,
+      "oficio": "Misterioso",
+      "descripcion": "Humano de túnica larga y capucha que le oculta la cara, daga en ambas manos. Nadie sabe de qué lado está.",
+      "narracion": "narraciones/el-encapuchado.mp3",
+      "saludo": "No preguntéis quién soy. Hoy puedo ser vuestro amigo… o vuestro final. Depende de lo que hagáis ahora.",
+      "ultimas_palabras": "Nunca sabréis… quién era yo…",
+      "reaccion": {
+        "nombre": "Puñal en la sombra",
+        "descripcion": "La primera vez que un jugador se queda sin ningún compañero a su lado, lo apuñala: 3 de daño que la armadura no reduce."
+      },
+      "trato": {
+        "via": "Perspicacia: leer su mirada",
+        "descripcion": "Si acierta, deja de pelear y le da una daga envenenada: +2 al primer golpe del próximo combate."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Puñalada",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Corte sombrío",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Entre los pliegues de la túnica esconde una bolsa sin marca ni sello."
+      },
+      "sonido": "sonidos/el-encapuchado-voz.wav",
+      "sonido_muerte": "sonidos/el-encapuchado-muerte.mp3"
+    },
+    {
+      "id": "sir-gualterio",
+      "nombre": "Sir Gualterio",
+      "nivel": 5,
+      "oficio": "Guerrero veterano",
+      "descripcion": "Humano imponente de armadura completa y hacha enorme a dos manos. Ha ganado cien batallas seguidas.",
+      "narracion": "narraciones/sir-gualterio.mp3",
+      "saludo": "He luchado en cien batallas y sigo en pie. Si queréis pasar, tendréis que tumbarme. Y os aviso: no será fácil.",
+      "ultimas_palabras": "Cien batallas… y caigo en la ciento una…",
+      "reaccion": {
+        "nombre": "Aguante de veterano",
+        "descripcion": "La primera vez que llega a 0 de vida, aprieta los dientes y sigue en pie con 5 de vida."
+      },
+      "trato": {
+        "via": "Constitución: aguantar su golpe",
+        "descripcion": "Si aguanta, deja de pelear y le da su cinto: si cae a 0 en el próximo combate, queda con 1 de vida."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Hachazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Tajo demoledor",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Atada bajo el peto lleva la bolsa con la paga de su última campaña."
+      },
+      "sonido": "sonidos/sir-gualterio-voz.wav",
+      "sonido_muerte": "sonidos/sir-gualterio-muerte.mp3"
+    },
+    {
+      "id": "grunon-el-jabali",
+      "nombre": "Gruñón el Jabalí",
+      "nivel": 5,
+      "oficio": "Guerrero bestial",
+      "descripcion": "Jabalí con manos y pies de hombre, armadura de cuero, capa larga y una maza enorme. Embiste antes de pensar.",
+      "narracion": "narraciones/grunon-el-jabali.mp3",
+      "saludo": "¡Groaaar! ¿Quién se mete en mi bosque? Daos la vuelta ahora, o os paso por encima con los colmillos y la maza.",
+      "ultimas_palabras": "¡Groar… mi bosque… mis bellotas…!",
+      "reaccion": {
+        "nombre": "Orgullo de jabalí",
+        "descripcion": "La primera vez que alguien en la mesa dice «cerdo», embiste a quien lo dijo: 4 de daño que la armadura no reduce."
+      },
+      "trato": {
+        "via": "Gruñir como un jabalí",
+        "tirada": false,
+        "descripcion": "Si el gruñido le convence (decide el máster), regala una pata asada: 1 comida que cura 3."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Mazazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Embestida",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Bajo la capa le cuelga un saquito de bellotas y monedas."
+      },
+      "sonido": "sonidos/grunon-el-jabali-voz.wav",
+      "sonido_muerte": "sonidos/grunon-el-jabali-muerte.mp3"
+    },
+    {
+      "id": "zafira-la-arquera",
+      "nombre": "Zafira la Arquera",
+      "nivel": 5,
+      "oficio": "Arquera",
+      "descripcion": "Tiefling de piel rojiza, cuernos pequeños y cola, con capa y el arco siempre tenso. Nunca falla dos veces.",
+      "narracion": "narraciones/zafira-la-arquera.mp3",
+      "saludo": "Tengo una flecha apuntando a vuestro corazón. Un paso más y lo compruebo. ¿Quién quiere ser el primero?",
+      "ultimas_palabras": "Mi última flecha… se fue… sin rumbo…",
+      "reaccion": {
+        "nombre": "Lluvia de flechas",
+        "descripcion": "La primera ronda en que nadie del grupo le acierta, dispara al cielo: cada jugador recibe 1 de daño sin armadura."
+      },
+      "trato": {
+        "via": "Encestar una moneda",
+        "tirada": false,
+        "descripcion": "Si alguien encesta una moneda en un vaso (3 intentos), da 1 flecha de fuego: +3 a un ataque."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Flechazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Doble flecha",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "En el carcaj, bajo las flechas, guarda la bolsa con lo que cobra por cazar."
+      },
+      "sonido": "sonidos/zafira-la-arquera-voz.wav",
+      "sonido_muerte": "sonidos/zafira-la-arquera-muerte.mp3"
+    },
+    {
+      "id": "elyndra-la-hechicera-eterna",
+      "nombre": "Elyndra la Hechicera Eterna",
+      "nivel": 7,
+      "oficio": "Hechicera",
+      "descripcion": "Elfa rubia de ojos azules, capa plateada y báculo de cristal entre runas flotantes. Ha vivido mil años.",
+      "narracion": "narraciones/elyndra-la-hechicera-eterna.mp3",
+      "saludo": "Mil años he vivido, y mil héroes han caído ante mí. Arrodillaos y quizá os deje marchar. Si no, seréis polvo de estrellas.",
+      "ultimas_palabras": "Mil años… y al fin… descanso…",
+      "reaccion": {
+        "nombre": "Eco del tiempo",
+        "descripcion": "La primera vez que un jugador saca 20 al atacarla, rebobina el tiempo: ese jugador repite la tirada."
+      },
+      "trato": {
+        "via": "Sabiduría: leer sus runas",
+        "descripcion": "Si las lee bien, deja de pelear y bendice al grupo: cada jugador recupera 2 de vida."
+      },
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Lanza de cristal",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Tormenta rúnica",
+          "subtitulo": "Ataque fuerte"
+        }
+      ],
+      "robo": {
+        "texto": "Prendida a la capa lleva una bolsita de plata con monedas de otras eras."
+      },
+      "sonido": "sonidos/elyndra-la-hechicera-eterna-voz.wav",
+      "sonido_muerte": "sonidos/elyndra-la-hechicera-eterna-muerte.mp3"
     }
   ]
 }

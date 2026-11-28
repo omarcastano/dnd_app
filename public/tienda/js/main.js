@@ -2,7 +2,7 @@ import { cargarPartes } from "./nucleo/partes.js?v=3";
 import { initAmbiente } from "./nucleo/ambiente.js";
 import { initNavegacion } from "./nucleo/navegacion.js?v=2";
 import { initTienda } from "./secciones/tienda.js";
-import { initCofres } from "./secciones/cofres.js";
+import { initCofres } from "./secciones/cofres.js?v=2";
 import { initAdmin } from "./secciones/admin.js";
 import { initHeroes } from "./secciones/heroes.js?v=7";
 import { initBestiario } from "./secciones/bestiario.js?v=5";

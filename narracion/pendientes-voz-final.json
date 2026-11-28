@@ -572,10 +572,22 @@
    "sonido": "public/pnj/sonidos/aelwen-la-trovadora-voz.wav"
   },
   {
+   "ruta": "public/pnj/narraciones/aldebran-el-mago.mp3",
+   "id": "aldebran-el-mago",
+   "texto": "Mago de túnica larga, barba blanca y gorro alto, con libro y varita. Lanza chispas y fuego.  Reacción, Disipar. La primera vez que un jugador suma un dado de la tienda a un ataque contra él, lo disipa: ese dado no suma. Trato, Arcanos: leer su runa. Si la lee bien, deja de pelear y encanta una armadura: reduce un más en el próximo combate.",
+   "sonido": "public/pnj/sonidos/aldebran-el-mago-voz.wav"
+  },
+  {
    "ruta": "public/pnj/narraciones/anselmo-el-flautista.mp3",
    "id": "anselmo-el-flautista",
    "texto": "Humano de pelo largo, sombrero de punta con pluma, mochila y espada. Toca la flauta por los caminos a cambio de cena.  Reacción, Flauta de las ratas. Si un jugador usa contra él una habilidad de su carta, llama a las ratas: él y el más cercano reciben uno de daño que la armadura no reduce. Trato, Acrobacias: bailar a su son. Si el jugador baila sin perder el paso, deja de pelear y regala pan de viaje: una comida que cura dos.",
    "sonido": "public/pnj/sonidos/anselmo-el-flautista-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/barbanegra-el-corsario.mp3",
+   "id": "barbanegra-el-corsario",
+   "texto": "Pirata de barba negra larguísima, pañuelo en la cabeza, camisa abierta y sable curvo. Ríe al pelear.  Reacción, Pistoletazo. La primera vez que un jugador acaba su turno sin atacarle, le dispara: dos de daño que la armadura no reduce. Trato, Percepción: hallar su ron escondido. Si lo encuentra, deja de pelear, brinda y le paga dos monedas de oro pirata.",
+   "sonido": "public/pnj/sonidos/barbanegra-el-corsario-voz.wav"
   },
   {
    "ruta": "public/pnj/narraciones/brunilda-barbacobre.mp3",
@@ -590,10 +602,34 @@
    "sonido": "public/pnj/sonidos/canela-la-juglaresa-voz.wav"
   },
   {
+   "ruta": "public/pnj/narraciones/capitan-leoncio.mp3",
+   "id": "capitan-leoncio",
+   "texto": "Guardia imperial de porte de caballero, armadura de la guardia y lanza enorme. Ataca desde lejos.  Reacción, ¡Al ladrón!. Si un jugador intenta robarle, el robo falla y le da con el asta: dos de daño que la armadura no reduce. Trato, Formar firmes. Si todo el grupo se pone en pie y le saluda, les escolta: para el primer golpe del próximo combate.",
+   "sonido": "public/pnj/sonidos/capitan-leoncio-voz.wav"
+  },
+  {
    "ruta": "public/pnj/narraciones/doctor-corvino.mp3",
    "id": "doctor-corvino",
    "texto": "Médico de la peste con máscara de pico, sombrero de ala ancha y maletín. Solo cura a quien paga.  Reacción, Sangría. La primera vez que un jugador baja de la mitad de su vida, le sangra: recibe dos de daño sin armadura y Corvino se cura dos. Trato, Engaño: fingirse enfermo. Si se lo cree, deja de pelear y receta un tónico: una bebida que cura dos y quita veneno o miedo.",
    "sonido": "public/pnj/sonidos/doctor-corvino-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/durgan-martillo-de-fe.mp3",
+   "id": "durgan-martillo-de-fe",
+   "texto": "Enano paladín de armadura brillante y casco alado, con maza gigante y espada al cinto. Pega con fe.  Reacción, Fe de hierro. La primera ronda en que el grupo le hace ocho o más de daño en total, reza al terminar la ronda: recupera tres de vida. Trato, Prestar un juramento. Si un jugador jura en voz alta algo heroico que le guste (decide el máster), impone las manos: cura tres.",
+   "sonido": "public/pnj/sonidos/durgan-martillo-de-fe-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/el-encapuchado.mp3",
+   "id": "el-encapuchado",
+   "texto": "Humano de túnica larga y capucha que le oculta la cara, daga en ambas manos. Nadie sabe de qué lado está.  Reacción, Puñal en la sombra. La primera vez que un jugador se queda sin ningún compañero a su lado, lo apuñala: tres de daño que la armadura no reduce. Trato, Perspicacia: leer su mirada. Si acierta, deja de pelear y le da una daga envenenada: más dos al primer golpe del próximo combate.",
+   "sonido": "public/pnj/sonidos/el-encapuchado-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/elyndra-la-hechicera-eterna.mp3",
+   "id": "elyndra-la-hechicera-eterna",
+   "texto": "Elfa rubia de ojos azules, capa plateada y báculo de cristal entre runas flotantes. Ha vivido mil años.  Reacción, Eco del tiempo. La primera vez que un jugador saca veinte al atacarla, rebobina el tiempo: ese jugador repite la tirada. Trato, Sabiduría: leer sus runas. Si las lee bien, deja de pelear y bendice al grupo: cada jugador recupera dos de vida.",
+   "sonido": "public/pnj/sonidos/elyndra-la-hechicera-eterna-voz.wav"
   },
   {
    "ruta": "public/pnj/narraciones/fortunato-el-trilero.mp3",
@@ -614,6 +650,12 @@
    "sonido": "public/pnj/sonidos/grumbo-el-trol-voz.wav"
   },
   {
+   "ruta": "public/pnj/narraciones/grunon-el-jabali.mp3",
+   "id": "grunon-el-jabali",
+   "texto": "Jabalí con manos y pies de hombre, armadura de cuero, capa larga y una maza enorme. Embiste antes de pensar.  Reacción, Orgullo de jabalí. La primera vez que alguien en la mesa dice «cerdo», embiste a quien lo dijo: cuatro de daño que la armadura no reduce. Trato, Gruñir como un jabalí. Si el gruñido le convence (decide el máster), regala una pata asada: una comida que cura tres.",
+   "sonido": "public/pnj/sonidos/grunon-el-jabali-voz.wav"
+  },
+  {
    "ruta": "public/pnj/narraciones/hermano-bruno.mp3",
    "id": "hermano-bruno",
    "texto": "Monje guerrero de pelo corto y ropa de entrenar, con una jarra de cerveza. Pega con puños y pies de piedra.  Reacción, Llave de muñeca. Si le atacan con un arma de la tienda, la arranca: su dueño pelea sin ella hasta gastar un turno en recogerla. Trato, Echarle un pulso de verdad. Si un jugador le gana el pulso al máster, deja de pelear y le enseña a encajar: menos dos al primer golpe recibido.",
@@ -630,6 +672,12 @@
    "id": "isolda-la-mesera",
    "texto": "Humana joven, rubia, de ojos azules y trenzas, con falda y botas de cuero. Sirve las mesas de la taberna con una sonrisa y nadie se le va sin pagar.  Reacción, Bandeja por delante. La primera vez que le aciertan un golpe, se cubre con la bandeja: ese golpe le hace dos de daño menos. Trato, Contarle un chiste. Si el chiste la hace reír (decide el máster), deja de pelear y trae de la cocina un cuenco de estofado: el grupo gana una comida que cura dos.",
    "sonido": "public/pnj/sonidos/isolda-la-mesera-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/lady-elanor.mp3",
+   "id": "lady-elanor",
+   "texto": "Elfa de la realeza, de vestido regio, capa inmensa y cabello larguísimo. Mira a todos desde arriba.  Reacción, Desaire real. La primera vez que un jugador la ataca sin haberle dicho antes su nombre en voz alta, ese ataque falla. Trato, Etiqueta: saludo regio. Si lo hace bien, deja de pelear y regala su broche: su dueño no sufre miedo en el próximo combate.",
+   "sonido": "public/pnj/sonidos/lady-elanor-voz.wav"
   },
   {
    "ruta": "public/pnj/narraciones/lili.mp3",
@@ -650,6 +698,12 @@
    "sonido": "public/pnj/sonidos/marena-la-viajera-voz.wav"
   },
   {
+   "ruta": "public/pnj/narraciones/morgana-la-archimaga.mp3",
+   "id": "morgana-la-archimaga",
+   "texto": "Humana de mirada fría en silla de ruedas, bastón en mano y grimorio en los pies. Nadie la ha vencido.  Reacción, Barrera arcana. La primera ronda en que tres jugadores le aciertan, alza una barrera: el resto de golpes de esa ronda no le hacen daño. Trato, Deletrear al revés. Si alguien deletrea al revés la palabra del máster sin fallar, regala un poción que cura cuatro.",
+   "sonido": "public/pnj/sonidos/morgana-la-archimaga-voz.wav"
+  },
+  {
    "ruta": "public/pnj/narraciones/pimpo-el-erudito.mp3",
    "id": "pimpo-el-erudito",
    "texto": "Goblin de anteojos con un libro abierto y una mochila más alta que él. Lo apunta todo, hasta cómo le pegan.  Reacción, Ya lo anoté. Si un jugador le ataca dos turnos seguidos, ya conoce su estilo: ese segundo ataque tiene menos tres. Trato, Inteligencia: completar su mapa. Si le ayudan con el mapa, deja de pelear y saca de su mochila un dado de la tienda.",
@@ -668,6 +722,12 @@
    "sonido": "public/pnj/sonidos/rufo-el-zorro-voz.wav"
   },
   {
+   "ruta": "public/pnj/narraciones/sir-gualterio.mp3",
+   "id": "sir-gualterio",
+   "texto": "Humano imponente de armadura completa y hacha enorme a dos manos. Ha ganado cien batallas seguidas.  Reacción, Aguante de veterano. La primera vez que llega a cero de vida, aprieta los dientes y sigue en pie con cinco de vida. Trato, Constitución: aguantar su golpe. Si aguanta, deja de pelear y le da su cinto: si cae a cero en el próximo combate, queda con uno de vida.",
+   "sonido": "public/pnj/sonidos/sir-gualterio-voz.wav"
+  },
+  {
    "ruta": "public/pnj/narraciones/tobias-el-asustadizo.mp3",
    "id": "tobias-el-asustadizo",
    "texto": "Humano flaco de ropa raída y cara de susto, con cuchillo de carnicero y daga. Solo pelea si lo acorralan.  Reacción, Pánico ciego. Si tres jugadores están a la vez junto a él, lanza cuchilladas a ciegas: el de más vida recibe dos de daño que la armadura no reduce. Trato, Medicina: calmar su susto. Si se le calma, se rinde y regala su cuchillo: quien lo lleve hace más uno de daño en su primer ataque del próximo combate.",
@@ -678,6 +738,12 @@
    "id": "tormund",
    "texto": "Viejo zorro canoso, con traje elegante, gorra de lana y anzuelos en la solapa. De joven cuidó el faro del cabo.  Reacción, Red de pescador. La primera vez que dos jugadores le atacan en la misma ronda, lanza su red sobre el segundo: ese ataque se enreda y falla. Trato, Destreza: atar un nudo. Si el nudo aguanta, deja de pelear y regala su anzuelo de la suerte: quien lo lleve repite una tirada, una sola vez.",
    "sonido": "public/pnj/sonidos/tormund-voz.wav"
+  },
+  {
+   "ruta": "public/pnj/narraciones/zafira-la-arquera.mp3",
+   "id": "zafira-la-arquera",
+   "texto": "Tiefling de piel rojiza, cuernos pequeños y cola, con capa y el arco siempre tenso. Nunca falla dos veces.  Reacción, Lluvia de flechas. La primera ronda en que nadie del grupo le acierta, dispara al cielo: cada jugador recibe uno de daño sin armadura. Trato, Encestar una moneda. Si alguien encesta una moneda en un vaso (tres intentos), da una flecha de fuego: más tres a un ataque.",
+   "sonido": "public/pnj/sonidos/zafira-la-arquera-voz.wav"
   }
  ]
 }

@@ -1,14 +1,73 @@
 <div class="tab-subtitle">
   <h2><i class="fa-solid fa-key"></i> Cofres de Botín</h2>
-  <p>Elige un cofre y tira 1d20. Los cofres estan en orden: cada uno da mejor botin que el anterior.</p>
+  <p>Elige el cofre, prepara tus dados de destreza y fuerza la cerradura. Cuanto más alto el cofre, mejor el botín.</p>
 </div>
 
-<div class="chest-select-row" id="chestSelectRow"></div>
+<div class="cofre-estante" id="chestSelectRow" role="tablist" aria-label="Cofres"></div>
 
-<label class="chest-option"><input type="checkbox" id="chestDestreza"> Tengo dado de destreza (suma 1d4 a la tirada)</label>
+<div class="cofre-mesa">
+  <section class="cofre-altar" aria-live="polite">
+    <div class="cofre-altar-titulo">
+      <span class="cofre-rango" id="cofreRango"></span>
+      <h3 id="cofreNombre"></h3>
+    </div>
+    <button type="button" class="cofre-grande" id="cofreGrande" title="Abrir el cofre"></button>
+    <div class="cofre-dados" id="cofreDados"></div>
+    <div class="cofre-botin" id="cofreBotin">
+      <p class="cofre-aviso">Toca el cofre o pulsa «Forzar la cerradura».</p>
+    </div>
+  </section>
 
-<div id="chestPanels"></div>
+  <aside class="cofre-tirada">
+    <h3><i class="fa-solid fa-hand-sparkles"></i> Tirada de destreza</h3>
+    <p class="cofre-tirada-ayuda">Se tira 1d20 y se suman los dados de destreza del héroe que abre el cofre (tope 20).</p>
+
+    <div class="cofre-bolsa">
+      <div class="cofre-ficha-dado fija">
+        <span class="cofre-dado-icono" data-caras="20"></span>
+        <span class="cofre-ficha-nombre">d20</span>
+        <span class="cofre-ficha-cuenta">1</span>
+      </div>
+      <div class="cofre-ficha-dado" data-dado="4">
+        <span class="cofre-dado-icono" data-caras="4"></span>
+        <span class="cofre-ficha-nombre">d4</span>
+        <div class="cofre-contador">
+          <button type="button" data-cambiar-dado="4" data-paso="-1" aria-label="Quitar un d4">−</button>
+          <span class="cofre-ficha-cuenta" data-cuenta="4">0</span>
+          <button type="button" data-cambiar-dado="4" data-paso="1" aria-label="Añadir un d4">+</button>
+        </div>
+      </div>
+      <div class="cofre-ficha-dado" data-dado="6">
+        <span class="cofre-dado-icono" data-caras="6"></span>
+        <span class="cofre-ficha-nombre">d6</span>
+        <div class="cofre-contador">
+          <button type="button" data-cambiar-dado="6" data-paso="-1" aria-label="Quitar un d6">−</button>
+          <span class="cofre-ficha-cuenta" data-cuenta="6">0</span>
+          <button type="button" data-cambiar-dado="6" data-paso="1" aria-label="Añadir un d6">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cofre-formula">
+      <span id="cofreFormula">1d20</span>
+      <small id="cofreProbable"></small>
+    </div>
+
+    <button type="button" class="cofre-abrir" id="cofreAbrir"><i class="fa-solid fa-key"></i> Forzar la cerradura</button>
+
+    <form class="cofre-mesa-manual" id="cofreManual">
+      <label for="cofreTotal">¿Tirasteis en la mesa? Total:</label>
+      <input type="number" id="cofreTotal" min="1" max="50" inputmode="numeric" placeholder="—">
+      <button type="submit">Usar</button>
+    </form>
+  </aside>
+</div>
+
+<details class="cofre-tabla-plegable">
+  <summary><i class="fa-solid fa-scroll"></i> Tabla de botín de este cofre</summary>
+  <div id="cofreTabla"></div>
+</details>
 
 <div class="tab-footer">
-  <p>Que la suerte este de tu lado, aventurero.</p>
+  <p>Que la suerte esté de tu lado, aventurero.</p>
 </div>

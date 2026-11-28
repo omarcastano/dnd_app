@@ -64,38 +64,6 @@
   100% { transform: scale(1); }
 }
 
-:where(#tab-loot) {
-  .chest-select-row {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
-    margin-bottom: 22px;
-  }
-
-  .chest-select { opacity: 0.6; }
-  .chest-select.active { opacity: 1; box-shadow: 0 0 0 2px var(--oro-claro), 0 0 16px rgba(217, 169, 63, 0.5); }
-
-  .chest-panel { display: none; }
-  .chest-panel.active { display: block; }
-
-  .chest-panel table { display: none; }
-
-  .chest-option {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    margin-bottom: 22px;
-    color: var(--oro);
-    font-family: var(--fuente-sabor);
-    font-size: 1.05rem;
-    cursor: pointer;
-  }
-
-  .chest-option input { accent-color: var(--oro); width: 18px; height: 18px; }
-}
-
 :where(#tab-loot, #tab-puzzles) {
   .loot-reveal {
     display: flex;
@@ -108,11 +76,6 @@
   }
 }
 
-:where(#tab-loot) {
-  .loot-big-icon i { font-size: 4.5rem; filter: drop-shadow(0 0 14px rgba(217, 169, 63, 0.6)); }
-  .loot-big-icon svg { width: 90px; height: 90px; }
-}
-
 :where(#tab-loot, #tab-puzzles) {
   .loot-result {
     min-height: 60px;
@@ -123,4 +86,442 @@
     color: var(--oro-claro);
     text-shadow: 0 0 12px rgba(217, 140, 50, 0.5);
   }
+}
+
+/* ===== Cofres (rework) ===== */
+:where(#tab-loot) {
+  /* Estante: los 5 cofres en fila, de menor a mayor */
+  .cofre-estante {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+    max-width: 900px;
+    margin: 0 auto 26px;
+    padding: 14px 14px 0;
+    background:
+      linear-gradient(180deg, transparent 78%, #3a2615 78%, #24170b 88%, #120b05 100%);
+    border-bottom: 3px solid #120b05;
+  }
+
+  .cofre-estante-boton {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px;
+    padding: 10px 6px 12px;
+    border: 1px solid transparent;
+    border-radius: 10px 10px 0 0;
+    background: none;
+    color: var(--texto-tenue);
+    font-family: var(--fuente-encabezado);
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s, color 0.2s;
+  }
+
+  .cofre-estante-boton .cofre-svg {
+    width: calc(100px * var(--escala));
+    height: auto;
+    filter: saturate(0.6) brightness(0.75);
+    transition: filter 0.2s, transform 0.2s;
+  }
+
+  .cofre-estante-boton:hover .cofre-svg { filter: none; transform: translateY(-3px); }
+  .cofre-estante-boton:focus-visible { outline: 2px solid var(--oro-claro); outline-offset: 2px; }
+
+  .cofre-estante-boton.active {
+    color: var(--oro-claro);
+    background: radial-gradient(ellipse at 50% 80%, rgba(242, 194, 79, 0.22), transparent 70%);
+    border-color: rgba(217, 169, 63, 0.35);
+    border-bottom-color: transparent;
+  }
+  .cofre-estante-boton.active .cofre-svg { filter: drop-shadow(0 0 10px rgba(242, 194, 79, 0.55)); transform: translateY(-4px); }
+
+  .cofre-estante-rango {
+    font-family: var(--fuente-encabezado);
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: var(--oro);
+    letter-spacing: 0.1em;
+  }
+
+  .cofre-estante-nombre {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  /* Mesa: altar del cofre + panel de tirada */
+  .cofre-mesa {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(280px, 1fr);
+    gap: 22px;
+    max-width: 900px;
+    margin: 0 auto 22px;
+    align-items: stretch;
+  }
+
+  .cofre-altar, .cofre-tirada {
+    position: relative;
+    border: 1px solid var(--hierro);
+    border-radius: 10px;
+    box-shadow: var(--sombra-carta);
+  }
+
+  .cofre-altar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 18px 22px;
+    min-height: 440px;
+    background:
+      radial-gradient(ellipse at 50% 42%, rgba(217, 140, 50, 0.16), transparent 62%),
+      var(--ruido),
+      linear-gradient(180deg, var(--madera-2), var(--madera));
+    overflow: hidden;
+  }
+
+  .cofre-altar-titulo { position: relative; z-index: 1; text-align: center; }
+  .cofre-altar-titulo h3 {
+    margin: 2px 0 0;
+    font-family: var(--fuente-encabezado);
+    font-size: 1.45rem;
+    letter-spacing: 0.06em;
+    color: var(--oro-claro);
+    text-shadow: 0 0 14px rgba(217, 140, 50, 0.45);
+  }
+  .cofre-rango {
+    font-family: var(--fuente-encabezado);
+    font-size: 0.85rem;
+    letter-spacing: 0.25em;
+    color: var(--texto-apagado);
+    text-transform: uppercase;
+  }
+
+  .cofre-grande {
+    width: min(270px, 80%);
+    margin-top: 46px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .cofre-grande .cofre-svg { width: 100%; height: auto; overflow: visible; display: block; }
+  .cofre-grande:hover .cofre-svg { filter: drop-shadow(0 0 16px rgba(242, 194, 79, 0.35)); }
+  .cofre-grande:focus-visible { outline: 2px solid var(--oro-claro); outline-offset: 6px; border-radius: 8px; }
+
+  .cofre-svg .cofre-sombra { fill: rgba(0, 0, 0, 0.55); }
+  .cofre-svg .cofre-tapa {
+    transform-box: view-box;
+    transform-origin: 10px 46px;
+    transition: transform 0.55s cubic-bezier(0.3, 1.6, 0.5, 1);
+  }
+  .cofre-svg .cofre-luz, .cofre-svg .cofre-hueco { opacity: 0; transition: opacity 0.4s 0.15s; }
+
+  .cofre-grande.abierto .cofre-tapa { transform: translate(-2px, -8px) rotate(-13deg); }
+  .cofre-grande.abierto .cofre-luz { opacity: 1; animation: cofre-destello 2.6s ease-in-out infinite 0.6s; }
+  .cofre-grande.abierto .cofre-hueco { opacity: 1; }
+  .cofre-grande.agitando .cofre-svg { animation: cofre-temblor 0.25s ease-in-out infinite; }
+
+  /* Dados tirados */
+  .cofre-dados {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 54px;
+  }
+  .cofre-mas { color: var(--texto-apagado); font-family: var(--fuente-encabezado); font-size: 1.1rem; }
+
+  .cofre-dado {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+  }
+  .cofre-dado svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .cofre-dado polygon, .cofre-dado rect { fill: var(--c-dado); stroke: rgba(0, 0, 0, 0.5); stroke-width: 4; }
+  .cofre-dado .cofre-dado-aristas { fill: none; stroke: rgba(0, 0, 0, 0.25); stroke-width: 2; }
+  .cofre-dado b {
+    position: relative;
+    font-family: var(--fuente-encabezado);
+    font-size: 1.15rem;
+    color: #fff8e6;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  }
+  .cofre-dado[data-caras="4"] b { margin-top: 12px; font-size: 1rem; }
+  .cofre-dado[data-caras="20"] { --c-dado: var(--rubi); width: 58px; height: 58px; }
+  .cofre-dado[data-caras="4"] { --c-dado: var(--hielo); }
+  .cofre-dado[data-caras="6"] { --c-dado: var(--esmeralda); }
+  .rodando .cofre-dado { animation: cofre-rodar 0.36s linear infinite; }
+  .rodando .cofre-dado:nth-of-type(2n) { animation-direction: reverse; }
+  .cofre-dado.cofre-veinte { filter: drop-shadow(0 0 10px var(--oro-claro)); }
+  .cofre-dado.cofre-uno { filter: grayscale(0.8) brightness(0.7); }
+
+  .cofre-mesa-etiqueta {
+    font-family: var(--fuente-sabor);
+    font-size: 1.05rem;
+    color: var(--texto-tenue);
+  }
+
+  /* Resultado */
+  .cofre-botin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+  }
+  .cofre-aviso { margin: 0; font-family: var(--fuente-sabor); font-style: italic; color: var(--texto-apagado); }
+
+  .cofre-total {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-family: var(--fuente-encabezado);
+    color: var(--texto-tenue);
+    animation: loot-pop 0.45s ease both;
+  }
+  .cofre-total::before { content: "Total"; font-size: 0.85rem; letter-spacing: 0.2em; text-transform: uppercase; }
+  .cofre-total strong {
+    font-family: var(--fuente-titulo);
+    font-size: 2.4rem;
+    line-height: 1;
+    color: var(--oro-claro);
+    text-shadow: 0 0 16px rgba(217, 140, 50, 0.6);
+  }
+  .cofre-total small { font-size: 0.8rem; color: var(--texto-apagado); }
+  .cofre-critico strong { color: #fff3c4; text-shadow: 0 0 22px rgba(255, 210, 90, 0.95); }
+  .cofre-pifia strong { color: var(--sangre-claro); text-shadow: none; }
+
+  .cofre-objetos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .cofre-objeto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-width: 86px;
+    padding: 10px 10px 8px;
+    border-radius: 8px;
+    border: 1px solid var(--oro-oscuro);
+    background: linear-gradient(180deg, var(--pergamino), var(--pergamino-2));
+    color: var(--tinta);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    font-family: var(--fuente-encabezado);
+    animation: cofre-salir 0.5s cubic-bezier(0.3, 1.5, 0.5, 1) both;
+    animation-delay: var(--retraso, 0s);
+  }
+  .cofre-objeto i { font-size: 1.6rem; filter: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.3)); }
+  .cofre-objeto b { font-size: 1.3rem; line-height: 1; }
+  .cofre-objeto span { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tinta-tenue); }
+  .cofre-objeto .cofre-objeto-texto { max-width: 150px; text-transform: none; letter-spacing: 0; font-family: var(--fuente-texto); font-size: 0.9rem; text-align: center; }
+  .cofre-objeto .cofre-objeto-texto b { display: block; font-family: var(--fuente-encabezado); font-size: 0.95rem; }
+  .cofre-objeto-arma, .cofre-objeto-armadura { border-color: var(--oro); box-shadow: 0 0 14px rgba(242, 194, 79, 0.45), 0 4px 10px rgba(0, 0, 0, 0.5); }
+  .cofre-objeto-nada { background: linear-gradient(180deg, #4a3a2a, #2e2418); color: var(--texto-tenue); border-color: var(--hierro); }
+
+  /* Panel de tirada */
+  .cofre-tirada {
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px 18px;
+    background: var(--ruido), linear-gradient(180deg, var(--pergamino), var(--pergamino-2));
+    color: var(--tinta);
+    border-color: var(--oro-oscuro);
+  }
+  .cofre-tirada h3 {
+    margin: 0;
+    font-family: var(--fuente-encabezado);
+    font-size: 1.15rem;
+    letter-spacing: 0.06em;
+    color: var(--tinta);
+  }
+  .cofre-tirada h3 i { color: var(--hielo); }
+  .cofre-tirada-ayuda { margin: 0; font-family: var(--fuente-texto); font-size: 0.98rem; line-height: 1.35; color: var(--tinta-tenue); }
+
+  .cofre-bolsa { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+
+  .cofre-ficha-dado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 4px;
+    border-radius: 8px;
+    border: 1px solid rgba(91, 67, 38, 0.45);
+    background: rgba(255, 248, 225, 0.45);
+    transition: opacity 0.2s, background 0.2s;
+  }
+  .cofre-ficha-dado.vacia { opacity: 0.6; background: rgba(91, 67, 38, 0.08); }
+  .cofre-ficha-dado.fija { background: rgba(208, 69, 59, 0.1); }
+
+  .cofre-dado-icono { display: block; width: 36px; height: 36px; }
+  .cofre-dado-icono::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--c-dado);
+    clip-path: var(--forma);
+    box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.25);
+  }
+  .cofre-dado-icono[data-caras="20"] { --c-dado: var(--rubi); --forma: polygon(50% 0, 96% 25%, 96% 75%, 50% 100%, 4% 75%, 4% 25%); }
+  .cofre-dado-icono[data-caras="4"] { --c-dado: var(--hielo); --forma: polygon(50% 2%, 98% 92%, 2% 92%); }
+  .cofre-dado-icono[data-caras="6"] { --c-dado: var(--esmeralda); --forma: inset(6% round 18%); }
+
+  .cofre-ficha-nombre { font-family: var(--fuente-encabezado); font-weight: 700; font-size: 1rem; }
+  .cofre-ficha-cuenta { font-family: var(--fuente-encabezado); font-weight: 700; font-size: 1.1rem; min-width: 1.2em; text-align: center; }
+  .cofre-ficha-dado.fija .cofre-ficha-cuenta { color: var(--tinta-tenue); }
+
+  .cofre-contador { display: flex; align-items: center; gap: 4px; }
+  .cofre-contador button {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid var(--oro-oscuro);
+    background: linear-gradient(180deg, #e6bb5a, #a8741f);
+    color: var(--tinta);
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 0 #4a2e0c;
+  }
+  .cofre-contador button:active { transform: translateY(1px); box-shadow: none; }
+  .cofre-contador button:disabled { opacity: 0.35; cursor: default; }
+  .cofre-contador button:focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+
+  .cofre-formula {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+    background: rgba(43, 26, 12, 0.88);
+    color: var(--oro-claro);
+    font-family: var(--fuente-encabezado);
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+  .cofre-formula small { font-size: 0.78rem; font-weight: 400; color: var(--texto-tenue); letter-spacing: 0.04em; }
+
+  .cofre-abrir {
+    padding: 14px 18px;
+    border-radius: 6px;
+    border: 2px solid var(--oro-oscuro);
+    background: linear-gradient(180deg, #e6bb5a 0%, #a8741f 55%, #8a5a1a 100%);
+    color: var(--tinta);
+    font-family: var(--fuente-encabezado);
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-shadow: 0 1px 0 rgba(255, 240, 190, 0.5);
+    box-shadow: inset 0 1px 0 rgba(255, 240, 190, 0.5), 0 3px 0 #4a2e0c, 0 5px 10px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+  }
+  .cofre-abrir:hover { filter: brightness(1.1); }
+  .cofre-abrir:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255, 240, 190, 0.5), 0 1px 0 #4a2e0c; }
+  .cofre-abrir:disabled { cursor: wait; filter: grayscale(0.4); }
+  .cofre-abrir:focus-visible { outline: 2px solid var(--tinta); outline-offset: 3px; }
+
+  .cofre-mesa-manual {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-top: 12px;
+    border-top: 1px dashed rgba(91, 67, 38, 0.45);
+    font-family: var(--fuente-texto);
+    font-size: 0.95rem;
+    color: var(--tinta-tenue);
+  }
+  .cofre-mesa-manual label { flex: 1; }
+  .cofre-mesa-manual input {
+    width: 60px;
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid var(--tinta-tenue);
+    background: rgba(255, 248, 225, 0.7);
+    font-family: var(--fuente-encabezado);
+    font-size: 1rem;
+    text-align: center;
+    color: var(--tinta);
+  }
+  .cofre-mesa-manual button {
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: 1px solid var(--tinta);
+    background: var(--tinta);
+    color: var(--oro-claro);
+    font-family: var(--fuente-encabezado);
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  /* Tabla plegable */
+  .cofre-tabla-plegable {
+    max-width: 900px;
+    margin: 0 auto 10px;
+  }
+  .cofre-tabla-plegable summary {
+    cursor: pointer;
+    padding: 8px 0;
+    font-family: var(--fuente-encabezado);
+    font-size: 0.95rem;
+    letter-spacing: 0.06em;
+    color: var(--oro);
+    text-align: center;
+  }
+  .cofre-tabla-plegable .loot-table { margin-top: 8px; }
+  .cofre-tabla-plegable .cofre-fila-activa { background: rgba(217, 169, 63, 0.45) !important; font-weight: 600; }
+  .cofre-tabla-plegable .num-cell { text-align: center; white-space: nowrap; }
+
+  @media (max-width: 760px) {
+    .cofre-mesa { grid-template-columns: 1fr; }
+    .cofre-altar { min-height: 0; }
+    .cofre-grande { width: min(210px, 70%); margin-top: 34px; }
+    .cofre-estante { gap: 2px; padding: 8px 4px 0; }
+    .cofre-estante-boton { padding: 6px 2px 10px; }
+    .cofre-estante-nombre { font-size: 0.62rem; letter-spacing: 0.02em; }
+    .cofre-estante-boton .cofre-svg { width: calc(64px * var(--escala)); }
+  }
+}
+
+@keyframes cofre-temblor {
+  0%, 100% { transform: rotate(0) translateY(0); }
+  25% { transform: rotate(-2.5deg) translateY(-2px); }
+  75% { transform: rotate(2.5deg) translateY(-1px); }
+}
+
+@keyframes cofre-rodar {
+  0% { transform: rotate(0) scale(1); }
+  50% { transform: rotate(180deg) scale(0.9); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes cofre-destello {
+  0%, 100% { opacity: 0.75; }
+  50% { opacity: 1; }
+}
+
+@keyframes cofre-salir {
+  0% { transform: translateY(-40px) scale(0.4); opacity: 0; }
+  100% { transform: none; opacity: 1; }
 }

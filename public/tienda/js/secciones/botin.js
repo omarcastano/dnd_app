@@ -1,11 +1,11 @@
-const ITEMS_BOTIN = {
+export const ITEMS_BOTIN = {
   moneda: { icono: "coins", color: "#d4a54a", singular: "moneda", plural: "monedas" },
   comida: { icono: "drumstick-bite", color: "#c0813a", singular: "comida", plural: "comidas" },
   bebida: { icono: "beer-mug-empty", color: "#d4a54a", singular: "bebida", plural: "bebidas" },
   arma: { icono: "khanda", color: "#c0392b", singular: "arma", plural: "armas" },
   armadura: { icono: "shield-halved", color: "#3498db", singular: "armadura", plural: "armaduras" },
   dado: { icono: "dice-d20", color: "#6a9a4a", texto: "1d4 para tus tiradas de ataque" },
-  nada: { icono: "skull-crossbones", color: "#7a6845", texto: "Polvo, huesos y poco mas" }
+  nada: { icono: "skull-crossbones", color: "#7a6845", texto: "Polvo, huesos y poco más" }
 };
 
 function itemHtml([tipo, cantidad]) {

@@ -50,7 +50,7 @@ ARMAS = {"Espada corta": (7, 4, 1, 1), "Espada larga": (1, 5, 2, 1), "Alabarda":
          "Espada doble": (1, 7, 3, 2), "Puñal": (1, 3, 1, 1), "Daga": (4, 4, 1, 1), "Arco": (2, 6, 2, 2),
          "Hacha corta": (2, 4, 1, 1), "Maza": (1, 5, 2, 1)}
 ARMADURAS = {"Escudo": (2, 5, 6), "Pechera": (4, 7, 5), "Casco": (4, 6, 3)}
-PRECIO_DADO = 3
+PRECIO_DADO = {"ataque": 4, "sanacion": 3, "destreza": 4}   # d4 por tipo (los d6 de la tienda no se simulan)
 PUEDE_ESCUDO = {"guerrero-orco", "paladin"}
 PUEDE_ARMA = {"guerrero-orco": {"Hacha corta", "Espada larga", "Maza", "Alabarda"},
               "paladin": {"Maza", "Espada corta"},
@@ -576,10 +576,10 @@ def comprar_heroe(j, gastos):
             _, a = max(arm)
             dinero -= ARMADURAS[a][1]; j.armadura = a; gastos[a] += 1
             continue
-        if dinero >= PRECIO_DADO and not j.dado_ataque:
-            j.dado_ataque = True; dinero -= PRECIO_DADO; gastos["dado ataque"] += 1; continue
-        if dinero >= PRECIO_DADO and j.rol == "sanador" and not j.dado_sanacion:
-            j.dado_sanacion = True; dinero -= PRECIO_DADO; gastos["dado sanacion"] += 1; continue
+        if dinero >= PRECIO_DADO["ataque"] and not j.dado_ataque:
+            j.dado_ataque = True; dinero -= PRECIO_DADO["ataque"]; gastos["dado ataque"] += 1; continue
+        if dinero >= PRECIO_DADO["sanacion"] and j.rol == "sanador" and not j.dado_sanacion:
+            j.dado_sanacion = True; dinero -= PRECIO_DADO["sanacion"]; gastos["dado sanacion"] += 1; continue
         ops = [((v[2] or 3) / v[1], k) for k, v in COMIDA.items() if v[1] <= dinero]
         if ops:
             k = max(ops)[1]; dinero -= COMIDA[k][1]; j.comida[k] += 1; gastos[k] += 1; continue
@@ -663,7 +663,7 @@ def prioridad_tanque(p, gastos):
         tanque.armadura = "Escudo"; gastos["Escudo"] += 1
     if tanque.nivel_carta == 1 and aportar_al_tanque(p, tanque, PRECIO_NIVEL):
         tanque.subir_nivel(); gastos["nivel 2"] += 1
-    if DADO_DESTREZA_AL_TANQUE and not tanque.dado_destreza and aportar_al_tanque(p, tanque, PRECIO_DADO):
+    if DADO_DESTREZA_AL_TANQUE and not tanque.dado_destreza and aportar_al_tanque(p, tanque, PRECIO_DADO["destreza"]):
         tanque.dado_destreza = True; gastos["dado destreza"] += 1
 
 def entre_mapas(p, gastos):
@@ -885,9 +885,12 @@ def verificar_datos(nivel_min, nivel_max):
         for nombre in js:
             if nombre not in mios and not nombre.lower().startswith("dado"):
                 av.append(f"Tienda: «{nombre}» es un objeto nuevo en tienda.js que el simulador no conoce. Añádelo a su tabla en simular.py.")
-        for nombre, (u, pr, *_ ) in js.items():
-            if nombre.lower().startswith("dado") and pr != PRECIO_DADO:
-                av.append(f"Tienda: «{nombre}» ahora cuesta {pr} y el simulador usa PRECIO_DADO = {PRECIO_DADO}.")
+        for tipo, precio in PRECIO_DADO.items():
+            nombre = next((n for n in js if n.lower().replace("ó", "o") == f"dado de {tipo} d4"), None)
+            if nombre is None:
+                av.append(f"Tienda: no aparece el «Dado de {tipo} d4» en tienda.js. Revisa PRECIO_DADO en simular.py.")
+            elif js[nombre][1] != precio:
+                av.append(f"Tienda: «{nombre}» ahora cuesta {js[nombre][1]} y el simulador usa {precio}. Actualiza PRECIO_DADO.")
     except Exception as e:                                    # la tienda es lo único que no se lee en vivo: si no se puede leer, mejor avisar
         av.append(f"No se pudo comprobar la tienda contra tienda.js ({e}).")
     # 2) clases: poderes y razas (los dones no se simulan)
