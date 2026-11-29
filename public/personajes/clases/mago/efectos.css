@@ -1,0 +1,33 @@
+/* Efectos y ambientes de la clase Mago (cargado por catalogo.js según clases.json) */
+.efecto .aura-m-fuego, .efecto .aura-m-hielo { position: absolute; left: 50%; top: 50%; width: 140vmax; height: 140vmax; margin: -70vmax 0 0 -70vmax; border-radius: 50%;
+  animation: ef-m-aura 2.1s ease-out both; }
+.efecto .aura-m-fuego { background: radial-gradient(circle, #ff6a1a88 0%, #8a1a0833 30%, transparent 58%); }
+.efecto .aura-m-hielo { background: radial-gradient(circle, #8fd8ff88 0%, #1a4a8a33 30%, transparent 58%); }
+@keyframes ef-m-aura { 0% { transform: scale(.1); opacity: 0; } 35% { opacity: 1; } 100% { transform: scale(1); opacity: .5; } }
+.efecto .anillo-m-fuego, .efecto .anillo-m-hielo { position: absolute; left: 50%; top: 50%; width: 40vmin; height: 40vmin; margin: -20vmin 0 0 -20vmin; border-radius: 50%;
+  animation: ef-m-anillo 1.6s ease-out both; }
+.efecto .anillo-m-fuego { border: 3px solid #ffb030; box-shadow: 0 0 30px #ff5a1a, inset 0 0 30px #ff5a1a; }
+.efecto .anillo-m-hielo { border: 3px solid #c8f0ff; box-shadow: 0 0 30px #5ab8ff, inset 0 0 30px #5ab8ff; }
+@keyframes ef-m-anillo { from { transform: scale(.2); opacity: 1; } to { transform: scale(3); opacity: 0; } }
+.efecto .brasa-m { position: absolute; bottom: -10px; width: 7px; height: 7px; border-radius: 50%; box-shadow: 0 0 10px 3px #ff5a1a; opacity: 0;
+  animation: ef-m-brasa var(--t) ease-out var(--r) both; }
+@keyframes ef-m-brasa { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--dx), -90vh); opacity: 0; } }
+.efecto .copo-m { position: absolute; top: -20px; width: 12px; height: 12px; opacity: 0; background: #eaf8ff; box-shadow: 0 0 8px 2px #7cc8ff;
+  clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+  animation: ef-m-copo var(--t) linear var(--r) both; }
+@keyframes ef-m-copo { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 10% { opacity: 1; } 100% { transform: translate(var(--dx), 110vh) rotate(var(--rot)); opacity: .8; } }
+.efecto .meteoro-m { position: absolute; top: -60px; width: 16px; height: 16px; border-radius: 50%; opacity: 0;
+  background: radial-gradient(circle, #fff3c0 0%, #ffb030 40%, #ff4a10 80%); box-shadow: 0 0 20px 6px #ff5a1a, 18px -18px 26px 4px #ff8a2a88;
+  animation: ef-m-meteoro var(--t) ease-in var(--r) both; }
+@keyframes ef-m-meteoro { 0% { transform: translate(0, 0); opacity: 0; } 10% { opacity: 1; } 100% { transform: translate(-45vw, 110vh); opacity: .9; } }
+.efecto .esquirla-m { position: absolute; left: -40px; width: 34px; height: 6px; opacity: 0; background: linear-gradient(90deg, transparent, #c8f0ff 40%, #ffffff);
+  clip-path: polygon(0 40%, 85% 0, 100% 50%, 85% 100%, 0 60%); filter: drop-shadow(0 0 4px #5ab8ff);
+  animation: ef-m-esquirla var(--t) ease-in var(--r) both; }
+@keyframes ef-m-esquirla { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(115vw, var(--dy)); opacity: 0; } }
+
+/* Temas de la pantalla final */
+.heroes.tema-mago-fuego { background: radial-gradient(120% 60% at 50% 0%, #a3350f 0%, #3f0e06 45%, #160504 100%) fixed; }
+.heroes.tema-mago-hielo { background: radial-gradient(120% 60% at 50% 0%, #2a6aa3 0%, #0d2a4a 45%, #050d18 100%) fixed; }
+.heroes.tema-mago-fuego .barra, .heroes.tema-mago-hielo .barra { background: #0a0604dd; }
+.ambiente-mago-fuego i { background: #ffb030; box-shadow: 0 0 10px 3px #ff4a10; }
+.ambiente-mago-hielo i { background: #dff6ff; box-shadow: 0 0 10px 3px #5ab8ff; }

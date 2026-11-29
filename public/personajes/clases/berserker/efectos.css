@@ -1,0 +1,32 @@
+/* Efectos y ambientes de la clase Berserker (cargado por catalogo.js según clases.json) */
+.efecto .halo-ermi { position: absolute; inset: 0; background: radial-gradient(circle at 50% 55%, #b00d0d55 0%, #3a060633 38%, transparent 65%); animation: ef-ermi-halo 2s ease-out both; }
+.efecto .halo-ermi.barril { background: radial-gradient(circle at 50% 60%, #e0a03a66 0%, #5a3a1033 40%, transparent 65%); }
+.efecto .halo-ermi.furia { background: radial-gradient(circle at 50% 55%, #ff2a1a77 0%, #5a0a0844 40%, transparent 70%); }
+@keyframes ef-ermi-halo { 0% { transform: scale(.2); opacity: 0; } 35% { opacity: 1; } 100% { transform: scale(1.1); opacity: .5; } }
+.efecto .gota-ermi { position: absolute; top: -12px; width: 7px; height: 11px; border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%; opacity: 0;
+  animation: ef-ermi-gota var(--t) ease-in var(--r) both; }
+@keyframes ef-ermi-gota { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--dx), 100vh); opacity: 0; } }
+.efecto .tajo-ermi { position: absolute; top: 10%; left: 50%; width: 10px; height: 80vh; border-radius: 50%; background: linear-gradient(#fff, #e03030 40%, #5a0606);
+  box-shadow: 0 0 18px #b00d0d; opacity: 0; transform-origin: top; animation: ef-ermi-tajo .55s ease-out both; }
+:where(.efecto) .tajo-ermi.t1 { margin-left: -50px; transform: rotate(32deg); animation-delay: .2s; }
+:where(.efecto) .tajo-ermi.t2 { margin-left: 40px; transform: rotate(-30deg); animation-delay: .4s; }
+@keyframes ef-ermi-tajo { 0% { opacity: 0; clip-path: inset(0 0 100% 0); } 30% { opacity: 1; } 100% { opacity: 0; clip-path: inset(0); } }
+.efecto .burbuja-ermi { position: absolute; bottom: -20px; width: var(--s); height: var(--s); border-radius: 50%; opacity: 0;
+  background: radial-gradient(circle at 35% 30%, #fffbe8, #f0c050 60%, #b07a20); box-shadow: 0 0 8px #f0c05088; animation: ef-ermi-burbuja var(--t) ease-out var(--r) both; }
+@keyframes ef-ermi-burbuja { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: .9; } 100% { transform: translate(var(--dx), -90vh); opacity: 0; } }
+.efecto .destello-ermi { position: absolute; inset: 0; background: #ff2a1a; opacity: 0; animation: ef-ermi-destello .9s ease-out both; }
+@keyframes ef-ermi-destello { 0% { opacity: 0; } 15% { opacity: .55; } 100% { opacity: 0; } }
+.efecto .dado-ermi { position: absolute; top: -12vmin; left: 50%; width: 12vmin; height: 12vmin; border-radius: 18%; background: #f4ecd8; box-shadow: 0 0 20px #b00d0d, inset 0 0 0 3px #7a0606;
+  background-image: radial-gradient(circle, #7a0606 9%, transparent 10%); background-size: 50% 33.3%; animation: ef-ermi-dado 1.4s cubic-bezier(.3, .7, .4, 1) both; }
+:where(.efecto) .dado-ermi.d1 { margin-left: -16vmin; }
+:where(.efecto) .dado-ermi.d2 { margin-left: 4vmin; animation-delay: .15s; }
+@keyframes ef-ermi-dado { 0% { transform: translateY(0) rotate(0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(55vh) rotate(720deg); opacity: 1; } }
+
+/* Temas de la pantalla final */
+.heroes.tema-ermitano-sangre { background: radial-gradient(120% 60% at 50% 0%, #6a0a0a 0%, #2a0505 45%, #120202 100%) fixed; }
+.heroes.tema-ermitano-barril { background: radial-gradient(120% 60% at 50% 0%, #7a4a14 0%, #2e1a08 45%, #120a04 100%) fixed; }
+.heroes.tema-ermitano-furia { background: radial-gradient(120% 60% at 50% 0%, #a01a0a 0%, #3a0806 45%, #160302 100%) fixed; }
+.heroes.tema-ermitano-sangre .barra, .heroes.tema-ermitano-barril .barra, .heroes.tema-ermitano-furia .barra { background: #0a0604dd; }
+.ambiente-ermitano-sangre i { background: #e03030; box-shadow: 0 0 10px 3px #7a0606; }
+.ambiente-ermitano-barril i { background: #f0c050; box-shadow: 0 0 10px 3px #b07a20; }
+.ambiente-ermitano-furia i { background: #ff5a2a; box-shadow: 0 0 10px 3px #c01000; }

@@ -1,0 +1,24 @@
+/* Efectos y ambientes de la clase Nigromante (cargado por catalogo.js según clases.json) */
+.efecto .niebla-n { position: absolute; inset: 0; background: radial-gradient(circle at 50% 70%, #3f6b4a99 0%, #12201566 40%, transparent 72%); animation: ef-n-aura 2.2s ease-out both; }
+.efecto .hueso-n { position: absolute; top: -20px; width: 26px; height: 7px; border-radius: 4px; background: #efe6d2; opacity: 0;
+  box-shadow: 0 0 8px 2px #9fd8a8; animation: ef-n-hueso var(--t) ease-in var(--r) both; }
+.efecto .hueso-n::before, .efecto .hueso-n::after { content: ''; position: absolute; top: -3px; width: 8px; height: 13px; border-radius: 50%; background: #efe6d2; }
+.efecto .hueso-n::before { left: -3px; }
+.efecto .hueso-n::after { right: -3px; }
+@keyframes ef-n-hueso { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--dx), 100vh) rotate(var(--rot)); opacity: 0; } }
+.efecto .aura-n { position: absolute; left: 50%; top: 50%; width: 140vmax; height: 140vmax; margin: -70vmax 0 0 -70vmax; border-radius: 50%;
+  background: radial-gradient(circle, #8a2be299 0%, #2b0a3d55 30%, transparent 58%); animation: ef-n-aura 2.1s ease-out both; }
+@keyframes ef-n-aura { 0% { transform: scale(.1); opacity: 0; } 35% { opacity: 1; } 100% { transform: scale(1); opacity: .5; } }
+.efecto .anillo-n { position: absolute; left: 50%; top: 50%; width: 40vmin; height: 40vmin; margin: -20vmin 0 0 -20vmin; border-radius: 50%;
+  border: 3px solid #b14dff; box-shadow: 0 0 30px #6a1fb0, inset 0 0 30px #6a1fb0; animation: ef-n-anillo 1.6s ease-out both; }
+@keyframes ef-n-anillo { from { transform: scale(.2); opacity: 1; } to { transform: scale(3); opacity: 0; } }
+.efecto .brasa-n { position: absolute; bottom: -10px; width: 7px; height: 7px; border-radius: 50%; opacity: 0; box-shadow: 0 0 10px 3px #6a1fb0;
+  animation: ef-n-brasa var(--t) ease-out var(--r) both; }
+@keyframes ef-n-brasa { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(var(--dx), -100vh); opacity: 0; } }
+
+/* Temas de la pantalla final */
+.heroes.tema-cripta { background: radial-gradient(120% 60% at 50% 0%, #2f4a36 0%, #121c15 45%, #050806 100%) fixed; }
+.heroes.tema-llama-oscura { background: radial-gradient(120% 60% at 50% 0%, #4a1a6a 0%, #1c0a2a 45%, #08040d 100%) fixed; }
+.heroes.tema-cripta .barra, .heroes.tema-llama-oscura .barra { background: #0a0604dd; }
+.ambiente-cripta i { background: #e9f5e0; box-shadow: 0 0 10px 3px #5f9e6c; }
+.ambiente-llama-oscura i { background: #d9a8ff; box-shadow: 0 0 10px 3px #8a2be2; }

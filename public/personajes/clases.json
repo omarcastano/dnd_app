@@ -14,5 +14,29 @@
   {
     "id": "guerrero-orco",
     "efectos": true
+  },
+  {
+    "id": "mago",
+    "efectos": true
+  },
+  {
+    "id": "cazador",
+    "efectos": true
+  },
+  {
+    "id": "nigromante",
+    "efectos": true
+  },
+  {
+    "id": "chamana",
+    "efectos": true
+  },
+  {
+    "id": "cazadora-de-dragones",
+    "efectos": true
+  },
+  {
+    "id": "berserker",
+    "efectos": true
   }
 ]

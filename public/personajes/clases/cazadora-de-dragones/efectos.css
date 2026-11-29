@@ -1,0 +1,33 @@
+/* Efectos y ambientes de la clase Cazadora de Dragones (cargado por catalogo.js según clases.json) */
+.efecto .aura-cd { position: absolute; left: 50%; top: 50%; width: 140vmax; height: 140vmax; margin: -70vmax 0 0 -70vmax; border-radius: 50%;
+  background: radial-gradient(circle, #c9d2dc77 0%, #4a1a2233 30%, transparent 58%); animation: ef-cd-aura 2s ease-out both; }
+.efecto .aura-cd-roja { background: radial-gradient(circle, #d4203a77 0%, #3a0a1233 30%, transparent 58%); }
+@keyframes ef-cd-aura { 0% { transform: scale(.1); opacity: 0; } 35% { opacity: 1; } 100% { transform: scale(1); opacity: .5; } }
+.efecto .onda-cd { position: absolute; left: 50%; top: 62%; width: 30vmin; height: 8vmin; margin: -4vmin 0 0 -15vmin; border-radius: 50%;
+  border: 4px solid #e2e8ee; box-shadow: 0 0 24px #9aa8b6; animation: ef-cd-onda 1.3s ease-out both; }
+.efecto .onda-cd-tarde { animation-delay: .55s; }
+@keyframes ef-cd-onda { from { transform: scale(.2); opacity: 1; } to { transform: scale(5); opacity: 0; } }
+.efecto .roca-cd { position: absolute; top: 62%; width: 10px; height: 9px; opacity: 0; background: #7d7470;
+  clip-path: polygon(20% 0, 85% 10%, 100% 60%, 70% 100%, 10% 85%, 0 35%); animation: ef-cd-roca var(--t) cubic-bezier(.2, .7, .4, 1) var(--r) both; }
+@keyframes ef-cd-roca { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 10% { opacity: 1; }
+  45% { transform: translate(calc(var(--dx) * .6), -30vh) rotate(calc(var(--rot) * .5)); }
+  100% { transform: translate(var(--dx), 40vh) rotate(var(--rot)); opacity: 0; } }
+.efecto .colmillo-cd { position: absolute; width: 12px; height: 30px; opacity: 0; background: linear-gradient(#fffbe8, #d8cfa8);
+  clip-path: polygon(0 0, 100% 0, 60% 100%, 40% 100%); filter: drop-shadow(0 0 4px #d4203a); animation: ef-cd-colmillo var(--t) ease-out var(--r) both; }
+@keyframes ef-cd-colmillo { 0% { transform: translate(0, 0) rotate(0) scale(.4); opacity: 0; } 15% { opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(1); opacity: 0; } }
+.efecto .espada-cd { position: absolute; left: 50%; top: -60vh; width: 26px; height: 60vh; margin-left: -13px;
+  background: linear-gradient(90deg, #8a96a3, #f4f7fa 50%, #8a96a3); clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%);
+  filter: drop-shadow(0 0 12px #c9d2dc); animation: ef-cd-espada .6s cubic-bezier(.6, 0, 1, 1) both; }
+@keyframes ef-cd-espada { from { transform: translateY(0); } to { transform: translateY(122vh); } }
+.efecto .diana-cd { position: absolute; left: 50%; top: 50%; width: 30vmin; height: 30vmin; margin: -15vmin 0 0 -15vmin; border-radius: 50%;
+  border: 4px solid #ff3a4f; box-shadow: 0 0 20px #d4203a, inset 0 0 20px #d4203a; animation: ef-cd-diana 1.4s ease-out both; }
+.efecto .diana-cd-2 { width: 10vmin; height: 10vmin; margin: -5vmin 0 0 -5vmin; animation-delay: .3s; }
+@keyframes ef-cd-diana { 0% { transform: scale(4); opacity: 0; } 50% { transform: scale(1); opacity: 1; } 100% { transform: scale(.9); opacity: .2; } }
+
+/* Temas de la pantalla final */
+.heroes.tema-cazadora-acero { background: radial-gradient(120% 60% at 50% 0%, #5a6470 0%, #22262c 45%, #0c0d10 100%) fixed; }
+.heroes.tema-cazadora-carmesi { background: radial-gradient(120% 60% at 50% 0%, #8a1a2a 0%, #3a0a12 45%, #120407 100%) fixed; }
+.heroes.tema-cazadora-acero .barra, .heroes.tema-cazadora-carmesi .barra { background: #0a0808dd; }
+.ambiente-cazadora-acero i { background: #e2e8ee; box-shadow: 0 0 10px 3px #8a96a3; }
+.ambiente-cazadora-carmesi i { background: #ff6a7a; box-shadow: 0 0 10px 3px #d4203a; }

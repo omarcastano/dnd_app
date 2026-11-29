@@ -1,0 +1,252 @@
+{
+  "clase": {
+    "nombre": "Nigromante",
+    "reglas": [
+      "Cosecha de almas: cuando cae un enemigo, tu siguiente ataque hace +1 de daño.",
+      "Lengua de los muertos: una vez por mapa, un cadáver te revela una trampa o un cofre."
+    ],
+    "armas": [
+      "Bastón",
+      "Libro de conjuros"
+    ]
+  },
+  "cartas": [
+    {
+      "id": "nerea-aullatumba",
+      "tipo": "personaje",
+      "nombre": "Nerea Aullatumba",
+      "raza": "Lupina",
+      "descripcion": "Loba gris ceniza, erguida, de cola tupida y túnica negra. Con una llama oscura en la mano pisa un esqueleto y arrastra la cabeza de un diablo.",
+      "narracion": "narraciones/nerea-aullatumba.mp3",
+      "reglas_raza": [
+        "Mordisco de lobo: una vez por combate, el enemigo que te golpee cuerpo a cuerpo recibe 1 punto de daño.",
+        "Aullido de manada: al empezar cada combate, un aliado que elijas suma +1 a su primera tirada."
+      ]
+    },
+    {
+      "id": "ejercito-de-huesos-nivel-2",
+      "tipo": "tabla",
+      "nombre": "Ejército de Huesos",
+      "nivel": 2,
+      "ataques": [
+        {
+          "rango_d20": "5-11",
+          "nombre": "Rayo Necrótico",
+          "valor": 2,
+          "subtitulo": "Conjuro de ataque"
+        },
+        {
+          "rango_d20": "12+",
+          "nombre": "Puño de Ultratumba",
+          "valor": 3,
+          "subtitulo": "Conjuro de ataque"
+        }
+      ],
+      "descripcion": "Alzas del suelo tantos esqueletos como indique la habilidad. Cada esqueleto da un golpe de 1 punto de daño y se deshace: tú eliges a qué enemigo va cada uno, todos al mismo o repartidos entre varios. El daño de tu arma se suma a uno de los esqueletos.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Horda de Huesos",
+          "valor": 3,
+          "subtitulo": "Esqueletos contra varios enemigos"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Legión de la Cripta",
+          "valor": 4,
+          "subtitulo": "Esqueletos contra varios enemigos"
+        }
+      ]
+    },
+    {
+      "id": "ejercito-de-huesos-nivel-1",
+      "tipo": "tabla",
+      "nombre": "Ejército de Huesos",
+      "nivel": 1,
+      "ataques": [
+        {
+          "rango_d20": "5-11",
+          "nombre": "Chispa Fúnebre",
+          "valor": 1,
+          "subtitulo": "Conjuro de ataque"
+        },
+        {
+          "rango_d20": "12+",
+          "nombre": "Garra Espectral",
+          "valor": 2,
+          "subtitulo": "Conjuro de ataque"
+        }
+      ],
+      "descripcion": "Alzas del suelo tantos esqueletos como indique la habilidad. Cada esqueleto da un golpe de 1 punto de daño y se deshace: tú eliges a qué enemigo va cada uno, todos al mismo o repartidos entre varios. El daño de tu arma se suma a uno de los esqueletos.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Alzar Esqueletos",
+          "valor": 2,
+          "subtitulo": "Esqueletos contra varios enemigos"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Patrulla de Huesos",
+          "valor": 3,
+          "subtitulo": "Esqueletos contra varios enemigos"
+        }
+      ]
+    },
+    {
+      "id": "llama-oscura-nivel-2",
+      "tipo": "tabla",
+      "nombre": "Llama Oscura",
+      "nivel": 2,
+      "ataques": [
+        {
+          "rango_d20": "5-11",
+          "nombre": "Rayo Necrótico",
+          "valor": 2,
+          "subtitulo": "Conjuro de ataque"
+        },
+        {
+          "rango_d20": "12+",
+          "nombre": "Puño de Ultratumba",
+          "valor": 3,
+          "subtitulo": "Conjuro de ataque"
+        }
+      ],
+      "descripcion": "Lanzas tu llama oscura al enemigo que elijas: recibe el daño que indica la habilidad. Antes de tirar el d20 puedes alimentar la llama con tu propia vida: pierdes 1 punto de vida y, si aciertas, el ataque hace 2 puntos de daño más (si fallas, la vida se pierde igual). No puedes hacerlo con 2 puntos de vida o menos.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Fuego de Tumba",
+          "valor": 3,
+          "subtitulo": "Ataque especial de llama"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Infierno Negro",
+          "valor": 4,
+          "subtitulo": "Ataque especial de llama"
+        }
+      ]
+    },
+    {
+      "id": "llama-oscura-nivel-1",
+      "tipo": "tabla",
+      "nombre": "Llama Oscura",
+      "nivel": 1,
+      "ataques": [
+        {
+          "rango_d20": "5-11",
+          "nombre": "Chispa Fúnebre",
+          "valor": 1,
+          "subtitulo": "Conjuro de ataque"
+        },
+        {
+          "rango_d20": "12+",
+          "nombre": "Garra Espectral",
+          "valor": 2,
+          "subtitulo": "Conjuro de ataque"
+        }
+      ],
+      "descripcion": "Lanzas tu llama oscura al enemigo que elijas: recibe el daño que indica la habilidad. Antes de tirar el d20 puedes alimentar la llama con tu propia vida: pierdes 1 punto de vida y, si aciertas, el ataque hace 2 puntos de daño más (si fallas, la vida se pierde igual). No puedes hacerlo con 2 puntos de vida o menos.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Llama Negra",
+          "valor": 2,
+          "subtitulo": "Ataque especial de llama"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Hoguera de Almas",
+          "valor": 3,
+          "subtitulo": "Ataque especial de llama"
+        }
+      ]
+    },
+    {
+      "id": "resurreccion-maldita",
+      "roles": [
+        "sanacion"
+      ],
+      "tipo": "ilustrada",
+      "nombre": "Resurrección Maldita",
+      "nombre_habilidad": "Resurrección Maldita",
+      "descripcion": "La nigromante arranca el alma de un aliado a la muerte, pero el regreso tiene un precio. Una vez por cada tablero de mazmorra, dentro o fuera de combate y sin tirar dados, un aliado caído vuelve a la vida con 3 puntos de vida. Queda maldito: pierde 2 puntos de vida máxima para siempre (se acumula si vuelve a morir y lo revives otra vez). No puedes usarlo contigo misma."
+    },
+    {
+      "id": "cabeza-del-diablo",
+      "roles": [
+        "dano"
+      ],
+      "tipo": "ilustrada",
+      "nombre": "Cabeza del Diablo",
+      "descripcion": "La nigromante alza la cabeza del diablo que arrastra y sus fauces devoran el alma de un enemigo malherido. Una vez por cada tablero de mazmorra y durante un combate, elige un enemigo que tenga la mitad de su vida o menos y que no sea el jefe final, y tira un d20: con 12 o más, cae al instante.",
+      "tabla": [
+        {
+          "rango_d20": "12+",
+          "resultado": "El enemigo malherido cae al instante (no sirve contra el jefe final)"
+        }
+      ]
+    }
+  ],
+  "seleccion": [
+    {
+      "titulo": "¿Quién eres?",
+      "opciones": [
+        {
+          "etiqueta": "Mujer",
+          "detalle": "Nerea Aullatumba",
+          "cartas": [
+            "nerea-aullatumba"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Elige tu poder",
+      "opciones": [
+        {
+          "etiqueta": "Ejército de Huesos",
+          "efecto": "huesos",
+          "detalle": "Alza esqueletos y reparte sus golpes entre tus enemigos",
+          "cartas": [
+            "ejercito-de-huesos-nivel-1",
+            "ejercito-de-huesos-nivel-2"
+          ],
+          "portada": true
+        },
+        {
+          "etiqueta": "Llama Oscura",
+          "efecto": "llama",
+          "detalle": "Quema a un enemigo y paga con tu vida para quemar más",
+          "cartas": [
+            "llama-oscura-nivel-1",
+            "llama-oscura-nivel-2"
+          ],
+          "portada": true
+        }
+      ]
+    },
+    {
+      "titulo": "Elige tu don",
+      "opciones": [
+        {
+          "etiqueta": "Resurrección Maldita",
+          "efecto": "huesos",
+          "detalle": "Revive a un aliado sin tirar, pero pierde 2 de vida máxima",
+          "cartas": [
+            "resurreccion-maldita"
+          ]
+        },
+        {
+          "etiqueta": "Cabeza del Diablo",
+          "efecto": "llama",
+          "detalle": "Con 12 o más, un enemigo malherido cae al instante",
+          "cartas": [
+            "cabeza-del-diablo"
+          ]
+        }
+      ]
+    }
+  ]
+}

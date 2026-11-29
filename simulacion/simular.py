@@ -26,6 +26,9 @@ REGLAS DE DECISIÓN (acordadas con el autor del juego)
   · Al terminar cada mapa superado (también el último): los caídos vuelven con 1 PV y el equipo visita al tabernero. PRIMERO el grupo le compra al tanque (escudo si su clase lo usa, nivel 2 y dado de destreza), poniendo entre todos las monedas que le falten. Después cada héroe, con SUS monedas:
     primero sube a nivel 2 si tiene 5; luego arma útil > armadura > dado > comida > bebida. Sushi mágico cura 1d6. Lo comprado pasa al siguiente mapa.
   · Botín: cada objeto va a un héroe vivo al azar; lo que roba el Pícaro (Manos Ligeras) y su «ojo de ladrón» son suyos. Monedas, objetos y nivel pasan de un mapa al siguiente.
+  · Clases nuevas: la Chamana no ataca (sus básicas curan; si alguien cayó en el combate busca revivirlo con la especial, si alguien tiene <5 PV cura con la básica);
+    el Nigromante de Llama Oscura paga 1 de vida solo si le queda más de la mitad; el Mago de Hielo quiebra primero a un enemigo escarchado; el Ejército de Huesos
+    y el daño sobrante de Crestón van al enemigo con menos vida; el Berserker tanquea como el guerrero (Marca de Sangre y Trago del Barril retan a UN enemigo).
   · En cada ejecución de un mapa se sortean: los 4 grupos, el orden de encuentro (los 4 grupos son obligatorios: el equipo los pelea todos, salvo que caiga antes; con --obligatorios menor que --grupos el resto se pelea con prob. --p-opcional) y la bestia exacta de cada nivel.
 """
 import argparse, copy, json, random, re
@@ -50,11 +53,15 @@ ARMAS = {"Espada corta": (7, 4, 1, 1), "Espada larga": (1, 5, 2, 1), "Alabarda":
          "Hacha corta": (2, 4, 1, 1), "Maza": (1, 5, 2, 1)}
 ARMADURAS = {"Escudo": (2, 5, 6), "Pechera": (4, 7, 5), "Casco": (4, 6, 3)}
 PRECIO_DADO = {"ataque": 4, "sanacion": 3, "destreza": 4}   # d4 por tipo (los d6 de la tienda no se simulan)
-PUEDE_ESCUDO = {"guerrero-orco", "paladin"}
+PUEDE_ESCUDO = {"guerrero-orco", "paladin", "berserker"}
 PUEDE_ARMA = {"guerrero-orco": {"Hacha corta", "Espada larga", "Maza", "Alabarda"},
               "paladin": {"Maza", "Espada corta"},
               "picaro": {"Daga", "Puñal", "Espada corta"},
-              "druida": set()}       # Bastón y Libro no se venden
+              "druida": set(),       # Bastón y Libro no se venden
+              "mago": set(), "nigromante": set(), "chamana": set(),
+              "cazador": {"Arco", "Daga", "Hacha corta"},
+              "cazadora-de-dragones": {"Espada doble", "Espada larga", "Espada corta"},
+              "berserker": {"Hacha corta", "Alabarda"}}
 PRECIO_NIVEL = 5
 def leer_cofres():
     """Lee public/tienda/js/secciones/cofres.js: rangos del d20 y botín de cada cofre (nivel 1-5) como filas de [categoría, cantidad]."""
@@ -126,6 +133,8 @@ class Jugador:
         self.m_armas, self.m_armaduras = [], []
         self.borracho_pend = 0
         self.dano_hecho = self.dano_recibido = self.curado = 0
+        self.hierba = 0                       # Chamana: 1 hierba curativa por mapa
+        self.reintento = False                # Cazadora: repite una tirada de ataque fallida por mapa
         self.reset_combate()
 
     def cargar_carta(self):
@@ -135,12 +144,14 @@ class Jugador:
         carta = next(c for c in d["cartas"] if c["id"] in sel["cartas"] and c.get("nivel") == self.nivel_carta)
         self.poder = sel["etiqueta"]
         self.ataques = [{"r": rango(a["rango_d20"]), "valor": a["valor"]} for a in carta["ataques"]]
-        self.habs = [{"r": rango(a["rango_d20"]), "valor": a["valor"]} for a in carta["tabla"]]
+        self.ataques_sangran = [a["valor"] for a in carta["ataques"] if "sangrado" in a["subtitulo"]]   # Berserker: el básico de 14+ hace sangrar
+        self.habs = [{"r": rango(a["rango_d20"]), "valor": a["valor"], "sub": a["subtitulo"]} for a in carta["tabla"]]
         self.tipo_hab = carta["tabla"][0]["subtitulo"]
         t = self.tipo_hab
-        self.rol = ("tanque" if re.search("Provoca|protección", t) else
+        self.basicas_curan = all("sanación" in a["subtitulo"] for a in carta["ataques"])   # Chamana: no ataca, sus básicas curan
+        self.rol = ("tanque" if re.search("Provoca|protección|te ataca|aguante", t) else
                     "soporte" if "Escudo de varias" in t else        # Sacerdote «Runas de Resguardo»: apoyo, no tanque
-                    "sanador" if re.search("sanación|Cura en las", t) else
+                    "sanador" if re.search("sanación|Cura en las", t) or self.basicas_curan else
                     "ladron" if "Robo" in t else "dps")
 
     def subir_nivel(self):
@@ -160,6 +171,15 @@ class Jugador:
         self.primer_ataque = True
         self.recibio_ronda = False
         self.borracho = 0
+        self.cayo = False              # cayó en este combate (la Chamana puede revivirlo)
+        self.inmune = False            # Chamana «Limpia estados»: ignora el próximo estado
+        self.fuerza = 0                # Chamana «Da fuerza»: daño extra en su siguiente ataque que acierte
+        self.paciencia = 0             # Mago: +1 tras una tirada que no hace nada
+        self.cosecha = 0               # Nigromante: +1 al siguiente ataque tras caer un enemigo
+        self.aguante = 0               # Berserker «Trago del Barril»: vida temporal
+        self.mordisco = self.raza.startswith("Lupin")   # Lupina: una vez por combate, quien la golpea recibe 1
+        self.estado_ignorado = False   # Brasina: una vez por combate ignora un estado
+        self.aullido = 0               # Lupina «Aullido de manada»: +1 a la primera tirada de un aliado
 
     @property
     def bono_arma(self):
@@ -200,6 +220,7 @@ class Enemigo:
         sub = datos["ataques"][1]["subtitulo"].lower()
         desc = datos["habilidades"][0]["descripcion"].lower() if datos.get("habilidades") else ""
         self.efecto = next((e for e in ("sangrado", "veneno", "quemadura", "miedo", "marca") if e in sub or e in desc), None)
+        self.veneno = self.efecto == "veneno"
         if self.efecto == "veneno":
             self.efecto = "sangrado"                        # mismo comportamiento
         m = re.search(r"[−-](\d+) a sus tiradas", desc)
@@ -207,6 +228,10 @@ class Enemigo:
         self.provocado_por, self.provocado_turnos = None, 0
         self.cubierto_por, self.cubierto_turnos = None, 0       # Bastión Sagrado: el paladín recibe los golpes que esta bestia dirija a sus aliados
         self.marca_runa = False
+        self.escarcha = False                                   # Mago de Hielo
+        self.venenos = []                                       # Cazador «Ataque envenenado»: puntos pendientes de cada veneno
+        self.sangra, self.sangra_de = 0, None                   # Berserker: turnos de sangrado (pierde 1 al empezar cada uno)
+        self.partido = False                                    # Cazadora «Quiebracolmillos»: −1 a su daño (mín. 1)
 
 # ---------------------------------------------------------------- partida
 class Partida:
@@ -245,9 +270,17 @@ class Partida:
     def dano_jugador(self, j, n):
         if n <= 0 or not j.vivo:
             return
+        if j.aguante > 0:                                   # Berserker: el aguante se pierde antes que la vida
+            usa = min(j.aguante, n)
+            j.aguante -= usa
+            n -= usa
+            j.dano_recibido += usa                          # cuenta como daño que el tanque recibe por el equipo
+            self.log["aguante_absorbido"] += usa
+            if n <= 0:
+                return
         j.dano_recibido += n
         if j.pv - n <= 0:
-            j.pv, j.vivo = 0, False
+            j.pv, j.vivo, j.cayo = 0, False, True
             self.log["muertes"] += 1
         else:
             j.pv -= n
@@ -337,6 +370,11 @@ class Partida:
         for j in self.jug:
             j.reset_combate()
             j.borracho, j.borracho_pend = j.borracho_pend, 0
+        for j in self.vivos():
+            if j.raza.startswith("Lupin"):                  # Aullido de manada: un aliado suma +1 a su primera tirada
+                otros = [x for x in self.vivos() if x is not j]
+                if otros:
+                    self.rng.choice(otros).aullido = 1
         # iniciativa: todos tiran 1d20; mayor a menor, empates al azar
         part = [("j", j) for j in self.jug] + [("e", e) for e in enemigos]
         tiradas = sorted(((self.d20() + (self.d4() if DESTREZA_INICIATIVA and k == "j" and x.dado_destreza else 0), self.rng.random(), k, x) for k, x in part), key=lambda t: (-t[0], t[1]))
@@ -356,6 +394,16 @@ class Partida:
                         self.turno_jugador(x, enemigos)
                 elif x.pv > 0:
                     self.turno_enemigo(x, enemigos)
+            for e in enemigos:                                  # Cazador «Ataque envenenado»: cada veneno quita 1 al final de la ronda
+                if e.pv > 0 and e.venenos:
+                    autor = next((j for j in self.jug if j.clase == "cazador"), None)
+                    n = len(e.venenos)
+                    e.venenos = [v - 1 for v in e.venenos if v > 1]
+                    self.log["dano_veneno"] += n
+                    if autor:
+                        self.dano_a_enemigo(autor, e, n)
+                    else:
+                        e.pv -= n
             for j in self.vivos():
                 j.marca_enemiga = max(0, j.marca_enemiga - 1)
                 if j.regen:
@@ -377,6 +425,14 @@ class Partida:
     # ---- turno enemigo
     def turno_enemigo(self, e, enemigos):
         self.actuaron.add(e)
+        if e.sangra > 0:                                       # Berserker: sangra al empezar su turno
+            e.sangra -= 1
+            self.log["dano_sangrado_bestias"] += 1
+            self.dano_a_enemigo(e.sangra_de, e, 1)
+            if e.pv <= 0:
+                return
+        if e.provocado_turnos >= 900 and e.provocado_por is not None and e.provocado_por.aguante <= 0 and e.provocado_por.clase == "berserker":
+            e.provocado_por, e.provocado_turnos = None, 0          # Trago del Barril: solo reta mientras le quede aguante
         if e.provocado_turnos > 0 and e.provocado_por and e.provocado_por.vivo:
             objetivo = e.provocado_por
         else:
@@ -384,6 +440,8 @@ class Partida:
         t = self.d20()
         if t > 4:
             dano, fuerte = (e.fuerte if t >= 16 else e.basico), t >= 16
+            if e.partido:
+                dano = max(1, dano - 1)                        # Quiebracolmillos: pega 1 menos (mín. 1)
             paladin = e.cubierto_por
             if e.cubierto_turnos > 0 and paladin is not None and paladin.vivo and objetivo is not paladin:
                 self.golpe_interceptado(paladin, dano, e, fuerte)             # el paladín se interpone: el aliado no sufre nada
@@ -407,6 +465,14 @@ class Partida:
             self.efecto_golpe_fuerte(paladin, e)
 
     def efecto_golpe_fuerte(self, j, e):
+        if e.efecto == "sangrado" and not e.veneno and j.raza.startswith("Ermita"):
+            return                                            # los ermitaños se cosen solos: el sangrado no les hace daño
+        if e.efecto == "quemadura" and j.raza.startswith("Drac"):
+            return
+        if j.inmune:                                          # Chamana «Limpia estados»: ignora el próximo estado
+            j.inmune = False; self.log["estado_evitado"] += 1; return
+        if j.raza.startswith("Brasin") and not j.estado_ignorado:   # Brasina: una vez por combate ignora un estado
+            j.estado_ignorado = True; self.log["estado_evitado"] += 1; return
         if e.efecto == "sangrado": j.sangrado = 2
         elif e.efecto == "quemadura" and not j.raza.startswith("Drac"): j.quemadura = 2
         elif e.efecto == "miedo": j.miedo, j.miedo_val = 2, e.miedo_val
@@ -416,6 +482,11 @@ class Partida:
         if not j.vivo:
             return
         red = j.reduccion
+        if fuerte and j.raza.startswith("Brasin"):
+            dano -= 1                                         # Brasina: el golpe fuerte le hace 1 menos
+        if j.mordisco:                                        # Lupina: una vez por combate, quien la golpea recibe 1
+            j.mordisco = False
+            self.dano_a_enemigo(j, e, 1)
         if j.armadura == "Escudo" and j.clase == "guerrero-orco" and not j.recibio_ronda:
             red += 1
         runa = (RUNA_REDUCCION + (ARMADURAS["Escudo"][2] if j.armadura == "Escudo" else 0)) if j.runa > 0 else 0       # Runa: cada golpe mientras dure; con escudo, sus puntos se duplican
@@ -436,12 +507,22 @@ class Partida:
         if j.vivo and j.manantial > 0: j.manantial -= 1; self.cura(j, j.manantial_val)
         if not j.vivo or not any(e.pv > 0 for e in enemigos):
             return
+        if j.clase == "chamana" and j.hierba > 0:              # Morral de remedios: sin gastar turno, 2 de vida a quien esté al borde
+            heridos = [x for x in self.vivos() if x.pv <= 3]
+            if heridos:
+                j.hierba -= 1
+                self.curar_chamana(j, min(heridos, key=lambda x: x.pv), 2)
         self.actuar(j, enemigos)
         if j.miedo > 0:
             j.miedo -= 1
 
     def intencion(self, j):
         """Decide ANTES de tirar: 'especial' o 'basica'."""
+        if j.basicas_curan:                                   # Chamana: si alguien cayó en este combate busca revivirlo (especial 17+);
+            if any(x.cayo and not x.vivo for x in self.jug):  # si alguien está bajo de vida, cura con la básica; si no, al azar
+                return "especial"
+            if any(x.pv < 5 for x in self.vivos()):
+                return "basica"
         if j.rol == "sanador" and any(x.pv < 5 for x in self.vivos()):
             return "especial"
         if j.rol == "tanque" and j.pv > 3:
@@ -452,8 +533,16 @@ class Partida:
         if j.pv <= j.pvmax * 0.35 and self.comer_en_combate(j):
             return
         intencion = self.intencion(j)
-        sanando = intencion == "especial" and j.rol == "sanador"          # tirada de su habilidad de sanar: usa el dado de sanación (solo los sanadores)
+        sanando = (intencion == "basica") if j.basicas_curan else (intencion == "especial" and j.rol == "sanador")   # tirada de sanar: usa el dado de sanación (solo los sanadores)
         mod = (self.d4() if (j.dado_sanacion if sanando else j.dado_ataque) else 0) - (j.miedo_val if j.miedo > 0 else 0)
+        mod += j.paciencia + j.aullido                    # Mago «Paciencia arcana» y Lupina «Aullido de manada»
+        j.paciencia = j.aullido = 0
+        if j.clase == "berserker" and j.pv <= j.pvmax // 2 and not (intencion == "especial" and "aguante" in j.tipo_hab):
+            mod += 1                                      # Rabia: +1 a sus tiradas de ataque con la mitad de su vida o menos
+        llama = 0
+        if intencion == "especial" and "llama" in j.tipo_hab and j.pv > max(2, j.pvmax // 2):
+            j.pv -= 1; llama = 2                          # Llama Oscura: paga 1 de vida (si le queda más de la mitad) por +2 si acierta
+            self.log["vida_pagada_llama"] += 1
         if j.borracho > 0:
             mod -= 3
             j.borracho -= 1
@@ -464,18 +553,36 @@ class Partida:
             if j.clase == "paladin" and "sanación" in j.tipo_hab:
                 t += 1
             op = valor_en(j.habs, t)
+            if op is None and j.reintento and j.clase == "cazadora-de-dragones":
+                j.reintento = False; op = valor_en(j.habs, self.d20() + mod)      # Quinientos años de oficio: repite una vez por mapa
             if op:
-                self.aplicar_habilidad(j, op["valor"], enemigos)
+                self.aplicar_habilidad(j, op["valor"], enemigos, op["sub"], llama)
         else:
             op = valor_en(j.ataques, t)
-            if op:
-                self.golpear(j, self.objetivo(enemigos), op["valor"])
+            if op is None and j.reintento and j.clase == "cazadora-de-dragones":
+                j.reintento = False; t = self.d20() + mod; op = valor_en(j.ataques, t)
+            if op and j.basicas_curan:
+                self.curar_chamana(j, self.objetivo_cura(), op["valor"])
+            elif op:
+                e = self.objetivo(enemigos)
+                self.golpear(j, e, op["valor"])
+                if j.ataques_sangran and t >= 14 and e.pv > 0 and e.sangra < 2:     # Berserker: con 14+ en la básica, sangra 2 turnos (no se suma)
+                    e.sangra, e.sangra_de = 2, j
+        if op is None and j.clase == "mago":
+            j.paciencia = 1
 
     def objetivo(self, enemigos):
         return min((e for e in enemigos if e.pv > 0), key=lambda e: e.pv)
 
+    def curar_chamana(self, j, x, n):
+        """Curación de la Chamana: «Al borde de la tumba» suma 1 si el curado tiene 3 de vida o menos."""
+        self.cura(x, n + (1 if x.pv <= 3 else 0))
+
     def golpear(self, j, e, valor):
-        dano = valor + j.bono_arma
+        dano = valor + j.bono_arma + j.fuerza + j.cosecha
+        j.fuerza = j.cosecha = 0
+        if j.clase == "cazadora-de-dragones" and e.nivel >= 5:
+            dano += 1                                     # Matadora de grandes
         if j.primer_ataque:
             j.primer_ataque = False
             if j.raza == "Taurent": dano += 1
@@ -489,13 +596,101 @@ class Partida:
             return
         e.pv -= dano
         j.dano_hecho += dano
-        if e.pv <= 0 and j.raza == "Tiefling":
-            self.cura(j, 1)
+        if e.pv <= 0:
+            if j.raza == "Tiefling":
+                self.cura(j, 1)
+            for x in self.vivos():
+                if x.clase == "nigromante":
+                    x.cosecha = 1                         # Cosecha de almas
+            if j.clase == "cazador" and self.d20() >= 15:
+                self.dar("comida", 1, quien=j); self.log["despiece"] += 1      # Despiece
 
-    def aplicar_habilidad(self, j, v, enemigos):
-        tipo = j.tipo_hab
+    def aplicar_habilidad(self, j, v, enemigos, sub=None, llama=0):
+        tipo = sub or j.tipo_hab
         e = self.objetivo(enemigos)
-        if "Provoca" in tipo:
+        vivos_e = [x for x in enemigos if x.pv > 0]
+        if "Fuego a todos" in tipo:                                         # Mago de Fuego: a todos; con 2+ enemigos, cada uno recibe v−1
+            d = v - 1 if len(vivos_e) >= 2 else v
+            self.golpear(j, vivos_e[0], d)
+            for x in vivos_e[1:]:
+                self.dano_a_enemigo(j, x, d)
+        elif "Hielo que escarcha" in tipo:                                  # Mago de Hielo: escarcha; si ya lo estaba, +2 y se rompe
+            x = next((y for y in vivos_e if y.escarcha), e)
+            if x.escarcha:
+                x.escarcha = False
+                self.log["escarcha_rota"] += 1
+                self.golpear(j, x, v + 2)
+            else:
+                self.golpear(j, x, v)
+                x.escarcha = x.pv > 0
+        elif "compañero" in tipo:                                          # Cazador: el daño que sobra pasa a otro enemigo
+            antes = e.pv
+            self.golpear(j, e, v)
+            sobra = -e.pv if e.pv < 0 else 0
+            otros = [x for x in enemigos if x.pv > 0]
+            if sobra and otros and antes > 0:
+                self.log["dano_sobrante_companero"] += sobra
+                self.dano_a_enemigo(j, min(otros, key=lambda x: x.pv), sobra)
+        elif "envenenado" in tipo:                                         # Cazador: 1 ahora y 1 al final de cada ronda hasta v (se acumulan)
+            self.golpear(j, e, 1)
+            if v > 1 and e.pv > 0:
+                e.venenos.append(v - 1)
+        elif "Esqueletos" in tipo:                                         # Nigromante: v golpes de 1, cada uno al enemigo con menos vida
+            for k in range(v):
+                vivos_e = [x for x in enemigos if x.pv > 0]
+                if not vivos_e:
+                    break
+                x = min(vivos_e, key=lambda y: y.pv)
+                if k == 0:
+                    self.golpear(j, x, 1)                                   # el arma (y Cosecha) va en el primer esqueleto
+                else:
+                    self.dano_a_enemigo(j, x, 1)
+        elif "llama" in tipo:                                              # Nigromante Llama Oscura (+2 si pagó vida)
+            self.golpear(j, e, v + llama)
+        elif "grandes" in tipo:                                            # Cazadora Matagigantes: +1 si el enemigo tiene más vida que ella
+            self.golpear(j, e, v + (1 if e.pv > j.pv else 0))
+        elif "debilita" in tipo:                                           # Cazadora Quiebracolmillos: prefiere uno sin partir
+            x = min((y for y in vivos_e if not y.partido), key=lambda y: y.pv, default=e)
+            self.golpear(j, x, v)
+            x.partido = True
+        elif "te ataca" in tipo:                                           # Berserker Marca de Sangre: sangra v turnos y solo le ataca a él
+            x = max(vivos_e, key=lambda y: (y.provocado_por is not j or y.provocado_turnos <= 0, y.pv))
+            x.sangra, x.sangra_de = max(x.sangra, v), j
+            if x.provocado_por is j:
+                x.provocado_turnos = max(x.provocado_turnos, v)
+            else:
+                x.provocado_por, x.provocado_turnos = j, v
+        elif "aguante" in tipo:                                            # Berserker Trago del Barril: aguante (no se suma) y reta a un enemigo
+            j.aguante = max(j.aguante, v)
+            libres = [y for y in vivos_e if y.provocado_por is not j or y.provocado_turnos <= 0]
+            x = max(libres or vivos_e, key=lambda y: y.pv)
+            x.provocado_por, x.provocado_turnos = j, 999
+        elif "Limpia estados" in tipo:                                     # Chamana Voz: limpia a v aliados; quien no tenga nada ignora el próximo
+            cand = sorted(self.vivos(), key=lambda x: -(x.sangrado + x.quemadura + x.miedo + x.marca_enemiga))
+            for x in cand[:v]:
+                if x.sangrado or x.quemadura or x.miedo or x.marca_enemiga:
+                    x.sangrado = x.quemadura = x.miedo = x.marca_enemiga = 0
+                    self.log["estados_limpiados"] += 1
+                else:
+                    x.inmune = True
+        elif "Da fuerza" in tipo:                                          # Chamana Raíces: el siguiente ataque de un aliado hace +v (no se acumula)
+            cand = [x for x in self.vivos() if x is not j and not x.basicas_curan]
+            pref = [x for x in cand if x.rol != "tanque"] or cand
+            if pref:
+                x = self.rng.choice(pref)
+                x.fuerza = max(x.fuerza, v)
+        elif "Revive" in tipo:                                             # Chamana: revive a un caído con media vida; si no, cura
+            caidos = [x for x in self.jug if x.cayo and not x.vivo]
+            if caidos:
+                x = max(caidos, key=lambda y: (y.rol == "tanque", y.pvmax))
+                x.vivo, x.pv = True, max(1, x.pvmax // 2)
+                self.log["revividos"] += 1
+            elif j.poder == "Raíces de Vida":
+                for x in self.vivos():
+                    self.curar_chamana(j, x, v)
+            else:
+                self.curar_chamana(j, self.objetivo_cura(), v)
+        elif "Provoca" in tipo:
             vivos_e = [x for x in enemigos if x.pv > 0]
             if TAUNT_A_TODOS:
                 for x in vivos_e:                                    # todas las bestias solo pueden atacarle a él durante v turnos
@@ -602,6 +797,9 @@ def tipos_de_grupo(args, nv_min, nv_max):
 def jugar_escenario(rng, args, p, nv_min, nv_max):
     """Un mapa: 4 grupos sorteados, todos obligatorios por defecto (si --obligatorios es menor, el resto se decide al azar); orden aleatorio. Pierde el mapa quien cae en un combate."""
     tipos = tipos_de_grupo(args, nv_min, nv_max)
+    for j in p.jug:                                        # reglas «una vez por mapa»
+        j.hierba = 1 if j.clase == "chamana" else 0
+        j.reintento = j.clase == "cazadora-de-dragones"
     grupos = [rng.choice(tipos) for _ in range(args.grupos)]
     obligatorios = set(rng.sample(range(len(grupos)), args.obligatorios))
     orden = list(range(len(grupos)))
@@ -845,8 +1043,10 @@ def bloque_detalle(a):
 # ---------------------------------------------------------------- comprobación de datos y comparación con la corrida anterior
 # El simulador lee los JSON de personajes y bestias en cada corrida, así que los cambios de números se reflejan solos.
 # Lo que NO se refleja solo es lo que está programado o copiado a mano: esta comprobación avisa de ello.
-HABILIDADES_CONOCIDAS = ("Provoca", "varios", "garras", "especial", "sanación", "protección", "que cura", "Robo", "marca", "Cura en las", "Escudo de varias")
-RAZAS_CONOCIDAS = ("Taurent", "Drac", "Tiefling", "Enan", "Human", "Elf", "Ratón")       # con regla en el simulador (o sin efecto en combate, como los enanos)
+HABILIDADES_CONOCIDAS = ("Provoca", "varios", "garras", "especial", "sanación", "protección", "que cura", "Robo", "marca", "Cura en las", "Escudo de varias",
+                         "Fuego a todos", "Hielo que escarcha", "compañero", "envenenado", "Esqueletos", "llama", "grandes", "debilita", "te ataca", "aguante",
+                         "Limpia estados", "Da fuerza", "Revive")
+RAZAS_CONOCIDAS = ("Taurent", "Drac", "Tiefling", "Enan", "Human", "Elf", "Ratón", "Lupin", "Brasin", "Ermita", "Raícen")       # con regla en el simulador (o sin efecto en combate, como los enanos)
 EFECTOS_CONOCIDOS = ("sangrado", "veneno", "quemadura", "miedo", "marca")
 
 def leer_tienda_js():

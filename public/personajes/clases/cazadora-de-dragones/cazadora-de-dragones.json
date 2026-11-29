@@ -1,0 +1,253 @@
+{
+  "clase": {
+    "nombre": "Cazadora de Dragones",
+    "reglas": [
+      "Quinientos años de oficio: una vez por mapa, repites un ataque que no hizo nada.",
+      "Matadora de grandes: +1 de daño a bestias de nivel 5+ y al jefe final."
+    ],
+    "armas": [
+      "Espada doble",
+      "Espada larga",
+      "Espada corta"
+    ]
+  },
+  "cartas": [
+    {
+      "id": "ilka-rompescamas",
+      "tipo": "personaje",
+      "nombre": "Ilka Rompescamas",
+      "raza": "Brasina",
+      "descripcion": "Brasina con cara de niña y quinientos años de cacerías, moño alto y armadura de escamas. Se sienta tan tranquila sobre su espada doble, clavada en la cabeza de un dragón.",
+      "narracion": "narraciones/ilka-rompescamas.mp3",
+      "reglas_raza": [
+        "Las brasinas son tan pequeñas que el golpe fuerte de un enemigo les hace 1 punto menos.",
+        "Una vez por combate, las brasinas ignoran un estado (veneno, sangrado, miedo…)."
+      ]
+    },
+    {
+      "id": "matagigantes-nivel-2",
+      "tipo": "tabla",
+      "nombre": "Matagigantes",
+      "nivel": 2,
+      "ataques": [
+        {
+          "rango_d20": "5-11",
+          "nombre": "Mandoble Giratorio",
+          "valor": 2,
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "rango_d20": "12+",
+          "nombre": "Tajo desde lo Alto",
+          "valor": 3,
+          "subtitulo": "Ataque básico"
+        }
+      ],
+      "descripcion": "Saltas con tu espada contra el enemigo que elijas: recibe el daño que indica la habilidad. Si en ese momento el enemigo tiene más puntos de vida que tú, recibe además 1 punto de daño extra: cuanto más grande es la presa, más dura es la caída.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Tajo Rompemontes",
+          "valor": 3,
+          "subtitulo": "Más daño a los grandes"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Caída del Coloso",
+          "valor": 4,
+          "subtitulo": "Más daño a los grandes"
+        }
+      ]
+    },
+    {
+      "id": "matagigantes-nivel-1",
+      "tipo": "tabla",
+      "nombre": "Matagigantes",
+      "nivel": 1,
+      "ataques": [
+        {
+          "rango_d20": "5-11",
+          "nombre": "Tajo Saltarín",
+          "valor": 1,
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "rango_d20": "12+",
+          "nombre": "Estocada de Brasa",
+          "valor": 2,
+          "subtitulo": "Ataque básico"
+        }
+      ],
+      "descripcion": "Saltas con tu espada contra el enemigo que elijas: recibe el daño que indica la habilidad. Si en ese momento el enemigo tiene más puntos de vida que tú, recibe además 1 punto de daño extra: cuanto más grande es la presa, más dura es la caída.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Salto al Cuello",
+          "valor": 2,
+          "subtitulo": "Más daño a los grandes"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Espadazo Colosal",
+          "valor": 3,
+          "subtitulo": "Más daño a los grandes"
+        }
+      ]
+    },
+    {
+      "id": "quiebracolmillos-nivel-2",
+      "tipo": "tabla",
+      "nombre": "Quiebracolmillos",
+      "nivel": 2,
+      "ataques": [
+        {
+          "rango_d20": "5-11",
+          "nombre": "Mandoble Giratorio",
+          "valor": 2,
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "rango_d20": "12+",
+          "nombre": "Tajo desde lo Alto",
+          "valor": 3,
+          "subtitulo": "Ataque básico"
+        }
+      ],
+      "descripcion": "Golpeas al enemigo que elijas donde más le duele y le partes un colmillo o una garra: recibe el daño que indica la habilidad y, hasta que termine el combate, cada ataque suyo hace 1 punto de daño menos (nunca menos de 1). No se acumula: un enemigo ya partido solo recibe el daño.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Tajo al Ala",
+          "valor": 3,
+          "subtitulo": "Ataque que debilita"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Quiebramandíbulas",
+          "valor": 4,
+          "subtitulo": "Ataque que debilita"
+        }
+      ]
+    },
+    {
+      "id": "quiebracolmillos-nivel-1",
+      "tipo": "tabla",
+      "nombre": "Quiebracolmillos",
+      "nivel": 1,
+      "ataques": [
+        {
+          "rango_d20": "5-11",
+          "nombre": "Tajo Saltarín",
+          "valor": 1,
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "rango_d20": "12+",
+          "nombre": "Estocada de Brasa",
+          "valor": 2,
+          "subtitulo": "Ataque básico"
+        }
+      ],
+      "descripcion": "Golpeas al enemigo que elijas donde más le duele y le partes un colmillo o una garra: recibe el daño que indica la habilidad y, hasta que termine el combate, cada ataque suyo hace 1 punto de daño menos (nunca menos de 1). No se acumula: un enemigo ya partido solo recibe el daño.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Corte de Garra",
+          "valor": 2,
+          "subtitulo": "Ataque que debilita"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Arrancacolmillos",
+          "valor": 3,
+          "subtitulo": "Ataque que debilita"
+        }
+      ]
+    },
+    {
+      "id": "trofeo-de-dragon",
+      "roles": [
+        "dano"
+      ],
+      "tipo": "ilustrada",
+      "nombre": "Trofeo de Dragón",
+      "descripcion": "La cazadora trepa por el enemigo y le clava la espada en la cabeza, como a los dragones de su montaña. Una vez por cada tablero de mazmorra y durante un combate, elige un enemigo y tira un d20: con 12 o más, recibe 3 puntos de daño y queda aturdido: pierde su próximo ataque.",
+      "tabla": [
+        {
+          "rango_d20": "12+",
+          "resultado": "3 de daño y pierde su próximo ataque"
+        }
+      ]
+    },
+    {
+      "id": "ojo-de-cazadora",
+      "roles": [
+        "dano"
+      ],
+      "tipo": "ilustrada",
+      "nombre": "Ojo de Cazadora",
+      "nombre_habilidad": "Presa Marcada",
+      "descripcion": "La cazadora señala a su presa con la punta de la espada y enseña al grupo dónde golpear. Una vez por cada tablero de mazmorra y durante un combate, sin tirar dados, elige un enemigo: hasta que caiga o termine la batalla, cada ataque que lo acierte (tuyo o de un aliado) le hace 1 punto de daño más."
+    }
+  ],
+  "seleccion": [
+    {
+      "titulo": "¿Quién eres?",
+      "opciones": [
+        {
+          "etiqueta": "Mujer",
+          "detalle": "Ilka Rompescamas",
+          "cartas": [
+            "ilka-rompescamas"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Elige tu poder",
+      "opciones": [
+        {
+          "etiqueta": "Matagigantes",
+          "efecto": "gigante",
+          "detalle": "+1 de daño a quien tenga más vida que tú",
+          "cartas": [
+            "matagigantes-nivel-1",
+            "matagigantes-nivel-2"
+          ],
+          "portada": true
+        },
+        {
+          "etiqueta": "Quiebracolmillos",
+          "efecto": "colmillos",
+          "detalle": "Parte colmillos: el enemigo pega 1 menos",
+          "cartas": [
+            "quiebracolmillos-nivel-1",
+            "quiebracolmillos-nivel-2"
+          ],
+          "portada": true
+        }
+      ]
+    },
+    {
+      "titulo": "Elige tu don",
+      "opciones": [
+        {
+          "etiqueta": "Trofeo de Dragón",
+          "efecto": "trofeo",
+          "detalle": "Con 12 o más, 3 de daño y pierde su ataque",
+          "cartas": [
+            "trofeo-de-dragon"
+          ]
+        },
+        {
+          "etiqueta": "Ojo de Cazadora",
+          "efecto": "presa",
+          "detalle": "Todo el grupo hace +1 de daño a una presa",
+          "cartas": [
+            "ojo-de-cazadora"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -18,6 +18,12 @@ PAG = '.claude/skills/crear-personaje/scripts/revisar_desbordes.html'
 class Silencioso(SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 
+    def translate_path(self, path):
+        # La página importa /personajes/... y /tienda/..., que viven bajo public/
+        if not path.startswith('/.claude/'):
+            path = '/public' + path
+        return super().translate_path(path)
+
 def main():
     args = sys.argv[1:]
     if not args:

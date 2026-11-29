@@ -1,0 +1,256 @@
+{
+  "clase": {
+    "nombre": "Berserker",
+    "reglas": [
+      "Sangrado: con 14+ en tu habilidad básica, el enemigo sangra 2 turnos y pierde 1 de vida al empezar cada uno (no se suma).",
+      "Rabia: con la mitad de tu vida máxima o menos, sumas +1 a tus tiradas de ataque."
+    ],
+    "armas": [
+      "Hacha corta",
+      "Alabarda",
+      "Escudo"
+    ]
+  },
+  "cartas": [
+    {
+      "id": "brann-cuevahonda",
+      "tipo": "personaje",
+      "nombre": "Brann Cuevahonda",
+      "raza": "Ermitaño",
+      "descripcion": "Ermitaño enorme del monte, de pecho desnudo, una sola hombrera y pantalones de malla. Carga un barril a la espalda y, con escudo y hacha, hace sangrar a quien se le cruce.",
+      "narracion": "narraciones/brann-cuevahonda.mp3",
+      "reglas_raza": [
+        "Los ermitaños se cosen solos las heridas: el sangrado no les hace daño.",
+        "Ninguna voz ni canto enemigo puede obligar a un ermitaño a atacar a un aliado."
+      ]
+    },
+    {
+      "id": "marca-de-sangre-nivel-2",
+      "tipo": "tabla",
+      "nombre": "Marca de Sangre",
+      "nivel": 2,
+      "ataques": [
+        {
+          "rango_d20": "7-13",
+          "nombre": "Desgarro de Hacha",
+          "valor": 2,
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "rango_d20": "14+",
+          "nombre": "Hendidura Profunda",
+          "valor": 3,
+          "subtitulo": "Ataque básico y sangrado"
+        }
+      ],
+      "descripcion": "Abres una herida al enemigo que elijas: sangra tantos turnos como indique la habilidad (pierde 1 de vida al empezar cada uno). Mientras sangre, solo puede atacarte a ti y no a tus aliados. No se suma: se queda la duración más larga.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Reto Sangrante",
+          "valor": 4,
+          "subtitulo": "Sangra y te ataca 4 turnos",
+          "rol": "tanque"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Marca del Ermitaño",
+          "valor": 5,
+          "subtitulo": "Sangra y te ataca 5 turnos",
+          "rol": "tanque"
+        }
+      ]
+    },
+    {
+      "id": "marca-de-sangre-nivel-1",
+      "tipo": "tabla",
+      "nombre": "Marca de Sangre",
+      "nivel": 1,
+      "ataques": [
+        {
+          "rango_d20": "7-13",
+          "nombre": "Corte Dentado",
+          "valor": 1,
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "rango_d20": "14+",
+          "nombre": "Mordisco de Hacha",
+          "valor": 2,
+          "subtitulo": "Ataque básico y sangrado"
+        }
+      ],
+      "descripcion": "Abres una herida al enemigo que elijas: sangra tantos turnos como indique la habilidad (pierde 1 de vida al empezar cada uno). Mientras sangre, solo puede atacarte a ti y no a tus aliados. No se suma: se queda la duración más larga.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Tajo Provocador",
+          "valor": 3,
+          "subtitulo": "Sangra y te ataca 3 turnos",
+          "rol": "tanque"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Herida Retadora",
+          "valor": 4,
+          "subtitulo": "Sangra y te ataca 4 turnos",
+          "rol": "tanque"
+        }
+      ]
+    },
+    {
+      "id": "trago-del-barril-nivel-2",
+      "tipo": "tabla",
+      "nombre": "Trago del Barril",
+      "nivel": 2,
+      "ataques": [
+        {
+          "rango_d20": "7-13",
+          "nombre": "Desgarro de Hacha",
+          "valor": 2,
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "rango_d20": "14+",
+          "nombre": "Hendidura Profunda",
+          "valor": 3,
+          "subtitulo": "Ataque básico y sangrado"
+        }
+      ],
+      "descripcion": "Bebes de tu barril y ganas tantos puntos de aguante como indique la habilidad: se pierden antes que tu vida y se acaban con el combate. Retas a un enemigo: mientras te quede aguante, solo puede atacarte a ti. No se suma: te quedas con el mayor.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Jarra Rebosante",
+          "valor": 3,
+          "subtitulo": "3 de aguante y provoca"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Barril Entero",
+          "valor": 5,
+          "subtitulo": "5 de aguante y provoca"
+        }
+      ]
+    },
+    {
+      "id": "trago-del-barril-nivel-1",
+      "tipo": "tabla",
+      "nombre": "Trago del Barril",
+      "nivel": 1,
+      "ataques": [
+        {
+          "rango_d20": "7-13",
+          "nombre": "Corte Dentado",
+          "valor": 1,
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "rango_d20": "14+",
+          "nombre": "Mordisco de Hacha",
+          "valor": 2,
+          "subtitulo": "Ataque básico y sangrado"
+        }
+      ],
+      "descripcion": "Bebes de tu barril y ganas tantos puntos de aguante como indique la habilidad: se pierden antes que tu vida y se acaban con el combate. Retas a un enemigo: mientras te quede aguante, solo puede atacarte a ti. No se suma: te quedas con el mayor.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Sorbo de Hidromiel",
+          "valor": 2,
+          "subtitulo": "2 de aguante y provoca"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Trago Largo",
+          "valor": 4,
+          "subtitulo": "4 de aguante y provoca"
+        }
+      ]
+    },
+    {
+      "id": "furia-total",
+      "roles": [
+        "tanque"
+      ],
+      "tipo": "ilustrada",
+      "nombre": "Furia Total",
+      "nombre_habilidad": "Hachazo sin Vuelta",
+      "descripcion": "Una vez por cada tablero de mazmorra y durante un combate, pierdes la mitad de tu vida actual (hacia abajo) y tu siguiente ataque acierta sin tirar dados: un enemigo de nivel 5 o menos cae al instante; uno de nivel 6 o 7, como el jefe final, pierde la mitad de su vida actual."
+    },
+    {
+      "id": "frenesi",
+      "roles": [
+        "tanque"
+      ],
+      "tipo": "ilustrada",
+      "nombre": "Frenesí",
+      "nombre_habilidad": "Pareja de Sangre",
+      "descripcion": "Una vez por cada tablero de mazmorra y durante un combate, elige un enemigo con menos vida actual que tú y tira 2d6: si los dos dados sacan el mismo número (1 vez de cada 6), cae al instante. Si no sale pareja, no pasa nada y el don se gasta."
+    }
+  ],
+  "seleccion": [
+    {
+      "titulo": "¿Quién eres?",
+      "opciones": [
+        {
+          "etiqueta": "Hombre",
+          "detalle": "Brann Cuevahonda",
+          "cartas": [
+            "brann-cuevahonda"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Elige tu poder",
+      "opciones": [
+        {
+          "etiqueta": "Marca de Sangre",
+          "efecto": "sangre",
+          "detalle": "Tanque: hace sangrar a un enemigo y lo obliga a atacarte. 30 de vida (40 en nivel 2)",
+          "vida": 30,
+          "vida_nivel_2": 40,
+          "cartas": [
+            "marca-de-sangre-nivel-1",
+            "marca-de-sangre-nivel-2"
+          ],
+          "portada": true
+        },
+        {
+          "etiqueta": "Trago del Barril",
+          "efecto": "barril",
+          "detalle": "Tanque: bebe, gana aguante y reta a un enemigo. 30 de vida (40 en nivel 2)",
+          "vida": 30,
+          "vida_nivel_2": 40,
+          "cartas": [
+            "trago-del-barril-nivel-1",
+            "trago-del-barril-nivel-2"
+          ],
+          "portada": true
+        }
+      ]
+    },
+    {
+      "titulo": "Elige tu don",
+      "opciones": [
+        {
+          "etiqueta": "Furia Total",
+          "efecto": "furia",
+          "detalle": "Pierde media vida: el siguiente golpe mata (o quita media vida a nivel 6-7)",
+          "cartas": [
+            "furia-total"
+          ]
+        },
+        {
+          "etiqueta": "Frenesí",
+          "efecto": "frenesi",
+          "detalle": "2d6 con pareja: ejecuta a un enemigo con menos vida que tú",
+          "cartas": [
+            "frenesi"
+          ]
+        }
+      ]
+    }
+  ]
+}

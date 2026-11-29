@@ -1,0 +1,23 @@
+/* Efectos y ambientes de la clase Cazador (cargado por catalogo.js según clases.json) */
+.efecto .aura-cz-bestia { position: absolute; left: 50%; top: 50%; width: 140vmax; height: 140vmax; margin: -70vmax 0 0 -70vmax; border-radius: 50%;
+  background: radial-gradient(circle, #e8a33d99 0%, #7a3b1a44 30%, transparent 58%); animation: ef-cz-aura 2.1s ease-out both; }
+@keyframes ef-cz-aura { 0% { transform: scale(.1); opacity: 0; } 35% { opacity: 1; } 100% { transform: scale(1); opacity: .5; } }
+.efecto .anillo-cz { position: absolute; left: 50%; top: 50%; width: 40vmin; height: 40vmin; margin: -20vmin 0 0 -20vmin; border-radius: 50%;
+  border: 3px solid #e8a33d; box-shadow: 0 0 30px #c4632a, inset 0 0 30px #c4632a; animation: ef-cz-anillo 1.6s ease-out both; }
+@keyframes ef-cz-anillo { from { transform: scale(.2); opacity: 1; } to { transform: scale(3); opacity: 0; } }
+.efecto .pluma-cz { position: absolute; top: -20px; width: 8px; height: 22px; border-radius: 50% 50% 50% 50% / 80% 80% 20% 20%; opacity: 0;
+  animation: ef-cz-pluma var(--t) ease-in-out var(--r) both; }
+@keyframes ef-cz-pluma { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 15% { opacity: 1; }
+  50% { transform: translate(var(--dx), 50vh) rotate(calc(var(--rot) / 2)); } 100% { transform: translate(0, 100vh) rotate(var(--rot)); opacity: 0; } }
+.efecto .niebla-cz-veneno { position: absolute; inset: 0; background: radial-gradient(circle at 50% 70%, #3fa34d88 0%, #12301a66 40%, transparent 72%); animation: ef-cz-aura 2s ease-out both; }
+.efecto .burbuja-cz { position: absolute; bottom: -20px; width: var(--s); height: var(--s); border-radius: 50%; opacity: 0; box-shadow: 0 0 10px 2px #3fa34d;
+  animation: ef-cz-burbuja var(--t) ease-out var(--r) both; }
+@keyframes ef-cz-burbuja { 0% { transform: translate(0, 0) scale(.6); opacity: 0; } 20% { opacity: .9; } 90% { opacity: .8; }
+  100% { transform: translate(var(--dx), -85vh) scale(1.2); opacity: 0; } }
+
+/* Temas de la pantalla final */
+.heroes.tema-cazador-bestia { background: radial-gradient(120% 60% at 50% 0%, #7a4a1a 0%, #2e1a08 45%, #0d0703 100%) fixed; }
+.heroes.tema-cazador-veneno { background: radial-gradient(120% 60% at 50% 0%, #2f5a22 0%, #0f2410 45%, #040a04 100%) fixed; }
+.heroes.tema-cazador-bestia .barra, .heroes.tema-cazador-veneno .barra { background: #0a0604dd; }
+.ambiente-cazador-bestia i { background: #e8a33d; box-shadow: 0 0 10px 3px #c4632a; }
+.ambiente-cazador-veneno i { background: #b6f06a; box-shadow: 0 0 10px 3px #3fa34d; }

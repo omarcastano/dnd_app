@@ -1,0 +1,259 @@
+{
+  "clase": {
+    "nombre": "Chamana",
+    "reglas": [
+      "Morral de remedios: al empezar cada mapa tienes 1 hierba curativa; darla a un aliado (o comerla) no gasta turno y cura 2.",
+      "Al borde de la tumba: tus curaciones a quien tenga 3 de vida o menos curan 1 más."
+    ],
+    "armas": [
+      "Bastón"
+    ]
+  },
+  "cartas": [
+    {
+      "id": "tula-hondarraiz",
+      "tipo": "personaje",
+      "nombre": "Tula Hondarraíz",
+      "raza": "Raícena",
+      "descripcion": "Raícena pequeña como una enana y de orejas de elfa, con coleta, capa larga y morral cruzado. Alza su bastón con calavera y los espíritus de sus ancestros cierran las heridas.",
+      "narracion": "narraciones/tula-hondarraiz.mp3",
+      "reglas_raza": [
+        "Los raícenos echan raíces en el suelo: no pueden quedar atrapados ni inmovilizados.",
+        "Los raícenos son pequeños y se cuelan por grietas y raíces: en los mapas pueden pasar por huecos donde nadie más cabe (el máster dice si hay un atajo o un escondite)."
+      ]
+    },
+    {
+      "id": "voz-de-los-ancestros-nivel-2",
+      "tipo": "tabla",
+      "nombre": "Voz de los Ancestros",
+      "nivel": 2,
+      "ataques": [
+        {
+          "rango_d20": "9-15",
+          "nombre": "Ungüento del Morral",
+          "valor": 2,
+          "subtitulo": "Conjuro de sanación"
+        },
+        {
+          "rango_d20": "16+",
+          "nombre": "Hálito de la Tierra",
+          "valor": 3,
+          "subtitulo": "Conjuro de sanación"
+        }
+      ],
+      "descripcion": "No atacas: tus habilidades básicas curan a un aliado (o a ti). Con 11-16 limpias a tantos aliados como indique la habilidad (puedes ser tú): pierden veneno, sangrado, miedo y cualquier otro estado; quien no tenga ninguno ignora el próximo que le pongan en este combate (no quita la maldición de la Resurrección Maldita). Con 17+ un aliado caído en este combate vuelve con la mitad de su vida máxima; si nadie ha caído, curas a un aliado tantos puntos como indique.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Exorcismo Ancestral",
+          "valor": 2,
+          "subtitulo": "Limpia estados de aliados",
+          "rol": "apoyo"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Retorno de los Antepasados",
+          "valor": 4,
+          "subtitulo": "Revive a un aliado caído",
+          "rol": "sanacion"
+        }
+      ]
+    },
+    {
+      "id": "voz-de-los-ancestros-nivel-1",
+      "tipo": "tabla",
+      "nombre": "Voz de los Ancestros",
+      "nivel": 1,
+      "ataques": [
+        {
+          "rango_d20": "9-15",
+          "nombre": "Savia Curativa",
+          "valor": 1,
+          "subtitulo": "Conjuro de sanación"
+        },
+        {
+          "rango_d20": "16+",
+          "nombre": "Bálsamo de Raíz",
+          "valor": 2,
+          "subtitulo": "Conjuro de sanación"
+        }
+      ],
+      "descripcion": "No atacas: tus habilidades básicas curan a un aliado (o a ti). Con 11-16 limpias a tantos aliados como indique la habilidad (puedes ser tú): pierden veneno, sangrado, miedo y cualquier otro estado; quien no tenga ninguno ignora el próximo que le pongan en este combate (no quita la maldición de la Resurrección Maldita). Con 17+ un aliado caído en este combate vuelve con la mitad de su vida máxima; si nadie ha caído, curas a un aliado tantos puntos como indique.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Rito de Limpieza",
+          "valor": 1,
+          "subtitulo": "Limpia estados de aliados",
+          "rol": "apoyo"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Llamada del Ancestro",
+          "valor": 3,
+          "subtitulo": "Revive a un aliado caído",
+          "rol": "sanacion"
+        }
+      ]
+    },
+    {
+      "id": "raices-de-vida-nivel-2",
+      "tipo": "tabla",
+      "nombre": "Raíces de Vida",
+      "nivel": 2,
+      "ataques": [
+        {
+          "rango_d20": "9-15",
+          "nombre": "Ungüento del Morral",
+          "valor": 2,
+          "subtitulo": "Conjuro de sanación"
+        },
+        {
+          "rango_d20": "16+",
+          "nombre": "Hálito de la Tierra",
+          "valor": 3,
+          "subtitulo": "Conjuro de sanación"
+        }
+      ],
+      "descripcion": "No atacas: tus habilidades básicas curan a un aliado (o a ti). Con 11-16 das fuerza a un aliado (no a ti): su siguiente ataque que acierte en este combate hace tantos puntos de daño extra como indique la habilidad (no se acumula). Con 17+ un aliado caído en este combate brota de la tierra con la mitad de su vida máxima; si nadie ha caído, cada aliado (incluida tú) se cura tantos puntos como indique.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Vigor del Bosque",
+          "valor": 3,
+          "subtitulo": "Da fuerza a un aliado",
+          "rol": "apoyo"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Renacer de la Raíz",
+          "valor": 2,
+          "subtitulo": "Revive a un aliado caído",
+          "rol": "sanacion"
+        }
+      ]
+    },
+    {
+      "id": "raices-de-vida-nivel-1",
+      "tipo": "tabla",
+      "nombre": "Raíces de Vida",
+      "nivel": 1,
+      "ataques": [
+        {
+          "rango_d20": "9-15",
+          "nombre": "Savia Curativa",
+          "valor": 1,
+          "subtitulo": "Conjuro de sanación"
+        },
+        {
+          "rango_d20": "16+",
+          "nombre": "Bálsamo de Raíz",
+          "valor": 2,
+          "subtitulo": "Conjuro de sanación"
+        }
+      ],
+      "descripcion": "No atacas: tus habilidades básicas curan a un aliado (o a ti). Con 11-16 das fuerza a un aliado (no a ti): su siguiente ataque que acierte en este combate hace tantos puntos de daño extra como indique la habilidad (no se acumula). Con 17+ un aliado caído en este combate brota de la tierra con la mitad de su vida máxima; si nadie ha caído, cada aliado (incluida tú) se cura tantos puntos como indique.",
+      "tabla": [
+        {
+          "rango_d20": "11-16",
+          "nombre": "Savia de Fuerza",
+          "valor": 2,
+          "subtitulo": "Da fuerza a un aliado",
+          "rol": "apoyo"
+        },
+        {
+          "rango_d20": "17+",
+          "nombre": "Brote de Vida",
+          "valor": 1,
+          "subtitulo": "Revive a un aliado caído",
+          "rol": "sanacion"
+        }
+      ]
+    },
+    {
+      "id": "eco-de-los-ancestros",
+      "roles": [
+        "sanacion"
+      ],
+      "tipo": "ilustrada",
+      "nombre": "Eco de los Ancestros",
+      "nombre_habilidad": "Eco de los Ancestros",
+      "descripcion": "La chamana golpea el suelo con su bastón y la calavera canta con la voz de sus abuelas. Una vez por cada tablero de mazmorra y solo durante una batalla, hasta que termine esa batalla, cada vez que cures a alguien (con una habilidad básica o especial), curas también la misma cantidad a otro aliado que elijas."
+    },
+    {
+      "id": "totem-de-raices",
+      "roles": [
+        "sanacion"
+      ],
+      "tipo": "ilustrada",
+      "nombre": "Tótem de Raíces",
+      "descripcion": "La chamana clava su bastón en la tierra y brota un tótem de raíces que alimenta a todo el grupo. Una vez por cada tablero de mazmorra y durante un combate, tira un d20: con 12 o más, hasta que termine la batalla, al final de cada ronda todos los aliados que sigan en pie (incluida tú) recuperan 1 punto de vida.",
+      "tabla": [
+        {
+          "rango_d20": "12+",
+          "resultado": "Hasta el final de la batalla, todos los aliados en pie recuperan 1 punto de vida al final de cada ronda"
+        }
+      ]
+    }
+  ],
+  "seleccion": [
+    {
+      "titulo": "¿Quién eres?",
+      "opciones": [
+        {
+          "etiqueta": "Mujer",
+          "detalle": "Tula Hondarraíz",
+          "cartas": [
+            "tula-hondarraiz"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Elige tu poder",
+      "opciones": [
+        {
+          "etiqueta": "Voz de los Ancestros",
+          "efecto": "ancestros",
+          "detalle": "Cura, limpia estados y devuelve la vida a un aliado caído",
+          "cartas": [
+            "voz-de-los-ancestros-nivel-1",
+            "voz-de-los-ancestros-nivel-2"
+          ],
+          "portada": true
+        },
+        {
+          "etiqueta": "Raíces de Vida",
+          "efecto": "raices",
+          "detalle": "Cura, da fuerza a un aliado y hace brotar a los caídos",
+          "cartas": [
+            "raices-de-vida-nivel-1",
+            "raices-de-vida-nivel-2"
+          ],
+          "portada": true
+        }
+      ]
+    },
+    {
+      "titulo": "Elige tu don",
+      "opciones": [
+        {
+          "etiqueta": "Eco de los Ancestros",
+          "efecto": "ancestros",
+          "detalle": "Toda la batalla, cada curación sana también a otro aliado",
+          "cartas": [
+            "eco-de-los-ancestros"
+          ]
+        },
+        {
+          "etiqueta": "Tótem de Raíces",
+          "efecto": "raices",
+          "detalle": "Con 12 o más, todos recuperan 1 de vida cada ronda",
+          "cartas": [
+            "totem-de-raices"
+          ]
+        }
+      ]
+    }
+  ]
+}
