@@ -5,6 +5,8 @@ html { scroll-behavior: smooth; background: #0d0805; overflow-x: clip; }
 body.invitacion { margin: 0; overflow-x: clip; }
 
 :where(.invitacion) {
+  /* Versión desplegada (igual que la de la mesa), arriba a la izquierda */
+  .inv-version { position: absolute; top: 3px; left: 6px; z-index: 200; font: 600 10px/1 system-ui, sans-serif; letter-spacing: .05em; color: var(--oro-claro); opacity: .8; background: #000a; padding: 2px 5px; border-radius: 4px; pointer-events: none; }
   --inv-fondo: #0d0805; --inv-sangre: #8e2a2a; --inv-brasa: #ff9a3c;
   min-height: 100vh; color: #f1e6c7; font-family: var(--texto); font-size: 18px; line-height: 1.55;
   background: #0d0805;

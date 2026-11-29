@@ -10,7 +10,7 @@ Sitio estático en español, sin build. **La app completa (la mesa del máster) 
 - Estilos en `public/tienda/css/` divididos por sección (base, tienda, puzzles, botin, tablas, pie, bestiario, mapas, responsive); el orden de los `<link>` en `mesa-k7q2.html` importa (`responsive.css` va último).
 
 ## Convenciones
-- **Versión visible de la app**: etiqueta `.version-app` en `public/mesa-k7q2.html` (arriba a la izquierda, formato `0.0.N`). **Hay que subirla en cada iteración entregada al usuario** (y el `?v=` de `base.css` en el mismo archivo); así el usuario sabe qué versión ve y detecta la caché.
+- **Versión visible de la app**: etiqueta `.version-app` en `public/mesa-k7q2.html` y la misma en `.inv-version` de `public/index.html` (la invitación) (arriba a la izquierda, formato `0.0.N`). **Hay que subirla en cada iteración entregada al usuario** (y el `?v=` de `base.css` en el mismo archivo); así el usuario sabe qué versión ve y detecta la caché.
 - Todo en español: nombres de archivos, IDs, variables y textos.
 - Rutas relativas (el sitio debe funcionar en subruta, p. ej. GitHub Pages).
 - Las vistas son fragmentos HTML en `public/tienda/partes/`, cargados con `fetch` por `js/nucleo/partes.js` (hueco `<div data-parte="x.html">` en `mesa-k7q2.html`).
