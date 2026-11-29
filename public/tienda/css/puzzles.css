@@ -1,78 +1,8 @@
-/* Puzzles */
-:where(#tab-puzzles) {
-  /* Texto de introducción de cada enigma */
-  .puzzle-descripcion {
-    position: relative;
-    background:
-      var(--ruido),
-      linear-gradient(145deg, var(--madera-2) 0%, var(--madera) 100%);
-    background-blend-mode: soft-light, normal;
-    border: 1px solid var(--hierro);
-    border-radius: 6px;
-    padding: 18px 20px;
-    margin-bottom: 22px;
-    font-size: 1.05rem;
-    line-height: 1.65;
-    color: var(--texto);
-    box-shadow: var(--sombra-carta);
-  }
+/* Enigmas: la pestaña es un libro de pergamino, con el mismo lenguaje que el libro de campañas (Mapas).
+   Portada (índice de enigmas + sello del máster) y una vista por enigma con su tablero sobre una mesa de madera.
+   El modo historia (abierto desde el libro) va en enigmas-historia.css. */
 
-  .puzzle-descripcion::before {
-    content: '';
-    position: absolute;
-    inset: 4px;
-    border: 1px solid rgba(217, 169, 63, 0.25);
-    border-radius: 3px;
-    pointer-events: none;
-  }
-
-  .puzzle-descripcion strong { color: var(--oro); font-weight: 600; }
-
-  .puzzle-table, .gal-tablero { --celda: clamp(26px, calc((100vw - 56px) / (var(--n, 5) + 1)), 50px); }
-  .puzzle-table {
-    margin: 0 auto 16px;
-    border-collapse: separate;
-    border-spacing: 0;
-    border-radius: 6px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
-  }
-
-  .puzzle-table td,
-  .puzzle-table th {
-    width: var(--celda);
-    height: var(--celda);
-    text-align: center;
-    padding: 0;
-    font-size: 1.2rem;
-  }
-
-  .puzzle-table .clue {
-    font-family: var(--fuente-encabezado);
-    font-size: 1.1rem;
-    color: var(--oro);
-    background: transparent;
-  }
-
-  .puzzle-table .puzzle-cell {
-    background: var(--madera-2);
-    border: 1px solid var(--oro-oscuro);
-    cursor: pointer;
-  }
-
-  .puzzle-table .puzzle-cell.tree {
-    background: var(--cuero);
-    cursor: default;
-  }
-
-  .puzzle-actions {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin-bottom: 14px;
-  }
-}
-
+/* ---------- Compartido con Admin (y Cofres): botón dorado, mensajes y campo de código ---------- */
 :where(#tab-puzzles, #tab-loot, .admin-corner) {
   .puzzle-btn {
     font-family: var(--fuente-encabezado);
@@ -90,7 +20,6 @@
     cursor: pointer;
     transition: transform 0.1s, filter 0.2s, box-shadow 0.1s;
   }
-
   .puzzle-btn:hover { filter: brightness(1.12); }
   .puzzle-btn:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,240,190,.5), 0 1px 0 #4a2e0c; }
   .puzzle-btn:focus-visible { outline: 2px solid var(--oro-claro); outline-offset: 3px; }
@@ -102,64 +31,9 @@
     font-size: 1.1rem;
     color: var(--sangre-claro);
   }
-
   .puzzle-message.ok { color: var(--esmeralda); }
-}
 
-:where(#tab-puzzles) {
-  .puzzle-menu {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 14px;
-    margin-bottom: 16px;
-  }
-
-  .puzzle-intro {
-    text-align: center;
-    font-style: italic;
-    color: var(--texto-tenue);
-  }
-
-  .puzzle-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 6px;
-    padding: 16px 10px;
-    background: linear-gradient(135deg, var(--madera-2) 0%, var(--madera) 100%);
-    border: 1px solid var(--hierro);
-    border-radius: 6px;
-    color: var(--texto);
-    font-family: var(--fuente-texto);
-    text-align: center;
-    cursor: pointer;
-  }
-
-  .puzzle-card:active { border-color: var(--oro); }
-
-  .puzzle-row {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 24px;
-  }
-}
-
-:where(#tab-puzzles, #tab-loot, .admin-corner) {
-  .puzzle-code {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .puzzle-code-label {
-    font-family: var(--fuente-encabezado);
-    color: var(--oro);
-  }
-
+  .puzzle-code { display: flex; flex-direction: column; align-items: center; gap: 8px; }
   .puzzle-code-input {
     width: 140px;
     padding: 8px;
@@ -174,264 +48,197 @@
   }
 }
 
-.admin-corner {
-  position: fixed;
-  top: 8px;
-  right: 8px;
-  z-index: 100;
-}
-
+.admin-corner { position: fixed; top: 8px; right: 8px; z-index: 100; }
 :where(.admin-corner) {
   .admin-panel {
-    position: absolute;
-    top: calc(100% + 8px);
-    right: 0;
-    width: max-content;
-    max-width: 90vw;
-    max-height: 70vh;
-    overflow-y: auto;
-    padding: 14px;
-    background: var(--madera);
-    border: 2px solid var(--oro-oscuro);
-    border-radius: 6px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    position: absolute; top: calc(100% + 8px); right: 0; width: max-content; max-width: 90vw; max-height: 70vh; overflow-y: auto;
+    padding: 14px; background: var(--madera); border: 2px solid var(--oro-oscuro); border-radius: 6px; box-shadow: 0 8px 20px rgba(0,0,0,0.6);
   }
-
-  .admin-grid {
-    display: grid;
-    grid-template-columns: max-content max-content;
-    column-gap: 16px;
-    row-gap: 6px;
-    font-family: var(--fuente-encabezado);
-    color: var(--texto);
-  }
-
-  .admin-head {
-    color: var(--oro);
-    border-bottom: 1px solid var(--oro-oscuro);
-    padding-bottom: 4px;
-  }
-
-  .admin-code {
-    color: var(--oro);
-    letter-spacing: 2px;
-  }
+  .admin-grid { display: grid; grid-template-columns: max-content max-content; column-gap: 16px; row-gap: 6px; font-family: var(--fuente-encabezado); color: var(--texto); }
+  .admin-head { color: var(--oro); border-bottom: 1px solid var(--oro-oscuro); padding-bottom: 4px; }
+  .admin-code { color: var(--oro); letter-spacing: 2px; }
 }
 
+/* ---------- El libro ---------- */
 :where(#tab-puzzles) {
-  .puzzle-card-icon { font-size: 1.8rem; }
+  --enigmas-tinta: #2b1d10;
+  --enigmas-tinta-suave: #6b4a26;
+  --enigmas-titulo: #5a2a0c;
+  --enigmas-acento: #8a5a1c;
+  --enigmas-raya: rgba(90, 60, 20, .28);
+  --enigmas-hoja: #fbf3df;
 
-  .puzzle-card-level {
-    font-family: var(--fuente-encabezado);
-    font-size: 0.8rem;
-    color: var(--oro);
-    letter-spacing: 1px;
-    text-transform: uppercase;
+  .enigmas-libro {
+    max-width: 880px; margin: 0 auto; padding: 26px 30px 30px; border-radius: 8px;
+    background: linear-gradient(180deg, #f3e6c8, #e7d4a8); color: var(--enigmas-tinta);
+    border: 1px solid var(--oro-oscuro); box-shadow: 0 10px 30px rgba(0,0,0,.55), inset 0 0 60px rgba(140, 95, 35, .18);
+    font-family: var(--fuente-texto); font-size: 1.05rem; line-height: 1.5; text-align: left;
   }
 
-  .puzzle-card-name {
-    font-family: var(--fuente-encabezado);
-    font-size: 1.05rem;
-    color: var(--oro);
-  }
+  .enigmas-encabezado { text-align: center; padding-bottom: 16px; margin-bottom: 20px; border-bottom: 1px solid var(--enigmas-raya); }
+  .enigmas-antetitulo { margin: 0; font-family: var(--fuente-encabezado); font-size: .76rem; letter-spacing: .16em; text-transform: uppercase; color: var(--enigmas-acento); }
+  .enigmas-titulo { margin: 4px 0 6px; font-family: var(--fuente-titulo); font-size: clamp(1.45rem, 4vw, 2rem); color: var(--enigmas-titulo); line-height: 1.15; }
+  .enigmas-entradilla { max-width: 620px; margin: 0 auto; font-family: var(--fuente-sabor); font-style: italic; color: var(--enigmas-tinta-suave); }
 
-  .puzzle-card-desc {
-    font-size: 0.85rem;
-    color: var(--texto);
+  /* Botón del libro: marrón con letras de pergamino (como «Capítulo II ›» en Mapas) */
+  .enigmas-boton {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    font-family: var(--fuente-encabezado); font-weight: 600; font-size: .9rem; letter-spacing: .04em;
+    padding: 9px 16px; border-radius: 4px; border: 1px solid #3e1c06; cursor: pointer;
+    background: linear-gradient(180deg, #6b3412, #4e2309); color: #f3e6c8;
+    box-shadow: 0 2px 0 #2e1404, 0 3px 8px rgba(60, 30, 5, .35); transition: filter .15s, transform .1s;
   }
+  .enigmas-boton:hover { filter: brightness(1.15); }
+  .enigmas-boton:active { transform: translateY(1px); box-shadow: 0 1px 0 #2e1404; }
+  .enigmas-boton:focus-visible { outline: 2px solid var(--enigmas-acento); outline-offset: 2px; }
+  .enigmas-boton.secundario { background: transparent; color: var(--enigmas-titulo); border-color: rgba(90, 42, 12, .45); box-shadow: none; }
+  .enigmas-boton.secundario:hover { background: rgba(90, 42, 12, .08); }
+  .enigmas-boton.chico { padding: 4px 12px; font-size: 1rem; min-width: 38px; }
+  .enigmas-boton.activo { background: linear-gradient(180deg, #2f6f8a, #1d4a5e); color: #eaf6fb; border-color: #12313f; box-shadow: 0 2px 0 #0e2630; }
 
+  .puzzle-message { min-height: 26px; margin-top: 6px; font-size: 1rem; color: #9a2a1e; }
+  .puzzle-message.ok { color: #3c6e1e; }
+
+  /* ---------- Portada: índice de enigmas ---------- */
+  .enigmas-indice { display: grid; gap: 14px; }
+  .enigmas-ficha {
+    position: relative; display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: start;
+    padding: 16px 18px; border-radius: 6px; background: var(--enigmas-hoja);
+    border: 1px solid var(--enigmas-raya); border-left: 4px solid var(--enigmas-acento);
+    box-shadow: 0 2px 6px rgba(80, 50, 15, .15);
+  }
+  .enigmas-medallon {
+    display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; font-size: 1.45rem;
+    color: #f6dfa0; background: radial-gradient(circle at 35% 30%, #b2402e, #6e1a10 70%);
+    border: 2px solid #c79a3f; box-shadow: 0 0 0 3px rgba(199, 154, 63, .25), 0 3px 8px rgba(60, 20, 5, .45);
+  }
+  .enigmas-ficha-donde { margin: 0; font-family: var(--fuente-encabezado); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--enigmas-acento); }
+  .enigmas-ficha h4 { margin: 2px 0 4px; font-family: var(--fuente-encabezado); font-size: 1.2rem; color: var(--enigmas-titulo); }
+  .enigmas-ficha-tipo { margin: 0 0 6px; font-size: .95rem; color: var(--enigmas-tinta-suave); }
+  .enigmas-ficha-resumen { margin: 0; }
+  .enigmas-dificultad {
+    display: inline-block; margin-left: 6px; padding: 0 9px; border-radius: 20px; font-family: var(--fuente-encabezado); font-size: .72rem;
+    letter-spacing: .06em; color: #7a1f12; background: rgba(178, 64, 46, .12); border: 1px solid rgba(178, 64, 46, .4); vertical-align: 2px;
+  }
+  .enigmas-vacio { text-align: center; font-style: italic; color: var(--enigmas-tinta-suave); }
+
+  /* Sello del máster: código de 4 cifras para practicar un enigma */
+  .enigmas-sello {
+    margin-top: 22px; padding: 18px; border-radius: 6px; text-align: center;
+    border: 1px dashed rgba(90, 60, 20, .45); background: rgba(255, 250, 235, .45);
+  }
+  .enigmas-sello-etiqueta { display: block; font-family: var(--fuente-encabezado); font-weight: 600; color: var(--enigmas-titulo); }
+  .enigmas-sello-ayuda { margin: 2px 0 12px; font-size: .92rem; font-style: italic; color: var(--enigmas-tinta-suave); }
+  .enigmas-sello-fila { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .enigmas-sello-campo {
+    width: 130px; padding: 8px; font-family: var(--fuente-encabezado); font-size: 1.25rem; letter-spacing: 6px; text-align: center;
+    background: var(--enigmas-hoja); color: var(--enigmas-tinta); border: 1px solid rgba(90, 60, 20, .55); border-radius: 4px;
+  }
+  .enigmas-sello-campo:focus { outline: 2px solid var(--enigmas-acento); outline-offset: 1px; }
+
+  /* ---------- Vista de un enigma ---------- */
   .puzzle-view { display: none; }
+  .enigmas-barra { margin-bottom: 14px; }
 
-  .puzzle-title {
-    font-family: var(--fuente-encabezado);
-    font-size: 1.3rem;
-    color: var(--oro);
-    text-align: center;
-    margin-bottom: 12px;
+  /* Reglas del enigma: recuadro «para leer», como en el libro de campañas */
+  .puzzle-descripcion {
+    margin: 0 0 18px; padding: 14px 18px; border-radius: 4px; background: var(--enigmas-hoja);
+    border-left: 4px solid var(--enigmas-acento); box-shadow: inset 0 0 0 1px var(--enigmas-raya);
+  }
+  .puzzle-descripcion p { margin: 0 0 8px; }
+  .puzzle-descripcion ul { margin: 0; padding-left: 20px; }
+  .puzzle-descripcion li { margin: 3px 0; }
+  .puzzle-descripcion strong { color: var(--enigmas-titulo); }
+
+  /* Mesa de madera donde va el tablero */
+  .enigmas-mesa {
+    margin: 0 0 16px; padding: 22px 16px 16px; border-radius: 8px; color: var(--texto);
+    background: var(--ruido), radial-gradient(ellipse at 50% 0%, #3a2715, #1c1209 75%);
+    background-blend-mode: soft-light, normal;
+    border: 1px solid #3e2a14; box-shadow: inset 0 0 0 1px rgba(217, 169, 63, .25), inset 0 8px 24px rgba(0,0,0,.6), 0 4px 10px rgba(60, 35, 10, .35);
   }
 
-  .puzzle-back { margin-bottom: 14px; }
-
-  .puzzle-cell.shade { background: #000; }
-  .puzzle-cell.lit { background: #5a4a1a; }
-  .puzzle-cell.wall { background: #111; color: var(--oro); font-family: var(--fuente-encabezado); font-size: 1.2rem; }
-  .puzzle-cell.filled { background: var(--oro); }
-  .puzzle-cell.on { background: var(--oro); }
-  .puzzle-cell.selected { outline: 3px solid var(--oro-claro); outline-offset: -3px; }
-
-  /* Tarjetas de puzzle: gemas talladas con filo dorado */
-  .puzzle-card { position: relative; box-shadow: var(--sombra-carta); transition: transform 0.2s, box-shadow 0.2s; border-color: var(--oro-oscuro); }
-  .puzzle-card:hover { transform: translateY(-3px); box-shadow: var(--sombra-carta), 0 0 20px rgba(217, 140, 50, 0.3); }
-  .puzzle-card::before { content: ''; position: absolute; inset: 3px; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 3px; pointer-events: none; }
-  .puzzle-table .puzzle-cell { background: #22160b; border-color: #3a2810; transition: background 0.15s; }
-  .puzzle-table .puzzle-cell:hover { background: #33200f; }
-  .puzzle-table { box-shadow: 0 0 0 3px #120b05, 0 0 0 4px var(--oro-oscuro), 0 8px 20px rgba(0,0,0,.6); }
-  .mastermind-peg { box-shadow: inset -3px -3px 6px rgba(0,0,0,.45), inset 2px 2px 4px rgba(255,255,255,.35), 0 2px 4px rgba(0,0,0,.6); }
-
-  /* ---- Interfaz común ---- */
-  .puzzle-nivel { text-align: center; font-family: var(--fuente-encabezado); font-size: 0.8rem; letter-spacing: 0.06em; color: var(--oro); text-transform: uppercase; margin: -6px 0 12px; }
-  .puzzle-info { text-align: center; color: var(--texto-tenue); margin: 0 0 12px; font-size: 1rem; }
+  .puzzle-info { text-align: center; color: var(--texto-tenue); margin: 6px 0 10px; }
   .puzzle-info strong { color: var(--oro-claro); }
-  .puzzle-actions { flex-wrap: wrap; align-items: center; }
-}
-:where(#tab-puzzles, #tab-loot, .admin-corner) {
-  .puzzle-btn.chico { padding: 6px 12px; }
-  .puzzle-btn.activo { filter: brightness(1.3); box-shadow: 0 0 0 2px var(--oro-claro), 0 3px 0 #4a2e0c; }
-}
-:where(#tab-puzzles) {
-  .puzzle-table, .gal-tablero { touch-action: manipulation; user-select: none; -webkit-user-select: none; }
-  .puzzle-table td, .puzzle-table th { font-size: calc(var(--celda) * 0.5); line-height: 1; }
-  .puzzle-table .puzzle-cell i { font-size: calc(var(--celda) * 0.55); }
-  .puzzle-table .puzzle-cell.error { background: #5a1a14 !important; }
-  .puzzle-table .puzzle-cell.error i { color: #ff8a7a !important; }
-  .puzzle-table .clue { transition: color 0.15s, opacity 0.15s; }
-  .puzzle-table .clue.cumplida { color: var(--esmeralda); }
-  .puzzle-table .clue.excedida { color: var(--rubi); }
+  .puzzle-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin-bottom: 10px; }
 
-  /* Nonograma */
-  .nonograma .clue { font-size: calc(var(--celda) * 0.42); white-space: nowrap; padding: 0 4px; }
-  .nonograma .clue-col { vertical-align: bottom; padding-bottom: 4px; line-height: 1.15; height: auto; }
-  .nonograma .clue-fila { text-align: right; padding-right: 6px; }
-  .nonograma .clue.cumplida { opacity: 0.35; color: var(--oro); }
-  .nonograma .puzzle-cell.filled { background: var(--oro) !important; }
-  .nonograma .puzzle-cell.marca { color: var(--texto-apagado); }
-  .nonograma .sep-d { border-right: 2px solid var(--oro-oscuro) !important; }
-  .nonograma .sep-b { border-bottom: 2px solid var(--oro-oscuro) !important; }
-  .puzzle-modo { font-size: 0.8rem; }
-  .puzzle-modo.activo { filter: hue-rotate(160deg); }
+  /* ---------- Tableros ---------- */
+  .puzzle-table {
+    --celda: clamp(38px, calc((100vw - 110px) / var(--n, 5)), 60px);
+    margin: 0 auto 6px; border-collapse: separate; border-spacing: 4px; touch-action: manipulation; user-select: none; -webkit-user-select: none;
+  }
+  .puzzle-table td { width: var(--celda); height: var(--celda); padding: 0; text-align: center; line-height: 1; }
+  .puzzle-table .puzzle-cell { cursor: pointer; border-radius: 6px; transition: background .15s, box-shadow .15s; }
+  .puzzle-table .puzzle-cell i { font-size: calc(var(--celda) * .5); }
 
-  /* Hitori */
-  .hitori .puzzle-cell { color: var(--texto); font-family: var(--fuente-encabezado); font-weight: 700; }
-  .hitori .puzzle-cell.shade { background: #000 !important; color: #555; }
-  .hitori .puzzle-cell.circulo span { display: inline-block; width: 70%; line-height: 1.4; border: 3px solid var(--esmeralda); border-radius: 50%; color: var(--esmeralda); }
-  .hitori .puzzle-cell.repetido { color: var(--sangre-claro); }
-
-  /* Carpas */
-  .tents .puzzle-cell.tree { background: #1d3a1d !important; }
-  .tents .puzzle-cell.tree i { color: #5fae5f; }
-  .tents .puzzle-cell.carpa i { color: var(--oro-claro); }
-  .tents .puzzle-cell.hierba i { color: #3f6a3f; }
-
-  /* Light Up */
-  .lightup .puzzle-cell.lit { background: #6b5a1c !important; }
-  .lightup .puzzle-cell.bombilla i { color: #fff3b0; filter: drop-shadow(0 0 5px #ffd84a); }
-  .lightup .puzzle-cell.marca i { color: var(--texto-apagado); }
-  .lightup .puzzle-cell.wall.cumplido { color: var(--esmeralda); }
-  .lightup .puzzle-cell.wall.error { color: var(--rubi); background: #111 !important; }
-
-  /* Lights Out */
-  .lightsout .puzzle-cell.luz i { color: #4a3a22; }
-  .lightsout .puzzle-cell.luz.on { background: #7a5a14 !important; }
+  /* Lights Out (práctica): faroles de latón */
+  .lightsout .puzzle-cell.luz { background: #2a1c10; box-shadow: inset 0 0 0 1px #4a3420, inset 0 -3px 6px rgba(0,0,0,.5); }
+  .lightsout .puzzle-cell.luz:hover { background: #352413; }
+  .lightsout .puzzle-cell.luz i { color: #4d3a22; }
+  .lightsout .puzzle-cell.luz.on { background: radial-gradient(circle, #a77a1e, #5e3f0e 80%); box-shadow: inset 0 0 0 1px #d9a93f, 0 0 12px rgba(242, 190, 80, .35); }
   .lightsout .puzzle-cell.luz.on i { color: #fff3b0; filter: drop-shadow(0 0 6px #ffd84a); }
+  .lightsout .puzzle-cell.luz.plan { box-shadow: inset 0 0 0 3px #6fc3ff, 0 0 8px rgba(111, 195, 255, .45); }
 
-  /* Star Battle */
-  .starbattle .puzzle-cell { border: 0 !important; box-shadow: inset 0 0 0 1px rgba(0,0,0,.25); }
-  .starbattle .puzzle-cell i { color: var(--oro-claro); }
-  .starbattle .punto { display: inline-block; width: 22%; height: 22%; border-radius: 50%; background: rgba(255,255,255,.55); }
-  .starbattle .reg-borde-t, .starbattle .reg-borde-tb, .starbattle .reg-borde-tl, .starbattle .reg-borde-td, .starbattle .reg-borde-tbl, .starbattle .reg-borde-tbd, .starbattle .reg-borde-tld, .starbattle .reg-borde-tbld { border-top: 3px solid #120b05 !important; }
-  .starbattle .reg-borde-b, .starbattle .reg-borde-tb, .starbattle .reg-borde-bl, .starbattle .reg-borde-bd, .starbattle .reg-borde-tbl, .starbattle .reg-borde-tbd, .starbattle .reg-borde-bld, .starbattle .reg-borde-tbld { border-bottom: 3px solid #120b05 !important; }
-  .starbattle .reg-borde-l, .starbattle .reg-borde-tl, .starbattle .reg-borde-bl, .starbattle .reg-borde-ld, .starbattle .reg-borde-tbl, .starbattle .reg-borde-tld, .starbattle .reg-borde-bld, .starbattle .reg-borde-tbld { border-left: 3px solid #120b05 !important; }
-  .starbattle .reg-borde-d, .starbattle .reg-borde-td, .starbattle .reg-borde-bd, .starbattle .reg-borde-ld, .starbattle .reg-borde-tbd, .starbattle .reg-borde-tld, .starbattle .reg-borde-bld, .starbattle .reg-borde-tbld { border-right: 3px solid #120b05 !important; }
+  /* ---------- Cifrado ---------- */
+  .cipher-rondas { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 14px; }
+  .cipher-paso { padding: 3px 12px; border-radius: 14px; font-family: var(--fuente-encabezado); font-size: .8rem; color: var(--enigmas-tinta-suave); border: 1px solid var(--enigmas-raya); }
+  .cipher-paso.actual { color: #f3e6c8; background: var(--enigmas-titulo); border-color: var(--enigmas-titulo); }
+  .cipher-paso.hecho { color: #3c6e1e; border-color: rgba(60, 110, 30, .5); }
+  .cipher-ayuda { text-align: center; margin: 0 0 12px; font-family: var(--fuente-sabor); font-style: italic; color: var(--enigmas-tinta-suave); }
+  .cipher-display { margin: 12px 0; padding: 14px; text-align: center; border-radius: 4px; background: var(--enigmas-hoja); box-shadow: inset 0 0 0 1px var(--enigmas-raya); }
+  .cipher-label { margin-bottom: 8px; font-family: var(--fuente-encabezado); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--enigmas-acento); }
+  .cipher-text { font-family: Georgia, serif; font-size: 1.25rem; letter-spacing: .14em; line-height: 1.6; color: #7a1a10; word-break: break-word; }
+  .cipher-pista-clave { margin: 12px 0; padding: 10px 14px; border-radius: 4px; border-left: 4px solid #b2402e; background: rgba(178, 64, 46, .08); }
+  .cipher-pista-clave i { color: #b2402e; }
 
-  /* Galaxias */
-  .gal-envoltorio { display: flex; justify-content: center; margin-bottom: 16px; }
-  .gal-tablero { position: relative; display: grid; grid-template-columns: repeat(var(--n), var(--celda)); grid-auto-rows: var(--celda); border-radius: 6px; overflow: hidden; touch-action: none; box-shadow: 0 0 0 3px #120b05, 0 0 0 4px var(--oro-oscuro), 0 8px 20px rgba(0,0,0,.6); background: #22160b; }
-  .gal-celda { background: #22160b; box-shadow: inset 0 0 0 1px #3a2810; cursor: pointer; }
-  .gal-celda.fija { cursor: default; }
-  .gal-punto { position: absolute; width: calc(var(--celda) * 0.42); height: calc(var(--celda) * 0.42); transform: translate(-50%, -50%); border-radius: 50%; background: #fff; border: 3px solid #120b05; box-shadow: 0 0 0 2px var(--col), 0 2px 5px rgba(0,0,0,.6); cursor: pointer; padding: 0; z-index: 2; }
-  .gal-punto.elegido { background: var(--oro-claro); transform: translate(-50%, -50%) scale(1.3); box-shadow: 0 0 0 3px var(--oro), 0 0 12px var(--oro-claro); }
-
-  /* Torres de Hanoi */
-  .hanoi-container { display: flex; justify-content: space-around; align-items: flex-end; margin: 16px 0; gap: 8px; }
-  .hanoi-tower { flex: 1 1 0; max-width: 220px; display: flex; flex-direction: column; align-items: stretch; cursor: pointer; }
-  .hanoi-stack { position: relative; display: flex; flex-direction: column-reverse; align-items: center; gap: 2px; padding-bottom: 2px; border-radius: 8px 8px 0 0; }
-  .hanoi-stack::before { content: ""; position: absolute; left: 50%; bottom: 0; top: 0; width: 8px; transform: translateX(-50%); background: linear-gradient(90deg, #6b4a1f, #a8741f, #6b4a1f); border-radius: 4px 4px 0 0; z-index: 0; }
-  .hanoi-stack.hanoi-selected { background: rgba(212, 165, 74, 0.12); box-shadow: 0 0 0 2px var(--oro); }
-  .hanoi-base { height: 14px; background: linear-gradient(180deg, #a8741f, #6b4a1f); border-radius: 4px; text-align: center; font-size: 0.7rem; line-height: 14px; color: var(--tinta); font-family: var(--fuente-encabezado); }
-  .hanoi-ring { position: relative; z-index: 1; height: 26px; border-radius: 13px; border: 2px solid rgba(0,0,0,.55); display: flex; align-items: center; justify-content: center; font-family: var(--fuente-encabezado); font-size: 0.85rem; font-weight: 700; color: #1a1109; user-select: none; box-shadow: inset 0 2px 0 rgba(255,255,255,.35), 0 2px 3px rgba(0,0,0,.5); transition: transform 0.15s; }
-  .hanoi-ring.levantado { transform: translateY(-14px); box-shadow: 0 0 10px var(--oro-claro); }
-  .hanoi-niveles span { color: var(--texto-tenue); font-family: var(--fuente-encabezado); }
-
-  /* Mastermind */
-  .mastermind-paleta { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 10px; }
-  .mastermind-color { background: none; border: 2px solid transparent; border-radius: 10px; padding: 3px; cursor: pointer; }
-  .mastermind-color.elegido { border-color: var(--oro-claro); background: rgba(242, 210, 122, 0.15); }
-  #mastermindBoard { display: flex; flex-direction: column; align-items: center; margin-bottom: 12px; }
-  .mastermind-guess { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; padding: 6px 10px; border-radius: 8px; background: rgba(0,0,0,.2); }
-  .mastermind-guess.actual { background: rgba(242, 210, 122, 0.1); box-shadow: 0 0 0 1px var(--oro-oscuro); }
-  .mastermind-guess.secreto { box-shadow: 0 0 0 1px var(--esmeralda); }
-  .mastermind-num { width: 20px; text-align: center; color: var(--texto-tenue); font-family: var(--fuente-encabezado); font-size: 0.85rem; }
-  .mastermind-row { display: flex; gap: 6px; }
-  .mastermind-hueco { background: none; border: 0; padding: 0; cursor: pointer; }
-  .mastermind-peg { width: clamp(26px, 8vw, 36px); height: clamp(26px, 8vw, 36px); border-radius: 50%; border: 2px solid var(--oro-oscuro); display: flex; align-items: center; justify-content: center; font-size: 0.9rem; color: rgba(0,0,0,.55); cursor: pointer; }
-  .mastermind-peg.empty { background: var(--cuero); box-shadow: inset 0 2px 4px rgba(0,0,0,.6); }
-  .mastermind-peg.teal { background: #1abc9c; }
-  .mastermind-hint { display: flex; flex-wrap: wrap; width: 34px; gap: 3px; justify-content: center; }
-  .mastermind-hint-peg { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--hierro); background: var(--madera-2); }
-  .mastermind-hint-peg.black { background: #000; border-color: #888; }
-  .mastermind-hint-peg.white { background: #fff; }
-
-  /* Cifrado */
-  .cipher-rondas { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 12px; }
-  .cipher-paso { padding: 4px 12px; border: 1px solid var(--hierro); border-radius: 14px; font-family: var(--fuente-encabezado); font-size: 0.8rem; color: var(--texto-apagado); }
-  .cipher-paso.actual { color: var(--tinta); background: var(--oro); border-color: var(--oro-claro); }
-  .cipher-paso.hecho { color: var(--esmeralda); border-color: var(--esmeralda); }
-  .cipher-ayuda { text-align: center; color: var(--texto-tenue); margin: 0 0 12px; font-style: italic; }
-  .cipher-leyenda { text-align: center; font-size: 0.8rem; color: var(--texto-apagado); margin-bottom: 8px; }
-  .cipher-rueda { overflow-x: auto; margin: 8px 0; }
+  /* Dial: salto + tabla de traducción */
+  .cipher-shift { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 14px 0 10px; }
+  .cipher-shift input { width: 200px; max-width: 40vw; accent-color: var(--enigmas-titulo); }
+  .cipher-shift span {
+    display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; font-family: var(--fuente-titulo); font-size: 1.1rem;
+    color: #f4e4bf; background: radial-gradient(circle at 35% 30%, #c94a3a, #7a1a10); box-shadow: 0 2px 6px rgba(60, 20, 5, .5);
+  }
+  .cipher-rueda { overflow-x: auto; margin: 8px 0; padding: 8px 4px; border-radius: 4px; background: var(--enigmas-hoja); box-shadow: inset 0 0 0 1px var(--enigmas-raya); }
   .cipher-rueda div { display: flex; justify-content: center; min-width: max-content; }
-  .cipher-rueda b, .cipher-rueda i { width: 22px; text-align: center; font-family: 'Courier New', monospace; font-size: 0.95rem; font-style: normal; }
-  .cipher-rueda b { color: var(--oro); border-bottom: 1px solid var(--oro-oscuro); }
-  .cipher-rueda i { color: var(--texto); }
-  .cipher-clave { display: flex; justify-content: center; gap: 12px; margin: 12px 0; }
-  .cipher-clave > div { display: flex; flex-direction: column; align-items: center; gap: 6px; }
-}
-:where(#tab-puzzles, #tab-loot, .admin-corner) {
-  .cipher-clave .puzzle-btn { padding: 4px 12px; }
-}
-:where(#tab-puzzles) {
-  .cipher-k { font-family: 'Courier New', monospace; font-size: 1.6rem; color: var(--oro-claro); }
+  .cipher-rueda b, .cipher-rueda i { width: 22px; text-align: center; font-family: Georgia, serif; font-size: .95rem; font-style: normal; }
+  .cipher-rueda b { color: #7a1a10; border-bottom: 1px solid rgba(168, 116, 31, .6); }
+  .cipher-rueda i { color: var(--enigmas-tinta); }
+  .cipher-leyenda { text-align: center; font-size: .85rem; color: var(--enigmas-tinta-suave); margin-bottom: 6px; }
+
+  .cipher-respuesta { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 16px 0 6px; }
+  .cipher-respuesta label { flex-basis: 100%; text-align: center; font-family: var(--fuente-encabezado); font-weight: 600; color: var(--enigmas-titulo); }
+  .cipher-respuesta input, .cipher-letra input, .cipher-notas {
+    font-family: 'Courier New', monospace; text-transform: uppercase; color: var(--enigmas-tinta);
+    background: var(--enigmas-hoja); border: 1px solid rgba(90, 60, 20, .5); border-radius: 4px;
+  }
+  .cipher-respuesta input { width: min(100%, 360px); padding: 8px 10px; font-size: 1.1rem; }
+  .cipher-respuesta input:focus, .cipher-letra input:focus, .cipher-notas:focus { outline: 2px solid var(--enigmas-acento); outline-offset: 1px; }
+
+  /* Sustitución */
   .cipher-sust { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 16px; margin: 12px 0; }
   .cipher-palabra { display: flex; gap: 2px; }
   .cipher-letra { display: flex; flex-direction: column; align-items: center; }
-  .cipher-letra b { font-family: 'Courier New', monospace; color: var(--oro); font-size: 1rem; }
-  .cipher-letra input { width: 24px; height: 28px; text-align: center; text-transform: uppercase; padding: 0; font-family: 'Courier New', monospace; font-size: 1.05rem; background: var(--madera); color: var(--texto); border: 1px solid var(--oro-oscuro); border-radius: 4px; }
-  .cipher-letra input.repetida { border-color: var(--rubi); color: var(--sangre-claro); }
-  .cipher-frec { text-align: center; font-size: 0.85rem; color: var(--texto-tenue); margin-bottom: 12px; }
-  .cipher-frec em { font-style: normal; margin: 0 4px; color: var(--texto); font-family: 'Courier New', monospace; }
-  .cipher-frec sub { color: var(--oro); }
-  .cipher-shift input { width: 180px; max-width: 40vw; }
+  .cipher-letra b { font-family: Georgia, serif; color: #7a1a10; }
+  .cipher-letra input { width: 24px; height: 28px; padding: 0; text-align: center; font-size: 1.05rem; }
+  .cipher-letra input.repetida { border-color: #b2402e; color: #b2402e; }
+  .cipher-frec { text-align: center; font-size: .9rem; color: var(--enigmas-tinta-suave); margin-bottom: 12px; }
+  .cipher-frec em { font-style: normal; margin: 0 4px; font-family: 'Courier New', monospace; color: var(--enigmas-tinta); }
+  .cipher-frec sub { color: var(--enigmas-acento); }
 
-  .cipher-display { background: linear-gradient(135deg, var(--madera-2) 0%, var(--madera) 100%); border: 1px solid var(--hierro); border-radius: 8px; padding: 14px; margin: 12px 0; text-align: center; }
-  .cipher-label { font-size: 0.85rem; color: var(--texto-tenue); margin-bottom: 6px; }
-  .cipher-text { font-family: 'Courier New', monospace; font-size: 1.15rem; color: var(--oro); word-break: break-word; letter-spacing: 2px; }
-  .cipher-shift { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 14px 0; }
+  /* Vigenère */
+  .cipher-clave { display: flex; justify-content: center; gap: 12px; margin: 12px 0; }
+  .cipher-clave > div { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .cipher-k { font-family: Georgia, serif; font-size: 1.6rem; color: var(--enigmas-titulo); }
+
+  .cipher-notas { width: 100%; box-sizing: border-box; min-height: 110px; resize: vertical; padding: 6px; font-size: 1rem; background: transparent; border-style: dashed; }
 }
-:where(#tab-puzzles, #tab-loot, .admin-corner) {
-  .cipher-shift .puzzle-btn { padding: 4px 14px; font-size: 1.1rem; }
-}
-:where(#tab-puzzles) {
-  .cipher-shift span { color: var(--oro); font-weight: bold; min-width: 28px; font-size: 1.2rem; }
-  .mastermind-peg.red { background: #e74c3c; }
-  .mastermind-peg.blue { background: #3498db; }
-  .mastermind-peg.green { background: #2ecc71; }
-  .mastermind-peg.yellow { background: #f1c40f; }
-  .mastermind-peg.white { background: #ecf0f1; }
-  .mastermind-peg.purple { background: #9b59b6; }
-  .mastermind-peg.orange { background: #e67e22; }
-  .nonograma .clue, .puzzle-table .clue { font-family: var(--fuente-texto); font-weight: 700; }
-  .puzzle-table.lightup .puzzle-cell.wall { background: #050302 !important; border-color: #000; cursor: default; color: var(--oro); font-family: var(--fuente-encabezado); font-weight: 700; }
-  .puzzle-table.lightup .puzzle-cell.wall.cumplido { color: var(--esmeralda); }
-  .puzzle-table.lightup .puzzle-cell.wall.error { color: var(--rubi); }
-}
-/* Cifrado César sin lectura en vivo: pista de la palabra conocida, respuesta escrita y notas.
-   Planes de equipo (Lights Out) y regla circular (Hanoi). */
-:where(#tab-puzzles) {
-  .cipher-pista-clave { max-width: 760px; margin: 10px auto; padding: 8px 12px; border-left: 3px solid var(--oro); background: rgba(0,0,0,.2); color: var(--texto); }
-  .cipher-respuesta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; max-width: 760px; margin: 12px auto; }
-  .cipher-respuesta label { flex-basis: 100%; text-align: center; font-family: var(--fuente-encabezado); color: var(--oro-claro); }
-  .cipher-respuesta input { width: min(100%, 360px); padding: 8px 10px; font-family: 'Courier New', monospace; font-size: 1.1rem; text-transform: uppercase; background: var(--madera); color: var(--texto); border: 1px solid var(--oro-oscuro); border-radius: 6px; }
-  .cipher-notas { width: 100%; box-sizing: border-box; min-height: 110px; resize: vertical; font-family: 'Courier New', monospace; font-size: 1rem; text-transform: uppercase; background: transparent; color: inherit; border: 1px dashed rgba(90,60,20,.5); border-radius: 4px; padding: 6px; }
-  .puzzle-table.lightsout .puzzle-cell.luz.plan { box-shadow: inset 0 0 0 3px #6fc3ff; }
-  .hanoi-regla { max-width: 620px; margin: 0 auto 10px; text-align: center; color: var(--oro-claro); font-family: var(--fuente-encabezado); }
+
+@media (max-width: 600px) {
+  :where(#tab-puzzles) {
+    .enigmas-libro { padding: 18px 14px 20px; border-radius: 6px; }
+    .enigmas-ficha { gap: 12px; padding: 14px 12px; }
+    .enigmas-medallon { width: 40px; height: 40px; font-size: 1rem; }
+    .enigmas-mesa { padding: 16px 6px 12px; margin-left: -6px; margin-right: -6px; }
+    .puzzle-table { --celda: clamp(34px, calc((100vw - 90px) / var(--n, 5)), 56px); border-spacing: 3px; }
+  }
 }

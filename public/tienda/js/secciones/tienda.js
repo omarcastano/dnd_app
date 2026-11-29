@@ -53,33 +53,36 @@ const FORMA_DADO = {
 };
 const dadoSvg = (caras, color) => `
   <svg class="tienda-dado-forma" viewBox="0 0 100 100" aria-hidden="true" style="--dado-color:${color}">
-    ${FORMA_DADO[caras]}<text x="50" y="${caras === 4 ? 72 : 62}">d${caras}</text>
+    ${FORMA_DADO[caras]}
   </svg>`;
 
+// Cajas con lo que hace cada tipo y, debajo, la tabla de precios como en el resto de la tienda.
 function dadosHtml(group) {
+  const tipoDe = (nombre) => group.tipos.find(t => limpio(nombre).toLowerCase().startsWith(`dado de ${t.nombre.toLowerCase()}`));
   return `
     <div class="tienda-dados">
-      ${group.tipos.map(tipo => {
-        const filas = group.table.filter(([nombre]) => limpio(nombre).toLowerCase().startsWith(`dado de ${tipo.nombre.toLowerCase()}`));
-        return `
-          <article class="tienda-dado" style="--dado-color:${tipo.color}">
-            <header><i class="fa-solid fa-${tipo.icono}" aria-hidden="true"></i><h4>Dado de ${tipo.nombre.toLowerCase()}</h4></header>
-            <p>${tipo.texto}</p>
-            <div class="tienda-dado-ofertas">
-              ${filas.map(([nombre, unidades, coste]) => {
-                const caras = Number(limpio(nombre).match(/d(\d+)$/)?.[1]);
-                return `
-                  <div class="tienda-dado-oferta">
-                    ${dadoSvg(caras, tipo.color)}
-                    <span class="tienda-dado-suma">+1 a +${caras}</span>
-                    ${precio(coste)}
-                    ${stock(unidades)}
-                  </div>`;
-              }).join("")}
-            </div>
-          </article>`;
-      }).join("")}
-    </div>`;
+      ${group.tipos.map(tipo => `
+        <article class="tienda-dado" style="--dado-color:${tipo.color}">
+          <header><i class="fa-solid fa-${tipo.icono}" aria-hidden="true"></i><h4>Dado de ${tipo.nombre.toLowerCase()}</h4></header>
+          <p>${tipo.texto}</p>
+        </article>`).join("")}
+    </div>
+    <table class="loot-table food-table">
+      <thead>
+        <tr><th>Dado</th><th class="num-cell">Unidades</th><th class="num-cell">Precio</th></tr>
+      </thead>
+      <tbody>
+        ${group.table.map(([nombre, unidades, coste]) => {
+          const caras = Number(limpio(nombre).match(/d(\d+)$/)?.[1]);
+          return `
+            <tr>
+              <td class="loot-cell"><span class="tienda-dado-nombre">${dadoSvg(caras, tipoDe(nombre)?.color)}${limpio(nombre)}</span></td>
+              <td class="num-cell">${stock(unidades)}</td>
+              <td class="num-cell">${precio(coste)}</td>
+            </tr>`;
+        }).join("")}
+      </tbody>
+    </table>`;
 }
 
 function groupCard(group) {

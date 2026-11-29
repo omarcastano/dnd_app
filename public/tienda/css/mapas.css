@@ -416,6 +416,7 @@
   .paso-dato.despliegue { background: rgba(31, 63, 110, .12); }
   .boton-enigma, .boton-ver-paso { font-family: var(--fuente-encabezado); font-size: .78rem; padding: 4px 10px; cursor: pointer; border-radius: 4px; border: none; color: #fff; }
   .boton-enigma { background: #6a3d9a; margin-left: auto; }
+  .boton-enigma.pendiente { background: rgba(90, 60, 20, .18); color: #6b4a26; cursor: default; font-style: italic; }
   .boton-ver-paso { background: #5a2a0c; margin-top: 8px; }
 }
 @media (max-width: 900px) {

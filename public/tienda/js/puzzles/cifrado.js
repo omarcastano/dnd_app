@@ -110,9 +110,9 @@ function render() {
   if (ronda === 0) {
     // Sin lectura en vivo: el dial solo dice qué letra real hay bajo cada letra del libro si el salto fuera ese.
     const libro = enHistoria("cipher");
-    const tabla = `<div class="cipher-shift"><button class="puzzle-btn" data-cif-desp="-1" aria-label="Menos">−</button>
+    const tabla = `<div class="cipher-shift"><button class="enigmas-boton chico" data-cif-desp="-1" aria-label="Menos">−</button>
         <input id="cipherShift" type="range" min="0" max="25" value="${reto.intento}" aria-label="Salto del dial">
-        <button class="puzzle-btn" data-cif-desp="1" aria-label="Más">+</button><span id="cipherShiftValue">${reto.intento}</span></div>
+        <button class="enigmas-boton chico" data-cif-desp="1" aria-label="Más">+</button><span id="cipherShiftValue">${reto.intento}</span></div>
       <div class="cipher-rueda"><div>${A.split("").map(ch => `<b>${ch}</b>`).join("")}</div><div>${A.split("").map(ch => `<i>${desplazar(ch, -reto.intento)}</i>`).join("")}</div></div>
       <div class="cipher-leyenda">Arriba: letra escrita · Abajo: la letra real si el salto fuera ${reto.intento}. El dial no lee por vosotros: traducid letra a letra.</div>`;
     const respuesta = `<div class="cipher-respuesta"><label for="cipherRespuesta"><i class="fa-solid fa-feather"></i> ${reto.pregunta}</label>
@@ -136,7 +136,7 @@ function render() {
   } else {
     html += `<p class="cipher-ayuda">Aquí cada letra se desplaza según una letra de la clave, que se repite (clave de ${reto.clave.length} letras). La primera palabra del mensaje es <strong>${reto.palabra}</strong>: úsala para deducir la clave. Pulsa ▲▼ en cada letra de la clave.</p>
       <div class="cipher-display"><div class="cipher-label">Mensaje cifrado</div><div class="cipher-text">${reto.cifrado}</div></div>
-      <div class="cipher-clave">${reto.intento.map((l, i) => `<div><button class="puzzle-btn" data-cif-k="${i}" data-d="1">▲</button><span class="cipher-k">${l}</span><button class="puzzle-btn" data-cif-k="${i}" data-d="-1">▼</button></div>`).join("")}</div>
+      <div class="cipher-clave">${reto.intento.map((l, i) => `<div><button class="enigmas-boton chico" data-cif-k="${i}" data-d="1">▲</button><span class="cipher-k">${l}</span><button class="enigmas-boton chico" data-cif-k="${i}" data-d="-1">▼</button></div>`).join("")}</div>
       <div class="cipher-display"><div class="cipher-label">Descifrado con la clave «${reto.intento.join("")}»</div><div id="decryptedText" class="cipher-text">${descifrarActual()}</div></div>`;
   }
   c.innerHTML = html;

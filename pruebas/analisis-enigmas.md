@@ -1,5 +1,7 @@
 # Análisis de los enigmas (modo historia y normal)
 
+> **Nota (v0.0.216):** solo quedan el Cifrado César y Lights Out (los que usa «El Aliento Helado», caps. I y II). Las secciones de los demás enigmas son históricas: se borraron y se reharán cuando su capítulo se escriba.
+
 Criterio: en una mesa de 4-5 jugadores, 3-10 minutos, que obligue a pensar y a repartirse el trabajo, sin poder
 resolverse a lo bruto ni porque el tablero «chive» la solución. Probado con `make probar-enigmas`.
 

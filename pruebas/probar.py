@@ -102,7 +102,7 @@ def estados():
 
     def enigma_abierto(p):
         pestana(p, "puzzles")
-        p.fill("#puzzleCodeInput", "6659")
+        p.fill("#puzzleCodeInput", "7309")
         p.click("#puzzleCodeBtn")
         p.wait_for_timeout(500)
 

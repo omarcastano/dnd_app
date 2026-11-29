@@ -341,8 +341,8 @@
     flex-direction: column;
     gap: 14px;
     padding: 20px 18px;
-    background: var(--ruido), linear-gradient(180deg, var(--pergamino), var(--pergamino-2));
-    color: var(--tinta);
+    background: linear-gradient(180deg, #2c1d10, #1c120a);
+    color: var(--texto);
     border-color: var(--oro-oscuro);
   }
   .cofre-tirada h3 {
@@ -350,10 +350,10 @@
     font-family: var(--fuente-encabezado);
     font-size: 1.15rem;
     letter-spacing: 0.06em;
-    color: var(--tinta);
+    color: var(--oro-claro);
   }
   .cofre-tirada h3 i { color: var(--hielo); }
-  .cofre-tirada-ayuda { margin: 0; font-family: var(--fuente-texto); font-size: 0.98rem; line-height: 1.35; color: var(--tinta-tenue); }
+  .cofre-tirada-ayuda { margin: 0; font-family: var(--fuente-texto); font-size: 0.98rem; line-height: 1.4; color: var(--texto-tenue); }
 
   .cofre-bolsa { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 
@@ -364,12 +364,12 @@
     gap: 6px;
     padding: 10px 4px;
     border-radius: 8px;
-    border: 1px solid rgba(91, 67, 38, 0.45);
-    background: rgba(255, 248, 225, 0.45);
+    border: 1px solid var(--hierro);
+    background: rgba(255, 240, 200, 0.06);
     transition: opacity 0.2s, background 0.2s;
   }
-  .cofre-ficha-dado.vacia { opacity: 0.6; background: rgba(91, 67, 38, 0.08); }
-  .cofre-ficha-dado.fija { background: rgba(208, 69, 59, 0.1); }
+  .cofre-ficha-dado.vacia { opacity: 0.55; background: transparent; }
+  .cofre-ficha-dado.fija { background: rgba(208, 69, 59, 0.12); }
 
   .cofre-dado-icono { display: block; width: 36px; height: 36px; }
   .cofre-dado-icono::before {
@@ -385,9 +385,9 @@
   .cofre-dado-icono[data-caras="4"] { --c-dado: var(--hielo); --forma: polygon(50% 2%, 98% 92%, 2% 92%); }
   .cofre-dado-icono[data-caras="6"] { --c-dado: var(--esmeralda); --forma: inset(6% round 18%); }
 
-  .cofre-ficha-nombre { font-family: var(--fuente-encabezado); font-weight: 700; font-size: 1rem; }
+  .cofre-ficha-nombre { font-family: var(--fuente-encabezado); font-weight: 700; font-size: 1rem; color: var(--oro-claro); }
   .cofre-ficha-cuenta { font-family: var(--fuente-encabezado); font-weight: 700; font-size: 1.1rem; min-width: 1.2em; text-align: center; }
-  .cofre-ficha-dado.fija .cofre-ficha-cuenta { color: var(--tinta-tenue); }
+  .cofre-ficha-dado.fija .cofre-ficha-cuenta { color: var(--texto-tenue); }
 
   .cofre-contador { display: flex; align-items: center; gap: 4px; }
   .cofre-contador button {
@@ -405,7 +405,7 @@
   }
   .cofre-contador button:active { transform: translateY(1px); box-shadow: none; }
   .cofre-contador button:disabled { opacity: 0.35; cursor: default; }
-  .cofre-contador button:focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+  .cofre-contador button:focus-visible { outline: 2px solid var(--oro-claro); outline-offset: 2px; }
 
   .cofre-formula {
     display: flex;
@@ -413,7 +413,8 @@
     align-items: center;
     padding: 10px;
     border-radius: 8px;
-    background: rgba(43, 26, 12, 0.88);
+    background: #0f0905;
+    border: 1px solid var(--hierro);
     color: var(--oro-claro);
     font-family: var(--fuente-encabezado);
     font-size: 1.35rem;
@@ -440,35 +441,35 @@
   .cofre-abrir:hover { filter: brightness(1.1); }
   .cofre-abrir:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255, 240, 190, 0.5), 0 1px 0 #4a2e0c; }
   .cofre-abrir:disabled { cursor: wait; filter: grayscale(0.4); }
-  .cofre-abrir:focus-visible { outline: 2px solid var(--tinta); outline-offset: 3px; }
+  .cofre-abrir:focus-visible { outline: 2px solid var(--oro-claro); outline-offset: 3px; }
 
   .cofre-mesa-manual {
     display: flex;
     align-items: center;
     gap: 8px;
     padding-top: 12px;
-    border-top: 1px dashed rgba(91, 67, 38, 0.45);
+    border-top: 1px dashed var(--hierro);
     font-family: var(--fuente-texto);
-    font-size: 0.95rem;
-    color: var(--tinta-tenue);
+    font-size: 0.98rem;
+    color: var(--texto-tenue);
   }
   .cofre-mesa-manual label { flex: 1; }
   .cofre-mesa-manual input {
     width: 60px;
     padding: 6px;
     border-radius: 4px;
-    border: 1px solid var(--tinta-tenue);
-    background: rgba(255, 248, 225, 0.7);
+    border: 1px solid var(--oro-oscuro);
+    background: #0f0905;
     font-family: var(--fuente-encabezado);
     font-size: 1rem;
     text-align: center;
-    color: var(--tinta);
+    color: var(--oro-claro);
   }
   .cofre-mesa-manual button {
     padding: 6px 12px;
     border-radius: 4px;
-    border: 1px solid var(--tinta);
-    background: var(--tinta);
+    border: 1px solid var(--oro-oscuro);
+    background: var(--cuero);
     color: var(--oro-claro);
     font-family: var(--fuente-encabezado);
     font-weight: 700;

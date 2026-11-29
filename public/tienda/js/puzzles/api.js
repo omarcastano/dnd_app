@@ -2,13 +2,15 @@
 // Las demás secciones SOLO importan de aquí, nunca de vistas.js, historia.js, cifrado.js ni datos/puzzles.js.
 // Ojo: las URLs de import (con su ?v=) deben ser las mismas que usa main.js; un mismo módulo con otra
 // query string se carga dos veces y pierde el estado compartido (p. ej. el modo historia).
-import { puzzleCodes } from "../datos/puzzles.js";
+import { puzzleCodes } from "../datos/puzzles.js?v=2";
 import { openPuzzle, closePuzzle } from "./vistas.js";
-import { cifradoDeHistoria } from "./cifrado.js?v=4";
+import { cifradoDeHistoria } from "./cifrado.js?v=5";
 import { iniciarHistoria, salirHistoria } from "./historia.js?v=2";
 
 // Nombre visible de un enigma por su id (tents, cipher…), o '' si no existe
 export const nombreEnigma = (id) => puzzleCodes.find((p) => p.id === id)?.name ?? "";
+// ¿Existe ya este enigma? Los capítulos que aún no tienen el suyo construido lo muestran «por construir».
+export const existeEnigma = (id) => puzzleCodes.some((p) => p.id === id);
 
 // Quita el pergamino de historia (elemento .enigma-historia) que haya en cualquier enigma
 const quitarPergaminos = () => document.querySelectorAll(".enigma-historia").forEach((n) => n.remove());

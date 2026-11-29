@@ -3,14 +3,17 @@
 // Imágenes en mapas/imagenes/<id>.webp; audios en mapas/narraciones/ (rutas en los campos `audio*` del JSON).
 import { MEDALLON } from '../../../personajes/app/cartas.js';
 import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
-import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma } from '../puzzles/api.js?v=2';
+import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=3';
 import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=3';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=2';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
-const INTENTOS = { mastermind: 8 };
-const TEMAS = { cipher: 'libro', lightsout: 'runas', lightup: 'velas', hanoi: 'piedras', mastermind: 'cerradura',
-  nonogram: 'tapiz', hitori: 'losas', tents: 'campamento', stars: 'cielo', galaxies: 'remolinos' };
+const INTENTOS = {};
+const TEMAS = { cipher: 'libro', lightsout: 'runas' };
+// Botón «Abrir enigma», o un aviso si ese enigma aún no está construido (solo existen los que usa una campaña ya escrita)
+const botonEnigma = (id, datos) => (existeEnigma(id)
+  ? `<button type="button" class="boton-enigma" data-enigma="${esc(id)}" ${datos}><i class="fa-solid fa-hat-wizard"></i> Abrir enigma</button>`
+  : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
 const V = '?v=39';
@@ -266,8 +269,8 @@ export async function initMapas() {
       ${decision(p.decision, campanas[campana].escenarios[pagina - 1], k)}
       ${p.prueba ? `<p class="paso-dato prueba"><i class="fa-solid fa-dice-d20"></i> ${esc(p.prueba)}</p>` : ''}
       ${p.combate ? `<p class="paso-dato combate"><i class="fa-solid fa-khanda"></i> <b>${p.combate.enemigos.map(esc).join(' + ')}</b>${p.combate.nota ? ` · ${esc(p.combate.nota)}` : ''}</p>` : ''}
-      ${p.enigma ? `<div class="paso-dato enigma"><i class="fa-solid fa-puzzle-piece"></i> <b>Enigma: ${esc(p.enigma.titulo ?? nombreEnigma(p.enigma.id))}</b> <small>(${esc(nombreEnigma(p.enigma.id) ?? p.enigma.id)})</small> · ${esc(p.enigma.recompensa ?? p.enigma.motivo)}
-        <button type="button" class="boton-enigma" data-enigma="${esc(p.enigma.id)}" data-enigma-paso="${k}"><i class="fa-solid fa-hat-wizard"></i> Abrir enigma</button></div>` : ''}
+      ${p.enigma ? `<div class="paso-dato enigma"><i class="fa-solid fa-puzzle-piece"></i> <b>Enigma: ${esc(p.enigma.titulo ?? nombreEnigma(p.enigma.id))}</b> <small>(${esc(nombreEnigma(p.enigma.id) || p.enigma.id)})</small> · ${esc(p.enigma.recompensa ?? p.enigma.motivo)}
+        ${botonEnigma(p.enigma.id, `data-enigma-paso="${k}"`)}</div>` : ''}
       ${p.pista ? `<p class="paso-dato pista"><i class="fa-solid fa-key"></i> <b>Pista:</b> ${esc(p.pista)}</p>` : ''}
       ${p.despliegue ? `<p class="paso-dato despliegue"><i class="fa-solid fa-chess-board"></i> <b>Despliegue:</b> ${esc(p.despliegue)}</p>` : ''}
       ${`<button type="button" class="boton-ver-paso" data-ver-paso="${k}"><i class="fa-solid fa-map-location-dot"></i> Ver en el mapa</button>`}
@@ -482,8 +485,8 @@ export async function initMapas() {
               <span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>${esc(o.opcion)}</b>${o.nota ? `<small>${esc(o.nota)}</small>` : ''}</span></button>`).join('')}</div>`;
       cuerpo = `${s.combate ? `<p class="aventura-tras"><i class="fa-solid fa-trophy"></i> Tras el combate</p>${lectura(s.despues, s.audio_despues)}${nota(s.master_despues)}`
         : `${lectura(s.narracion, s.audio)}${nota(s.master)}`}
-        ${s.enigma ? `<div class="aventura-enigma"><p><i class="fa-solid fa-puzzle-piece"></i> <b>Enigma: ${esc(s.enigma.titulo ?? nombreEnigma(s.enigma.id))}</b> <small>(${esc(nombreEnigma(s.enigma.id) ?? s.enigma.id)})</small></p>
-          <button type="button" class="boton-enigma" data-enigma="${esc(s.enigma.id)}" data-enigma-escena="${esc(sid)}"><i class="fa-solid fa-hat-wizard"></i> Abrir enigma</button></div>` : ''}
+        ${s.enigma ? `<div class="aventura-enigma"><p><i class="fa-solid fa-puzzle-piece"></i> <b>Enigma: ${esc(s.enigma.titulo ?? nombreEnigma(s.enigma.id))}</b> <small>(${esc(nombreEnigma(s.enigma.id) || s.enigma.id)})</small></p>
+          ${botonEnigma(s.enigma.id, `data-enigma-escena="${esc(sid)}"`)}</div>` : ''}
         ${decision}`;
     }
 
@@ -679,8 +682,8 @@ export async function initMapas() {
         : p.despliegue ? `<p class="plano-dato"><i class="fa-solid fa-chess-board"></i> <b>Despliegue:</b> ${esc(p.despliegue)}</p>` : ''}
       ${p.prueba ? `<p class="plano-dato"><i class="fa-solid fa-dice-d20"></i> <b>Prueba:</b> ${esc(p.prueba)}</p>` : ''}
       ${p.enigma ? `<section class="plano-bloque plano-enigma"><h4><i class="fa-solid fa-puzzle-piece"></i> Enigma: ${esc(p.enigma.titulo ?? nombreEnigma(p.enigma.id))}</h4>
-        <p><small>(${esc(nombreEnigma(p.enigma.id) ?? p.enigma.id)})</small> ${esc(p.enigma.recompensa ?? p.enigma.motivo)}</p>
-        <button type="button" class="boton-enigma" data-enigma="${esc(p.enigma.id)}" data-enigma-paso="${k}"><i class="fa-solid fa-hat-wizard"></i> Abrir enigma</button></section>` : ''}
+        <p><small>(${esc(nombreEnigma(p.enigma.id) || p.enigma.id)})</small> ${esc(p.enigma.recompensa ?? p.enigma.motivo)}</p>
+        ${botonEnigma(p.enigma.id, `data-enigma-paso="${k}"`)}</section>` : ''}
       ${p.pista ? `<p class="plano-dato"><i class="fa-solid fa-key"></i> <b>Pista:</b> ${esc(p.pista)}</p>` : ''}
       ${opcionesPanel(p.decision, e, k)}
       ${personajesPanel(e, (q) => q.paso === k, 'Personajes en este paso')}`;

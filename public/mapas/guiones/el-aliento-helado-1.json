@@ -11,11 +11,11 @@
       "que_sabe": "Su cuaderno cuenta que una sombra enorme voló hacia el faro, que unos encapuchados le alquilaron el almacén con monedas heladas y, en clave, que escondió la llave del almacén en la chimenea."
     },
     {
-      "nombre": "El alcalde",
+      "nombre": "Bartolo el Tabernero",
       "rol": "neutral",
-      "quien": "Alcalde del pueblo que contrata a los héroes con una bolsa de monedas",
-      "como_interpretarlo": "Habla con prisa y autoridad, frotándose las manos por el frío",
-      "que_sabe": "Encarga seguir el rastro del frío hasta quien lo manda y envía a los héroes a la casa de Tormund."
+      "quien": "Tabernero del pueblo: contrata a los héroes con la bolsa de monedas que ha juntado el pueblo",
+      "como_interpretarlo": "Habla con prisa y sin rodeos, con el rodillo de amasar en la mano; pide resultados a cambio de cada moneda",
+      "que_sabe": "Encarga seguir el rastro del frío hasta quien lo manda y envía a los héroes a la casa de Tormund. En su taberna Marena la Viajera contó que vio a la gárgola sobre el lomo de la dragona."
     },
     {
       "nombre": "Vórtiga",

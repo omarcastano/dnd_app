@@ -1,22 +1,26 @@
 <div id="view-lightsout" class="puzzle-view">
-  <button class="puzzle-btn puzzle-back" data-cerrar-puzzle><i class="fa-solid fa-arrow-left"></i> Volver</button>
-  <h3 class="puzzle-title">Lights Out</h3>
-  <div class="puzzle-nivel">Dificultad alta · 6×6 · con contador de movimientos y mínimo</div>
+  <div class="enigmas-barra"><button type="button" class="enigmas-boton secundario" data-cerrar-puzzle><i class="fa-solid fa-arrow-left"></i> Todos los enigmas</button></div>
+  <header class="enigmas-encabezado enigmas-cabecera-practica">
+    <p class="enigmas-antetitulo">Práctica · Difícil · 6×6</p>
+    <h3 class="enigmas-titulo">Lights Out</h3>
+  </header>
   <div class="puzzle-descripcion">
-    Toca una luz para cambiarla a ella y a sus vecinas de arriba, abajo, izquierda y derecha.<br><br>
-    • Apaga todas las luces para resolverlo.<br>
-    • Te mostramos el mínimo de movimientos posible: intenta igualarlo.<br>
-    • Puedes deshacer movimientos.<br>
-    • Con «Modo: señalar» marcas en azul las luces que pensáis tocar, sin cambiar nada: planead antes de tocar.
+    <p>Al tocar una casilla cambian ella y sus vecinas de arriba, abajo, izquierda y derecha. <strong>Apagadlas todas.</strong></p>
+    <ul>
+      <li>Os mostramos el mínimo de toques posible: intentad igualarlo.</li>
+      <li>Con «Modo: señalar» marcáis en azul las casillas que pensáis tocar, sin cambiar nada.</li>
+    </ul>
   </div>
-  <table id="lightsBoard" class="puzzle-table lightsout"></table>
-  <div class="puzzle-info" id="lightsInfo"></div>
-  <div class="puzzle-actions"><button class="puzzle-btn puzzle-modo" id="lightsPlan"><i class="fa-solid fa-hand-pointer"></i> Modo: tocar</button></div>
+  <div class="enigmas-mesa">
+    <table id="lightsBoard" class="puzzle-table lightsout"></table>
+    <div class="puzzle-info" id="lightsInfo"></div>
+  </div>
   <div class="puzzle-actions">
-    <button class="puzzle-btn" id="lightsCheck" style="display:none"><i class="fa-solid fa-circle-check"></i> Comprobar</button>
-    <button class="puzzle-btn" id="lightsUndo"><i class="fa-solid fa-rotate-left"></i> Deshacer</button>
-    <button class="puzzle-btn" id="lightsNew"><i class="fa-solid fa-shuffle"></i> Nuevo</button>
-    <button class="puzzle-btn" id="lightsReset"><i class="fa-solid fa-arrow-rotate-left"></i> Reiniciar</button>
+    <button type="button" class="enigmas-boton secundario" id="lightsPlan"><i class="fa-solid fa-hand-pointer"></i> Modo: tocar</button>
+    <button type="button" class="enigmas-boton" id="lightsCheck" style="display:none"><i class="fa-solid fa-circle-check"></i> Comprobar</button>
+    <button type="button" class="enigmas-boton secundario" id="lightsUndo"><i class="fa-solid fa-rotate-left"></i> Deshacer</button>
+    <button type="button" class="enigmas-boton secundario" id="lightsReset"><i class="fa-solid fa-arrow-rotate-left"></i> Reiniciar</button>
+    <button type="button" class="enigmas-boton secundario" id="lightsNew"><i class="fa-solid fa-shuffle"></i> Nuevo tablero</button>
   </div>
   <div class="puzzle-message" id="lightsMessage"></div>
 </div>

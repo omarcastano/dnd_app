@@ -1,15 +1,17 @@
-<div id="puzzle-menu" class="puzzle-menu">
-  <p class="puzzle-intro">Derrotaste a una bestia. Abre la caja para saber que puzzle te toca.</p>
-  <div class="puzzle-row">
-    <div class="loot-box-wrap">
-      <button class="loot-box" id="puzzleBox" title="Abrir caja"><i class="fa-solid fa-dice-d20"></i></button>
-      <div class="loot-result" id="puzzleResult"></div>
+<div id="puzzle-menu" class="enigmas-portada">
+  <header class="enigmas-encabezado">
+    <p class="enigmas-antetitulo"><i class="fa-solid fa-book-open"></i> Libro de enigmas</p>
+    <h3 class="enigmas-titulo">Los acertijos de la campaña</h3>
+    <p class="enigmas-entradilla">Cada enigma se abre desde su capítulo en el libro de campañas, con su historia y los intentos del equipo. Aquí podéis practicarlos con el sello que os dé el máster.</p>
+  </header>
+  <div class="enigmas-indice" id="enigmasIndice"></div>
+  <div class="enigmas-sello">
+    <label class="enigmas-sello-etiqueta" for="puzzleCodeInput"><i class="fa-solid fa-stamp"></i> Sello del máster</label>
+    <p class="enigmas-sello-ayuda">Escribid el código de cuatro cifras para practicar un enigma.</p>
+    <div class="enigmas-sello-fila">
+      <input id="puzzleCodeInput" class="enigmas-sello-campo" type="text" inputmode="numeric" maxlength="4" placeholder="0000" autocomplete="off">
+      <button type="button" class="enigmas-boton" id="puzzleCodeBtn"><i class="fa-solid fa-key"></i> Romper el sello</button>
     </div>
-    <div class="puzzle-code">
-      <label class="puzzle-code-label" for="puzzleCodeInput">Tengo un codigo</label>
-      <input id="puzzleCodeInput" class="puzzle-code-input" type="text" inputmode="numeric" maxlength="4" placeholder="0000">
-      <button class="puzzle-btn" id="puzzleCodeBtn"><i class="fa-solid fa-key"></i> Abrir</button>
-      <div class="puzzle-message" id="puzzleCodeMessage"></div>
-    </div>
+    <div class="puzzle-message" id="puzzleCodeMessage"></div>
   </div>
 </div>

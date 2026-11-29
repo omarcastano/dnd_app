@@ -31,6 +31,8 @@ for _c in CAMPANAS:  # los capítulos con guion aparte (mapas/guiones/*.json) se
     for _e in _c["escenarios"]:
         if _e.get("guion"):
             _e.update({k: v for k, v in json.loads((PUBLICO / "mapas" / _e["guion"]).read_text(encoding="utf-8")).items() if k != "_acerca"})
+# Enigmas que existen (tienda/js/datos/puzzles.js); los demás capítulos aún no tienen el suyo construido
+EXISTENTES = set(re.findall(r'id: "([a-z]+)"', (PUBLICO / "tienda" / "js" / "datos" / "puzzles.js").read_text(encoding="utf-8")))
 A = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 DIRS = [(1, 0), (-1, 0), (0, 1), (0, -1)]
 fallos = []
@@ -98,146 +100,6 @@ def leer_tabla(p, sel):
         cls: td.className, txt: td.textContent.trim(), r: td.dataset.r ?? null, c: td.dataset.c ?? null })))""", sel)
 
 
-# ---------- solucionadores ----------
-def conectadas(sombra, n):
-    libres = [(r, c) for r in range(n) for c in range(n) if not sombra[r][c]]
-    if not libres:
-        return False
-    visto = {libres[0]}
-    pila = [libres[0]]
-    while pila:
-        r, c = pila.pop()
-        for dr, dc in DIRS:
-            x = (r + dr, c + dc)
-            if 0 <= x[0] < n and 0 <= x[1] < n and not sombra[x[0]][x[1]] and x not in visto:
-                visto.add(x)
-                pila.append(x)
-    return len(visto) == len(libres)
-
-
-def resolver_hitori(v):
-    n = len(v)
-    s = [[False] * n for _ in range(n)]
-
-    def choca(r, c):
-        if s[r][c] and ((r and s[r - 1][c]) or (c and s[r][c - 1])):
-            return True
-        if not s[r][c]:
-            if any(not s[r][k] and v[r][k] == v[r][c] for k in range(c)):
-                return True
-            if any(not s[k][c] and v[k][c] == v[r][c] for k in range(r)):
-                return True
-        return False
-
-    def rec(i):
-        if i == n * n:
-            return conectadas(s, n)
-        r, c = divmod(i, n)
-        for val in (False, True):
-            s[r][c] = val
-            if not choca(r, c) and rec(i + 1):
-                return True
-        s[r][c] = False
-        return False
-
-    return s if rec(0) else None
-
-
-def resolver_carpas(n, arboles, filas, cols):
-    arb = set(arboles)
-    cand = [(r, c) for r in range(n) for c in range(n) if (r, c) not in arb and any((r + dr, c + dc) in arb for dr, dc in DIRS)]
-    puestas, f, co = [], [0] * n, [0] * n
-
-    def emparejable():
-        de_arbol = {}
-
-        def probar(i, visto):
-            for a in arboles:
-                if a not in visto and abs(a[0] - puestas[i][0]) + abs(a[1] - puestas[i][1]) == 1:
-                    visto.add(a)
-                    if a not in de_arbol or probar(de_arbol[a], visto):
-                        de_arbol[a] = i
-                        return True
-            return False
-
-        return all(probar(i, set()) for i in range(len(puestas)))
-
-    def rec(k):
-        if len(puestas) == len(arboles):
-            return f == filas and co == cols and emparejable()
-        if k == len(cand):
-            return False
-        r, c = cand[k]
-        if f[r] < filas[r] and co[c] < cols[c] and all(max(abs(r - a), abs(c - b)) > 1 for a, b in puestas):
-            puestas.append((r, c)); f[r] += 1; co[c] += 1
-            if rec(k + 1):
-                return True
-            puestas.pop(); f[r] -= 1; co[c] -= 1
-        # poda: si la fila ya pasó y no se cumple, no sigue
-        if k + 1 < len(cand) and cand[k + 1][0] != r and f[r] != filas[r]:
-            return False
-        return rec(k + 1)
-
-    return puestas if rec(0) else None
-
-
-def visibles(d, r, c):
-    n = len(d)
-    out = [(r, c)]
-    for dr, dc in DIRS:
-        rr, cc = r + dr, c + dc
-        while 0 <= rr < n and 0 <= cc < n and d[rr][cc] == "W":
-            out.append((rr, cc)); rr += dr; cc += dc
-    return out
-
-
-def resolver_lightup(d):
-    n = len(d)
-    bomb = [[False] * n for _ in range(n)]
-    prohib = [[False] * n for _ in range(n)]
-    ilum = [[0] * n for _ in range(n)]
-    muros = [(r, c, int(d[r][c])) for r in range(n) for c in range(n) if d[r][c].isdigit()]
-
-    def muros_ok(final=False):
-        for r, c, k in muros:
-            puestas = libres = 0
-            for dr, dc in DIRS:
-                rr, cc = r + dr, c + dc
-                if 0 <= rr < n and 0 <= cc < n and d[rr][cc] == "W":
-                    if bomb[rr][cc]:
-                        puestas += 1
-                    elif not prohib[rr][cc] and not ilum[rr][cc]:
-                        libres += 1
-            if puestas > k or puestas + libres < k or (final and puestas != k):
-                return False
-        return True
-
-    def poner(r, c, delta):
-        for rr, cc in visibles(d, r, c):
-            ilum[rr][cc] += delta
-
-    def rec():
-        if not muros_ok():
-            return False
-        obj = next(((r, c) for r in range(n) for c in range(n) if d[r][c] == "W" and not ilum[r][c]), None)
-        if not obj:
-            return muros_ok(True)
-        marcadas = []
-        for r, c in visibles(d, *obj):
-            if prohib[r][c] or ilum[r][c]:
-                continue
-            bomb[r][c] = True; poner(r, c, 1)
-            if rec():
-                return True
-            bomb[r][c] = False; poner(r, c, -1)
-            prohib[r][c] = True; marcadas.append((r, c))
-        for r, c in marcadas:
-            prohib[r][c] = False
-        return False
-
-    return bomb if rec() else None
-
-
 def resolver_lightsout(g):
     n = len(g)
     mejor = None
@@ -262,89 +124,6 @@ def resolver_lightsout(g):
         if not any(any(f) for f in e) and (mejor is None or len(pulsos) < len(mejor)):
             mejor = pulsos
     return mejor
-
-
-def camino_hanoi(n, circular):
-    inicio, meta = "0" * n, "2" * n
-    previo = {inicio: None}
-    cola = deque([inicio])
-    while cola:
-        e = cola.popleft()
-        if e == meta:
-            break
-        arriba = [-1, -1, -1]
-        for i in range(n - 1, -1, -1):
-            arriba[int(e[i])] = i
-        for de in range(3):
-            x = arriba[de]
-            if x < 0:
-                continue
-            for a in range(3):
-                if a == de or (circular and a != (de + 1) % 3) or (arriba[a] >= 0 and arriba[a] < x):
-                    continue
-                s = e[:x] + str(a) + e[x + 1:]
-                if s not in previo:
-                    previo[s] = (e, de, a)
-                    cola.append(s)
-    pasos, e = [], meta
-    while previo[e]:
-        e, de, a = previo[e]
-        pasos.append((de, a))
-    return pasos[::-1]
-
-
-def evaluar_mm(intento, clave):
-    negras = sum(a == b for a, b in zip(intento, clave))
-    comunes = sum(min(intento.count(x), clave.count(x)) for x in set(intento))
-    return negras, comunes - negras
-
-
-def resolver_galaxias(n, centros):
-    """centros: [(cr, cc)] en coordenadas dobles. Devuelve asignación n×n o None."""
-    asig = [[-1] * n for _ in range(n)]
-    for k, (cr, cc) in enumerate(centros):
-        rs = [(cr - 1) // 2, (cr + 1) // 2] if cr % 2 else [cr // 2]
-        cs = [(cc - 1) // 2, (cc + 1) // 2] if cc % 2 else [cc // 2]
-        for r in rs:
-            for c in cs:
-                asig[r][c] = k
-
-    def conexa(k):
-        celdas = [(r, c) for r in range(n) for c in range(n) if asig[r][c] == k]
-        visto = {celdas[0]}
-        pila = [celdas[0]]
-        while pila:
-            r, c = pila.pop()
-            for dr, dc in DIRS:
-                x = (r + dr, c + dc)
-                if 0 <= x[0] < n and 0 <= x[1] < n and asig[x[0]][x[1]] == k and x not in visto:
-                    visto.add(x); pila.append(x)
-        return len(visto) == len(celdas)
-
-    def alcanzable(r, c, k):
-        """¿la celda toca (por un lado) alguna celda ya de la galaxia k? (crecimiento conexo)"""
-        return any(0 <= r + dr < n and 0 <= c + dc < n and asig[r + dr][c + dc] == k for dr, dc in DIRS)
-
-    def rec():
-        libre = next(((r, c) for r in range(n) for c in range(n) if asig[r][c] < 0), None)
-        if not libre:
-            return all(conexa(k) for k in range(len(centros)))
-        r, c = libre
-        opciones = sorted(range(len(centros)), key=lambda k: abs(centros[k][0] - 2 * r) + abs(centros[k][1] - 2 * c))
-        for k in opciones:
-            mr, mc = centros[k][0] - r, centros[k][1] - c
-            if not (0 <= mr < n and 0 <= mc < n) or asig[mr][mc] >= 0:
-                continue
-            if not (alcanzable(r, c, k) or alcanzable(mr, mc, k)) and abs(centros[k][0] - 2 * r) + abs(centros[k][1] - 2 * c) > 2 * n:
-                continue
-            asig[r][c] = asig[mr][mc] = k
-            if rec():
-                return True
-            asig[r][c] = asig[mr][mc] = -1
-        return False
-
-    sys.setrecursionlimit(10000)
-    return asig if rec() else None
 
 
 # ---------- jugadores por enigma ----------
@@ -415,158 +194,6 @@ def jugar_lightsout(p, en, primero, abrir_otro):
         ctx2.close()
 
 
-def jugar_hanoi(p, en, primero, abrir_otro):
-    n = en.get("anillos", 3)
-    circular = en.get("regla", "circular") == "circular"
-    afirmar(p.locator("#hanoiRegla:not([hidden])").count() == 1, "se muestra la regla del giro")
-    # movimiento prohibido por la regla: de la torre 1 a la 3
-    p.click("#hanoiContainer .hanoi-tower >> nth=0")
-    p.click("#hanoiContainer .hanoi-tower >> nth=2")
-    afirmar("regla del giro" in p.inner_text("#hanoiMessage"), "1→3 está prohibido por la regla del giro")
-    comprobar(p, "#hanoiCheck")
-    afirmar(intentos(p, "hanoi") == 2, "Comprobar con la pila sin mover gasta un intento")
-    pasos = camino_hanoi(n, circular)
-    for de, a in pasos:
-        p.click(f"#hanoiContainer .hanoi-tower >> nth={de}")
-        p.click(f"#hanoiContainer .hanoi-tower >> nth={a}")
-    afirmar(not exito(p, "hanoi"), "la pila completa no se da por buena sin Comprobar")
-    comprobar(p, "#hanoiCheck")
-    afirmar(exito(p, "hanoi"), f"la solución de {len(pasos)} movimientos se acepta")
-    if primero:
-        ctx2, p2, _ = abrir_otro()
-        limite = int(re.search(r"de (\d+)", p2.inner_text("#hanoiInfo")).group(1))
-        random.seed(2)
-        hechos = 0
-        while not fallado(p2, "hanoi") and hechos < 400:
-            de = random.randrange(3)
-            p2.click(f"#hanoiContainer .hanoi-tower >> nth={de}")
-            p2.click(f"#hanoiContainer .hanoi-tower >> nth={(de + 1) % 3}")
-            hechos += 1
-        afirmar(fallado(p2, "hanoi"), f"mover al azar agota los {limite} movimientos y falla")
-        ctx2.close()
-
-
-def jugar_mastermind(p, en, primero):
-    v = vista(p, "mastermind")
-    colores = p.locator("#mastermindPaleta [data-color]").count()
-    afirmar(colores == 6, "la cerradura usa 6 colores")
-    # repetir colores está prohibido y no gasta
-    for _ in range(5):
-        p.click('#mastermindPaleta [data-color="0"]')
-    comprobar(p, "#mastermindCheck")
-    afirmar(intentos(p, "mastermind") == 8, "una combinación con colores repetidos no gasta intento")
-    p.click("#mastermindClear")
-    candidatos = list(itertools.permutations(range(6), 5))
-    usados = 0
-    while candidatos and not exito(p, "mastermind") and not fallado(p, "mastermind"):
-        guess = candidatos[0]
-        for c in guess:
-            p.click(f'#mastermindPaleta [data-color="{c}"]')
-        antes = intentos(p, "mastermind")
-        comprobar(p, "#mastermindCheck")
-        usados += 1
-        afirmar(intentos(p, "mastermind") == antes - 1, f"intento {usados} gasta uno") if usados == 1 else None
-        fila = p.locator("#mastermindBoard .mastermind-guess:not(.actual):not(.secreto)").nth(usados - 1)
-        negras = fila.locator(".mastermind-hint-peg.black").count()
-        blancas = fila.locator(".mastermind-hint-peg.white").count()
-        candidatos = [k for k in candidatos if evaluar_mm(guess, k) == (negras, blancas)]
-    afirmar(exito(p, "mastermind"), f"deduciendo con las pistas se abre en {usados} intentos (de 8)")
-
-
-def jugar_nonogram(p, en, primero):
-    fig = en["figura"]
-    n = len(fig)
-    comprobar(p, "#nonoCheck")
-    afirmar(intentos(p, "nonogram") == 2, "Comprobar con el tapiz vacío gasta un intento")
-    for r in range(n):
-        for c in range(n):
-            if fig[r][c] == "#":
-                p.locator(f'#nonoBoard [data-r="{r}"][data-c="{c}"]').dispatch_event("pointerdown", {"button": 0, "pointerType": "mouse"})
-                p.evaluate("window.dispatchEvent(new PointerEvent('pointerup'))")
-    afirmar(p.locator("#nonoBoard .cumplida").count() == 0, "las pistas no se atenúan al cumplirse")
-    afirmar(not exito(p, "nonogram"), "el dibujo completo no se da por bueno sin Comprobar")
-    comprobar(p, "#nonoCheck")
-    afirmar(exito(p, "nonogram"), "la figura de la historia se acepta con Comprobar")
-
-
-def jugar_hitori(p, en, primero):
-    filas = leer_tabla(p, "#hitoriBoard")
-    v = [[int(td["txt"]) for td in fila] for fila in filas]
-    s = resolver_hitori(v)
-    afirmar(s is not None, "el solucionador resuelve el Hitori")
-    comprobar(p, "#hitoriCheck")
-    afirmar(intentos(p, "hitori") == 2, "Comprobar sin tachar gasta un intento")
-    # dos losas rotas pegadas no se marcan en rojo en historia
-    p.click('#hitoriBoard [data-r="0"][data-c="0"]')
-    p.click('#hitoriBoard [data-r="0"][data-c="1"]')
-    afirmar(p.locator("#hitoriBoard .error, #hitoriBoard .repetido").count() == 0, "no hay avisos en rojo mientras se juega")
-    for c in (0, 1):  # deshacer: sombra → círculo → limpio
-        p.click(f'#hitoriBoard [data-r="0"][data-c="{c}"]')
-        p.click(f'#hitoriBoard [data-r="0"][data-c="{c}"]')
-    for r, fila in enumerate(s):
-        for c, x in enumerate(fila):
-            if x:
-                p.click(f'#hitoriBoard [data-r="{r}"][data-c="{c}"]')
-    comprobar(p, "#hitoriCheck")
-    afirmar(exito(p, "hitori"), "la solución se acepta con Comprobar")
-
-
-def jugar_tents(p, en, primero):
-    filas = leer_tabla(p, "#puzzleTable")
-    cols = [int(td["txt"]) for td in filas[0][1:]]
-    n = len(cols)
-    filas_n = [int(f[0]["txt"]) for f in filas[1:]]
-    arboles = [(r, c) for r, f in enumerate(filas[1:]) for c, td in enumerate(f[1:]) if "tree" in td["cls"]]
-    sol = resolver_carpas(n, arboles, filas_n, cols)
-    afirmar(sol is not None, "el solucionador coloca las carpas")
-    comprobar(p, "#puzzleCheck")
-    afirmar(intentos(p, "tents") == 2, "Comprobar sin carpas gasta un intento")
-    for r, c in sol:
-        p.click(f'#puzzleTable [data-r="{r}"][data-c="{c}"]')
-    afirmar(p.locator("#puzzleTable .cumplida, #puzzleTable .excedida, #puzzleTable .error").count() == 0, "las cifras no confirman nada mientras se juega")
-    comprobar(p, "#puzzleCheck")
-    afirmar(exito(p, "tents"), "la solución se acepta con Comprobar")
-
-
-def jugar_lightup(p, en, primero):
-    filas = leer_tabla(p, "#lightBoard")
-    d = [["W" if td["r"] is not None else (td["txt"] or "B") for td in f] for f in filas]
-    sol = resolver_lightup(d)
-    afirmar(sol is not None, "el solucionador ilumina la caverna")
-    comprobar(p, "#lightCheck")
-    afirmar(intentos(p, "lightup") == 2, "Comprobar a oscuras gasta un intento")
-    for r, f in enumerate(sol):
-        for c, x in enumerate(f):
-            if x:
-                p.click(f'#lightBoard [data-r="{r}"][data-c="{c}"]')
-    afirmar(p.locator("#lightBoard .cumplido, #lightBoard .error").count() == 0, "los muros no se ponen verdes ni rojos")
-    comprobar(p, "#lightCheck")
-    afirmar(exito(p, "lightup"), "la solución se acepta con Comprobar")
-
-
-def jugar_galaxies(p, en, primero):
-    n = p.evaluate("getComputedStyle(document.getElementById('galaxyBoard')).getPropertyValue('--n')")
-    n = int(str(n).strip() or 8)
-    puntos = p.evaluate("""() => [...document.querySelectorAll('#galaxyBoard .gal-punto')].map(b => [parseFloat(b.style.top), parseFloat(b.style.left)])""")
-    centros = [(round(t / 100 * 2 * n - 1), round(l / 100 * 2 * n - 1)) for t, l in puntos]
-    asig = resolver_galaxias(n, centros)
-    afirmar(asig is not None, "el solucionador reparte los remolinos")
-    comprobar(p, "#galaxyCheck")
-    afirmar(intentos(p, "galaxies") == 2, "Comprobar sin repartir gasta un intento")
-    for k in range(len(centros)):
-        p.click(f'#galaxyBoard [data-galaxia="{k}"]')
-        hechas = set()
-        fijas = {(int(x["r"]), int(x["c"])) for x in p.evaluate("""() => [...document.querySelectorAll('#galaxyBoard .gal-celda.fija')].map(e => ({r: e.dataset.r, c: e.dataset.c}))""")}
-        for r in range(n):
-            for c in range(n):
-                if asig[r][c] == k and (r, c) not in fijas and (r, c) not in hechas:
-                    p.locator(f'#galaxyBoard .gal-celda[data-r="{r}"][data-c="{c}"]').dispatch_event("pointerdown", {"button": 0, "pointerType": "mouse"})
-                    p.evaluate("window.dispatchEvent(new PointerEvent('pointerup'))")
-                    hechas.add((r, c)); hechas.add((centros[k][0] - r, centros[k][1] - c))
-    comprobar(p, "#galaxyCheck")
-    afirmar(exito(p, "galaxies"), "el reparto simétrico se acepta con Comprobar")
-
-
 def main():
     servidor = socketserver.ThreadingTCPServer(("127.0.0.1", 0), functools.partial(Silencioso, directory=str(PUBLICO)))
     servidor.daemon_threads = True
@@ -584,6 +211,8 @@ def main():
                     if not en:
                         continue
                     eid = en["id"]
+                    if eid not in EXISTENTES:  # capítulos cuyo enigma aún no está construido
+                        continue
                     primero = eid not in vistos
                     vistos.add(eid)
                     donde = f"paso {pi + 1}" if isinstance(pi, int) else f"escena {pi}"
@@ -593,7 +222,7 @@ def main():
                     try:
                         afirmar(not exito(p, eid), "al abrirlo no aparece resuelto")
                         jugador = globals()[f"jugar_{eid}"]
-                        if eid in ("lightsout", "hanoi"):
+                        if eid == "lightsout":
                             jugador(p, en, primero, lambda: otro())
                         else:
                             jugador(p, en, primero)

@@ -115,9 +115,9 @@ Después:
     - **Precio del fallo.** Sale de la propia historia, como la ofrenda de sangre.
 
     Si el enigma antiguo no encaja (otro tema, otro objeto, un mensaje que habla de cosas que ya no pasan, una recompensa que ya no tiene sentido), **rehazlo**:
-    - adapta su `titulo`, `contexto`, `recompensa`, `fallo` y sus datos (el `mensaje` del cifrado, la `figura` del nonograma, la `regla` de Hanoi…);
+    - adapta su `titulo`, `contexto`, `recompensa`, `fallo` y sus datos (el `mensaje` del cifrado…);
     - o cámbialo por otro puzzle de `tienda/js/datos/puzzles.js` que case mejor;
-    - o, si ninguno sirve, crea uno nuevo (con su tema visual y su entrada en `make probar-enigmas`).
+    - o, si ninguno sirve (o el capítulo dice «Enigma por construir»: en `puzzles.js` solo están los que ya usa una campaña), crea uno nuevo (con su ficha en `datos/puzzles.js`, su tema visual en `enigmas-historia.css` y su entrada en `make probar-enigmas`; ver «Pestaña Enigmas» en CLAUDE.md).
 
     Da igual que haya que rehacerlo entero o hacer uno nuevo: lo que no vale es un enigma pegado que no tiene que ver con lo que se está contando. Sigue cumpliendo las reglas del modo historia de CLAUDE.md: no se resuelve solo ni a lo bruto, y no chiva la solución. Prueba con `make probar-enigmas`. En la entrega, di si el enigma se reutilizó, se adaptó o es nuevo, y por qué.
 - Cofres, monedas de eventos y compra en la taberna los muestra solos la carta `fin` («De vuelta en la taberna»). No los repitas en el texto.

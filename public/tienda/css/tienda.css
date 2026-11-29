@@ -241,33 +241,24 @@
   }
 
   .tienda-dado > p {
-    flex: 1;
-    margin: 8px 0 12px;
+    margin: 8px 0 0;
     font-size: 0.96rem;
     line-height: 1.5;
     color: var(--texto);
   }
 
-  .tienda-dado-ofertas {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-  }
+  .tienda-dados { margin-bottom: 18px; }
 
-  .tienda-dado-oferta {
-    display: flex;
-    flex-direction: column;
+  .tienda-dado-nombre {
+    display: inline-flex;
     align-items: center;
-    gap: 4px;
-    padding: 10px 6px;
-    background: rgba(0, 0, 0, 0.25);
-    border: 1px solid rgba(217, 169, 63, 0.2);
-    border-radius: 4px;
+    gap: 10px;
   }
 
   .tienda-dado-forma {
-    width: 46px;
-    height: 46px;
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
   }
 
   .tienda-dado-forma :is(polygon, rect) {
@@ -277,13 +268,5 @@
     stroke-linejoin: round;
   }
 
-  .tienda-dado-forma text {
-    fill: var(--oro-claro);
-    font-family: var(--fuente-encabezado);
-    font-size: 26px;
-    font-weight: 700;
-    text-anchor: middle;
-  }
 
-  .tienda-dado-suma { font-size: 0.85rem; color: var(--texto-tenue); }
 }
