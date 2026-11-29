@@ -1,7 +1,7 @@
 {
   "_acerca": "Datos de la carta de invitación (public/index.html). Solo lo que se puede enseñar: el saludo, qué bestias se ven, la introducción de la campaña 1 y la PRIMERA escena del capítulo I hasta su pregunta. Nunca cargar campanas.json ni guiones/ desde la invitación. Las rutas son relativas a esta carpeta.",
   "saludo": {
-    "texto": "Viajero: en La Taberna la chimenea está encendida y queda un sitio libre junto al fuego. Buscamos gente valiente, o al menos con hambre, para una aventura de mesa: dados, cartas, monstruos y un tabernero que lo apunta todo. No hace falta saber jugar; solo elegir quién quieres ser. Lee esta carta hasta el final y dinos si te sientas con nosotros.",
+    "texto": "Esto es lo que hemos estado preparando: una campaña de mesa con dados, cartas y figuras, para jugarla juntos. No hace falta experiencia; basta con elegir un héroe y sentarse a la mesa. Si te apetece, únete al grupo y te contamos cuándo empezamos.",
     "audio": "narraciones/saludo.mp3"
   },
   "bestias": [

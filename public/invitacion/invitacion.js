@@ -1,4 +1,4 @@
-// Carta de invitación (public/index.html): saludo, héroes, bestias, tráiler de la campaña 1 y cierre con el grupo de WhatsApp.
+// Carta de invitación (public/index.html): tráiler de la campaña 1 (portada = su título), héroes, bestias y al final la invitación con el grupo de WhatsApp.
 // Reutiliza el código de la app (cartas de Héroes, carta de bestia, narraciones) sin duplicarlo.
 // Solo lee invitacion/teaser.json, clases.json/<clase>.json y enemigos.json: nunca campanas.json ni guiones/ (la campaña no se destripa).
 import { esc } from '../personajes/app/util.js';
@@ -52,11 +52,6 @@ function trailer({ campana: c }) {
   const e = c.escena;
   const raiz = $('inv-trailer');
   raiz.innerHTML = `
-    <header class="inv-encabezado inv-revelar">
-      <p class="inv-antetitulo">Campaña I</p>
-      <h2 class="inv-cabecera inv-campana">${esc(c.nombre)}</h2>
-      <svg class="inv-ornamento" aria-hidden="true"><use href="#inv-orn"/></svg>
-    </header>
     <article class="inv-pergamino inv-revelar"><p class="inv-texto inv-capitular">${esc(c.introduccion)}</p><div class="inv-escuchar">${ESCUCHAR([c.audio_introduccion])}</div></article>
     <figure class="inv-mapa inv-revelar">
       <img src="${esc(ruta(c.mapa))}" alt="La cala de Tormund, cubierta de nieve y niebla" loading="lazy">

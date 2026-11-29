@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Estás invitado a La Taberna: una aventura de mesa con dados, cartas y monstruos.">
-<meta property="og:title" content="La Taberna · Estás invitado">
-<meta property="og:description" content="Una aventura de mesa con dados, cartas y monstruos. ¿Te sientas con nosotros?">
+<meta name="description" content="El Aliento Helado, campaña I de La Taberna: una aventura de mesa con dados, cartas y figuras.">
+<meta property="og:title" content="El Aliento Helado · La Taberna">
+<meta property="og:description" content="Campaña I de La Taberna: una aventura de mesa con dados, cartas y figuras.">
 <meta property="og:image" content="https://omarcastano.github.io/dnd_app/mapas/imagenes/casa-del-pescador.webp">
-<title>La Taberna · Estás invitado</title>
+<title>El Aliento Helado · La Taberna</title>
 <meta name="theme-color" content="#0d0805">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="personajes/app/cartas.css?v=11">
 <link rel="stylesheet" href="personajes/app/catalogo.css?v=26">
 <link rel="stylesheet" href="tienda/css/bestiario.css?v=23">
-<link rel="stylesheet" href="invitacion/invitacion.css?v=4">
+<link rel="stylesheet" href="invitacion/invitacion.css?v=5">
 </head>
 <body class="invitacion">
 
@@ -52,18 +52,16 @@
       </g>
       <text x="50" y="54.5" text-anchor="middle" fill="#f2dc9b" font-family="Cinzel, serif" font-weight="700" font-size="12">20</text>
     </svg>
-    <p class="inv-antetitulo inv-con-lineas">Estás invitado a</p>
-    <h1 class="inv-titulo">La Taberna</h1>
+    <p class="inv-antetitulo inv-con-lineas">La Taberna presenta</p>
+    <h1 class="inv-titulo inv-titulo-campana">El Aliento Helado</h1>
     <svg class="inv-ornamento" aria-hidden="true"><use href="#inv-orn"/></svg>
-    <p class="inv-subtitulo">Una aventura de mesa con dados, cartas y monstruos</p>
-    <a class="inv-bajar" href="#inv-inicio">Sigue bajando <span aria-hidden="true">↓</span></a>
+    <p class="inv-subtitulo">Campaña I · Una aventura de mesa con dados, cartas y figuras</p>
+    <a class="inv-bajar" href="#inv-trailer">Comenzar <span aria-hidden="true">↓</span></a>
   </div>
 </header>
 
 <main>
-  <section class="inv-seccion inv-carta" id="inv-inicio">
-    <article class="inv-pergamino inv-revelar" id="inv-saludo"></article>
-  </section>
+  <section class="inv-seccion inv-helada" id="inv-trailer"></section>
 
   <section class="inv-seccion inv-heroica">
     <header class="inv-encabezado inv-revelar">
@@ -95,15 +93,14 @@
     <p class="inv-cuenta" aria-live="polite"></p>
   </section>
 
-  <section class="inv-seccion inv-helada" id="inv-trailer"></section>
-
-  <section class="inv-seccion inv-final">
+  <section class="inv-seccion inv-final" id="inv-inicio">
     <canvas class="inv-brasas" aria-hidden="true"></canvas>
     <svg class="inv-ornamento" aria-hidden="true"><use href="#inv-orn"/></svg>
+    <article class="inv-pergamino inv-revelar" id="inv-saludo"></article>
     <div class="inv-cierre inv-revelar" id="inv-cierre"></div>
   </section>
 </main>
 
-<script type="module" src="invitacion/invitacion.js?v=4"></script>
+<script type="module" src="invitacion/invitacion.js?v=5"></script>
 </body>
 </html>

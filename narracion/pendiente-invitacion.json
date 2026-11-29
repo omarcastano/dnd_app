@@ -2,15 +2,7 @@
  "mapas": [
   {
    "id": "saludo",
-   "descripcion": "Viajero: en La Taberna la chimenea está encendida y queda un sitio libre junto al fuego. Buscamos gente valiente, o al menos con hambre, para una aventura de mesa: dados, cartas, monstruos y un tabernero que lo apunta todo. No hace falta saber jugar; solo elegir quién quieres ser. Lee esta carta hasta el final y dinos si te sientas con nosotros."
-  },
-  {
-   "id": "eleccion",
-   "descripcion": "Buena elección… o quizá no. La arena cruje bajo vuestras botas y algo os observa desde la nieve. Lo que pase después se decide en la mesa, con los dados en la mano."
-  },
-  {
-   "id": "cierre",
-   "descripcion": "La aventura completa se juega en la mesa: dados de verdad, figuras de verdad y amigos de verdad. Lo que pase en la cala de Tormund lo decidiréis vosotros. ¿Te sientas con nosotros?"
+   "descripcion": "Esto es lo que hemos estado preparando: una campaña de mesa con dados, cartas y figuras, para jugarla juntos. No hace falta experiencia; basta con elegir un héroe y sentarse a la mesa. Si te apetece, únete al grupo y te contamos cuándo empezamos."
   }
  ]
 }

@@ -47,6 +47,8 @@ body.invitacion { margin: 0; overflow-x: clip; }
     -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
     filter: drop-shadow(0 0 22px #d4af5a55) drop-shadow(0 3px 0 #3a240a) drop-shadow(0 10px 18px #000);
     animation: inv-entrar-titulo 1.8s cubic-bezier(.2, .7, .2, 1) .6s both, inv-brillo 9s linear 2.4s infinite; }
+  .inv-titulo.inv-titulo-campana { font-size: clamp(42px, 11.5vw, 108px); }
+  .inv-final .inv-pergamino + .inv-cierre { margin-top: 34px; }
   .inv-ornamento { display: block; width: min(240px, 70vw); height: 24px; margin: 6px auto 14px; overflow: visible; }
   .inv-subtitulo { margin: 0; max-width: 30ch; font-style: italic; font-size: clamp(19px, 5vw, 24px); line-height: 1.4; color: var(--pergamino-2); text-shadow: 0 2px 8px #000; }
   .inv-bajar { margin-top: 38px; display: inline-flex; align-items: center; gap: 10px; padding: 14px 30px; border-radius: 999px; text-decoration: none;
