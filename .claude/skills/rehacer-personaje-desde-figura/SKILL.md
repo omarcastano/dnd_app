@@ -5,7 +5,7 @@ description: Rehace una clase de personaje YA existente de La Taberna a partir d
 
 # Rehacer un personaje desde fotos de su figura
 
-**Entrada**: las fotos de la miniatura real (de frente, de espalda…), la **clase** a actualizar (si no la dice, deduce por la figura: yunque/maza → sacerdote-enano o paladín; **si hay duda, pregunta una sola vez**) y la **raza nueva**. Se apoya en la skill `crear-personaje` (motor de imágenes, voz, scripts y reglas de armas/balance); léela para las rutas y convenciones.
+**Entrada**: las fotos de la miniatura real (de frente, de espalda…), la **clase** a actualizar (si no la dice, deduce por la figura: yunque/maza → paladín; **si hay duda, pregunta una sola vez**) y la **raza nueva**. Se apoya en la skill `crear-personaje` (motor de imágenes, voz, scripts y reglas de armas/balance); léela para las rutas y convenciones.
 
 ## 0. Leer antes de tocar
 1. Mira las fotos con Read. Anota: tipo de cabeza/rasgos de la raza, armadura, prendas (tabardo, delantal, capa), **arma en mano y cómo la sostiene**, escudo, objetos del entorno (yunque…), pose.

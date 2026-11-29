@@ -12,15 +12,15 @@
   },
   "cartas": [
     {
-      "id": "eldan-galadriel",
+      "id": "pipo-bigotegris",
       "tipo": "personaje",
-      "nombre": "Eldan Galadriel",
-      "raza": "Enano del Bosque",
-      "descripcion": "Enano barbirrojo de capucha verde que cabalga sobre su fiel pug. Lleva un bastón nudoso tallado por el bosque y un libro de conjuros abierto, y la naturaleza le obedece.",
-      "narracion": "narraciones/eldan-galadriel.mp3",
+      "nombre": "Pipo Bigotegris",
+      "raza": "Ratónido",
+      "descripcion": "Ratón de bigotes largos y cola fina, con ropa de cuero, botas y un ancho gorro de mago por el que asoman sus orejas. Su bastón, coronado por una media luna con una esfera de luz, despierta el bosque.",
+      "narracion": "narraciones/pipo-bigotegris.mp3",
       "reglas_raza": [
-        "Los enanos del bosque ven en la oscuridad sin penalización.",
-        "Su pug los avisa del peligro: los enemigos no pueden sorprenderlos ni obtener un ataque extra al aparecer."
+        "Los ratónidos sacan provecho de cualquier miga: cada comida les cura 1 punto de vida más.",
+        "Los ratónidos tienen un estómago a prueba de todo: son inmunes al veneno."
       ]
     },
     {
@@ -182,7 +182,7 @@
       ],
       "tipo": "ilustrada",
       "nombre": "Instinto Salvaje",
-      "descripcion": "Esta habilidad permite al druida enano transformarse mágicamente en una poderosa bestia que duplica su poder de ataque. Una vez por cada tablero de mazmorra y solo durante una batalla, puedes convertirte en una poderosa bestia parda, lo que hará que los ataques infligidos en tu forma salvaje hagan el doble de daño a tus enemigos.",
+      "descripcion": "Esta habilidad permite al druida transformarse mágicamente en una poderosa bestia que duplica su poder de ataque. Una vez por cada tablero de mazmorra y solo durante una batalla, puedes convertirte en una poderosa bestia parda, lo que hará que los ataques infligidos en tu forma salvaje hagan el doble de daño a tus enemigos.",
       "tabla": [
         {
           "rango_d20": "12+",
@@ -198,7 +198,7 @@
       "tipo": "ilustrada",
       "nombre": "El Curandero",
       "nombre_habilidad": "Sanación Natural",
-      "descripcion": "Este poderoso hechizo canaliza la energía vital de la naturaleza para curar a todos los aliados dentro de un radio de 60 metros. El druida enano invoca el poder de los antiguos bosques, haciendo que una suave luz verde emane del suelo y envuelva a sus compañeros. Una vez por cada tablero de mazmorra, cada aliado recupera una cantidad de puntos de vida igual a 1d4. Este hechizo no tiene efecto sobre no-muertos o constructos, ya que su magia está profundamente ligada a la vida y la naturaleza."
+      "descripcion": "Este poderoso hechizo canaliza la energía vital de la naturaleza para curar a todos los aliados dentro de un radio de 60 metros. El druida invoca el poder de los antiguos bosques, haciendo que una suave luz verde emane del suelo y envuelva a sus compañeros. Una vez por cada tablero de mazmorra, cada aliado recupera una cantidad de puntos de vida igual a 1d4. Este hechizo no tiene efecto sobre no-muertos o constructos, ya que su magia está profundamente ligada a la vida y la naturaleza."
     }
   ],
   "seleccion": [
@@ -207,9 +207,9 @@
       "opciones": [
         {
           "etiqueta": "Hombre",
-          "detalle": "Eldan Galadriel",
+          "detalle": "Pipo Bigotegris",
           "cartas": [
-            "eldan-galadriel"
+            "pipo-bigotegris"
           ]
         },
         {

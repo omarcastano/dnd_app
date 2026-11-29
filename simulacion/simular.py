@@ -14,7 +14,6 @@ Lee personajes, enemigos y niveles de public/ (JSON). La tienda está copiada de
 REGLAS DE DECISIÓN (acordadas con el autor del juego)
   · Los héroes empiezan en nivel 1, con 10 de vida (el poder puede fijar otra en su carta: `vida`, y `vida_nivel_2` al subir a nivel 2; +1 los dracónidos), 0 monedas y 0 objetos. Subir a nivel 2 cuesta 5 monedas (solo en la taberna; sin 5 monedas no se sube).
   · Iniciativa: al empezar el combate todos (héroes y bestias) tiran 1d20 (+1d4 el héroe que lleve dado de destreza); orden de mayor a menor, empates al azar. Cada bestia ataca una vez por ronda.
-  · La Runa de Resguardo del sacerdote-soporte quita 2 puntos de daño a cada golpe que reciba el aliado protegido (los puntos del escudo, si lo porta, se duplican).
   · El paladín tanque se cura 2 puntos de vida al final de cada ronda de combate (la luz que lo rodea; `regeneracion` en su poder).
   · El sanador (conjuro de sanación y manantial) cura primero al tanque si le falta vida; si no, al más herido.
   · Bastión Sagrado del paladín (protección): durante tantos turnos de cada bestia como indique la tabla, todo golpe que una bestia dirija a un aliado lo recibe el paladín y el aliado no sufre nada. El paladín recibe la mitad del daño (hacia abajo) más 1 punto, sin armadura; si el golpe era contra él, lo recibe normal.
@@ -55,7 +54,6 @@ PUEDE_ESCUDO = {"guerrero-orco", "paladin"}
 PUEDE_ARMA = {"guerrero-orco": {"Hacha corta", "Espada larga", "Maza", "Alabarda"},
               "paladin": {"Maza", "Espada corta"},
               "picaro": {"Daga", "Puñal", "Espada corta"},
-              "sacerdote-enano": {"Maza", "Daga"},
               "druida": set()}       # Bastón y Libro no se venden
 PRECIO_NIVEL = 5
 def leer_cofres():
@@ -339,9 +337,6 @@ class Partida:
         for j in self.jug:
             j.reset_combate()
             j.borracho, j.borracho_pend = j.borracho_pend, 0
-        for j in self.vivos():
-            if j.raza == "Panda":
-                self.cura(j, 1)
         # iniciativa: todos tiran 1d20; mayor a menor, empates al azar
         part = [("j", j) for j in self.jug] + [("e", e) for e in enemigos]
         tiradas = sorted(((self.d20() + (self.d4() if DESTREZA_INICIATIVA and k == "j" and x.dado_destreza else 0), self.rng.random(), k, x) for k, x in part), key=lambda t: (-t[0], t[1]))
@@ -494,8 +489,6 @@ class Partida:
             return
         e.pv -= dano
         j.dano_hecho += dano
-        if j.clase == "sacerdote-enano":
-            self.cura(self.mas_herido(), 1)
         if e.pv <= 0 and j.raza == "Tiefling":
             self.cura(j, 1)
 
@@ -682,7 +675,7 @@ import html, itertools, os, time
 from multiprocessing import Pool
 from types import SimpleNamespace
 
-CORTO = {"guerrero-orco": "guerrero", "sacerdote-enano": "sacerdote"}
+CORTO = {"guerrero-orco": "guerrero"}
 ROL_CORTO = {"tanque": "tank", "sanador": "healer", "dps": "dps", "ladron": "ladrón", "soporte": "soporte"}
 nombre_clase = lambda c: CORTO.get(c, c)
 
@@ -853,7 +846,7 @@ def bloque_detalle(a):
 # El simulador lee los JSON de personajes y bestias en cada corrida, así que los cambios de números se reflejan solos.
 # Lo que NO se refleja solo es lo que está programado o copiado a mano: esta comprobación avisa de ello.
 HABILIDADES_CONOCIDAS = ("Provoca", "varios", "garras", "especial", "sanación", "protección", "que cura", "Robo", "marca", "Cura en las", "Escudo de varias")
-RAZAS_CONOCIDAS = ("Taurent", "Drac", "Panda", "Tiefling", "Enan", "Human", "Elf")       # con regla en el simulador (o sin efecto en combate, como los enanos)
+RAZAS_CONOCIDAS = ("Taurent", "Drac", "Tiefling", "Enan", "Human", "Elf", "Ratón")       # con regla en el simulador (o sin efecto en combate, como los enanos)
 EFECTOS_CONOCIDOS = ("sangrado", "veneno", "quemadura", "miedo", "marca")
 
 def leer_tienda_js():
@@ -899,7 +892,7 @@ def verificar_datos(nivel_min, nivel_max):
             av.append(f"Clase nueva «{c}»: añádela a PUEDE_ARMA (y a PUEDE_ESCUDO si puede llevar escudo) en simular.py.")
         raza = next((x["raza"] for x in d["cartas"] if x["tipo"] == "personaje"), "")
         if not raza.startswith(RAZAS_CONOCIDAS):
-            av.append(f"Clase «{c}»: la raza «{raza}» tiene reglas que el simulador no conoce (solo Taurent, Dracónido, Panda, Tiefling, Enano del Bosque, Humano y Elfo).")
+            av.append(f"Clase «{c}»: la raza «{raza}» tiene reglas que el simulador no conoce (solo Taurent, Dracónido, Tiefling, Enano del Bosque, Humano, Elfo y Ratónido).")
         for o in d["seleccion"][1]["opciones"]:
             for cid in o["cartas"]:
                 carta = next((x for x in d["cartas"] if x["id"] == cid), None)
