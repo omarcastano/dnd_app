@@ -144,7 +144,7 @@ Total esperado: **18** (24 con tres roles). Rutas por convención (las resuelve 
 
 | Imagen | Ruta | Tamaño final | `--tipo` | Complejidad |
 |---|---|---|---|---|
-| Retrato personaje (×2) | `<id-carta>.webp` | 907×1117 | `retrato` | Alta, sin límite. Estilo cómic de tinta como Eldan/Selene |
+| Retrato personaje (×2) | `<id-carta>.webp` | 907×1117 | `retrato` | Alta, sin límite. Estilo cómic de tinta como Pipo/Selene |
 | Portada de poder (×2) | `<slug(etiqueta)>.webp` | 512×512 circular | `portada` | Emblema plano, simple |
 | Don (×2) | `<id-carta>.webp` | 800×800 | `don` | Alta, sin límite (son grandes) |
 | Icono habilidad (×12) | `habilidades/<slug(nombre)>.webp` | 256×256 circular | `habilidad` | **Muy simple**: un símbolo, 3 colores planos |

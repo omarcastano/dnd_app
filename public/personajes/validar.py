@@ -4,7 +4,7 @@
 Errores (exit 1): JSON roto, campos obligatorios, ids repetidos o inexistentes, tipos desconocidos, clases mal registradas.
 Avisos: imágenes que faltan (borrador) o que nadie usa, y audios en narraciones/ que ninguna carta enlaza.
 Una carta puede llevar `narracion` (ruta a un .mp3 relativa a la clase); si el archivo no existe es un error.
-Valida también `plantilla/` para que el ejemplo no se desactualice. Las convenciones de imágenes deben coincidir con app/datos.js.
+Valida también la plantilla de la skill crear-personaje (references/plantilla.json) para que el ejemplo no se desactualice. Las convenciones de imágenes deben coincidir con app/datos.js.
 """
 import json
 import re
@@ -75,7 +75,7 @@ def validar_clase(id, carpeta, es_plantilla=False):
             errores.append(f'{ctx}: nivel fuera de 1-6')
         if c.get('narracion'):
             audios.add(c['narracion'])
-            if not (carpeta / c['narracion']).is_file():
+            if not es_plantilla and not (carpeta / c["narracion"]).is_file():  # la plantilla no lleva audios
                 errores.append(f'{ctx}: falta el audio {c["narracion"]}')
         if c['tipo'] != 'tabla':
             usadas.add(c.get('imagen', f'imagenes/{cid}.webp'))
@@ -130,7 +130,7 @@ def main(filtro):
         if carpeta.is_dir() and carpeta.name not in registradas:
             avisos.append(f'{carpeta.name}: carpeta en clases/ no registrada en clases.json')
     if not filtro:
-        validar_clase('plantilla', RAIZ / 'plantilla', es_plantilla=True)
+        validar_clase('plantilla', RAIZ.parents[1] / '.claude/skills/crear-personaje/references', es_plantilla=True)
 
     for a in avisos:
         print('aviso ', a)

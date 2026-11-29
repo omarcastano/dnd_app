@@ -4,7 +4,7 @@ Genera las narraciones (mp3) de las cartas a partir de los JSON de `public/perso
 
 ```bash
 make setup   # uv sync --all-groups: instala todo en .venv desde el pyproject.toml de la raíz (alias: make audio-setup)
-make audio ARGS="public/personajes/clases/druida/druida.json --id eldan-galadriel"   # una carta
+make audio ARGS="public/personajes/clases/druida/druida.json --id pipo-bigotegris"   # una carta
 make audio ARGS="public/personajes/clases/druida/druida.json"                         # todas las de la clase
 ```
 
@@ -19,12 +19,12 @@ todos con la narradora (Qwen3-TTS) en su misma ruta y vacía la lista. Generar u
 ## Estándar de voz
 El motor por defecto es **Qwen3-TTS** (`--motor qwen`), que **clona siempre la misma narradora**: una voz femenina cálida de
 cuento de fantasía, para que todas las narraciones suenen igual. Su referencia está en `narracion/voz/`:
-- `narradora.wav` — audio de referencia (la narración aprobada de Eldan).
+- `narradora.wav` — audio de referencia (la narración aprobada de Eldan, el antiguo druida enano; su carta ya no existe).
 - `narradora.txt` — el texto exacto que dice ese audio.
 
 Para cambiar de narradora se sustituyen esos dos archivos (≈10-15 s de audio limpio y su transcripción) y se regeneran los audios.
 La primera ejecución descarga el modelo `Qwen/Qwen3-TTS-12Hz-1.7B-Base` (varios GB, en la caché de Hugging Face) y necesita GPU NVIDIA.
-Regenerar la carta de Eldan produce un clon de su propia voz, casi idéntico pero no byte a byte.
+Regenerar con esta voz produce un clon de la narradora, casi idéntico pero no byte a byte.
 
 El audio se guarda en `public/personajes/clases/<clase>/narraciones/<id>.mp3` y el script añade al JSON de la carta
 `"narracion": "narraciones/<id>.mp3"` (ruta relativa a la clase, justo tras `descripcion`). `app/datos.js` la resuelve y
