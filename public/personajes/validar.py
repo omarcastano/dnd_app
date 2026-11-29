@@ -13,11 +13,12 @@ import unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
-TIPOS = {'personaje', 'tabla', 'ilustrada'}
+TIPOS = {'personaje', 'tabla', 'ilustrada', 'companero'}
 OBLIGATORIOS = {
     'personaje': ['nombre', 'raza'],
     'tabla': ['nombre', 'tabla'],
     'ilustrada': ['nombre', 'descripcion'],
+    'companero': ['nombre', 'ataques'],
 }
 errores, avisos = [], []
 
@@ -79,7 +80,7 @@ def validar_clase(id, carpeta, es_plantilla=False):
                 errores.append(f'{ctx}: falta el audio {c["narracion"]}')
         if c['tipo'] != 'tabla':
             usadas.add(c.get('imagen', f'imagenes/{cid}.webp'))
-        for k in ('ataques', 'tabla'):
+        for k in ('ataques', 'ataques_nivel_2', 'tabla'):
             validar_filas(f'{ctx}.{k}', c.get(k, []))
             for f in c.get(k, []):
                 if 'nombre' in f:
@@ -93,6 +94,8 @@ def validar_clase(id, carpeta, es_plantilla=False):
             for cid in o.get('cartas', []):
                 if cid not in ids:
                     errores.append(f'{ctx}: la carta "{cid}" no existe')
+            if o.get('companero') and o['companero'] not in ids:
+                errores.append(f'{ctx}: el compañero "{o["companero"]}" no existe')
             if o.get('portada'):
                 usadas.add(f'imagenes/{slug(o["etiqueta"])}.webp')
 

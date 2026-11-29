@@ -182,13 +182,7 @@
       ],
       "tipo": "ilustrada",
       "nombre": "Instinto Salvaje",
-      "descripcion": "Esta habilidad permite al druida transformarse mágicamente en una poderosa bestia que duplica su poder de ataque. Una vez por cada tablero de mazmorra y solo durante una batalla, puedes convertirte en una poderosa bestia parda, lo que hará que los ataques infligidos en tu forma salvaje hagan el doble de daño a tus enemigos.",
-      "tabla": [
-        {
-          "rango_d20": "12+",
-          "resultado": "Te conviertes en una bestia"
-        }
-      ]
+      "descripcion": "Esta habilidad permite al druida transformarse mágicamente en una poderosa bestia que duplica su poder de ataque. Una vez por cada tablero de mazmorra y solo durante una batalla, puedes convertirte en una poderosa bestia parda, lo que hará que los ataques infligidos en tu forma salvaje hagan el doble de daño a tus enemigos."
     },
     {
       "id": "el-curandero",

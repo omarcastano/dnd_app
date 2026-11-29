@@ -33,7 +33,7 @@
       "narracion": "narraciones/isolda-luzclara.mp3",
       "reglas_raza": [
         "Los humanos aprenden rápido: subir a nivel 2 en el tabernero les cuesta 4 monedas en vez de 5.",
-        "Los humanos tienen don de gentes: suman +1 a sus tiradas de trato con los PNJ."
+        "Los humanos son tenaces: si caen, vuelven al siguiente mapa con 3 de vida en vez de 1."
       ]
     },
     {
@@ -253,13 +253,7 @@
       ],
       "tipo": "ilustrada",
       "nombre": "Plegaria de Resurrección",
-      "descripcion": "El paladín se arrodilla junto a un aliado caído y ruega a los dioses por su regreso. Una vez por cada tablero de mazmorra y durante un combate, tira un d20: con 12 o más, un aliado caído regresa a la vida con la mitad de sus puntos de vida.",
-      "tabla": [
-        {
-          "rango_d20": "12+",
-          "resultado": "Un aliado caído revive con la mitad de sus puntos de vida"
-        }
-      ]
+      "descripcion": "El paladín se arrodilla junto a un aliado caído y ruega a los dioses por su regreso. Una vez por cada tablero de mazmorra y durante un combate, un aliado caído regresa a la vida con la mitad de sus puntos de vida."
     },
     {
       "id": "egida-inquebrantable",

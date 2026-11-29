@@ -1,0 +1,55 @@
+{
+  "_acerca": "Datos de la carta de invitación (public/index.html). Solo lo que se puede enseñar: el saludo, qué bestias se ven, la introducción de la campaña 1 y la PRIMERA escena del capítulo I hasta su pregunta. Nunca cargar campanas.json ni guiones/ desde la invitación. Las rutas son relativas a esta carpeta.",
+  "saludo": {
+    "texto": "Viajero: en La Taberna la chimenea está encendida y queda un sitio libre junto al fuego. Buscamos gente valiente, o al menos con hambre, para una aventura de mesa: dados, cartas, monstruos y un tabernero que lo apunta todo. No hace falta saber jugar; solo elegir quién quieres ser. Lee esta carta hasta el final y dinos si te sientas con nosotros.",
+    "audio": "narraciones/saludo.mp3"
+  },
+  "bestias": [
+    "lobo-espinoso",
+    "tarantula-gigante",
+    "diablillo-del-fogon",
+    "rana-ballestera",
+    "satiro-trovador",
+    "devorador-de-mentes",
+    "hidra-de-cinco-cabezas"
+  ],
+  "campana": {
+    "nombre": "El Aliento Helado",
+    "capitulo": "Capítulo I · Los muelles callados",
+    "introduccion": "Este invierno no termina. Los barcos duermen en el hielo y cada noche baja de las montañas un viento que huele a hierro. En la taberna los viejos susurran que Velgrima, la dragona blanca de los glaciares, ha despertado. Pero Marena la Viajera, que acaba de bajar de las montañas, jura otra cosa: sobre el lomo de la dragona vio posada una silueta alada y cornuda, de piedra gris, que la guiaba con una alabarda como un pastor guía a su rebaño. Bartolo, el tabernero, deja sobre la mesa la bolsa de monedas que ha juntado el pueblo y un encargo sencillo: seguid el rastro del frío hasta quien lo manda. La última noticia llegó del viejo Tormund, el pescador de la costa norte, que dio la alarma hace tres días y no ha vuelto. El camino empieza en su casa.",
+    "audio_introduccion": "../mapas/narraciones/el-aliento-helado-introduccion.mp3",
+    "mapa": "../mapas/imagenes/casa-del-pescador.webp",
+    "escena": {
+      "titulo": "La cala de Tormund",
+      "narracion": "Dejáis atrás el pueblo y bajáis por el sendero de arena que serpentea entre las rocas, con la nieve hasta las rodillas. Al caer la tarde se abre ante vosotros la cala de Tormund. A la derecha, al otro lado de un canal de agua azul que rompe en espuma, se alza su casa de piedra; un puente de tablas la une con la playa y la puerta abierta golpea con el viento. Arriba a la izquierda, sobre una lengua de arena, el gran almacén de madera, con su grúa cubierta de carámbanos asomando por detrás. Entre las rendijas de sus tablas parpadea una lucecita roja, aunque Tormund lleva tres días sin volver. Más a la izquierda, al final de la pasarela ancha del oeste, se mece una barca de remos: la única de la cala, y el faro del cabo solo se alcanza por mar. Mar adentro, un muro de niebla blanca y espesa se traga el horizonte. Y a vuestra izquierda, junto a un arcón cubierto de nieve, una maraña de arbustos cruje sin que sople el viento. Nadie responde a vuestras llamadas. ¿Por dónde empezáis: la casa, el almacén, la barca, o echáis un vistazo a esos arbustos?",
+      "audio": "../mapas/narraciones/el-aliento-helado-1-escena-llegada.mp3",
+      "pregunta": "¿Por dónde empezáis?",
+      "audio_pregunta": "../mapas/narraciones/el-aliento-helado-1-pregunta-por-donde-empezais.mp3",
+      "opciones": [
+        {
+          "opcion": "Miramos qué se mueve en los arbustos",
+          "audio": "../mapas/narraciones/el-aliento-helado-1-opcion-mirar-que-se-mueve-en-los-arbustos.mp3"
+        },
+        {
+          "opcion": "Cruzamos el puente hacia la casa",
+          "audio": "../mapas/narraciones/el-aliento-helado-1-opcion-cruzar-el-puente-hacia-la-casa.mp3"
+        },
+        {
+          "opcion": "Subimos al almacén de la lucecita roja",
+          "audio": "../mapas/narraciones/el-aliento-helado-1-opcion-subir-al-almacen-de-la-lucecita-roja.mp3"
+        },
+        {
+          "opcion": "Vamos a mirar la barca",
+          "audio": "../mapas/narraciones/el-aliento-helado-1-opcion-ir-a-mirar-la-barca.mp3"
+        }
+      ]
+    },
+    "eleccion": {
+      "texto": "Buena elección… o quizá no. La arena cruje bajo vuestras botas y algo os observa desde la nieve. Lo que pase después se decide en la mesa, con los dados en la mano.",
+      "audio": "narraciones/eleccion.mp3"
+    }
+  },
+  "cierre": {
+    "whatsapp": ""
+  }
+}

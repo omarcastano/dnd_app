@@ -2,8 +2,8 @@
   "clase": {
     "nombre": "Cazadora de Dragones",
     "reglas": [
-      "Quinientos años de oficio: una vez por mapa, repites un ataque que no hizo nada.",
-      "Matadora de grandes: +1 de daño a bestias de nivel 5+ y al jefe final."
+      "Cazadora de reptiles: tus ataques hacen +2 de daño a los reptiles (dragones, serpientes, lagartos, hidras…).",
+      "Matadora de grandes: +1 de daño a bestias de nivel 5+."
     ],
     "armas": [
       "Espada doble",
@@ -20,7 +20,7 @@
       "descripcion": "Brasina con cara de niña y quinientos años de cacerías, moño alto y armadura de escamas. Se sienta tan tranquila sobre su espada doble, clavada en la cabeza de un dragón.",
       "narracion": "narraciones/ilka-rompescamas.mp3",
       "reglas_raza": [
-        "Las brasinas son tan pequeñas que el golpe fuerte de un enemigo les hace 1 punto menos.",
+        "Las brasinas son tan pequeñas que, una vez por combate, un golpe enemigo no las toca.",
         "Una vez por combate, las brasinas ignoran un estado (veneno, sangrado, miedo…)."
       ]
     },
@@ -171,13 +171,8 @@
       ],
       "tipo": "ilustrada",
       "nombre": "Trofeo de Dragón",
-      "descripcion": "La cazadora trepa por el enemigo y le clava la espada en la cabeza, como a los dragones de su montaña. Una vez por cada tablero de mazmorra y durante un combate, elige un enemigo y tira un d20: con 12 o más, recibe 3 puntos de daño y queda aturdido: pierde su próximo ataque.",
-      "tabla": [
-        {
-          "rango_d20": "12+",
-          "resultado": "3 de daño y pierde su próximo ataque"
-        }
-      ]
+      "descripcion": "La cazadora trepa por el enemigo y le clava la espada en la cabeza, como a los dragones de su montaña. Una vez por cada tablero de mazmorra y durante un combate, elige un enemigo: recibe 3 puntos de daño y queda aturdido: pierde su próximo ataque.",
+      "nombre_habilidad": "Clavada en la Cabeza"
     },
     {
       "id": "ojo-de-cazadora",
@@ -187,7 +182,7 @@
       "tipo": "ilustrada",
       "nombre": "Ojo de Cazadora",
       "nombre_habilidad": "Presa Marcada",
-      "descripcion": "La cazadora señala a su presa con la punta de la espada y enseña al grupo dónde golpear. Una vez por cada tablero de mazmorra y durante un combate, sin tirar dados, elige un enemigo: hasta que caiga o termine la batalla, cada ataque que lo acierte (tuyo o de un aliado) le hace 1 punto de daño más."
+      "descripcion": "La cazadora señala a su presa con la punta de la espada y enseña al grupo dónde golpear. Una vez por cada tablero de mazmorra y durante un combate, elige un enemigo: hasta que caiga o termine la batalla, cada ataque que lo acierte (tuyo o de un aliado) le hace 1 punto de daño más."
     }
   ],
   "seleccion": [
@@ -234,7 +229,7 @@
         {
           "etiqueta": "Trofeo de Dragón",
           "efecto": "trofeo",
-          "detalle": "Con 12 o más, 3 de daño y pierde su ataque",
+          "detalle": "3 de daño y pierde su próximo ataque",
           "cartas": [
             "trofeo-de-dragon"
           ]

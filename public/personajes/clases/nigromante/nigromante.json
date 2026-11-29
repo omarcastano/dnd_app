@@ -42,7 +42,7 @@
           "subtitulo": "Conjuro de ataque"
         }
       ],
-      "descripcion": "Alzas del suelo tantos esqueletos como indique la habilidad. Cada esqueleto da un golpe de 1 punto de daño y se deshace: tú eliges a qué enemigo va cada uno, todos al mismo o repartidos entre varios. El daño de tu arma se suma a uno de los esqueletos.",
+      "descripcion": "Alzas del suelo tantos esqueletos como indique la habilidad. Cada esqueleto da un golpe de 1 punto de daño más el daño de tu arma (se suma a todos los esqueletos) y se deshace: tú eliges a qué enemigo va cada uno, todos al mismo o repartidos entre varios.",
       "tabla": [
         {
           "rango_d20": "11-16",
@@ -77,7 +77,7 @@
           "subtitulo": "Conjuro de ataque"
         }
       ],
-      "descripcion": "Alzas del suelo tantos esqueletos como indique la habilidad. Cada esqueleto da un golpe de 1 punto de daño y se deshace: tú eliges a qué enemigo va cada uno, todos al mismo o repartidos entre varios. El daño de tu arma se suma a uno de los esqueletos.",
+      "descripcion": "Alzas del suelo tantos esqueletos como indique la habilidad. Cada esqueleto da un golpe de 1 punto de daño más el daño de tu arma (se suma a todos los esqueletos) y se deshace: tú eliges a qué enemigo va cada uno, todos al mismo o repartidos entre varios.",
       "tabla": [
         {
           "rango_d20": "11-16",
@@ -171,7 +171,7 @@
       "tipo": "ilustrada",
       "nombre": "Resurrección Maldita",
       "nombre_habilidad": "Resurrección Maldita",
-      "descripcion": "La nigromante arranca el alma de un aliado a la muerte, pero el regreso tiene un precio. Una vez por cada tablero de mazmorra, dentro o fuera de combate y sin tirar dados, un aliado caído vuelve a la vida con 3 puntos de vida. Queda maldito: pierde 2 puntos de vida máxima para siempre (se acumula si vuelve a morir y lo revives otra vez). No puedes usarlo contigo misma."
+      "descripcion": "La nigromante arranca el alma de un aliado a la muerte, pero el regreso tiene un precio. Una vez por cada tablero de mazmorra, dentro o fuera de combate, un aliado caído vuelve a la vida con 3 puntos de vida. Queda maldito: pierde 2 puntos de vida máxima para siempre (se acumula si vuelve a morir y lo revives otra vez). No puedes usarlo contigo misma."
     },
     {
       "id": "cabeza-del-diablo",
@@ -180,13 +180,7 @@
       ],
       "tipo": "ilustrada",
       "nombre": "Cabeza del Diablo",
-      "descripcion": "La nigromante alza la cabeza del diablo que arrastra y sus fauces devoran el alma de un enemigo malherido. Una vez por cada tablero de mazmorra y durante un combate, elige un enemigo que tenga la mitad de su vida o menos y que no sea el jefe final, y tira un d20: con 12 o más, cae al instante.",
-      "tabla": [
-        {
-          "rango_d20": "12+",
-          "resultado": "El enemigo malherido cae al instante (no sirve contra el jefe final)"
-        }
-      ]
+      "descripcion": "La nigromante alza la cabeza del diablo que arrastra y sus fauces devoran el alma de un enemigo malherido. Una vez por cada tablero de mazmorra y durante un combate, elige un enemigo que tenga la mitad de su vida o menos y que no sea el jefe final: cae al instante."
     }
   ],
   "seleccion": [
@@ -233,7 +227,7 @@
         {
           "etiqueta": "Resurrección Maldita",
           "efecto": "huesos",
-          "detalle": "Revive a un aliado sin tirar, pero pierde 2 de vida máxima",
+          "detalle": "Revive a un aliado, pero pierde 2 de vida máxima",
           "cartas": [
             "resurreccion-maldita"
           ]
@@ -241,7 +235,7 @@
         {
           "etiqueta": "Cabeza del Diablo",
           "efecto": "llama",
-          "detalle": "Con 12 o más, un enemigo malherido cae al instante",
+          "detalle": "Un enemigo malherido cae al instante",
           "cartas": [
             "cabeza-del-diablo"
           ]

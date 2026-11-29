@@ -90,7 +90,7 @@ Todas las reglas de historia, mapa, coherencia entre capítulos y juego están e
 4. Subir las versiones de caché:
    - `const V = '?v=N'` en `public/tienda/js/secciones/mapas.js` (el guion se pide con ese `?v=`);
    - `mapas.js?v=` en `main.js`;
-   - `.version-app` y `base.css?v=` en `public/index.html`.
+   - `.version-app` y `base.css?v=` en `public/mesa-k7q2.html`.
 5. Pasar las pruebas: `make check-css`, `make probar` y `make probar-enigmas`.
 
 Para jugar un camino en el navegador:

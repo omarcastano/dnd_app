@@ -2,8 +2,8 @@
   "clase": {
     "nombre": "Pícaro",
     "reglas": [
-      "Ataque furtivo: el primer ataque que aciertes en cada combate hace 2 puntos de daño extra.",
-      "Ojo de ladrón: al abrir un cofre o saquear a un enemigo caído, tira un d20; con 15 o más encuentras 1 moneda extra."
+      "Ataque furtivo: tu primer ataque que acierte en cada combate hace +2 de daño.",
+      "Ojo de ladrón: en cofres y enemigos caídos, con 15+ en un d20 hallas 1 moneda más."
     ],
     "armas": [
       "Daga",
@@ -21,7 +21,7 @@
       "narracion": "narraciones/valerian-nox.mp3",
       "reglas_raza": [
         "Los humanos aprenden rápido: subir a nivel 2 en el tabernero les cuesta 4 monedas en vez de 5.",
-        "Los humanos tienen don de gentes: suman +1 a sus tiradas de trato con los PNJ."
+        "Los humanos son tenaces: si caen, vuelven al siguiente mapa con 3 de vida en vez de 1."
       ]
     },
     {
@@ -184,13 +184,7 @@
       ],
       "tipo": "ilustrada",
       "nombre": "Golpe Maestro",
-      "descripcion": "El pícaro apuñala por la espalda a un enemigo desprevenido y le vacía la bolsa. Una vez por cada tablero de mazmorra y durante un combate, tira un d20: con 12 o más, el enemigo recibe 4 puntos de daño y tú recuperas 4 puntos de vida.",
-      "tabla": [
-        {
-          "rango_d20": "12+",
-          "resultado": "El enemigo recibe 4 de daño y tú recuperas 4 puntos de vida"
-        }
-      ]
+      "descripcion": "El pícaro apuñala por la espalda a un enemigo desprevenido y le vacía la bolsa. Una vez por cada tablero de mazmorra y durante un combate, el enemigo recibe 4 puntos de daño y tú recuperas 4 puntos de vida."
     },
     {
       "id": "bomba-de-humo",

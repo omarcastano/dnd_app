@@ -22,7 +22,7 @@ function fila(f, et) {
   if (!f.nombre) return `<div class="fila-p nulo-p sin-valor">${hex}<div class="quien">${esc(f.resultado)}</div></div>`;
   return `<div class="fila-p">${hex}
     <div class="quien"><span class="ico-p">${img(f.icono)}</span><div><b>${esc(f.nombre)}</b><em>${esc(f.subtitulo ?? '')}</em></div></div>
-    <div class="valor-p">${f.valor}</div></div>`;
+    <div class="valor-p${typeof f.valor === 'string' ? ' valor-texto' : ''}">${esc(f.valor)}</div></div>`;
 }
 
 const linaje = (c) => `${esc(c.raza)}<b>◆</b>${esc(c.clase)}`;
@@ -63,7 +63,16 @@ const rolesDe = (c) => c.roles ?? ['dano', 'tanque', 'sanacion', 'apoyo'].filter
 // Con una lista de cartas (portada de una opción) junta los roles de todas
 export const bloqueRoles = (c) => { const rs = Array.isArray(c) ? ['dano', 'tanque', 'sanacion', 'apoyo'].filter((r) => c.some((x) => rolesDe(x).includes(r))) : rolesDe(c); return rs.length ? `<div class="roles-carta">${rs.map((r) => rol(r, 'rol rol-grande')).join('')}</div>` : ''; };
 
-export const carasDeCarta = (c, et) => DISENOS[c.tipo](c, et).map((html, i) => `<article class="carta-p ${c.tipo === 'personaje' ? ['personaje', 'dorso'][i] : c.tipo}">${html}${bloqueRoles(c)}</article>`);
+export const carasDeCarta = (c, et) => DISENOS[c.tipo](c, et).map((html, i) => `<article class="carta-p ${c.tipo === 'personaje' ? ['personaje', 'dorso'][i] : c.tipo}"${c.nivel ? ` data-nivel="${c.nivel}"` : ''}>${html}${bloqueRoles(c)}</article>`);
+
+// Carta pequeña de un compañero (p. ej. Crestón del Cazador): retrato, nombre y sus ataques básicos con tirada propia
+export const cartaCompanero = (c, et, nivel = 1) => (c ? `<article class="carta-companero">
+    <div class="companero-cabeza"><div class="companero-retrato">${img(c.imagen, c.nombre)}</div>
+      <div><div class="companero-nombre">${esc(c.nombre)}</div>${c.raza ? `<div class="companero-raza">${esc(c.raza)}</div>` : ''}</div>
+      ${c.ataques_nivel_2 ? `<div class="companero-nivel">${esc(et.nivel)} ${ROMANOS[nivel]}</div>` : ''}</div>
+    ${c.descripcion ? `<p class="companero-desc">${esc(c.descripcion)}</p>` : ''}
+    <div class="companero-filas">${((nivel === 2 && c.ataques_nivel_2) || c.ataques || []).map((f) => fila(f, et)).join('')}</div>
+  </article>` : '');
 
 export const renderizarCartas = (cartas, et) => cartas.flatMap((c) => carasDeCarta(c, et)).join('');
 

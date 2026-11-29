@@ -185,13 +185,7 @@
       ],
       "tipo": "ilustrada",
       "nombre": "Rugido del Jefe",
-      "descripcion": "El guerrero lanza su grito de guerra más fiero y todos los enemigos olvidan a sus presas. Una vez por cada tablero de mazmorra y durante un combate, tira un d20: con 12 o más, todos los enemigos quedan provocados y solo pueden atacarte a ti durante toda la batalla.",
-      "tabla": [
-        {
-          "rango_d20": "12+",
-          "resultado": "Todos los enemigos te atacan a ti"
-        }
-      ]
+      "descripcion": "El guerrero lanza su grito de guerra más fiero y todos los enemigos olvidan a sus presas. Una vez por cada tablero de mazmorra y durante un combate, todos los enemigos quedan provocados y solo pueden atacarte a ti durante toda la batalla."
     },
     {
       "id": "terquedad-astada",

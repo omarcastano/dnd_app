@@ -20,8 +20,7 @@
       "descripcion": "Ermitaño enorme del monte, de pecho desnudo, una sola hombrera y pantalones de malla. Carga un barril a la espalda y, con escudo y hacha, hace sangrar a quien se le cruce.",
       "narracion": "narraciones/brann-cuevahonda.mp3",
       "reglas_raza": [
-        "Los ermitaños se cosen solos las heridas: el sangrado no les hace daño.",
-        "Ninguna voz ni canto enemigo puede obligar a un ermitaño a atacar a un aliado."
+        "Los ermitaños son inmunes a todos los estados: veneno, sangrado, miedo, maldiciones y cualquier otro mal que les pongan."
       ]
     },
     {
@@ -169,14 +168,14 @@
       ]
     },
     {
-      "id": "furia-total",
+      "id": "ejecutar",
       "roles": [
         "tanque"
       ],
       "tipo": "ilustrada",
-      "nombre": "Furia Total",
-      "nombre_habilidad": "Hachazo sin Vuelta",
-      "descripcion": "Una vez por cada tablero de mazmorra y durante un combate, pierdes la mitad de tu vida actual (hacia abajo) y tu siguiente ataque acierta sin tirar dados: un enemigo de nivel 5 o menos cae al instante; uno de nivel 6 o 7, como el jefe final, pierde la mitad de su vida actual."
+      "nombre": "Ejecutar",
+      "nombre_habilidad": "Hachazo Final",
+      "descripcion": "Una vez por cada tablero de mazmorra y durante un combate, eliminas a un enemigo de nivel 5 o inferior al que le quede la mitad de su vida o menos: cae derrotado al instante."
     },
     {
       "id": "frenesi",
@@ -186,7 +185,7 @@
       "tipo": "ilustrada",
       "nombre": "Frenesí",
       "nombre_habilidad": "Pareja de Sangre",
-      "descripcion": "Una vez por cada tablero de mazmorra y durante un combate, elige un enemigo con menos vida actual que tú y tira 2d6: si los dos dados sacan el mismo número (1 vez de cada 6), cae al instante. Si no sale pareja, no pasa nada y el don se gasta."
+      "descripcion": "Una vez por cada tablero de mazmorra y durante un combate, tira 2d6: si sacas pareja, un enemigo de nivel 5 o inferior cae derrotado al instante. Si no sale pareja, el don se gasta."
     }
   ],
   "seleccion": [
@@ -235,17 +234,17 @@
       "titulo": "Elige tu don",
       "opciones": [
         {
-          "etiqueta": "Furia Total",
+          "etiqueta": "Ejecutar",
           "efecto": "furia",
-          "detalle": "Pierde media vida: el siguiente golpe mata (o quita media vida a nivel 6-7)",
+          "detalle": "Remata a un enemigo de nivel 5 o menos con media vida o menos",
           "cartas": [
-            "furia-total"
+            "ejecutar"
           ]
         },
         {
           "etiqueta": "Frenesí",
           "efecto": "frenesi",
-          "detalle": "2d6 con pareja: ejecuta a un enemigo con menos vida que tú",
+          "detalle": "2d6 con pareja: un enemigo de nivel 5 o menos cae al instante",
           "cartas": [
             "frenesi"
           ]

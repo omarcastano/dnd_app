@@ -3,7 +3,7 @@
 
 Uso: captura_bestiario.py --enemigo lobo-espinoso --salida frente.png [--dorso] [--derrotar] [--robar] [--mitad] [--alto 1500] [--puerto 8081]
      captura_bestiario.py --pnj tabernera-x --salida frente.png …   (pestaña PNJ; --mitad baja la vida a la mitad para ver el aviso de moral)
-Crea una copia temporal de public/index.html con un script que abre la pestaña Bestiario y el enemigo (voltea la carta con --dorso; con --derrotar baja la vida a 0 para ver el botín; con --robar tira lo que lleva el enemigo y marca el primer objeto como robado),
+Crea una copia temporal de public/mesa-k7q2.html con un script que abre la pestaña Bestiario y el enemigo (voltea la carta con --dorso; con --derrotar baja la vida a 0 para ver el botín; con --robar tira lo que lleva el enemigo y marca el primer objeto como robado),
 desactiva transiciones/animaciones para que la captura no salga a mitad de giro, y borra la copia al terminar.
 Si no hay servidor en el puerto, arranca uno sin caché (personajes/servidor.py) y lo cierra al acabar.
 """
@@ -55,7 +55,7 @@ def main():
         f"setTimeout(()=>{{document.querySelector('[data-{atributo}=\"{ident}\"]').click();{mitad}{derrotar}{robar}{voltear}}},500);}},1500);</script></body>"
     )
     temporal = RAIZ / 'public' / '_captura.html'
-    temporal.write_text((RAIZ / 'public' / 'index.html').read_text(encoding='utf-8').replace('</body>', guion), encoding='utf-8')
+    temporal.write_text((RAIZ / 'public' / 'mesa-k7q2.html').read_text(encoding='utf-8').replace('</body>', guion), encoding='utf-8')
     proceso = None
     try:
         if not servidor_activo(a.puerto):

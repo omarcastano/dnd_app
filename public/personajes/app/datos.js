@@ -11,7 +11,7 @@ export const ETIQUETAS = {
   armas: 'Armas', habilidades_clase: 'Habilidades de clase', habilidades_raza: 'Habilidades de raza',
   ataques: 'Habilidades básicas', tabla: 'Habilidades especiales', nivel: 'Nivel', dado: 'D20',
 };
-export const TIPOS = ['personaje', 'tabla', 'ilustrada'];
+export const TIPOS = ['personaje', 'tabla', 'ilustrada', 'companero'];
 
 // Rutas absolutas desde este módulo: valen igual desde cualquier página que lo cargue
 export const RAIZ = new URL('../', import.meta.url);
@@ -46,7 +46,7 @@ export function normalizar(id, crudo) {
     }
     if (c.narracion) n.narracion = base + c.narracion;
     if (c.tipo !== 'tabla') n.imagen = base + (c.imagen ?? `imagenes/${c.id}.webp`);
-    for (const k of ['ataques', 'tabla']) if (c[k]) n[k] = c[k].map((f) => normalizarFila(f, base));
+    for (const k of ['ataques', 'ataques_nivel_2', 'tabla']) if (c[k]) n[k] = c[k].map((f) => normalizarFila(f, base));
     return n;
   });
   const seleccion = (crudo.seleccion ?? []).map((p) => ({

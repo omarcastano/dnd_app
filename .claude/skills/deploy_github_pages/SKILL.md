@@ -8,7 +8,7 @@ description: Despliega la app de D&D de La Taberna en GitHub Pages (https://omar
 El despliegue es automático: cada `git push` a `main` ejecuta `.github/workflows/pages.yml`, que copia `public/` a `_sitio`, quita `public/personajes/{legacy,plantilla,*.py}` y lo publica. No hay build. Esta skill solo empuja los cambios y comprueba el resultado.
 
 - Repo: `omarcastano/dnd_app` (público). Pages ya está activado con *Source: GitHub Actions*.
-- URL del sitio: https://omarcastano.github.io/dnd_app/ (único enlace que hay que dar al usuario; los personajes son la pestaña Héroes).
+- URL del sitio: https://omarcastano.github.io/dnd_app/ (la invitación pública, el enlace para los amigos). La app completa es https://omarcastano.github.io/dnd_app/mesa-k7q2.html (solo para el usuario).
 - `gh` está en `~/.local/bin/gh` (si no aparece, usa la ruta completa). Si `gh auth status` no tiene sesión, pide al usuario `! gh auth login`; no leas tokens guardados en Git ni uses credenciales que no te dieron.
 
 ## Pasos
@@ -21,6 +21,7 @@ El despliegue es automático: cada `git push` a `main` ejecuta `.github/workflow
    - Si falla: `gh run view --log-failed`. Si `configure-pages` dice que Pages no está activado, el usuario debe poner *Settings → Pages → Source: GitHub Actions*.
 4. **Verificar el sitio publicado** (con `curl -s -o /dev/null -w '%{http_code}'`):
    - `https://omarcastano.github.io/dnd_app/` → 200
+   - `https://omarcastano.github.io/dnd_app/mesa-k7q2.html` → 200
    - `.../tienda/partes/heroes.html` y `.../personajes/clases.json` → 200
    - `.../personajes/legacy/` → 404 (no debe publicarse)
    - Si acabas de cambiar un archivo, compáralo con el local: `curl -s URL | cmp - archivo`.

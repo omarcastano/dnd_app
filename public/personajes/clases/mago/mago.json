@@ -3,7 +3,7 @@
     "nombre": "Mago",
     "reglas": [
       "Paciencia arcana: tras una tirada tuya que no hace nada, la siguiente suma +1.",
-      "Erudito: una vez por mapa, pide al máster una pista para un enigma o una prueba."
+      "Doble conjuro: si sacas un 20 en el dado, lanzas al momento un ataque básico extra (tira otra vez)."
     ],
     "armas": [
       "Bastón",
@@ -20,7 +20,7 @@
       "narracion": "narraciones/isolda-ventoalto.mp3",
       "reglas_raza": [
         "Los humanos aprenden rápido: subir a nivel 2 en el tabernero les cuesta 4 monedas en vez de 5.",
-        "Los humanos tienen don de gentes: suman +1 a sus tiradas de trato con los PNJ."
+        "Los humanos son tenaces: si caen, vuelven al siguiente mapa con 3 de vida en vez de 1."
       ]
     },
     {
@@ -54,18 +54,18 @@
           "subtitulo": "Conjuro de ataque"
         }
       ],
-      "descripcion": "Lanzas fuego sobre todo el campo, sin elegir: si hay un solo enemigo, recibe el daño que indica la habilidad; si hay dos o más, cada enemigo recibe ese daño menos 1 (con 3, cada uno recibe 2).",
+      "descripcion": "Lanzas fuego sobre todo el campo, sin elegir: todos los enemigos reciben el daño que indica la habilidad. Haces un punto menos que otros conjuros, pero siempre das a todos.",
       "tabla": [
         {
           "rango_d20": "11-16",
           "nombre": "Tormenta de Fuego",
-          "valor": 3,
+          "valor": 2,
           "subtitulo": "Fuego a todos los enemigos"
         },
         {
           "rango_d20": "17+",
           "nombre": "Infierno Ardiente",
-          "valor": 4,
+          "valor": 3,
           "subtitulo": "Fuego a todos los enemigos"
         }
       ]
@@ -89,18 +89,18 @@
           "subtitulo": "Conjuro de ataque"
         }
       ],
-      "descripcion": "Lanzas fuego sobre todo el campo, sin elegir: si hay un solo enemigo, recibe el daño que indica la habilidad; si hay dos o más, cada enemigo recibe ese daño menos 1 (con 3, cada uno recibe 2).",
+      "descripcion": "Lanzas fuego sobre todo el campo, sin elegir: todos los enemigos reciben el daño que indica la habilidad. Haces un punto menos que otros conjuros, pero siempre das a todos.",
       "tabla": [
         {
           "rango_d20": "11-16",
           "nombre": "Ola de Llamas",
-          "valor": 2,
+          "valor": 1,
           "subtitulo": "Fuego a todos los enemigos"
         },
         {
           "rango_d20": "17+",
           "nombre": "Bola de Fuego",
-          "valor": 3,
+          "valor": 2,
           "subtitulo": "Fuego a todos los enemigos"
         }
       ]
@@ -182,13 +182,7 @@
       ],
       "tipo": "ilustrada",
       "nombre": "Lluvia de Meteoros",
-      "descripcion": "El mago abre el cielo con su bastón y una lluvia de rocas en llamas cae sobre el campo de batalla. Una vez por cada tablero de mazmorra y durante un combate, tira un d20: con 12 o más, cada enemigo recibe 4 puntos de daño. Tus aliados no sufren daño.",
-      "tabla": [
-        {
-          "rango_d20": "12+",
-          "resultado": "Cada enemigo recibe 4 de daño"
-        }
-      ]
+      "descripcion": "El mago abre el cielo con su bastón y una lluvia de rocas en llamas cae sobre el campo de batalla. Una vez por cada tablero de mazmorra y durante un combate, cada enemigo recibe 4 puntos de daño. Tus aliados no sufren daño."
     },
     {
       "id": "corazon-de-invierno",
@@ -252,7 +246,7 @@
         {
           "etiqueta": "Lluvia de Meteoros",
           "efecto": "meteoros",
-          "detalle": "Con 12 o más, 4 de daño a cada enemigo",
+          "detalle": "4 de daño a cada enemigo",
           "cartas": [
             "lluvia-de-meteoros"
           ]

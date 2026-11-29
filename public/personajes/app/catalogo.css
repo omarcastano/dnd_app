@@ -99,7 +99,7 @@
       .paso .contador, .contenido > .contador { display: flex; }
   }
 }
-:where(#tab-heroes, #tab-bestiario, #tab-pnj, .mapas-mesa) {
+:where(#tab-heroes, #tab-bestiario, #tab-pnj, .mapas-mesa, .invitacion) {
   .carta-sel { zoom: var(--escala-sel, 1); text-align: left; }
   /* Volteo 3D: frente y dorso de la misma opción */
   .volteo { width: 306px; height: 572px; perspective: 1400px; }
@@ -118,7 +118,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
 
-  :where(#tab-heroes, #tab-bestiario, #tab-pnj, .mapas-mesa) {
+  :where(#tab-heroes, #tab-bestiario, #tab-pnj, .mapas-mesa, .invitacion) {
     .volteo-in { transition: none; }
   } 
 }

@@ -191,7 +191,7 @@ def main():
     servidor = socketserver.ThreadingTCPServer(("127.0.0.1", 0), functools.partial(Silencioso, directory=str(PUBLICO)))
     servidor.daemon_threads = True
     threading.Thread(target=servidor.serve_forever, daemon=True).start()
-    url = f"http://127.0.0.1:{servidor.server_address[1]}/index.html"
+    url = f"http://127.0.0.1:{servidor.server_address[1]}/mesa-k7q2.html"
 
     filas, fallos = [], 0
     with sync_playwright() as pw:

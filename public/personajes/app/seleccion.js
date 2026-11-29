@@ -1,7 +1,7 @@
 // Asistente de selección: un paso por pantalla; al final, las cartas de las opciones elegidas.
 // La elección se recuerda en este dispositivo (localStorage); si no está disponible, simplemente no se guarda.
 import { esc } from './util.js';
-import { carasDeCarta, esperarImagenes, bloqueRoles } from './cartas.js';
+import { carasDeCarta, esperarImagenes, bloqueRoles, cartaCompanero } from './cartas.js';
 import { activarContador, ajustarEscala } from './carrusel.js?v=9';
 import { reproducirEfecto, temaDe, ponerAmbiente } from './efectos.js';
 
@@ -22,7 +22,7 @@ function carasDeOpcion(o, porId, etiquetas) {
   return caras;
 }
 
-const tarjetaOpcion = (o, k, caras, boton = true) => {
+const tarjetaOpcion = (o, k, caras, boton = true, extra = '') => {
   const gira = caras.length > 1;
   return `
     <div class="opcion-caja">
@@ -33,6 +33,7 @@ const tarjetaOpcion = (o, k, caras, boton = true) => {
         </div>
       </div>
       ${gira ? `<p class="pista-voltear">↻ Toca la carta para voltearla · <b>1</b>/${caras.length}</p>` : ''}
+      ${extra}
       ${boton ? `<button type="button" class="btn-pri" data-elegir="${k}" aria-label="Elegir ${esc(o.etiqueta)}">Elegir</button>` : ''}
     </div>`;
 };
@@ -73,6 +74,12 @@ export function iniciarSeleccion(contenedor, datos) {
   const guardarVida = (v) => { try { localStorage.setItem(claveVida, String(v)); } catch {} };
   const olvidarVida = () => { try { localStorage.removeItem(claveVida); } catch {} };
   const elegidas = () => indices.map((k, i) => pasos[i].opciones[k]);
+  const companero = (o, nivel = 1) => (o.companero ? cartaCompanero(porId.get(o.companero), datos.etiquetas, nivel) : '');   // cartita del compañero bajo la carta del poder
+  // Al voltear el poder, el compañero muestra el mismo nivel que la cara visible (la portada cuenta como nivel 1)
+  const nivelCompanero = (v, o, html) => {
+    const c = o.companero && v.closest('.opcion-caja').querySelector('.carta-companero');
+    if (c) c.outerHTML = companero(o, Number(/data-nivel="(\d)"/.exec(html)?.[1] ?? 1));
+  };
 
   function paso(i) {
     ponerAmbiente('seleccion');
@@ -85,7 +92,7 @@ export function iniciarSeleccion(contenedor, datos) {
         <h3>${esc(p.titulo)}</h3>
         <p class="ayuda">Desliza para ver las opciones y elige</p>
         <div class="contador"></div>
-        <div class="opciones">${p.opciones.map((o, k) => tarjetaOpcion(o, k, caras[k])).join('')}</div>
+        <div class="opciones">${p.opciones.map((o, k) => tarjetaOpcion(o, k, caras[k], true, companero(o))).join('')}</div>
         ${i ? '<button type="button" class="btn-sec" data-atras>← Atrás</button>' : ''}
       </div>`;
     const opciones = contenedor.querySelector('.opciones');
@@ -102,11 +109,11 @@ export function iniciarSeleccion(contenedor, datos) {
       const elige = e.target.closest('[data-elegir]');
       if (elige) return elegir(Number(elige.dataset.elegir));
       const v = e.target.closest('.volteo.gira');
-      if (v) voltear(v, caras[indiceCaja(v)]);
+      if (v) { const k = indiceCaja(v); nivelCompanero(v, p.opciones[k], caras[k][voltear(v, caras[k])]); }
     });
     opciones.addEventListener('keydown', (e) => {
       const v = e.target.closest('.volteo.gira');
-      if (v && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); voltear(v, caras[indiceCaja(v)]); }
+      if (v && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); const k = indiceCaja(v); nivelCompanero(v, p.opciones[k], caras[k][voltear(v, caras[k])]); }
     });
     activarContador(contenedor.querySelector('.contador'), opciones);
     ajustarEscala(true);
@@ -132,7 +139,7 @@ export function iniciarSeleccion(contenedor, datos) {
         <button type="button" class="btn-sec" data-reiniciar>Elegir de nuevo</button>
       </div>
       <div class="contador"></div>
-      <div class="opciones">${sel.map((o, k) => tarjetaOpcion(o, k, caras[k], false)).join('')}</div>`;
+      <div class="opciones">${sel.map((o, k) => tarjetaOpcion(o, k, caras[k], false, companero(o))).join('')}</div>`;
     let vida = Math.min(leerVida(), VIDA_INI);   // las cartas arrancan en nivel 1
     let tope = VIDA_INI;                          // máximo según la cara del poder (nivel 1 o 2)
     const vidaEl = contenedor.querySelector('.vida');
@@ -153,6 +160,7 @@ export function iniciarSeleccion(contenedor, datos) {
     contenedor.querySelector('[data-reiniciar]').addEventListener('click', (e) => { indices.length = 0; olvidar(); olvidarVida(); e.target.dispatchEvent(new CustomEvent('heroes:reiniciar', { bubbles: true })); });
     const girar = (v) => {                        // al girar el poder con vida: nivel 2 → +10 de vida (hasta el máximo del nivel 2); vuelta a nivel 1 → -10
       const k = indiceCaja(v), idx = voltear(v, caras[k]);
+      nivelCompanero(v, sel[k], caras[k][idx]);
       if (!sel[k].vida || !sel[k].vida_nivel_2) return;
       if (idx === 1) { tope = VIDA_MAX; vida = Math.min(tope, vida + 10); }
       else { tope = VIDA_INI; vida = Math.min(tope, vida); }

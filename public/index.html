@@ -3,79 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Crónicas de D&D: taberna, cofres y enigmas">
-<title>D&D - Crónicas del Aventurero</title>
+<meta name="description" content="Estás invitado a La Taberna: una aventura de mesa con dados, cartas y monstruos.">
+<meta property="og:title" content="La Taberna · Estás invitado">
+<meta property="og:description" content="Una aventura de mesa con dados, cartas y monstruos. ¿Te sientas con nosotros?">
+<meta property="og:image" content="https://omarcastano.github.io/dnd_app/mapas/imagenes/casa-del-pescador.webp">
+<title>La Taberna · Estás invitado</title>
+<meta name="theme-color" content="#0d0805">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IM+Fell+English:ital@0;1&display=swap">
-<meta name="theme-color" content="#0d0805">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="tienda/css/base.css?v=0.0.225">
-<link rel="stylesheet" href="tienda/css/tienda.css?v=2">
-<link rel="stylesheet" href="tienda/css/puzzles.css?v=5">
-<link rel="stylesheet" href="tienda/css/enigmas-historia.css?v=3">
-<link rel="stylesheet" href="tienda/css/botin.css?v=4">
-<link rel="stylesheet" href="tienda/css/tablas.css">
-<link rel="stylesheet" href="tienda/css/pie.css?v=2">
-<link rel="stylesheet" href="tienda/css/bestiario.css?v=22">
-<link rel="stylesheet" href="tienda/css/mapas.css?v=35">
-<link rel="stylesheet" href="personajes/app/cartas.css?v=10">
-<link rel="stylesheet" href="personajes/app/catalogo.css?v=25">
-<link rel="stylesheet" href="tienda/css/responsive.css?v=2">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="personajes/app/cartas.css?v=11">
+<link rel="stylesheet" href="personajes/app/catalogo.css?v=26">
+<link rel="stylesheet" href="tienda/css/bestiario.css?v=23">
+<link rel="stylesheet" href="invitacion/invitacion.css?v=3">
 </head>
-<body>
+<body class="invitacion">
 
-<canvas id="ambiente" aria-hidden="true"></canvas>
+<!-- Carta de invitación pública. La app completa NO se enlaza desde aquí. Datos en invitacion/teaser.json. -->
+<header class="inv-portada">
+  <p class="inv-antetitulo">Estás invitado a</p>
+  <h1 class="inv-titulo">La Taberna</h1>
+  <p class="inv-subtitulo">Una aventura de mesa con dados, cartas y monstruos</p>
+  <a class="inv-bajar" href="#inv-inicio">Sigue bajando <span aria-hidden="true">↓</span></a>
+</header>
 
-<div data-parte="admin.html"></div>
+<main>
+  <section class="inv-seccion" id="inv-inicio">
+    <article class="inv-pergamino" id="inv-saludo"></article>
+  </section>
 
-<!-- VERSIÓN DE LA APP (visible arriba a la izquierda). OBLIGATORIO: súbela en CADA iteración/cambio que se entregue al usuario (0.0.1 → 0.0.2 …) y actualiza también el ?v= de base.css en este archivo. Así el usuario sabe qué versión está viendo. -->
-<div class="version-app" aria-hidden="true">v0.0.225</div>
+  <section class="inv-seccion">
+    <h2 class="inv-cabecera">Elige tu héroe</h2>
+    <p class="inv-guia">Desliza o usa las flechas para verlos todos. Toca una carta para darle la vuelta.</p>
+    <div class="inv-deslizador">
+      <button type="button" class="inv-mover inv-anterior" data-inv-mover="-1" aria-label="Anterior">‹</button>
+      <div class="inv-carrusel" id="inv-heroes" aria-label="Héroes"></div>
+      <button type="button" class="inv-mover inv-siguiente" data-inv-mover="1" aria-label="Siguiente">›</button>
+    </div>
+    <p class="inv-cuenta" aria-live="polite"></p>
+  </section>
 
-<div data-parte="cabecera.html"></div>
+  <section class="inv-seccion">
+    <h2 class="inv-cabecera">Lo que acecha</h2>
+    <p class="inv-guia">Algunas de las criaturas que os esperan (y hay peores). Desliza para verlas.</p>
+    <div class="inv-deslizador">
+      <button type="button" class="inv-mover inv-anterior" data-inv-mover="-1" aria-label="Anterior">‹</button>
+      <div class="inv-carrusel" id="inv-bestias" aria-label="Bestias"></div>
+      <button type="button" class="inv-mover inv-siguiente" data-inv-mover="1" aria-label="Siguiente">›</button>
+    </div>
+    <p class="inv-cuenta" aria-live="polite"></p>
+  </section>
 
-<!-- TAB: Tienda -->
-<div id="tab-shop" class="tab-content active">
-  <div data-parte="tienda.html"></div>
-</div>
+  <section class="inv-seccion" id="inv-trailer"></section>
 
-<!-- TAB: Cofres de Botin -->
-<div id="tab-loot" class="tab-content">
-  <div data-parte="cofres.html"></div>
-</div>
+  <section class="inv-seccion">
+    <div class="inv-cierre" id="inv-cierre"></div>
+  </section>
+</main>
 
-<!-- TAB: Héroes (catálogo de personajes; código en personajes/app/) -->
-<div id="tab-heroes" class="tab-content tab-heroes">
-  <div data-parte="heroes.html"></div>
-</div>
-
-<!-- TAB: Bestiario (catálogo de enemigos; código en enemigos/) -->
-<div id="tab-bestiario" class="tab-content tab-bestiario">
-  <div data-parte="bestiario.html"></div>
-</div>
-
-<!-- TAB: PNJ (personajes no jugadores; código en pnj/, motor común en personajes/app/combate.js) -->
-<div id="tab-pnj" class="tab-content tab-pnj">
-  <div data-parte="pnj.html"></div>
-</div>
-
-<!-- TAB: Mapas (escenarios del juego: cuántas bestias hay y cómo se recorren) -->
-<div id="tab-mapas" class="tab-content">
-  <div data-parte="mapas.html"></div>
-</div>
-
-<!-- TAB: Enigmas (libro de enigmas: portada con el índice y una vista por enigma) -->
-<div id="tab-puzzles" class="tab-content">
-  <div data-parte="puzzles/cabecera.html"></div>
-  <div class="enigmas-libro">
-    <div data-parte="puzzles/menu.html"></div>
-    <div data-parte="puzzles/cifrado.html"></div>
-    <div data-parte="puzzles/lightsout.html"></div>
-  </div>
-  <div data-parte="puzzles/pie.html"></div>
-</div>
-
-<script type="module" src="tienda/js/main.js?v=33"></script>
-
+<script type="module" src="invitacion/invitacion.js?v=2"></script>
 </body>
 </html>

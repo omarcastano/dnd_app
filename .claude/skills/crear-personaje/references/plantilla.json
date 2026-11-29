@@ -177,13 +177,7 @@
       "id": "don-uno",
       "tipo": "ilustrada",
       "nombre": "Don Uno",
-      "descripcion": "Descripción del don (una vez por tablero de mazmorra...).",
-      "tabla": [
-        {
-          "rango_d20": "12+",
-          "resultado": "Resultado del don"
-        }
-      ]
+      "descripcion": "Descripción del don (una vez por tablero de mazmorra...). Siempre se aplica: sin tirada de d20."
     },
     {
       "id": "don-dos",

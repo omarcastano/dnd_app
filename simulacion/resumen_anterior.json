@@ -1,61 +1,68 @@
 {
  "formato": 2,
- "generado": "2026-11-24 21:25",
- "ejecuciones": 2000,
- "equipos": 143,
- "completa": 0.3104,
- "completa_4": 0.308,
- "completa_5": 0.3173,
+ "generado": "2026-11-29 10:39",
+ "ejecuciones": 300,
+ "equipos": 9100,
+ "completa": 0.1866,
+ "completa_4": 0.1853,
+ "completa_5": 0.1873,
  "superado": [
-  0.9922,
-  0.9098,
-  0.5886,
-  0.4484
+  0.994,
+  0.854,
+  0.4779,
+  0.3049
  ],
  "supervivencia": [
-  0.9728,
-  0.8496,
-  0.4864,
-  0.3737
+  0.9655,
+  0.7684,
+  0.388,
+  0.2489
  ],
  "monedas": [
-  16.173,
-  22.418,
-  20.413,
-  19.623
+  14.554,
+  19.64,
+  15.766,
+  13.244
  ],
  "items": [
-  10.77,
-  14.652,
-  12.134,
-  12.438
+  10.739,
+  13.861,
+  9.975,
+  8.771
  ],
  "por_clase": {
-  "druida": 0.6606,
-  "guerrero": 0.6756,
-  "paladin": 0.6709,
-  "picaro": 0.6716,
-  "sacerdote": 0.674
+  "berserker": 0.671,
+  "cazador": 0.5613,
+  "cazadora-de-dragones": 0.5851,
+  "chamana": 0.6738,
+  "druida": 0.5644,
+  "guerrero": 0.5935,
+  "mago": 0.5605,
+  "nigromante": 0.5585,
+  "paladin": 0.595,
+  "picaro": 0.5991
  },
  "por_rol": {
-  "dps": 0.6669,
-  "tank": 0.7875,
-  "ladrón": 0.6706,
-  "healer": 0.6885,
-  "soporte": 0.6342
+  "tank": 0.6802,
+  "healer": 0.638,
+  "dps": 0.592,
+  "ladrón": 0.5959
  },
  "por_heroe": {
-  "druida-dps": 0.6344,
-  "guerrero-tank": 0.7704,
-  "paladin-dps": 0.5994,
-  "picaro-dps": 0.6726,
-  "picaro-ladrón": 0.6706,
-  "paladin-healer": 0.6496,
-  "guerrero-dps": 0.6137,
-  "paladin-tank": 0.8104,
-  "druida-healer": 0.7112,
-  "sacerdote-dps": 0.7038,
-  "sacerdote-healer": 0.6965,
-  "sacerdote-soporte": 0.6342
+  "berserker-tank": 0.671,
+  "cazador-dps": 0.5613,
+  "cazadora-de-dragones-dps": 0.5851,
+  "chamana-healer": 0.6738,
+  "druida-dps": 0.5503,
+  "druida-healer": 0.5936,
+  "guerrero-dps": 0.5645,
+  "mago-dps": 0.5605,
+  "nigromante-dps": 0.5585,
+  "paladin-dps": 0.5365,
+  "paladin-healer": 0.5735,
+  "picaro-dps": 0.6024,
+  "picaro-ladrón": 0.5959,
+  "guerrero-tank": 0.6535,
+  "paladin-tank": 0.7408
  }
 }

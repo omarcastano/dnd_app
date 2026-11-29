@@ -41,20 +41,20 @@
           "subtitulo": "Conjuro de sanación"
         }
       ],
-      "descripcion": "No atacas: tus habilidades básicas curan a un aliado (o a ti). Con 11-16 limpias a tantos aliados como indique la habilidad (puedes ser tú): pierden veneno, sangrado, miedo y cualquier otro estado; quien no tenga ninguno ignora el próximo que le pongan en este combate (no quita la maldición de la Resurrección Maldita). Con 17+ un aliado caído en este combate vuelve con la mitad de su vida máxima; si nadie ha caído, curas a un aliado tantos puntos como indique.",
+      "descripcion": "Con 11-19 limpias a todos los aliados (incluida tú) de veneno, sangrado, miedo y cualquier otro estado, y todos los caídos en este combate vuelven con tantos puntos de vida como indique la habilidad (no quita la maldición de la Resurrección Maldita). Con 20+ un aliado (o tú) recupera toda su vida.",
       "tabla": [
         {
-          "rango_d20": "11-16",
+          "rango_d20": "11-19",
           "nombre": "Exorcismo Ancestral",
-          "valor": 2,
-          "subtitulo": "Limpia estados de aliados",
+          "valor": 4,
+          "subtitulo": "Limpia y revive a todos",
           "rol": "apoyo"
         },
         {
-          "rango_d20": "17+",
+          "rango_d20": "20+",
           "nombre": "Retorno de los Antepasados",
-          "valor": 4,
-          "subtitulo": "Revive a un aliado caído",
+          "valor": "Toda",
+          "subtitulo": "Cura toda la vida de un aliado",
           "rol": "sanacion"
         }
       ]
@@ -78,20 +78,20 @@
           "subtitulo": "Conjuro de sanación"
         }
       ],
-      "descripcion": "No atacas: tus habilidades básicas curan a un aliado (o a ti). Con 11-16 limpias a tantos aliados como indique la habilidad (puedes ser tú): pierden veneno, sangrado, miedo y cualquier otro estado; quien no tenga ninguno ignora el próximo que le pongan en este combate (no quita la maldición de la Resurrección Maldita). Con 17+ un aliado caído en este combate vuelve con la mitad de su vida máxima; si nadie ha caído, curas a un aliado tantos puntos como indique.",
+      "descripcion": "Con 11-16 limpias a todos los aliados (incluida tú): pierden veneno, sangrado, miedo y cualquier otro estado (no quita la maldición de la Resurrección Maldita). Con 17+ todos los aliados caídos en este combate vuelven con tantos puntos de vida como indique la habilidad; si nadie ha caído, curas a un aliado esos mismos puntos.",
       "tabla": [
         {
           "rango_d20": "11-16",
           "nombre": "Rito de Limpieza",
-          "valor": 1,
-          "subtitulo": "Limpia estados de aliados",
+          "valor": "Todos",
+          "subtitulo": "Limpia a todos los aliados",
           "rol": "apoyo"
         },
         {
           "rango_d20": "17+",
           "nombre": "Llamada del Ancestro",
           "valor": 3,
-          "subtitulo": "Revive a un aliado caído",
+          "subtitulo": "Revive a todos los caídos",
           "rol": "sanacion"
         }
       ]
@@ -115,7 +115,7 @@
           "subtitulo": "Conjuro de sanación"
         }
       ],
-      "descripcion": "No atacas: tus habilidades básicas curan a un aliado (o a ti). Con 11-16 das fuerza a un aliado (no a ti): su siguiente ataque que acierte en este combate hace tantos puntos de daño extra como indique la habilidad (no se acumula). Con 17+ un aliado caído en este combate brota de la tierra con la mitad de su vida máxima; si nadie ha caído, cada aliado (incluida tú) se cura tantos puntos como indique.",
+      "descripcion": "Con 11-16 das fuerza a un aliado (no a ti): su siguiente ataque que acierte en este combate hace tantos puntos de daño extra como indique la habilidad (no se acumula). Con 17+ un aliado caído en este combate brota de la tierra con la mitad de su vida máxima; si nadie ha caído, cada aliado (incluida tú) se cura tantos puntos como indique.",
       "tabla": [
         {
           "rango_d20": "11-16",
@@ -152,7 +152,7 @@
           "subtitulo": "Conjuro de sanación"
         }
       ],
-      "descripcion": "No atacas: tus habilidades básicas curan a un aliado (o a ti). Con 11-16 das fuerza a un aliado (no a ti): su siguiente ataque que acierte en este combate hace tantos puntos de daño extra como indique la habilidad (no se acumula). Con 17+ un aliado caído en este combate brota de la tierra con la mitad de su vida máxima; si nadie ha caído, cada aliado (incluida tú) se cura tantos puntos como indique.",
+      "descripcion": "Con 11-16 das fuerza a un aliado (no a ti): su siguiente ataque que acierte en este combate hace tantos puntos de daño extra como indique la habilidad (no se acumula). Con 17+ un aliado caído en este combate brota de la tierra con la mitad de su vida máxima; si nadie ha caído, cada aliado (incluida tú) se cura tantos puntos como indique.",
       "tabla": [
         {
           "rango_d20": "11-16",
@@ -187,13 +187,7 @@
       ],
       "tipo": "ilustrada",
       "nombre": "Tótem de Raíces",
-      "descripcion": "La chamana clava su bastón en la tierra y brota un tótem de raíces que alimenta a todo el grupo. Una vez por cada tablero de mazmorra y durante un combate, tira un d20: con 12 o más, hasta que termine la batalla, al final de cada ronda todos los aliados que sigan en pie (incluida tú) recuperan 1 punto de vida.",
-      "tabla": [
-        {
-          "rango_d20": "12+",
-          "resultado": "Hasta el final de la batalla, todos los aliados en pie recuperan 1 punto de vida al final de cada ronda"
-        }
-      ]
+      "descripcion": "La chamana clava su bastón en la tierra y brota un tótem de raíces que alimenta a todo el grupo. Una vez por cada tablero de mazmorra y durante un combate, hasta que termine la batalla, al final de cada ronda todos los aliados que sigan en pie (incluida tú) recuperan 1 punto de vida."
     }
   ],
   "seleccion": [
@@ -248,7 +242,7 @@
         {
           "etiqueta": "Tótem de Raíces",
           "efecto": "raices",
-          "detalle": "Con 12 o más, todos recuperan 1 de vida cada ronda",
+          "detalle": "Toda la batalla, todos recuperan 1 de vida cada ronda",
           "cartas": [
             "totem-de-raices"
           ]

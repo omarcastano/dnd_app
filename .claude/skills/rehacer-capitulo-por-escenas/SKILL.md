@@ -216,8 +216,8 @@ La interfaz (una carta por escena que entra deslizando, el mapa arriba y el text
 10. **Versiones** (CLAUDE.md): sube
     - `const V = '?v=N'` de `mapas.js`, porque el JSON se pide con ese `?v=`;
     - `mapas.js?v=` en `main.js`;
-    - `main.js?v=` en `index.html`, si cambió `main.js`;
-    - `.version-app` y `base.css?v=` en `index.html`.
+    - `main.js?v=` en `mesa-k7q2.html`, si cambió `main.js`;
+    - `.version-app` y `base.css?v=` en `mesa-k7q2.html`.
 
     Usa la misma URL en todos los imports.
 11. **Pruebas:**

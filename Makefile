@@ -4,6 +4,7 @@ PY := .venv/bin/python
 
 .PHONY: run setup audio-setup audio audio-borrador audio-final guiones validar-guion check cartas catalogo simular probar probar-enigmas check-css
 
+# Invitación en http://localhost:$(PORT)/ y la app completa en /mesa-k7q2.html
 run:
 	python3 -m http.server $(PORT) -d public
 
@@ -37,7 +38,7 @@ validar-guion:
 check:
 	python3 public/personajes/validar.py $(CLASE)
 
-# Sitio completo sin caché (pestaña Héroes = catálogo de cartas): http://localhost:8081
+# Sitio completo sin caché: invitación en http://localhost:8081, la app en http://localhost:8081/mesa-k7q2.html
 catalogo:
 	python3 public/personajes/servidor.py 8081
 

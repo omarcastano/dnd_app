@@ -6,7 +6,7 @@
 <script type="module">
 // Dibuja todas las caras de una clase y mide si algún texto se desborda o queda recortado. Resultado en #resultado (JSON).
 import { normalizar } from '/personajes/app/datos.js';
-import { carasDeCarta } from '/personajes/app/cartas.js';
+import { carasDeCarta, cartaCompanero } from '/personajes/app/cartas.js';
 const id = new URLSearchParams(location.search).get('clase');
 const problemas = [];
 // ¿algún ancestro (sin llegar a la carta) hace scroll? Entonces el desborde de este elemento es aceptable
@@ -20,7 +20,8 @@ try {
   const d = normalizar(id, await (await fetch(`clases/${id}/${id}.json`)).json());
   await document.fonts.ready;
   for (const c of d.cartas) {
-    carasDeCarta(c, d.etiquetas).forEach((html, i) => {
+    const caras = c.tipo === 'companero' ? [1, 2].map((n) => cartaCompanero(c, d.etiquetas, n)) : carasDeCarta(c, d.etiquetas);   // compañero: una cara por nivel
+    caras.forEach((html, i) => {
       const t = document.createElement('div'); t.innerHTML = html; document.body.append(t);
       const cara = t.firstElementChild;
       const donde = (el) => `${c.id} cara ${i + 1} · ${el.className || el.tagName.toLowerCase()}`;

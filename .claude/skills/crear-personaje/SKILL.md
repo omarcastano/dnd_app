@@ -51,12 +51,12 @@ Antes de proponer poderes, dones, habilidades o reglas, **lee los JSON de todos 
 El usuario da siempre una **descripción** (rasgos, ropa, colores, objeto/arma, temática). **Nunca esperes ni pidas una foto o imagen de referencia** (regla del usuario: las fotos daban imágenes poco fieles); todas las imágenes salen de la descripción con txt2img. Pide solo lo que falte (y comprueba las armas contra la tienda, sección 1c) y no puedas decidir con criterio propio: nombre de la clase, **qué personajes hay (sección 1d)**, raza(s), temática de los 2 poderes y de los 2 dones. Si dejan libertad, propón todo coherente y avanza.
 
 ## 1b. Variante de tres roles (referencia: Paladín)
-Por defecto la clase tiene **2 poderes y 2 dones** (Druida). Si el usuario pide **tres roles** (tanque / sanador / DPS u otra terna), o la descripción lo implica, sigue el **Paladín** (`clases/paladin/paladin.json`): **un rol = un poder (niveles 1 y 2)** y el paso 2 pasa a ser "Elige tu poder" con 3 opciones. Hay **3 dones** (el paladín: *Plegaria de Resurrección* con tabla d20, *Égida Inquebrantable* y *Furia Divina* con `nombre_habilidad` y sin tabla). Todo lo demás es igual:
+Por defecto la clase tiene **2 poderes y 2 dones** (Druida). Si el usuario pide **tres roles** (tanque / sanador / DPS u otra terna), o la descripción lo implica, sigue el **Paladín** (`clases/paladin/paladin.json`): **un rol = un poder (niveles 1 y 2)** y el paso 2 pasa a ser "Elige tu poder" con 3 opciones. Hay **3 dones** (el paladín: *Plegaria de Resurrección*, *Égida Inquebrantable* y *Furia Divina*; ninguno tira dado, ver sección 2). Todo lo demás es igual:
 
 | | 2 poderes (Druida) | 3 roles (Paladín) |
 |---|---|---|
 | Cartas `tabla` | 4 | 6 (3 roles × 2 niveles) |
-| Cartas `ilustrada` (dones) | 2 | 3 (1 con tabla d20, 2 con `nombre_habilidad`) |
+| Cartas `ilustrada` (dones) | 2 | 3 (sin tirada; con o sin `nombre_habilidad`) |
 | Opciones en "Elige tu poder" y "Elige tu don" | 2 y 2 | 3 y 3 |
 | Ataques básicos (mismos nombres y valores; umbral por rol, ver 2b) | 4 | 4 |
 | Habilidades especiales | 8 | 12 |
@@ -72,7 +72,7 @@ Cómo se diferencian los roles en el paladín (copia el patrón; los números ex
 Si los roles son otros, aplica la misma lógica según su función. El catálogo ya admite 3 opciones por paso (carrusel); no hay que tocar código.
 
 ## 1c. Armas: solo las de la tienda (regla obligatoria)
-Las armas que puede usar un personaje son **únicamente las que se venden en la tienda** (`public/index.html` → datos en `public/tienda/js/datos/tienda.js`, grupo `"Armas"`). **No inventes armas** (ni "martillo rúnico", "katana", etc.). Lee la lista actual del archivo cada vez (puede cambiar):
+Las armas que puede usar un personaje son **únicamente las que se venden en la tienda** (`public/mesa-k7q2.html` → datos en `public/tienda/js/datos/tienda.js`, grupo `"Armas"`). **No inventes armas** (ni "martillo rúnico", "katana", etc.). Lee la lista actual del archivo cada vez (puede cambiar):
 ```bash
 sed -n '/name: "Armas"/,/items:/p' public/tienda/js/datos/tienda.js     # nombre, unidades, precio, daño (+), manos
 ```
@@ -101,7 +101,7 @@ Parte de `references/plantilla.json` (copia fiel del esquema del druida con marc
 | `clase` | 1 | `nombre`, `reglas` (habilidades de clase: **bonificaciones o mecánicas propias, nunca restricciones evidentes**; no hay tope, las que hagan sentido), `armas` (**de la tienda**, ver 1c; **sin tope de 2**) |
 | Cartas `personaje` | 1-2 | Hombre y/o mujer según lo dictado (sección 1d; cada una con su `raza`, que puede ser distinta; `reglas_raza` = habilidades de raza, **las que hagan sentido, sin tope de 2**), con `descripcion` (~160-180 caracteres, ver 3b) **y `narracion`** (el mp3 de esa descripción, sección 3b) |
 | Cartas `tabla` | 4 | 2 poderes × niveles 1 y 2. id `<poder>-nivel-<n>` |
-| Cartas `ilustrada` | 2 | Los 2 dones. Uno con `tabla` d20 (solo la fila `12+` con el efecto; 1-11 no se muestra, "una vez por tablero de mazmorra"); el otro con `nombre_habilidad` y sin tabla |
+| Cartas `ilustrada` | 2 | Los 2 dones, "una vez por tablero de mazmorra". **Regla del usuario: un don siempre se aplica, nunca pide tirar un d20 y sacar 12+** (sin `tabla`; y sin escribir «sin tirar dados», es obvio). Solo se conservan dados que sean la mecánica propia del don (p. ej. el 2d6 «pareja» de *Frenesí* del Berserker o el 1d4 de *El Curandero*). Pueden llevar `nombre_habilidad` |
 | `seleccion` | 3 pasos | "¿Quién eres?" (Hombre/Mujer, o una sola opción si solo hay uno) → "Elige tu poder" (2 opciones, `portada: true`, cartas nivel-1 y nivel-2) → "Elige tu don" (2 opciones) |
 
 Cada carta `tabla`: `ataques` = **2 ataques básicos por nivel** (umbrales según el rol, sección 2b; subtítulo "Conjuro de ataque" o equivalente) y `tabla` = **2 habilidades especiales** (sin fila «No ocurre nada»). Los ataques básicos del nivel tienen **los mismos nombres y valores en todos los poderes** (mismo icono, se genera una vez); solo el umbral d20 cambia por rol. Totales por clase base: **4 ataques básicos + 8 habilidades especiales = 12 iconos** (16 con tres roles).
@@ -185,7 +185,7 @@ make audio ARGS="public/personajes/clases/<clase>/<clase>.json --id <id-carta>"
 Cada valor de `efecto` en `seleccion` necesita una función en `efectos.js` (ver `references/efectos.md`, con los patrones del druida: partículas, aura, tema de pantalla final y ambiente). Tema/paleta acorde a la temática de cada poder.
 1. Crear `public/personajes/clases/<clase>/{<clase>.json,efectos.js,efectos.css,imagenes/...}`.
 2. Registrar en `public/personajes/clases.json`: añadir `{ "id": "<clase>", "efectos": true }` (mantén el resto).
-3. No tocar `public/index.html` ni `app/`: el catálogo carga cada clase de `clases.json` y permite elegir personajes desde ahí.
+3. No tocar `public/mesa-k7q2.html` ni `app/`: el catálogo carga cada clase de `clases.json` y permite elegir personajes desde ahí.
 
 ## 5. Textos que no caben (referencia: Bastión Sagrado del Paladín)
 Las cartas miden 306×572 px y recortan lo que sobra. **Regla: si un texto no cabe, que sea scrollable; no lo recortes ni lo acortes si perdería claridad** (se prioriza la explicación clara de las habilidades). Patrón ya iterado en el paladín: en *Bastión Sagrado* la descripción larga hace scroll **solo en su párrafo** (`.bloque.especial .desc-p { max-height: 5.4em; overflow-y: auto; scrollbar-width: thin }` en `public/personajes/app/cartas.css`), mientras los ataques y las filas de la tabla quedan siempre visibles y nada se solapa. Imítalo: scrollea **el párrafo largo**, no la carta entera ni las filas.

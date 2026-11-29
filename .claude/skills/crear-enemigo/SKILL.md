@@ -140,7 +140,7 @@ El audio narra **la descripción y la habilidad** («… Habilidad, Sangrado. Si
 - **Sonido de muerte**: comprueba que el archivo de `sonido_muerte` existe y se sirve (`curl -I`); en el navegador suena al dejar la vida en 0.
 - **Robo**: `captura_bestiario.py --enemigo <id> --robar --salida …` debe mostrar el `texto` del enemigo y un objeto marcado como robado.
 - **Botín**: derrota al enemigo (`captura_bestiario.py --enemigo <id> --derrotar --salida …`) y comprueba que aparece «Derrotado» y un botín. Su nivel debe tener `botin` con pesos que sumen 100.
-- **Sube la versión visible**: `.version-app` en `public/index.html` (`0.0.N`) y el `?v=` de `base.css`; si tocaste `bestiario.css`, también su `?v=`. Una subida por iteración entregada.
+- **Sube la versión visible**: `.version-app` en `public/mesa-k7q2.html` (`0.0.N`) y el `?v=` de `base.css`; si tocaste `bestiario.css`, también su `?v=`. Una subida por iteración entregada.
 - No hagas commit ni despliegue salvo que lo pidan.
 
 ## 7. Resumen final al usuario

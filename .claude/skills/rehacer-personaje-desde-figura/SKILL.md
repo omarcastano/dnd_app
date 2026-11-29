@@ -48,7 +48,7 @@ Revisa el JSON entero, no solo `raza`:
 Si cambiaste las `descripcion` de los personajes hay que **regenerar su narración** (el audio narra esa descripción): con ComfyUI apagado (`parar_comfyui.sh`), `asegurar_voz.sh` y luego `make audio ARGS="public/personajes/clases/<clase>/<clase>.json --id <id-carta>"` por cada carta. No puedes oírlos: pide al usuario que los escuche.
 
 ## 6. Cierre
-1. **Sube la versión** en `public/index.html` (`.version-app` y `?v=` de `base.css`, +1 en cada iteración entregada).
+1. **Sube la versión** en `public/mesa-k7q2.html` (`.version-app` y `?v=` de `base.css`, +1 en cada iteración entregada).
 2. `make check CLASE=<clase>` → 0 errores, 0 avisos. Intenta `revisar_desbordes.py <clase>`; si Chrome no devuelve resultado, dilo y pide mirar el dorso de las cartas (los textos nuevos pueden ser más largos).
 3. `parar_comfyui.sh` al terminar. No hagas commit salvo que lo pidan.
 4. Resumen breve: qué imágenes se cambiaron y cuáles quedan como alternativas en el scratchpad, qué reglas/textos se ajustaron, qué no se pudo verificar (audio, desbordes) y qué decisiones quedan abiertas (apellidos, nombre de la raza en inglés).

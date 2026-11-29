@@ -14,6 +14,6 @@ class SinCache(SimpleHTTPRequestHandler):
 
 
 puerto = int(sys.argv[1]) if len(sys.argv) > 1 else 8081
-raiz = Path(__file__).resolve().parent.parent  # public/: el catálogo es la pestaña Héroes de index.html
+raiz = Path(__file__).resolve().parent.parent  # public/: el catálogo es la pestaña Héroes de mesa-k7q2.html
 print(f'Sitio (pestaña Héroes) en http://localhost:{puerto}')
 ThreadingHTTPServer(('', puerto), partial(SinCache, directory=str(raiz))).serve_forever()

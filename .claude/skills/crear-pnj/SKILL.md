@@ -89,7 +89,7 @@ No escribas `narracion` a mano. Valida: `python3 -c "import json;json.load(open(
 - Capturas (servidor sin caché, en serie, **nunca en paralelo**: comparten un archivo temporal):
   `python3 .claude/skills/crear-enemigo/scripts/captura_bestiario.py --pnj <id> --salida <scratchpad>/frente.png`, luego `--dorso` y `--robar`. Míralas con Read: frente (¿cara visible, ▶?), panel sin ningún texto de lo que dice el PNJ, dorso (todo cabe sin recortes: descripción, reacción, trato con «d20 N+» o sin él si `tirada: false`, ataques; si desborda, acorta textos, nunca encojas la letra) y robo con su texto; el panel debe ser igual que el de una bestia.
 - `make check-css` y `make probar` (la pestaña `pnj` está en las pruebas; si cambia a propósito, `ACTUALIZAR=1`).
-- **Sube la versión visible** (`.version-app` y `?v=` de `base.css` en `public/index.html`). No hagas commit ni despliegue salvo que lo pidan.
+- **Sube la versión visible** (`.version-app` y `?v=` de `base.css` en `public/mesa-k7q2.html`). No hagas commit ni despliegue salvo que lo pidan.
 
 ## 6. Resumen al usuario
 Por cada PNJ: nombre, oficio, nivel con su vida (4/5/6) y daño (de `mostrar_tablas.py`), reacción (y por qué esa), saludo, últimas palabras, trato (con su cifra o la prueba sin tirada, y qué da), qué retratos descartaste, la frase de su voz y que no pudiste escuchar los audios. Señala lo que decidiste tú (nivel, nombre, oficio) para que lo corrija.
