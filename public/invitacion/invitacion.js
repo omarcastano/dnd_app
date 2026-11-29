@@ -108,12 +108,31 @@ function carrusel(hoja) {
   pintar();
 }
 
+// Texto de la carta que no se lee bien: al tocarlo se abre entero en una ventana (el mismo visor de la pestaña Héroes, estilos de catalogo.css)
+function abrirVisor(ev) {
+  if (ev.target.closest('.visor')) return false;
+  const clic = ev.target.closest('.inv-ficha .bloque, .inv-ficha .pergamino');
+  const caja = clic?.closest('.cuerpo-p') ?? clic;
+  if (!caja) return false;
+  ev.stopPropagation();
+  const visor = document.createElement('div');
+  visor.className = 'visor';
+  visor.innerHTML = `<div class="visor-caja ${caja.className}">${caja.innerHTML}</div><button class="btn-pri visor-cerrar" type="button">Cerrar</button>`;
+  const cerrar = () => { visor.remove(); document.body.classList.remove('visor-abierto'); removeEventListener('keydown', tecla); };
+  const tecla = (e) => { if (e.key === 'Escape') cerrar(); };
+  visor.addEventListener('click', (e) => { if (e.target === visor || e.target.closest('.visor-cerrar')) cerrar(); });
+  addEventListener('keydown', tecla);
+  document.body.classList.add('visor-abierto');
+  document.body.append(visor);
+  return true;
+}
+
 async function iniciar() {
   escalar();
   addEventListener('resize', escalar);
   // Narraciones y volteo de cartas por delegación
   document.addEventListener('click', (ev) => {
-    if (atenderNarracion(ev)) return;
+    if (atenderNarracion(ev) || abrirVisor(ev)) return;
     const carta = ev.target.closest('.volteo.gira');
     if (carta) { const giro = Number(carta.dataset.giro ?? 0) + 1; carta.dataset.giro = giro; carta.style.setProperty('--giro', giro); }
   });
