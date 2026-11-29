@@ -5,6 +5,8 @@ description: Crea una clase de personaje completa para el juego de D&D de La Tab
 
 # Crear una clase de personaje
 
+> **GPU: cada modelo se carga una sola vez.** Si hay varios personajes, trabaja por fases: primero TODAS las imágenes en un solo `generar_imagen.py --lote` (ComfyUI mantiene Qwen-Image cargado), luego `parar_comfyui.sh` una vez, luego TODOS los audios en una sola ejecución (la narración va en batch, `LOTE_QWEN` en `narracion/generar_audio.py`). Nunca alternar imagen → audio por personaje.
+
 Hay **dos clases de referencia** ya iteradas (más las demás clases existentes, que se revisan en la sección 0b); léelas siempre (JSON, `efectos.js`/`efectos.css` y mira sus imágenes con Read) antes de crear nada y úsalas como contexto:
 - **Druida** (`public/personajes/clases/druida/`): plantilla base de **2 poderes + 2 dones** (18 imágenes).
 - **Paladín** (`public/personajes/clases/paladin/`): referencia de **3 roles** (tanque / sanador / DPS), de descripciones claras y de texto largo con scroll (24 imágenes).

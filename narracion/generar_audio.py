@@ -119,29 +119,57 @@ def con_sonido(voz, sample_rate, ruta, hueco=0.4, fundido=1.2, db=-3.0):
     return np.concatenate([efecto, np.zeros(int(hueco * sample_rate), dtype="float32"), voz])
 
 
-def generar_qwen(cartas, carpeta_salida, base):
+LOTE_QWEN = 8  # textos por batch en la GPU (Qwen3-TTS acepta listas)
+
+
+def generar_qwen(cartas, carpeta_salida, base, al_terminar_lote=None):
+    """Narra con la narradora de Qwen3-TTS. `cartas` puede traer su propia carpeta en `_carpeta`.
+    Carga el modelo una vez y genera en lotes de LOTE_QWEN textos de longitud parecida."""
     import numpy as np
     import torch  # pesado: solo se importa con este motor
     from qwen_tts import Qwen3TTSModel
 
-    carpeta_salida.mkdir(parents=True, exist_ok=True)
+    trabajos = []
+    for carta in cartas:
+        texto = texto_de(carta)
+        if texto:
+            trabajos.append((carta, Path(carta.get("_carpeta", carpeta_salida)), texto))
+    if not trabajos:
+        return
+    trabajos.sort(key=lambda t: len(t[2]))  # longitudes parecidas = menos relleno en el batch
     modelo = Qwen3TTSModel.from_pretrained(MODELO_QWEN, device_map="cuda:0", dtype=torch.bfloat16)
     referencia = modelo.create_voice_clone_prompt(
         ref_audio=str(VOZ_REF / "narradora.wav"), ref_text=(VOZ_REF / "narradora.txt").read_text(encoding="utf-8").strip()
     )
-    for carta in cartas:
-        texto = texto_de(carta)
-        if not texto:
-            continue
+    i, tam = 0, LOTE_QWEN
+    while i < len(trabajos):
+        lote = trabajos[i : i + tam]
         torch.manual_seed(1234)
-        ondas, sample_rate = modelo.generate_voice_clone(text=texto, language="Spanish", voice_clone_prompt=referencia)
-        ruta = carpeta_salida / f"{carta['id']}.mp3"
-        voz = np.asarray(ondas[0], dtype="float32").reshape(-1)
-        if carta.get("sonido"):  # ruta relativa a la carpeta del JSON
-            voz = con_sonido(voz, sample_rate, base / carta["sonido"])
-        with AudioFile(str(ruta), "w", sample_rate, 1, quality="128 kbps") as salida_audio:
-            salida_audio.write(voz.reshape(1, -1))
-        print(f"Generado: {ruta}")
+        try:
+            ondas, sample_rate = modelo.generate_voice_clone(
+                text=[t for _, _, t in lote], language=["Spanish"] * len(lote), voice_clone_prompt=referencia * len(lote)
+            )
+        except torch.OutOfMemoryError:
+            if tam == 1:
+                raise
+            torch.cuda.empty_cache()
+            tam = max(1, tam // 2)  # textos largos: lote más pequeño
+            print(f"Sin memoria: lotes de {tam}", flush=True)
+            continue
+        i += len(lote)
+        rutas = []
+        for (carta, carpeta, _), onda in zip(lote, ondas):
+            carpeta.mkdir(parents=True, exist_ok=True)
+            ruta = carpeta / f"{carta['id']}.mp3"
+            voz = np.asarray(onda, dtype="float32").reshape(-1)
+            if carta.get("sonido"):  # ruta relativa a la carpeta del JSON
+                voz = con_sonido(voz, sample_rate, base / carta["sonido"])
+            with AudioFile(str(ruta), "w", sample_rate, 1, quality="128 kbps") as salida_audio:
+                salida_audio.write(voz.reshape(1, -1))
+            rutas.append(ruta)
+            print(f"Generado: {ruta}", flush=True)
+        if al_terminar_lote:
+            al_terminar_lote(rutas)
 
 
 async def generar(cartas, voz, estilo, carpeta_salida):
@@ -205,17 +233,14 @@ def generar_final():
     if not lista:
         print("No hay audios pendientes de voz final.")
         return
-    from collections import defaultdict
-    por_carpeta = defaultdict(list)
+    cartas = []
     for p in lista:
-        carta = {"id": p["id"], "descripcion": p["texto"]}
+        carta = {"id": p["id"], "descripcion": p["texto"], "_carpeta": str(Path(p["ruta"]).parent)}
         if p.get("sonido"):
             carta["sonido"] = p["sonido"]
-        por_carpeta[str(Path(p["ruta"]).parent)].append(carta)
-    print(f"Voz final para {len(lista)} audios…")
-    for carpeta, cartas in por_carpeta.items():
-        generar_qwen(cartas, Path(carpeta), Path("."))
-        quitar_pendientes([Path(carpeta) / f"{c['id']}.mp3" for c in cartas])
+        cartas.append(carta)
+    print(f"Voz final para {len(lista)} audios (lotes de {LOTE_QWEN})…", flush=True)
+    generar_qwen(cartas, Path("."), Path("."), al_terminar_lote=quitar_pendientes)  # se puede retomar
     print(f"Quedan pendientes: {len(leer_pendientes())}")
 
 

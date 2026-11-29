@@ -5,6 +5,8 @@ description: Crea un enemigo (bestia) para el Bestiario de La Taberna a partir d
 
 # Crear un enemigo (Bestiario)
 
+> **GPU: cada modelo se carga una sola vez.** Si hay varios personajes, trabaja por fases: primero TODAS las imágenes en un solo `generar_imagen.py --lote` (ComfyUI mantiene Qwen-Image cargado), luego `parar_comfyui.sh` una vez, luego TODOS los audios en una sola ejecución (la narración va en batch, `LOTE_QWEN` en `narracion/generar_audio.py`). Nunca alternar imagen → audio por personaje.
+
 Entradas del usuario: **nivel** (1-7), **nombre** y **foto(s)** de la figura (ruta; a veces dos ángulos). Si falta algo, pregúntalo; si deja libertad (tipo, habilidad, descripción), propón todo coherente y avanza.
 
 ## 0. Principios (del trabajo ya hecho con el usuario; respétalos)
