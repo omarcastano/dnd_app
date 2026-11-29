@@ -1,6 +1,6 @@
 ---
 name: crear-personaje
-description: Crea una clase de personaje completa para el juego de D&D de La Taberna (JSON, imágenes generadas con Gemini (Antigravity) o, de respaldo, Qwen-Image local, narraciones de audio con Qwen3-TTS local, efectos, registro en el catálogo (pestaña Héroes)), usando la clase Druida como plantilla exacta. Úsala cuando el usuario pida crear/añadir un personaje, clase o héroe nuevo, ya sea desde una descripción detallada o desde una imagen de referencia.
+description: Crea una clase de personaje completa para el juego de D&D de La Taberna (JSON, imágenes generadas con Qwen-Image 2512 local, narraciones de audio con Qwen3-TTS local, efectos, registro en el catálogo (pestaña Héroes)), usando la clase Druida como plantilla exacta. Úsala cuando el usuario pida crear/añadir un personaje, clase o héroe nuevo, siempre a partir de una descripción escrita (nunca de una foto).
 ---
 
 # Crear una clase de personaje
@@ -18,7 +18,7 @@ Toda clase nueva replica su estructura, cantidad de cartas y convención de imá
 2. **Etapa de imágenes** (sección 3): asegura ComfyUI, genera **todas** las imágenes y, al terminar, **apágalo** con `bash .claude/skills/crear-personaje/scripts/parar_comfyui.sh`.
 3. **Etapa de audio** (sección 3b, obligatoria; solo con ComfyUI apagado): genera un mp3 por cada carta de personaje. El audio se enlaza en el JSON (`narracion`) y se reproduce desde el medallón ▶ del frente de la carta.
 4. Efectos y registro en `clases.json` (sección 4), desbordes (sección 5) y verificación (sección 6).
-**Imágenes y audio van siempre por separado, nunca a la vez: los dos modelos no caben juntos en la GPU de 12 GB** (medido: con SDXL cargado en ComfyUI la GPU está en ~9,2 GB y quedan ~3 GB libres; el audio necesita ~6 GB). Una etapa, se libera la GPU, la otra. No arranques ComfyUI mientras generas audios, ni lances audios mientras ComfyUI esté encendido.
+**Imágenes y audio van siempre por separado, nunca a la vez: los dos modelos no caben juntos en la GPU de 12 GB** (medido: con Qwen-Image cargado en ComfyUI la GPU está en ~10-11 GB; el audio necesita ~6-9 GB en batch). Una etapa, se libera la GPU, la otra. No arranques ComfyUI mientras generas audios, ni lances audios mientras ComfyUI esté encendido.
 No des la clase por terminada sin sus 2 narraciones: una carta de personaje sin audio es una clase incompleta.
 
 ## 0. Entorno y modelos locales (imágenes y audio)
@@ -33,7 +33,7 @@ No des la clase por terminada sin sus 2 narraciones: una carta de personaje sin 
 | Generar | `scripts/generar_imagen.py` (sección 3) | `make audio ARGS="..."` (sección 3b) |
 
 Protocolo (para imágenes y audio): **antes de generar, ejecuta el script `asegurar_*` correspondiente**; es idempotente (si ya está listo no hace nada). Scripts de `scripts/`: `asegurar_comfyui.sh`, `parar_comfyui.sh` y `asegurar_voz.sh`. Códigos de `asegurar_comfyui.sh`: 0 listo, 2 falta algo instalable, 3 faltan `git`/`uv`, 4-6 falló el clonado/entorno/descarga, 7 no respondió a tiempo. De `asegurar_voz.sh`: 0 listo, 2 falta algo instalable, 3 falta la voz de referencia (`narracion/voz/narradora.wav` + `.txt`, la aporta el repo; no se instala), 4 poca VRAM libre, 5 falló la instalación. Ante un fallo lee el mensaje y el log (`~/ia/comfyui.log`) y corrige la causa; no te saltes la generación ni cambies de modelo ni uses servicios externos.
-- **Imágenes y audio nunca a la vez (GPU de 12 GB)**: ComfyUI es un servidor que **mantiene SDXL cargado en la GPU mientras esté encendido** (~9 GB en uso medidos, ~3 GB libres); el audio es un proceso que carga Qwen3-TTS (~6 GB), genera y termina (libera la GPU solo). Por eso: primero la etapa de imágenes completa, luego `bash .claude/skills/crear-personaje/scripts/parar_comfyui.sh` (apaga ComfyUI, espera a que la GPU quede libre y muestra la VRAM; idempotente), luego la etapa de audio. `asegurar_voz.sh` se niega a seguir (código 4) si hay menos de ~6 GB libres, y te dice que ejecutes `parar_comfyui.sh`. Si necesitas más imágenes después de los audios, vuelve a ejecutar `asegurar_comfyui.sh` (el audio ya habrá terminado y liberado la GPU). Usa siempre estos scripts para apagar ComfyUI: no uses `pkill -f` con el nombre del proceso (puede matar tu propia shell).
+- **Imágenes y audio nunca a la vez (GPU de 12 GB)**: ComfyUI es un servidor que **mantiene Qwen-Image cargado en la GPU mientras esté encendido** (~10-11 GB en uso); el audio es un proceso que carga Qwen3-TTS (~6 GB), genera y termina (libera la GPU solo). Por eso: primero la etapa de imágenes completa, luego `bash .claude/skills/crear-personaje/scripts/parar_comfyui.sh` (apaga ComfyUI, espera a que la GPU quede libre y muestra la VRAM; idempotente), luego la etapa de audio. `asegurar_voz.sh` se niega a seguir (código 4) si hay menos de ~6 GB libres, y te dice que ejecutes `parar_comfyui.sh`. Si necesitas más imágenes después de los audios, vuelve a ejecutar `asegurar_comfyui.sh` (el audio ya habrá terminado y liberado la GPU). Usa siempre estos scripts para apagar ComfyUI: no uses `pkill -f` con el nombre del proceso (puede matar tu propia shell).
 - El primer arranque de ComfyUI tras `make setup` puede tardar varios minutos; `asegurar_comfyui.sh` espera hasta 3 min (código 7 = no respondió a tiempo, pero puede seguir cargando: reejecuta el script). `generar_imagen.py` usa siempre el puerto 8188: no cambies `PUERTO`.
 - Avisos que **no** son errores: ComfyUI "PYTORCH CUDA VERSION BELOW 13.0" (se usa cu128 a propósito por el driver) y Qwen3-TTS "SoX could not be found" / "flash-attn is not installed".
 - Esta skill cubre **imagen y audio**; no hay ningún modelo de vídeo desplegado.
@@ -48,7 +48,7 @@ Antes de proponer poderes, dones, habilidades o reglas, **lee los JSON de todos 
 6. En el resumen final di brevemente en qué se diferencia la clase nueva de las existentes y con qué clase comparaste el balance.
 
 ## 1. Entrada y datos de partida
-El usuario da **(a)** una descripción detallada o **(b)** una imagen de referencia (ruta). En el caso (b) mira la imagen con Read y escribe tú la descripción (rasgos, ropa, colores, objeto/arma, temática). Pide solo lo que falte (y comprueba las armas contra la tienda, sección 1c) y no puedas decidir con criterio propio: nombre de la clase, raza(s), temática de los 2 poderes y de los 2 dones. Si dejan libertad, propón todo coherente y avanza.
+El usuario da siempre una **descripción** (rasgos, ropa, colores, objeto/arma, temática). **Nunca esperes ni pidas una foto o imagen de referencia** (regla del usuario: las fotos daban imágenes poco fieles); todas las imágenes salen de la descripción con txt2img. Pide solo lo que falte (y comprueba las armas contra la tienda, sección 1c) y no puedas decidir con criterio propio: nombre de la clase, raza(s), temática de los 2 poderes y de los 2 dones. Si dejan libertad, propón todo coherente y avanza.
 
 ## 1b. Variante de tres roles (referencia: Paladín)
 Por defecto la clase tiene **2 poderes y 2 dones** (Druida). Si el usuario pide **tres roles** (tanque / sanador / DPS u otra terna), o la descripción lo implica, sigue el **Paladín** (`clases/paladin/paladin.json`): **un rol = un poder (niveles 1 y 2)** y el paso 2 pasa a ser "Elige tu poder" con 3 opciones. Hay **3 dones** (el paladín: *Plegaria de Resurrección* con tabla d20, *Égida Inquebrantable* y *Furia Divina* con `nombre_habilidad` y sin tabla). Todo lo demás es igual:
@@ -143,22 +143,22 @@ Total esperado: **18** (24 con tres roles). Rutas por convención (las resuelve 
 
 `slug` = minúsculas, sin tildes, no alfanumérico → `-`. Todo `.webp`. Los iconos y portadas son circulares con alfa (el script ya aplica la máscara). **Los iconos se ven diminutos (~28 px en la carta): un solo símbolo grande, siluetas gruesas, cero detalle, nada de texto.** Nunca prompts complejos para `habilidad`/`portada`.
 
-### Generación: ComfyUI local, SDXL
+### Generación: Qwen-Image 2512 local (ComfyUI)
 
-> **Generador desde 2026-11-28**: `generar_imagen.py` usa Gemini vía Antigravity (por defecto, con la foto de `referencia` como imagen de referencia) y, si falla, Qwen-Image 2512 local (`--modelo qwen`, img2img con `fuerza`). SDXL y Z-Image quedaron descartados por fallar demasiado: lo que aquí se diga de SDXL ya no aplica. Genera pocas imágenes (1-3 por imagen final) y quédate con la primera que cumpla.
+> **Generador: Qwen-Image 2512** (modelo por defecto de `generar_imagen.py`): fp8 con Lightning 4 pasos fusionado (`qwen_image_2512_fp8_comfyui_4steps.safetensors`), text encoder `qwen_2.5_vl_7b_fp8_scaled`, VAE `qwen_image_vae`; ~30 s por imagen, ~10 GB de VRAM. El usuario lo eligió por su calidad («demasiado bueno»; con él se rehicieron todos los héroes, dones, portadas e iconos el 2026-11-28: «fue un upgrade muy grande»). SDXL y Z-Image están descartados y borrados. Gemini vía Antigravity solo si el usuario lo pide (`--modelo gemini`). Genera pocas imágenes (1-3 por imagen final) y quédate con la primera que cumpla.
 
-- ComfyUI v0.46.0 en `~/ia/ComfyUI` (solo código y modelo; las dependencias de Python están en el `pyproject.toml` del proyecto, nunca en `~/ia`), escuchando en `http://127.0.0.1:8188`; modelo **Stable Diffusion XL Base 1.0** (`sd_xl_base_1.0.safetensors`, en `models/checkpoints`). No uses otro modelo ni servicio externo.
-- **Antes de generar, asegura el despliegue** con `bash .claude/skills/crear-personaje/scripts/asegurar_comfyui.sh` (protocolo, códigos y `--instalar` en la sección 0). Arranca ComfyUI desde `~/ia/ComfyUI` con el `.venv/bin/python` del proyecto (log en `~/ia/comfyui.log`). Nunca sustituyas el modelo por otro ni por un servicio externo.
-- Usa `scripts/generar_imagen.py` (añade el estilo del tipo y convierte/redimensiona/enmascara a .webp). Prompts en **inglés**, descriptivos. Estilo y negativos por defecto ya están en el script; tú solo describes el sujeto.
-- Primero el **retrato de referencia** y mantén coherencia: reutiliza en el prompt del hombre/mujer los mismos rasgos (raza, pelo, colores de ropa, objeto) y fija `semilla` si repites.
-- Una por una para el primer retrato (revísalo con Read y repite con otra semilla si sale mal); el resto en lote:
+- ComfyUI en `~/ia/ComfyUI` (solo código y modelos; las dependencias de Python están en el `pyproject.toml` del proyecto, nunca en `~/ia`), escuchando en `http://127.0.0.1:8188`. `generar_imagen.py` lo arranca solo con `asegurar_comfyui.sh` si no responde (protocolo, códigos y `--instalar` en la sección 0; log en `~/ia/comfyui.log`). Al acabar la fase de imágenes: `parar_comfyui.sh`.
+- **Qwen no tiene prompt negativo**: describe solo lo que debe salir (escribir «no X» hace que salga X). Armas por su forma («a spiked flanged mace», no solo «mace») y en qué mano; número exacto de cabezas/brazos/colas. **Cambiar la semilla apenas cambia la imagen**: para repetir, cambia el prompt.
+- Usa `scripts/generar_imagen.py` (añade el estilo del tipo y convierte/redimensiona/enmascara a .webp). Prompts en **inglés**, descriptivos. El estilo de cada tipo ya está en el script; tú solo describes el sujeto.
+- Primero el **retrato de referencia** y mantén coherencia: reutiliza en el prompt del hombre/mujer los mismos rasgos (raza, pelo, colores de ropa, objeto) (la semilla apenas cambia nada: varía el prompt).
+- Todas las imágenes de la clase en **un solo lote** (una carga del modelo); revisa el retrato con Read y, si sale mal, cambia el prompt:
 ```bash
 python3 .claude/skills/crear-personaje/scripts/generar_imagen.py --lote lote.json   # lista de {tipo, prompt, salida, [semilla, referencia, fuerza]}
 python3 .claude/skills/crear-personaje/scripts/generar_imagen.py --tipo retrato --prompt "..." --salida public/personajes/clases/<clase>/imagenes/<id>.webp [--referencia img --fuerza 0.6] [--forzar]
 ```
-  Pon `lote.json` en el scratchpad. El script omite imágenes que ya existen (`--forzar` para rehacer). ~10 s por imagen.
-- **Desde una imagen de referencia:** pásala con `--referencia` al generar el retrato (img2img; `--fuerza` 0.45 casi igual … 0.7 solo inspirada) *y* describe el personaje en el prompt. Para el otro género/variantes usa fuerza ≥0.65 con la descripción cambiada. Si el usuario quiere la imagen tal cual, conviértela a .webp 907×1117 (recorte centrado) en vez de regenerarla.
-- Revisa con Read al menos los retratos, las portadas y 3-4 iconos. Rehaz con otra semilla los que tengan texto, manos mal, o iconos demasiado detallados (simplifica el prompt: "a single X, minimal").
+  Pon `lote.json` en el scratchpad. El script omite imágenes que ya existen (`--forzar` para rehacer). ~30 s por imagen.
+- **Siempre desde la descripción** (txt2img): no uses `--referencia` con fotos del usuario; la coherencia entre retratos y dones se logra repitiendo los mismos rasgos en cada prompt.
+- Revisa con Read al menos los retratos, las portadas y 3-4 iconos. Rehaz cambiando el prompt los que tengan texto, manos mal, o iconos demasiado detallados (simplifica el prompt: "a single X, minimal").
 - Prompts de iconos: sujeto + una palabra de color de la clase, p. ej. `a crescent moon and a star`, `a bear claw swipe`, `a glowing leaf heart`. Mantén una paleta común por clase (añade `green and cream palette`) para que el set parezca uno.
 
 ## 3b. Narraciones de audio (obligatorio en las cartas de personaje)

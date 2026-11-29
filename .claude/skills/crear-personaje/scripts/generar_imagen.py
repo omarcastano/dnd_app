@@ -2,16 +2,17 @@
 """Genera imágenes de personajes y las deja en .webp con el tamaño de la convención.
 
 Generadores (el usuario descartó SDXL y Z-Image el 2026-11-28: fallaban demasiado):
-  gemini (por defecto)  Gemini vía la CLI de Antigravity (`~/.gemini/bin/agy -p`): gratis, en la nube, ~60 s por imagen,
-                        3 a la vez. Si una imagen falla se rehace con qwen; si fallan 2 seguidas (cuota agotada) todo
-                        lo que queda va directo a qwen.
-  qwen                  Qwen-Image 2512 local en ComfyUI (20B, fp8 + Lightning 4 pasos, ~30 s, ~10 GB de VRAM).
-                        Cambiar la semilla apenas cambia la imagen: para variar, cambia el prompt.
+  qwen (por defecto)    Qwen-Image 2512 local en ComfyUI (20B, fp8 + Lightning 4 pasos, ~30 s, ~10 GB de VRAM). Es el
+                        generador elegido por el usuario («demasiado bueno»). Sin prompt negativo: describe solo lo que
+                        debe salir. Cambiar la semilla apenas cambia la imagen: para variar, cambia el prompt.
+  gemini (opcional)     Gemini vía la CLI de Antigravity (`~/.gemini/bin/agy -p`): en la nube, ~60 s, 3 a la vez,
+                        cuota gratis limitada. Si una imagen falla se rehace con qwen; si fallan 2 seguidas (cuota
+                        agotada) todo lo que queda va directo a qwen.
 
 Uso:
   generar_imagen.py --tipo retrato --prompt "..." --salida clases/x/imagenes/nombre.webp [--referencia foto.png --fuerza 0.6]
   generar_imagen.py --lote lote.json          # lista de {tipo, prompt, salida, [semilla, referencia, fuerza, negativo]}
-  --modelo qwen     solo Qwen-Image local (sin pasar por Gemini)
+  --modelo gemini   probar primero con Gemini (Antigravity) y usar qwen de respaldo
 Tipos: retrato | don | portada | habilidad   (ver TIPOS). Solo biblioteca estándar + Pillow.
 Rutas relativas de `salida` se resuelven desde la raíz del repo. Si la salida existe, se omite salvo --forzar.
 """
@@ -252,8 +253,8 @@ def main():
     p.add_argument('--fuerza', type=float, default=0.6, help='solo qwen: denoise img2img (0.4 casi igual … 0.75 solo inspira)')
     p.add_argument('--lote', help='JSON con una lista de items')
     p.add_argument('--forzar', action='store_true', help='sobrescribir salidas existentes')
-    p.add_argument('--modelo', choices=('gemini', 'qwen'), default='gemini',
-                   help='gemini (por defecto; si falla, qwen) o qwen (solo local)')
+    p.add_argument('--modelo', choices=('gemini', 'qwen'), default='qwen',
+                   help='qwen (por defecto, local) o gemini (Antigravity; si falla, qwen)')
     a = p.parse_args()
     global MODELO
     MODELO = a.modelo

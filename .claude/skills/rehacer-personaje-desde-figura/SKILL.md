@@ -14,21 +14,21 @@ description: Rehace una clase de personaje YA existente de La Taberna a partir d
 4. **Raza en español**: la traducción habitual es la oficial (Dragonborn → *Dracónido/Dracónida*). Propónla y deja la opción de dejarla en inglés; no preguntes más.
 
 ## 1. Retratos (hombre y mujer) — imágenes
-Etapa de imágenes de `crear-personaje`: `bash .claude/skills/crear-personaje/scripts/asegurar_comfyui.sh`; al terminar, `parar_comfyui.sh`. Todo lo intermedio va al **scratchpad**, nunca al proyecto hasta elegir.
+Etapa de imágenes de `crear-personaje` con **Qwen-Image 2512** local (modelo por defecto de `generar_imagen.py`, ~30 s por imagen; arranca ComfyUI solo; al terminar, `parar_comfyui.sh`). SDXL y Z-Image están descartados. **Qwen no tiene prompt negativo** (escribir «no X» hace que salga X) y la semilla apenas cambia la imagen: para variar, cambia el prompt. Todo lo intermedio va al **scratchpad**, nunca al proyecto hasta elegir.
 
 Lecciones aprendidas (importantes):
-- **No uses la foto como `--referencia` (img2img)**: la figura es gris sobre fondo oscuro y el modelo copia el gris y **pierde los rasgos de la raza** (sale un humano). Describe la figura con **prompt solo de texto**.
-- Prompt en inglés con peso a la raza: `(dragonborn:1.4) paladin with a lizard dragon head, scaly snout, crest of short spikes…`, `no hair, no human face`. Luego armadura, prenda, **el arma en la mano** (`holding a big war hammer in his right hand`) y colores de la clase (plata y oro, etc.).
+- **Mejor sin la foto como `--referencia`**: la figura es gris sobre fondo oscuro y el img2img copia el gris. Describe la figura con **prompt solo de texto** (Qwen sigue muy bien descripciones largas). Para rehacer una carta que ya existe y conservar su pose, sí sirve la imagen actual como referencia con `fuerza` ~0,75.
+- Prompt en inglés que describa la raza con detalle y sin pesos ni negaciones: `a dragonborn paladin with a lizard dragon head, scaly snout, a crest of short spikes…`. Luego armadura, prenda, **el arma en la mano** (`holding a big war hammer in his right hand`) y colores de la clase (plata y oro, etc.).
 - **Fondo bonito, nunca plano**: añade siempre el fondo de las demás cartas de la clase (p. ej. arco de templo de piedra con halo dorado y pilares). Si sale fondo liso, repite.
-- Genera **6-8 semillas en un lote** y compón una **hoja de contactos** (PIL, miniaturas 453×558) para elegir de un vistazo; mira solo la hoja, no cada imagen. Elige tú **la que más se parezca a la figura** sin preguntar demasiado; si el usuario dice «elige tú», decide y avanza.
+- Genera **1-3 variantes de prompt en un lote** y, si hay varias, compón una **hoja de contactos** (PIL, miniaturas 453×558) para elegir de un vistazo. Elige tú **la que más se parezca a la figura** sin preguntar demasiado; si el usuario dice «elige tú», decide y avanza.
 - Versión femenina: mismo prompt con `female`, mismo fondo y mismo arma; elige la que mejor haga pareja (misma pose) con la masculina.
-- **Elementos que SDXL ignora** (p. ej. un yunque): no insistas con pesos. Genera el objeto **aparte** sobre fondo blanco (`a single large iron blacksmith anvil, side view… plain white background`), quítale el fondo con relleno desde los bordes (umbral `min(r,g,b)>225`), escálalo (~330 px de ancho) y **pégalo en el suelo junto a los pies** con PIL (`alpha_composite`) sobre ambos retratos. Si hay varios yunques generados, elige el que se lea como tal.
+- **Elementos que el modelo ignora** (con SDXL pasaba con un yunque; Qwen suele sacarlos si los describes con su sitio: «an anvil next to his feet»): si aun así no sale, no insistas. Genera el objeto **aparte** sobre fondo blanco (`a single large iron blacksmith anvil, side view… plain white background`), quítale el fondo con relleno desde los bordes (umbral `min(r,g,b)>225`), escálalo (~330 px de ancho) y **pégalo en el suelo junto a los pies** con PIL (`alpha_composite`) sobre ambos retratos. Si hay varios yunques generados, elige el que se lea como tal.
 - Tamaño final del retrato 907×1117 `.webp`; sobrescribe `imagenes/<id-carta>.webp` y revisa con Read.
 
 ## 2. Imágenes de los dones
 Las ilustraciones de los dones (800×800, tipo `don`) suelen mostrar figuras humanas: **si cambia la raza, regenéralas** para que combinen con los retratos.
-- Mantén la **escena** de cada don (arrodillado con alas de luz; escudo y cúpula; fuego sagrado) con el mismo sujeto dracónido: `(dragonborn:1.4) paladin … wearing ornate gold and silver plate armor, <escena>`. Usa las armas de la clase (maza, espada corta, escudo).
-- **4 semillas por don (12 imágenes en un lote)** y hoja de contactos; elige una por don y cópiala sobre `imagenes/<don>.webp`.
+- Mantén la **escena** de cada don (arrodillado con alas de luz; escudo y cúpula; fuego sagrado) con el mismo sujeto dracónido: `a dragonborn paladin … wearing ornate gold and silver plate armor, <escena>`. Usa las armas de la clase (maza, espada corta, escudo).
+- **1-2 variantes de prompt por don, todas en un lote**, y hoja de contactos; elige una por don y cópiala sobre `imagenes/<don>.webp`.
 - Los iconos de habilidad y portadas de poder no suelen cambiar con la raza (símbolos): déjalos salvo que muestren una figura.
 
 ## 3. Procesos colgados (importante)
