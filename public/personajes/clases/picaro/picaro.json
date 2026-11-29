@@ -16,24 +16,24 @@
       "id": "valerian-nox",
       "tipo": "personaje",
       "nombre": "Valerian Nox",
-      "raza": "Tiefling",
-      "descripcion": "Tiefling de piel roja, cuernos cortos y finos y coleta recogida en moño. Agazapado entre las sombras, empuña su espada corta y su daga, y ataca sin ser visto.",
+      "raza": "Humano",
+      "descripcion": "Humano de mirada fría, armadura de cuero oscuro y capa larga que ondea a su espalda. Con una espada corta en cada mano, sale de las sombras y golpea antes de que lo vean.",
       "narracion": "narraciones/valerian-nox.mp3",
       "reglas_raza": [
-        "Los tieflings, por su sangre infernal, recuperan 1 punto de vida cuando dejan a un enemigo a 0 puntos de vida.",
-        "Los tieflings ven en la oscuridad y no pueden ser sorprendidos: ningún enemigo ataca primero contra ellos en una emboscada."
+        "Los humanos aprenden rápido: subir a nivel 2 en el tabernero les cuesta 4 monedas en vez de 5.",
+        "Los humanos tienen don de gentes: suman +1 a sus tiradas de trato con los PNJ."
       ]
     },
     {
-      "id": "seraphine-nox",
+      "id": "lirien-hojaplata",
       "tipo": "personaje",
-      "nombre": "Seraphine Nox",
-      "raza": "Tiefling",
-      "descripcion": "Tiefling de piel roja, cuernos cortos y finos y mirada astuta. Vestida de cuero oscuro, con su espada corta y su daga se desliza entre las sombras y roba bolsas y secretos.",
-      "narracion": "narraciones/seraphine-nox.mp3",
+      "nombre": "Lirien Hojaplata",
+      "raza": "Elfa",
+      "descripcion": "Elfa esbelta de larga melena plateada, ropa de cuero ceñida, capa larga y botas altas. Con una espada corta en cada mano, se desliza entre las sombras y roba bolsas y secretos.",
+      "narracion": "narraciones/lirien-hojaplata.mp3",
       "reglas_raza": [
-        "Los tieflings, por su sangre infernal, recuperan 1 punto de vida cuando dejan a un enemigo a 0 puntos de vida.",
-        "Los tieflings ven en la oscuridad y no pueden ser sorprendidos: ningún enemigo ataca primero contra ellos en una emboscada."
+        "Los elfos tienen una mente serena: son inmunes al miedo.",
+        "Los elfos son ágiles: suman +1 a sus tiradas en las pruebas del mapa para esquivar trampas, caídas y derrumbes."
       ]
     },
     {
@@ -217,9 +217,9 @@
         },
         {
           "etiqueta": "Mujer",
-          "detalle": "Seraphine Nox",
+          "detalle": "Lirien Hojaplata",
           "cartas": [
-            "seraphine-nox"
+            "lirien-hojaplata"
           ]
         }
       ]

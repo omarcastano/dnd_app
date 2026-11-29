@@ -21,7 +21,7 @@ Lecciones aprendidas (importantes):
 - Prompt en inglés que describa la raza con detalle y sin pesos ni negaciones: `a dragonborn paladin with a lizard dragon head, scaly snout, a crest of short spikes…`. Luego armadura, prenda, **el arma en la mano** (`holding a big war hammer in his right hand`) y colores de la clase (plata y oro, etc.).
 - **Fondo bonito, nunca plano**: añade siempre el fondo de las demás cartas de la clase (p. ej. arco de templo de piedra con halo dorado y pilares). Si sale fondo liso, repite.
 - Genera **1-3 variantes de prompt en un lote** y, si hay varias, compón una **hoja de contactos** (PIL, miniaturas 453×558) para elegir de un vistazo. Elige tú **la que más se parezca a la figura** sin preguntar demasiado; si el usuario dice «elige tú», decide y avanza.
-- Versión femenina: mismo prompt con `female`, mismo fondo y mismo arma; elige la que mejor haga pareja (misma pose) con la masculina.
+- Hombre y mujer: solo los que el usuario diga que existen (sección 1d de `crear-personaje`). Si son de la misma raza, mismo prompt con `female`; si son de razas distintas, cada uno con su descripción. Siempre mismo fondo y pose parecida para que hagan pareja.
 - **Elementos que el modelo ignora** (con SDXL pasaba con un yunque; Qwen suele sacarlos si los describes con su sitio: «an anvil next to his feet»): si aun así no sale, no insistas. Genera el objeto **aparte** sobre fondo blanco (`a single large iron blacksmith anvil, side view… plain white background`), quítale el fondo con relleno desde los bordes (umbral `min(r,g,b)>225`), escálalo (~330 px de ancho) y **pégalo en el suelo junto a los pies** con PIL (`alpha_composite`) sobre ambos retratos. Si hay varios yunques generados, elige el que se lea como tal.
 - Tamaño final del retrato 907×1117 `.webp`; sobrescribe `imagenes/<id-carta>.webp` y revisa con Read.
 
@@ -36,7 +36,7 @@ Las ilustraciones de los dones (800×800, tipo `don`) suelen mostrar figuras hum
 
 ## 4. JSON: que la raza tenga sentido en TODO
 Revisa el JSON entero, no solo `raza`:
-- `raza` de las dos cartas (Dracónido / Dracónida).
+- `raza` de cada carta (puede ser la misma, Dracónido / Dracónida, o distinta en hombre y mujer). Si la raza ya existe en otra clase, sus `reglas_raza` deben ser las mismas (sección 1d de `crear-personaje`).
 - `descripcion` de las cartas de personaje: rasgos de la figura (escamas, cresta, arma, objeto) en ~160-180 caracteres, 2 frases, solo armas de la tienda.
 - `reglas_raza` (ambas cartas): **reemplaza las de la raza anterior** (p. ej. «los humanos repiten una tirada»). Deben ser **pasivas** (sin tirada ni «una vez por tablero»: eso son los dones), nuevas respecto a las demás clases (corre `inventario_clases.py`) y de potencia comparable (p. ej. «+1 punto de vida máximo por las escamas», «inmunes al daño de fuego»). Una regla activa con d20 fue rechazada por parecerse a un don.
 - Descripciones de poderes y dones que mencionen cuerpo/origen de la raza anterior («tus manos…», «se envuelve en fuego…»): ajústalas a la nueva (manos escamosas, sangre dracónica…). **No cambies números, rangos, nombres de habilidad ni mecánicas** que no dependan de la raza. Muchas veces basta con cambiar una palabra.
@@ -56,5 +56,5 @@ Si cambiaste las `descripcion` de los personajes hay que **regenerar su narraci�
 ## Estilo de trabajo con el usuario
 - Prioridades que fijó: **parecido a la figura** > estética; fondo bonito, nunca plano; objetos de la foto (arma en mano, yunque) deben aparecer.
 - Si dice «elige tú / no me preguntes», decide con tu criterio y entrega; muestra el resultado, no un cuestionario.
-- Haz siempre también la **versión femenina**, aunque solo haya foto de una figura.
+- Haz solo los personajes que existan (hombre, mujer o los dos): **pregunta** si la instrucción no lo dice explícitamente.
 - Lotes grandes para elegir están bien; los procesos colgados no.

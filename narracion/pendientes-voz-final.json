@@ -1,3 +1,24 @@
 {
- "pendientes": []
+ "pendientes": [
+  {
+   "ruta": "public/personajes/clases/guerrero-orco/narraciones/zarya-brasanegra.mp3",
+   "id": "zarya-brasanegra",
+   "texto": "Tiefling de piel roja, cuernos enrollados, larga melena negra y cola acabada en punta, con armadura de acero y botas de placas. Su espada larga y su escudo cierran el paso a cualquier enemigo."
+  },
+  {
+   "ruta": "public/personajes/clases/paladin/narraciones/isolda-luzclara.mp3",
+   "id": "isolda-luzclara",
+   "texto": "Humana de larga melena, con boina, falda larga y una capa que ondea al viento. Con su espada en alto y la luz sagrada en la otra mano, protege a quien más lo necesita."
+  },
+  {
+   "ruta": "public/personajes/clases/picaro/narraciones/lirien-hojaplata.mp3",
+   "id": "lirien-hojaplata",
+   "texto": "Elfa esbelta de larga melena plateada, ropa de cuero ceñida, capa larga y botas altas. Con una espada corta en cada mano, se desliza entre las sombras y roba bolsas y secretos."
+  },
+  {
+   "ruta": "public/personajes/clases/picaro/narraciones/valerian-nox.mp3",
+   "id": "valerian-nox",
+   "texto": "Humano de mirada fría, armadura de cuero oscuro y capa larga que ondea a su espalda. Con una espada corta en cada mano, sale de las sombras y golpea antes de que lo vean."
+  }
+ ]
 }

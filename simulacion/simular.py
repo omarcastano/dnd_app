@@ -853,7 +853,7 @@ def bloque_detalle(a):
 # El simulador lee los JSON de personajes y bestias en cada corrida, así que los cambios de números se reflejan solos.
 # Lo que NO se refleja solo es lo que está programado o copiado a mano: esta comprobación avisa de ello.
 HABILIDADES_CONOCIDAS = ("Provoca", "varios", "garras", "especial", "sanación", "protección", "que cura", "Robo", "marca", "Cura en las", "Escudo de varias")
-RAZAS_CONOCIDAS = ("Taurent", "Drac", "Panda", "Tiefling", "Enan")       # con regla en el simulador (o sin efecto en combate, como los enanos)
+RAZAS_CONOCIDAS = ("Taurent", "Drac", "Panda", "Tiefling", "Enan", "Human", "Elf")       # con regla en el simulador (o sin efecto en combate, como los enanos)
 EFECTOS_CONOCIDOS = ("sangrado", "veneno", "quemadura", "miedo", "marca")
 
 def leer_tienda_js():
@@ -899,7 +899,7 @@ def verificar_datos(nivel_min, nivel_max):
             av.append(f"Clase nueva «{c}»: añádela a PUEDE_ARMA (y a PUEDE_ESCUDO si puede llevar escudo) en simular.py.")
         raza = next((x["raza"] for x in d["cartas"] if x["tipo"] == "personaje"), "")
         if not raza.startswith(RAZAS_CONOCIDAS):
-            av.append(f"Clase «{c}»: la raza «{raza}» tiene reglas que el simulador no conoce (solo Taurent, Dracónido, Panda, Tiefling y Enano del Bosque).")
+            av.append(f"Clase «{c}»: la raza «{raza}» tiene reglas que el simulador no conoce (solo Taurent, Dracónido, Panda, Tiefling, Enano del Bosque, Humano y Elfo).")
         for o in d["seleccion"][1]["opciones"]:
             for cid in o["cartas"]:
                 carta = next((x for x in d["cartas"] if x["id"] == cid), None)

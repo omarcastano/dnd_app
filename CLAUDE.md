@@ -39,5 +39,5 @@ Sitio estático en español, sin build. `public/` es la raíz publicada. La pest
 
 ## Dependencias de Python
 - **Todas las dependencias de Python viven en el `pyproject.toml` de la raíz** (+ `uv.lock`), con `uv` y un único entorno `.venv/` dentro del proyecto. Nunca `pip install` global ni `requirements.txt` sueltos, ni otro `pyproject.toml` (ni en `~/ia`) para este proyecto.
-- Base: narración (`edge-tts`, `pedalboard`). Grupo `imagenes`: ComfyUI con Qwen-Image 2512, respaldo local de Gemini vía Antigravity (el código y el modelo están en `~/ia/ComfyUI`; `asegurar_comfyui.sh` lo arranca con el `.venv` del proyecto). Grupo `voces`: voces open source (Qwen3-TTS).
+- Base: narración (`edge-tts`, `pedalboard`). Grupo `imagenes`: ComfyUI con Qwen-Image 2512 (generador por defecto; Gemini vía Antigravity solo opcional) (el código y el modelo están en `~/ia/ComfyUI`; `asegurar_comfyui.sh` lo arranca con el `.venv` del proyecto). Grupo `voces`: voces open source (Qwen3-TTS).
 - **Sin forzar versiones**: nada de `override-dependencies` ni pins artificiales. Antes de añadir un paquete, comprobar con `uv lock` que resuelve de forma natural; si choca con otro (p. ej. Chatterbox exige `torch 2.6` y ComfyUI usa `2.11`), se descarta ese paquete.
