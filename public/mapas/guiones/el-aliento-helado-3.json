@@ -1,0 +1,868 @@
+{
+  "_acerca": "Guion del capítulo III de «El Aliento Helado» («El Cristal de la Escarcha»). FUENTE ÚNICA de la historia: la app lo carga (campo `guion` en public/mapas/campanas.json) y lo mezcla con la ficha (mapa, título, plano). Esquema, reglas y flujo de trabajo: guiones/LEEME.md. Vista legible generada (no editar): guiones/el-aliento-helado-3.md (make guiones).",
+  "objetivo": "Seguir el camino del mapa de la Hermandad por las estribaciones hasta el cristal azul, descubrir dónde baja la nave de hueso y abrirse paso hasta el paso del este.",
+  "geografia": "Ladera nevada de las estribaciones vista desde arriba, partida por riscos de roca oscura. Un arroyo de agua azul, con los bordes helados, baja del norte y cruza el mapa haciendo una S: arriba corre por x≈33-42 y allí el agua salta blanca y rápida entre piedras (y≈12-17); entre y≈20 y y≈55 corre hondo por x≈25-38; luego tuerce al sudeste hasta x≈45 en el borde sur. Entre y≈70 y y≈80 (x≈40-46) el agua corre baja y blanca sobre piedras planas: es el único sitio por donde se puede vadear. OESTE DEL ARROYO: arriba, un risco largo (y≈10-17) con nieve al norte; debajo, el prado por donde se entra (x≈0-25, y≈18-40), con una roca suelta. El prado lo cierra al sur otro risco (de x≈3 y≈40 a x≈25 y≈50), que baja luego junto al arroyo (x≈24-30, y≈50-65) y vuelve al oeste (y≈72-77): encierra una hondonada con pinos, a la que se baja por unos escalones viejos casi borrados (x≈10, y≈46). Entre el brazo este de ese risco y el arroyo queda una franja estrecha de nieve (x≈29-33, y≈48-65): el paso estrecho, el único camino del prado hacia el sur. Al sur, una llanura abierta de nieve (x≈0-35, y≈78-100), donde está la pala tirada y el cofre enterrado (x≈14, y≈90), y un círculo de roca con pinos junto al arroyo (x≈28-40, y≈72-100). ESTE DEL ARROYO: junto al vado, en la orilla este, una roca con matas donde crecen los hongos rojos (x≈52, y≈77). Una franja estrecha de orilla (x≈35-42, y≈20-55) sube al norte entre el arroyo y una cresta curva en forma de herradura (de x≈40 y≈22 baja hasta y≈47 y sigue al este como el risco largo, y≈40-47, hasta x≈88). Arriba, al norte, nieve abierta (x≈40-60, y≈0-30) con dos piedras redondas cubiertas de hongos morados (x≈47 y≈3 y x≈48 y≈10). Dentro de la herradura, abierta al norte y al este, la hondonada del cristal (x≈42-60, y≈30-45): dos pinos y, junto a ellos, el cristal azul medio hundido en la nieve (x≈52, y≈41). Al este de la hondonada sigue una franja alta de nieve (y≈28-40) entre el risco largo y la meseta de roca del noreste (x≈62-97, y≈5-28, cerrada por roca). El risco largo acaba al este (x≈82-90, y≈40-50) entre pinos, alto sobre el camino de salida: es donde espera la emboscada final. Por debajo del risco largo, la terraza de en medio (y≈47-58), cerrada al este por pinos y rocas, y una cresta baja (de x≈53 y≈60 a x≈82 y≈62). Al sur de la cresta baja, el valle: una piedra redonda (x≈55, y≈67) y un pasillo de nieve (x≈55-80, y≈62-70) entre la cresta baja y un gran círculo de roca con pinos (x≈60-78, y≈70-95): ahí espera el porteador. Al sudeste, fuera del círculo, una roca grande y redonda (x≈80, y≈77) y nieve abierta hasta la pared de roca del borde este (x≈93-100, y≈65-100); al pie de esa pared, el cuerpo envuelto en sábanas (x≈87, y≈88). SALIDA: borde este (x≈97, y≈61), un paso entre los pinos del final del risco largo y la pared de roca. QUÉ SE VE: desde el risco del norte, todo el valle (el vado, un destello azul dentro de la herradura, el valle del este), pero no lo que hay encima del risco del sur del prado; desde el vado no se ve el cristal (lo tapa la herradura) ni el cuerpo (lo tapa el círculo de roca con pinos); el cuerpo se ve desde el pasillo del porteador, al este del círculo.",
+  "personajes": [
+    {
+      "nombre": "Vórtiga",
+      "rol": "villano",
+      "quien": "Gárgola de roca agrietada con alas y cuernos que encadenó a la dragona Velgrima y manda la Hermandad del Hueso.",
+      "como_interpretarlo": "No aparece: hablan de ella los guardianes («la señora de piedra»), su voz en el cristal y la orden sellada del emisario.",
+      "que_sabe": "Que alguien apagó su faro. Deja sus órdenes en el cristal de las estribaciones y manda su nave a recoger los barriles del rellano."
+    },
+    {
+      "nombre": "Velgrima",
+      "rol": "víctima",
+      "quien": "Dragona blanca de los glaciares, encadenada con hielo azul a la voluntad de Vórtiga.",
+      "como_interpretarlo": "No aparece: el trozo de hielo del faro se enfría al acercarse al cristal, que está hecho de la misma magia.",
+      "que_sabe": "Nada que cuente."
+    },
+    {
+      "nombre": "Los centinelas del risco",
+      "rol": "enemigo",
+      "quien": "Dos Humanos Corrompidos de la Hermandad del Hueso que vigilan la entrada de las estribaciones desde lo alto del risco del sur del prado.",
+      "como_interpretarlo": "No hablan: saltan desde el risco sin aviso y luchan en silencio, con el yelmo cerrado.",
+      "que_sabe": "Llevan el broche de la gárgola de Vórtiga y un trozo del mismo mapa que los héroes: guardan el camino al cristal."
+    },
+    {
+      "nombre": "Los guardianes del paso",
+      "rol": "enemigo",
+      "quien": "Un Coloso Calvo y un Enano Corrompido de la Hermandad: cierran el paso estrecho entre el risco y el arroyo, el único camino del prado hacia el sur.",
+      "como_interpretarlo": "El enano habla por los dos, gruñón y orgulloso: «Por aquí solo pasa la Hermandad». El coloso se ríe y se hace crujir los nudillos.",
+      "que_sabe": "Que más allá del vado hay un cristal donde la señora de piedra deja sus órdenes, y que nadie de fuera lo puede leer."
+    },
+    {
+      "nombre": "El porteador",
+      "rol": "enemigo",
+      "quien": "Paquidermo Acorazado de la Hermandad: carga barriles por el pasillo del valle hacia el paso del este, donde los recoge la nave de hueso.",
+      "como_interpretarlo": "Lento y obediente; resopla por la trompa y repite su orden: «Barriles al paso. Antes de la nave».",
+      "que_sabe": "Que la nave baja mañana al anochecer. Lleva una tablilla con una raya por cada barril llevado al otro lado del paso."
+    },
+    {
+      "nombre": "El caballero amortajado",
+      "rol": "neutral",
+      "quien": "Un caballero que plantó cara a la Hermandad hace años. Lo envolvieron en sábanas y lo dejaron al pie de la pared del este como aviso; Vórtiga maldijo su espada.",
+      "como_interpretarlo": "Solo es una voz fría y cansada que sale de las sábanas. Avisa de la maldición sin mentir y agradece que lo dejen en paz.",
+      "que_sabe": "Que quien empuñe su espada cargará con el frío de la gárgola para siempre."
+    },
+    {
+      "nombre": "El emisario",
+      "rol": "enemigo",
+      "quien": "Devorador de Mentes que la nave de hueso dejó aquí en su último viaje. Con la Bruja Cazacráneos guarda el paso del este desde lo alto del risco largo.",
+      "como_interpretarlo": "No mueve la boca: su voz suena dentro de las cabezas. Repite en voz alta lo que los héroes piensan.",
+      "que_sabe": "La orden de Vórtiga: mañana al anochecer la nave baja sobre el rellano del otro lado del paso y sube los barriles con cuerdas."
+    },
+    {
+      "nombre": "La bruja",
+      "rol": "enemigo",
+      "quien": "Bruja Cazacráneos que acompaña al emisario: espera con él encima del risco largo.",
+      "como_interpretarlo": "Ríe y canta todo el tiempo; quiere vuestras calaveras para su cinto.",
+      "que_sabe": "Que Vórtiga ya sabe quiénes son desde lo del faro."
+    }
+  ],
+  "inicio": "llegada",
+  "estados": {
+    "emboscada": {
+      "texto": "Ya los atacaron los centinelas del risco",
+      "icono": "person-falling"
+    },
+    "paso-abierto": {
+      "texto": "El paso estrecho está libre: pueden ir al sur y al vado",
+      "icono": "road"
+    },
+    "cofre-secreto": {
+      "texto": "Desenterraron el cofre secreto: en la taberna abren un cofre más de nivel 3",
+      "icono": "box-open"
+    },
+    "vision": {
+      "texto": "El cristal les mostró dónde baja la nave de hueso",
+      "icono": "gem"
+    },
+    "paso-libre": {
+      "texto": "El porteador ha caído: el camino del este está libre",
+      "icono": "person-walking-arrow-right"
+    },
+    "maldito": {
+      "texto": "Un héroe lleva la espada maldita: −2 de vida máxima para siempre",
+      "icono": "skull"
+    },
+    "emboscada-final": {
+      "texto": "Vencieron la emboscada del paso del este: pueden salir",
+      "icono": "flag-checkered"
+    }
+  },
+  "opciones_comunes": {
+    "prado": {
+      "pregunta": "¿Qué hacéis?",
+      "opciones": [
+        {
+          "opcion": "Seguimos el camino del mapa, orilla abajo",
+          "lectura": "Seguir el camino del mapa, orilla abajo.",
+          "va_a": "emboscada-prado",
+          "nota": "Al pasar bajo el risco del sur, dos centinelas saltan sobre ellos: atacan primero.",
+          "salvo": [
+            "emboscada"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-seguir-el-camino-del-mapa-orilla-abajo.mp3"
+        },
+        {
+          "opcion": "Bajamos a la hondonada por los escalones viejos",
+          "lectura": "Bajar a la hondonada por los escalones viejos.",
+          "va_a": "emboscada-hondonada",
+          "nota": "A mitad de los escalones, los centinelas saltan desde el risco: atacan primero.",
+          "salvo": [
+            "emboscada"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-bajar-a-la-hondonada-por-los-escalones-viejos.mp3"
+        },
+        {
+          "opcion": "Bajamos por la orilla hasta el paso estrecho",
+          "lectura": "Bajar por la orilla hasta el paso estrecho.",
+          "va_a": "paso-estrecho",
+          "nota": "Dos guardianes cierran el paso.",
+          "si": [
+            "emboscada"
+          ],
+          "salvo": [
+            "paso-abierto"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-bajar-por-la-orilla-hasta-el-paso-estrecho.mp3"
+        },
+        {
+          "opcion": "Vamos al sur, hacia la llanura y el vado",
+          "lectura": "Ir al sur, hacia la llanura y el vado.",
+          "va_a": "llanura",
+          "si": [
+            "paso-abierto"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-sur-hacia-la-llanura-y-el-vado.mp3"
+        },
+        {
+          "opcion": "Nos acercamos a la orilla a mirar el arroyo",
+          "lectura": "Acercarse a la orilla a mirar el arroyo.",
+          "va_a": "orilla",
+          "nota": "Solo información: aquí no se puede cruzar.",
+          "salvo": [
+            "orilla"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-acercarse-a-la-orilla-a-mirar-el-arroyo.mp3"
+        },
+        {
+          "opcion": "Subimos al risco del norte a mirar el valle",
+          "lectura": "Subir al risco del norte a mirar el valle.",
+          "va_a": "risco-norte",
+          "nota": "Solo información: ven el vado, un destello azul y unas huellas que suben al risco del sur.",
+          "salvo": [
+            "risco-norte"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-subir-al-risco-del-norte-a-mirar-el-valle.mp3"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "sur": {
+      "pregunta": "¿Qué hacéis?",
+      "opciones": [
+        {
+          "opcion": "Vamos a ver la pala tirada en la nieve",
+          "lectura": "Ir a ver la pala tirada en la nieve.",
+          "va_a": "pala",
+          "nota": "Hay un cofre enterrado.",
+          "salvo": [
+            "pala"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-ir-a-ver-la-pala-tirada-en-la-nieve.mp3"
+        },
+        {
+          "opcion": "Cruzamos el arroyo por donde corre bajo",
+          "lectura": "Cruzar el arroyo por donde corre bajo.",
+          "va_a": "vado",
+          "nota": "Tirada para cada héroe: quien falle cae al agua y pierde 1 de vida.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-cruzar-el-arroyo-por-donde-corre-bajo.mp3"
+        },
+        {
+          "opcion": "Volvemos al prado a mirar el arroyo de cerca",
+          "lectura": "Volver al prado a mirar el arroyo de cerca.",
+          "va_a": "orilla",
+          "nota": "Solo información.",
+          "salvo": [
+            "orilla"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-prado-a-mirar-el-arroyo-de-cerca.mp3"
+        },
+        {
+          "opcion": "Volvemos al prado y subimos al risco del norte",
+          "lectura": "Volver al prado y subir al risco del norte.",
+          "va_a": "risco-norte",
+          "nota": "Solo información.",
+          "salvo": [
+            "risco-norte"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-prado-y-subir-al-risco-del-norte.mp3"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "este": {
+      "pregunta": "¿Qué hacéis?",
+      "opciones": [
+        {
+          "opcion": "Probamos los hongos rojos de la roca",
+          "lectura": "Probar los hongos rojos de la roca.",
+          "va_a": "hongos-rojos",
+          "nota": "Quien se los coma recupera 2 de vida.",
+          "salvo": [
+            "hongos-rojos-comidos"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-probar-los-hongos-rojos-de-la-roca.mp3"
+        },
+        {
+          "opcion": "Subimos por la orilla hasta el cristal del mapa",
+          "lectura": "Subir por la orilla hasta el cristal del mapa.",
+          "va_a": "cristal",
+          "nota": "El enigma del capítulo: no se puede saltar.",
+          "salvo": [
+            "vision"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-subir-por-la-orilla-hasta-el-cristal-del-mapa.mp3"
+        },
+        {
+          "opcion": "Vamos a ver los hongos morados del norte",
+          "lectura": "Ir a ver los hongos morados del norte.",
+          "va_a": "hongos-morados",
+          "nota": "Quien se los coma pierde 2 de vida.",
+          "si": [
+            "vision"
+          ],
+          "salvo": [
+            "hongos-morados"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-ir-a-ver-los-hongos-morados-del-norte.mp3"
+        },
+        {
+          "opcion": "Seguimos las huellas hacia el este, por el valle",
+          "lectura": "Seguir las huellas hacia el este, por el valle.",
+          "va_a": "camino-este",
+          "nota": "El porteador cierra el pasillo: combate.",
+          "salvo": [
+            "paso-libre"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-seguir-las-huellas-hacia-el-este-por-el-valle.mp3"
+        },
+        {
+          "opcion": "Vamos a ver el cuerpo envuelto en sábanas",
+          "lectura": "Ir a ver el cuerpo envuelto en sábanas.",
+          "va_a": "cuerpo",
+          "nota": "Habla de una maldición; dentro hay una espada.",
+          "si": [
+            "paso-libre"
+          ],
+          "salvo": [
+            "cuerpo"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-ir-a-ver-el-cuerpo-envuelto-en-sabanas.mp3"
+        },
+        {
+          "opcion": "Vamos hacia el paso del este, a salir de aquí",
+          "lectura": "Ir hacia el paso del este, a salir de aquí.",
+          "va_a": "emboscada-final",
+          "nota": "Emboscada: saltan desde el risco largo y atacan primero.",
+          "si": [
+            "vision",
+            "paso-libre"
+          ],
+          "salvo": [
+            "emboscada-final"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-ir-hacia-el-paso-del-este-a-salir-de-aqui.mp3"
+        },
+        {
+          "opcion": "Nos asomamos al paso del este y volvemos a la taberna",
+          "lectura": "Asomarse al paso del este y volver a la taberna.",
+          "va_a": "fin",
+          "si": [
+            "emboscada-final"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-asomarse-al-paso-del-este-y-volver-a-la-taberna.mp3"
+        },
+        {
+          "opcion": "Volvemos a cruzar el arroyo para ver la pala tirada",
+          "lectura": "Volver a cruzar el arroyo para ver la pala tirada.",
+          "va_a": "vado-vuelta",
+          "nota": "Otra tirada al cruzar: quien falle pierde 1 de vida.",
+          "salvo": [
+            "pala",
+            "vado-vuelta"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-cruzar-el-arroyo-para-ver-la-pala-tirada.mp3"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    }
+  },
+  "escenas": {
+    "llegada": {
+      "titulo": "El camino del mapa",
+      "lugar": "Prado del oeste",
+      "x": 5,
+      "y": 28,
+      "narracion": "Al alba salís de la taberna, donde se queda Tormund reponiéndose, y tras medio día de camino entráis en las estribaciones por un prado de nieve. Hace un frío que muerde. El mapa de la Hermandad marca un camino: orilla abajo, cruzar el arroyo por el sur y subir hasta un cristal azul pintado en mitad del valle. Envuelto en su manta, el trozo de hielo del faro se enfría a cada paso. Delante corre el arroyo, azul y hondo. Al norte se alza un risco desde el que se vería todo el valle. Al sur, otro risco cierra el prado, y desde lo alto unos escalones viejos bajan por el otro lado a una hondonada con pinos.",
+      "master": "Los centinelas de la Hermandad esperan encima del risco del sur: vayan por la orilla o por los escalones, les saltan encima y atacan primero. La orilla y el risco del norte son solo información.",
+      "pregunta": "¿Por dónde empezáis?",
+      "opciones": "prado",
+      "audio": "narraciones/el-aliento-helado-3-escena-llegada.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-por-donde-empezais.mp3"
+    },
+    "orilla": {
+      "titulo": "El arroyo",
+      "lugar": "Orilla oeste del arroyo",
+      "x": 26,
+      "y": 24,
+      "narracion": "Os acercáis a la orilla. El arroyo es más ancho de lo que parecía: el agua azul corre honda y rápida entre dos bordes de hielo que crujen al pisarlos. Más arriba, al norte, salta blanca entre piedras y brama tanto que no se oye otra cosa. Por aquí no hay manera de cruzar sin que la corriente os arrastre. En la nieve de la orilla hay huellas de botas pesadas que bajan hacia el sur, pegadas al agua, por donde dice el mapa. Algunas se desvían y suben por la ladera del risco del sur.",
+      "master": "Solo información. Las huellas que suben al risco son de los centinelas (si aún no los han vencido, esperan arriba).",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "prado",
+      "audio": "narraciones/el-aliento-helado-3-escena-orilla.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "risco-norte": {
+      "titulo": "Desde el risco del norte",
+      "lugar": "Lo alto del risco del norte",
+      "x": 15,
+      "y": 12,
+      "narracion": "Subís por la roca helada hasta lo alto del risco. El viento os corta la cara, pero desde aquí se ve todo el valle. El arroyo baja haciendo una ese y, muy al sur, corre blanco y bajo sobre piedras planas: por ahí se podrá cruzar. Al otro lado, dentro de una cresta curva como una herradura, algo brilla con un destello azul entre dos pinos. Más allá, el valle sigue hacia el este entre riscos y pinos. Abajo, en la ladera del risco del sur del prado, unas huellas suben hasta perderse arriba.",
+      "master": "Solo información. Los centinelas están tumbados en el risco del sur: no se les ve, y la emboscada sigue siendo por sorpresa.",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "prado",
+      "audio": "narraciones/el-aliento-helado-3-escena-risco-norte.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "emboscada-prado": {
+      "titulo": "Los centinelas del risco",
+      "lugar": "Al pie del risco del sur del prado",
+      "x": 23,
+      "y": 44,
+      "narracion": "Seguís la orilla hacia el sur, como marca el mapa, con el risco del sur del prado a vuestra derecha. Cae un puñado de nieve desde arriba, luego otro. Antes de que levantéis la vista, dos figuras con armadura negra saltan desde lo alto del risco y caen entre vosotros con un golpe sordo. Llevan el yelmo cerrado y no dicen ni una palabra: los dos hacen girar un hacha con una hoja en cada extremo del mango. Os han estado esperando, y golpean antes de que podáis desenvainar.",
+      "combate": {
+        "enemigos": [
+          "Humano Corrompido",
+          "Humano Corrompido"
+        ],
+        "nota": "Emboscada: los centinelas atacan primero.",
+        "despliegue": "Los dos centinelas caen en medio del grupo, al pie del risco."
+      },
+      "despues": "El segundo centinela cae y su yelmo rueda por la nieve. Debajo hay un hombre de ojos grises, sin vida en la mirada, como si hiciera mucho que no fuera dueño de sí mismo. Los dos llevan en el pecho el broche de la gárgola de Vórtiga, y uno guarda un trozo del mismo mapa que lleváis vosotros. Vigilaban el camino al cristal. Al sureste, entre el brazo del risco y el arroyo, la orilla se estrecha hasta quedar en una franja de nieve: el único camino hacia el sur.",
+      "marca": [
+        "emboscada"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "prado",
+      "audio": "narraciones/el-aliento-helado-3-escena-emboscada-prado.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-3-escena-emboscada-prado-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "emboscada-hondonada": {
+      "titulo": "Saltan desde el risco",
+      "lugar": "Escalones de la hondonada",
+      "x": 10,
+      "y": 47,
+      "narracion": "Bajáis por los escalones viejos, casi borrados por la nieve, buscando el abrigo de los pinos. A mitad de la bajada, una sombra pasa sobre vosotros. Dos figuras con armadura negra saltan desde lo alto del risco y caen en los escalones, una delante y otra detrás, cerrando el paso arriba y abajo. No dicen ni una palabra: los dos hacen girar un hacha con una hoja en cada extremo del mango. Os han estado esperando, y golpean antes de que podáis desenvainar.",
+      "combate": {
+        "enemigos": [
+          "Humano Corrompido",
+          "Humano Corrompido"
+        ],
+        "nota": "Emboscada: los centinelas atacan primero.",
+        "despliegue": "Un centinela arriba y otro abajo de los escalones; el grupo, en medio."
+      },
+      "despues": "Subís de nuevo los escalones hasta el prado. El segundo centinela cae y su yelmo rueda por la nieve. Debajo hay un hombre de ojos grises, sin vida en la mirada, como si hiciera mucho que no fuera dueño de sí mismo. Los dos llevan en el pecho el broche de la gárgola de Vórtiga, y uno guarda un trozo del mismo mapa que lleváis vosotros. Vigilaban el camino al cristal. Al sureste, entre el brazo del risco y el arroyo, la orilla se estrecha hasta quedar en una franja de nieve: el único camino hacia el sur.",
+      "marca": [
+        "emboscada"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "prado",
+      "audio": "narraciones/el-aliento-helado-3-escena-emboscada-hondonada.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-3-escena-emboscada-hondonada-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "paso-estrecho": {
+      "titulo": "Los guardianes del paso",
+      "lugar": "Paso estrecho, entre el risco y el arroyo",
+      "x": 30,
+      "y": 52,
+      "narracion": "Bajáis por la orilla hasta donde el brazo del risco se acerca tanto al arroyo que solo queda una franja de nieve. Antes de que os vean, distinguís a dos figuras en medio: un hombre calvo de más de dos metros, sin camisa a pesar del frío, sentado en una roca, y un enano de barba gris que golpea su escudo con la maza y le gruñe: «Por aquí solo pasa la Hermandad». No hay otro camino: a un lado, la roca; al otro, el agua honda.",
+      "master": "Dos formas: de frente o subiendo al risco para caerles encima (los héroes atacan primero).",
+      "pregunta": "¿Cómo pasáis?",
+      "opciones": [
+        {
+          "opcion": "Los atacamos de frente",
+          "lectura": "Atacarlos de frente.",
+          "va_a": "paso-frente",
+          "nota": "Combate normal en la franja estrecha.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-atacarlos-de-frente.mp3"
+        },
+        {
+          "opcion": "Subimos al risco y les caemos encima",
+          "lectura": "Subir al risco y caerles encima.",
+          "va_a": "paso-risco",
+          "nota": "Los héroes atacan primero.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-subir-al-risco-y-caerles-encima.mp3"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-3-escena-paso-estrecho.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-como-pasais.mp3"
+    },
+    "paso-frente": {
+      "titulo": "A golpes por el paso",
+      "lugar": "Paso estrecho, entre el risco y el arroyo",
+      "x": 31,
+      "y": 58,
+      "narracion": "Avanzáis de frente por la franja de nieve. «Por aquí solo pasa la Hermandad», os grita el enano, y se planta delante con el escudo y el gigante se lanza sobre vosotros con una maza enorme en la mano izquierda. No hay sitio para rodearlos; a vuestra izquierda el agua honda espera al primero que pierda el pie. Apretad los dientes: hay que pasar por encima de ellos.",
+      "combate": {
+        "enemigos": [
+          "Coloso Calvo",
+          "Enano Corrompido"
+        ],
+        "nota": "Combate normal. La franja es estrecha: no hay sitio para rodearlos.",
+        "despliegue": "Enano delante con el escudo, el coloso detrás; el grupo en fila por la orilla."
+      },
+      "despues": "El gigante se desploma en la nieve y el enano cae a su lado, todavía agarrado al escudo. El paso queda libre. Más abajo, la orilla se abre hacia el sur a una llanura de nieve. Al sudeste, el arroyo corre blanco y bajo sobre piedras planas: es el sitio por donde el mapa dice que hay que cruzar.",
+      "marca": [
+        "paso-abierto"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "sur",
+      "audio": "narraciones/el-aliento-helado-3-escena-paso-frente.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-3-escena-paso-frente-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "paso-risco": {
+      "titulo": "Desde lo alto",
+      "lugar": "Brazo del risco, sobre el paso estrecho",
+      "x": 28,
+      "y": 52,
+      "narracion": "Dais un rodeo y trepáis por el brazo del risco sin que os vean. Desde arriba, los dos guardianes parecen más pequeños: el gigante bosteza y el enano sigue golpeando su escudo, mirando hacia el prado. Os asomáis al borde, contáis hasta tres y saltáis sobre ellos. El enano se gira demasiado tarde. Ahora sois vosotros los que golpeáis primero.",
+      "combate": {
+        "enemigos": [
+          "Coloso Calvo",
+          "Enano Corrompido"
+        ],
+        "nota": "Los héroes atacan primero.",
+        "despliegue": "El grupo cae sobre los guardianes desde el risco, en medio de la franja."
+      },
+      "despues": "El gigante se desploma en la nieve y el enano cae a su lado, todavía agarrado al escudo. El paso queda libre. Más abajo, la orilla se abre hacia el sur a una llanura de nieve. Al sudeste, el arroyo corre blanco y bajo sobre piedras planas: es el sitio por donde el mapa dice que hay que cruzar.",
+      "marca": [
+        "paso-abierto"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "sur",
+      "audio": "narraciones/el-aliento-helado-3-escena-paso-risco.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-3-escena-paso-risco-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "llanura": {
+      "titulo": "Al sur del paso",
+      "lugar": "Llanura del suroeste",
+      "x": 22,
+      "y": 84,
+      "narracion": "Pasáis por la franja de nieve donde luchasteis contra los guardianes y bajáis hacia el sur. La orilla se abre a una llanura blanca y abierta, donde el viento levanta remolinos de nieve. Al suroeste asoma el mango de una pala tirada en la nieve. Al este, detrás de un círculo de roca con pinos, se oye el agua correr baja sobre piedras: por ahí está el vado.",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "sur",
+      "audio": "narraciones/el-aliento-helado-3-escena-llanura.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "pala": {
+      "titulo": "La pala tirada",
+      "lugar": "Llanura del suroeste",
+      "x": 14,
+      "y": 90,
+      "narracion": "Cruzáis la llanura hasta la pala. Está tirada en la nieve, con el mango helado y la hoja llena de tierra oscura, como si alguien la hubiera soltado con prisa. A su lado, la nieve está hundida en un rectángulo del tamaño de un baúl, y por debajo asoma tierra removida. Alguien enterró algo aquí hace poco y lo tapó deprisa.",
+      "master": "Si cavan, encuentran el cofre secreto.",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": [
+        {
+          "opcion": "Cavamos con la pala",
+          "lectura": "Cavar con la pala.",
+          "va_a": "cofre",
+          "nota": "Un cofre más de nivel 3 para abrir en la taberna.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-cavar-con-la-pala.mp3"
+        },
+        {
+          "comunes": "sur"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-3-escena-pala.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "cofre": {
+      "titulo": "El cofre enterrado",
+      "lugar": "Llanura del suroeste",
+      "x": 14,
+      "y": 92,
+      "narracion": "Os turnáis con la pala. La tierra está dura de escarcha, pero a un palmo la hoja golpea madera. Sacáis un cofre pequeño, con refuerzos de hierro y la gárgola de la Hermandad grabada en la tapa. Está cerrado con un candado tan helado que se parte de un golpe. Es uno de los escondites que la Hermandad deja en su camino. Os lo lleváis: lo abriréis con calma en la taberna.",
+      "master": "Cofre secreto: al volver a la taberna, el equipo abre un cofre más de nivel 3 (pestaña Cofres), además de los 4 del mapa.",
+      "marca": [
+        "cofre-secreto"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "sur",
+      "audio": "narraciones/el-aliento-helado-3-escena-cofre.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "vado": {
+      "titulo": "El vado",
+      "lugar": "El vado del sur",
+      "x": 44,
+      "y": 76,
+      "narracion": "Llegáis al sitio donde el arroyo corre bajo y blanco sobre piedras planas. El agua os llega a las rodillas y está tan fría que duele. Cruzáis de uno en uno, agarrados unos a otros, mientras la corriente empuja y las piedras resbalan bajo las botas. En la otra orilla, junto a una roca con matas, crecen unos hongos rojos sobre la nieve, y alrededor hay huellas de liebre por todas partes. Al este, unas huellas grandes y redondas se pierden por el valle. Al norte, la orilla sube junto al agua hacia una cresta curva.",
+      "master": "Tirada para cada héroe al cruzar: quien falle resbala, cae al agua helada y pierde 1 de vida.",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "este",
+      "audio": "narraciones/el-aliento-helado-3-escena-vado.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "vado-vuelta": {
+      "titulo": "Otra vez el vado",
+      "lugar": "El vado del sur",
+      "x": 44,
+      "y": 76,
+      "narracion": "Volvéis al vado y os metéis otra vez en el agua helada. La corriente no ha perdido fuerza y las piedras siguen igual de resbaladizas. Cruzáis de uno en uno, agarrados unos a otros, y salís a la llanura del suroeste con las piernas entumecidas. Allí sigue asomando el mango de la pala.",
+      "master": "Tirada para cada héroe al cruzar: quien falle cae al agua y pierde 1 de vida. Para volver al este tendrán que cruzar de nuevo.",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "sur",
+      "audio": "narraciones/el-aliento-helado-3-escena-vado-vuelta.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "hongos-rojos": {
+      "titulo": "Los hongos rojos",
+      "lugar": "Roca con matas, junto al vado",
+      "x": 52,
+      "y": 77,
+      "narracion": "Os agacháis junto a la roca. Los hongos son de un rojo vivo y, aunque crecen en la nieve, están tibios al tacto. Huelen a pan recién hecho. Muchos están mordisqueados, y las huellas de liebre llegan hasta ellos y se alejan saltando. Quien se atreve a probar uno nota un calor suave que le baja por la garganta y le llega a las manos heladas. Las heridas dejan de doler un poco.",
+      "master": "Quien se los coma recupera 2 de vida (cada héroe decide si los prueba).",
+      "marca": [
+        "hongos-rojos-comidos"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "este",
+      "audio": "narraciones/el-aliento-helado-3-escena-hongos-rojos.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "cristal": {
+      "titulo": "El cristal del mapa",
+      "lugar": "Hondonada del cristal",
+      "x": 52,
+      "y": 38,
+      "narracion": "Desde el vado subís por la orilla, entre el agua y la cresta curva, y al llegar arriba la rodeáis por el norte. Junto a dos piedras redondas crecen unos hongos morados. Entráis en la hondonada y allí está, junto a dos pinos: un cristal azul del tamaño de un hombre, medio hundido en la nieve. El trozo de hielo del faro se pone tan frío que quema a través de la manta. Dentro del cristal brillan runas con números, en hileras, y en su corazón hay dos monedas de oro con la gárgola grabada. El camino del mapa acaba aquí.",
+      "master": "El enigma no se salta: romperlo a golpes no sirve y lleva igualmente a las runas.",
+      "pregunta": "¿Qué hacéis con el cristal?",
+      "opciones": [
+        {
+          "opcion": "Estudiamos las runas",
+          "lectura": "Estudiar las runas.",
+          "va_a": "cristal-runas",
+          "nota": "El enigma (Hitori).",
+          "audio": "narraciones/el-aliento-helado-3-opcion-estudiar-las-runas.mp3"
+        },
+        {
+          "opcion": "Lo rompemos a golpes",
+          "lectura": "Romperlo a golpes.",
+          "va_a": "cristal-golpes",
+          "nota": "No le hacen ni un rasguño: al final, las runas.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-romperlo-a-golpes.mp3"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-3-escena-cristal.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis-con-el-cristal.mp3"
+    },
+    "cristal-golpes": {
+      "titulo": "Ni un rasguño",
+      "lugar": "Hondonada del cristal",
+      "x": 52,
+      "y": 40,
+      "narracion": "Descargáis las armas contra el cristal con todas vuestras fuerzas. Las hojas rebotan, las manos se os duermen por el golpe y el cristal no tiene ni un rasguño. Las runas ni siquiera parpadean. El trozo de hielo del faro zumba dentro de su manta, como si se riera de vosotros. Este cristal no se abre a golpes: se abre leyendo. No queda otra que estudiar las runas.",
+      "sigue": "cristal-runas",
+      "audio": "narraciones/el-aliento-helado-3-escena-cristal-golpes.mp3"
+    },
+    "cristal-runas": {
+      "titulo": "Las runas del cristal",
+      "lugar": "Hondonada del cristal",
+      "x": 52,
+      "y": 41,
+      "narracion": "Os acercáis hasta casi tocar el cristal con la nariz. Las runas forman una cuadrícula de siete por siete, y cada una lleva un número del uno al siete. Al pie del cristal, medio tapada por la nieve, hay una inscripción: «Donde un número se repite en su fila o en su columna, solo uno dice verdad. Apagad las falsas: dos apagadas nunca se tocan y las encendidas siguen un solo camino. Quien no sepa leerme, que me dé su calor».",
+      "master": "Abrid el enigma (Hitori): tres intentos del equipo, y solo «Comprobar» dice si está bien. Volved a esta carta cuando lo resuelvan o se queden sin intentos. Si fallan, no hay atajo: ofrenda de sangre, y el máster decide cuánta vida pierde cada héroe.",
+      "enigma": {
+        "id": "hitori",
+        "titulo": "Las runas del cristal",
+        "contexto": "En el cristal azul brillan runas numeradas en hileras. La Hermandad esconde en él sus órdenes y solo las lee quien apaga las runas falsas: apagad runas hasta que entre las encendidas ningún número se repita en una misma fila ni en una misma columna. Nunca hay dos runas apagadas pegadas por un lado, y todas las encendidas forman un solo camino unido. Tocad una runa una vez para apagarla, otra para marcarla con un círculo («esta es verdadera») y otra más para dejarla como estaba.",
+        "recompensa": "Las runas falsas se apagan, el cristal se vuelve claro como el agua y os muestra dónde baja la nave de hueso. Las dos monedas de oro caen en la mano de quien lo resolvió.",
+        "fallo": "Las runas se encienden todas de golpe y el cristal se cierra. Solo queda la ofrenda de sangre: cada héroe pierde la vida que decida el máster, y las monedas se rompen dentro."
+      },
+      "pregunta": "¿Habéis apagado las runas falsas?",
+      "opciones": [
+        {
+          "opcion": "Sí: el cristal se aclara",
+          "lectura": "Sí: el cristal se aclara.",
+          "va_a": "cristal-resuelto",
+          "nota": "Quien lo resolvió gana 2 monedas.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-si-el-cristal-se-aclara.mp3"
+        },
+        {
+          "opcion": "No: no hemos sabido leerlo",
+          "lectura": "No: no hemos sabido leerlo.",
+          "va_a": "cristal-sangre",
+          "nota": "El precio del fallo: el máster decide cuánta vida pierde cada héroe.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-no-no-hemos-sabido-leerlo.mp3"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-3-escena-cristal-runas.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-habeis-apagado-las-runas-falsas.mp3"
+    },
+    "cristal-resuelto": {
+      "titulo": "Lo que guarda el cristal",
+      "lugar": "Hondonada del cristal",
+      "x": 52,
+      "y": 41,
+      "narracion": "La última runa falsa se apaga y el cristal se vuelve claro como el agua de un pozo. Dentro aparece una imagen: el valle hacia el este, un paso entre pinos y una pared de roca y, al otro lado, un rellano de piedra con barriles apilados. Sobre él, al caer la noche, baja una nave enorme hecha de hueso, con alas que crujen, y sube los barriles con cuerdas. Una voz de piedra dice: «Mañana, al anochecer». Luego el cristal se abre con un chasquido y las dos monedas de oro caen en la mano de quien lo resolvió, frías como la nieve. Ya sabéis adónde hay que ir: al paso del este.",
+      "master": "Quien resolvió el enigma gana 2 monedas.",
+      "marca": [
+        "vision"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "este",
+      "audio": "narraciones/el-aliento-helado-3-escena-cristal-resuelto.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "cristal-sangre": {
+      "titulo": "La ofrenda de sangre",
+      "lugar": "Hondonada del cristal",
+      "x": 52,
+      "y": 41,
+      "narracion": "Las runas se encienden todas de golpe y el cristal se cierra como un puño. Recordáis la última línea de la inscripción: «Quien no sepa leerme, que me dé su calor». Uno a uno, os hacéis un corte en la palma y la apoyáis en el cristal. Está tan frío que la sangre se congela al tocarlo, y el cristal se la bebe. Entonces se aclara. Dentro aparece una imagen: el valle hacia el este, un paso entre pinos y una pared de roca y, al otro lado, un rellano de piedra con barriles apilados. Sobre él, al caer la noche, baja una nave enorme hecha de hueso, con alas que crujen, y sube los barriles con cuerdas. Una voz de piedra dice: «Mañana, al anochecer». Las dos monedas se rompen dentro como hielo fino. Ya sabéis adónde hay que ir: al paso del este.",
+      "master": "El precio del fallo: el máster decide cuánta vida pierde cada héroe. No hay monedas.",
+      "marca": [
+        "vision"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "este",
+      "audio": "narraciones/el-aliento-helado-3-escena-cristal-sangre.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "hongos-morados": {
+      "titulo": "Los hongos morados",
+      "lugar": "Nieve abierta del norte",
+      "x": 48,
+      "y": 8,
+      "narracion": "Volvéis al norte, a las dos piedras redondas que visteis al subir. Están cubiertas de hongos morados, grandes y carnosos, que brillan un poco, como si estuvieran húmedos. Huelen dulce, casi a fruta. Alrededor la nieve está limpia: ni una huella de liebre, ni de pájaro, ni de nada. Ningún animal se acerca a ellos.",
+      "master": "Si alguien se los come, pierde 2 de vida (cada héroe decide).",
+      "pregunta": "¿Alguien se los come?",
+      "opciones": [
+        {
+          "opcion": "Sí, los probamos",
+          "lectura": "Sí, probarlos.",
+          "va_a": "hongos-morados-comidos",
+          "nota": "Quien se los coma pierde 2 de vida.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-si-probarlos.mp3"
+        },
+        {
+          "comunes": "este"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-3-escena-hongos-morados.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-alguien-se-los-come.mp3"
+    },
+    "hongos-morados-comidos": {
+      "titulo": "Un sabor dulce",
+      "lugar": "Nieve abierta del norte",
+      "x": 48,
+      "y": 9,
+      "narracion": "El primer bocado es dulce. El segundo, amargo. Al momento, a quien los ha probado se le revuelve el estómago, se le nubla la vista y cae de rodillas en la nieve, temblando de frío por dentro. Tarda un buen rato en poder levantarse. Ahora entendéis por qué ningún animal se acerca a esas piedras.",
+      "master": "Quien se los haya comido pierde 2 de vida.",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "este",
+      "audio": "narraciones/el-aliento-helado-3-escena-hongos-morados-comidos.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "camino-este": {
+      "titulo": "El porteador",
+      "lugar": "Pasillo del valle, al este del vado",
+      "x": 60,
+      "y": 65,
+      "narracion": "Desde el vado seguís las huellas grandes y redondas hacia el este. Pasáis junto a una piedra redonda y entráis en un pasillo de nieve entre una cresta baja, a la izquierda, y un gran círculo de roca con pinos, a la derecha. En medio del pasillo, de espaldas, hay un guerrero enorme con cabeza de elefante y armadura pesada, con un barril atado a la espalda. Resopla por la trompa y repite: «Barriles al paso. Antes de la nave». Al oíros, se da la vuelta y os cierra el camino con una maza en la mano.",
+      "master": "Dos formas: de frente o subiendo a la cresta baja para caerle encima (los héroes atacan primero).",
+      "pregunta": "¿Cómo lo enfrentáis?",
+      "opciones": [
+        {
+          "opcion": "Lo atacamos de frente",
+          "lectura": "Atacarlo de frente.",
+          "va_a": "paquidermo-frente",
+          "nota": "Combate normal en el pasillo.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-atacarlo-de-frente.mp3"
+        },
+        {
+          "opcion": "Subimos a la cresta baja y le caemos encima",
+          "lectura": "Subir a la cresta baja y caerle encima.",
+          "va_a": "paquidermo-cresta",
+          "nota": "Los héroes atacan primero; el porteador ya los ha visto, pero no puede subir.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-subir-a-la-cresta-baja-y-caerle-encima.mp3"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-3-escena-camino-este.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-como-lo-enfrentais.mp3"
+    },
+    "paquidermo-frente": {
+      "titulo": "Colmillos y trompa",
+      "lugar": "Pasillo del valle",
+      "x": 66,
+      "y": 66,
+      "narracion": "Os lanzáis de frente por el pasillo. El porteador baja la cabeza y carga como una avalancha, con la maza en alto y el barril golpeándole la espalda. La nieve salta a cada paso que da. A un lado, la cresta; al otro, la roca del círculo: no hay sitio para esquivarlo. Aguantad el golpe.",
+      "combate": {
+        "enemigos": [
+          "Paquidermo Acorazado"
+        ],
+        "nota": "Combate normal. El pasillo es estrecho: carga en línea recta.",
+        "despliegue": "El porteador en medio del pasillo; el grupo delante, entre la cresta y el círculo de roca."
+      },
+      "despues": "El porteador se derrumba y el barril de su espalda se parte contra la nieve y suelta un polvo negro que huele a pólvora. En el cinto lleva una tablilla con muchas rayas, una por cada barril llevado al otro lado del paso del este. El pasillo queda libre. Al salir por su extremo este, al sudeste, al pie de la pared de roca, veis un bulto largo envuelto en sábanas blancas, atado con cuerdas. Al este, entre los pinos del final del risco largo y la pared de roca, se abre el paso.",
+      "marca": [
+        "paso-libre"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "este",
+      "audio": "narraciones/el-aliento-helado-3-escena-paquidermo-frente.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-3-escena-paquidermo-frente-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "paquidermo-cresta": {
+      "titulo": "Desde la cresta baja",
+      "lugar": "Cresta baja, sobre el pasillo",
+      "x": 63,
+      "y": 61,
+      "narracion": "Subís a la cresta baja por su extremo oeste y avanzáis por encima, agachados. El porteador os sigue por abajo resoplando, sin poder subir con su peso. Cuando lo tenéis justo debajo, saltáis todos a la vez sobre su espalda y su barril. Se tambalea y brama, pero ya le estáis golpeando.",
+      "combate": {
+        "enemigos": [
+          "Paquidermo Acorazado"
+        ],
+        "nota": "Los héroes atacan primero.",
+        "despliegue": "El grupo cae sobre el porteador desde la cresta, en medio del pasillo."
+      },
+      "despues": "El porteador se derrumba y el barril de su espalda se parte contra la nieve y suelta un polvo negro que huele a pólvora. En el cinto lleva una tablilla con muchas rayas, una por cada barril llevado al otro lado del paso del este. El pasillo queda libre. Al salir por su extremo este, al sudeste, al pie de la pared de roca, veis un bulto largo envuelto en sábanas blancas, atado con cuerdas. Al este, entre los pinos del final del risco largo y la pared de roca, se abre el paso.",
+      "marca": [
+        "paso-libre"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "este",
+      "audio": "narraciones/el-aliento-helado-3-escena-paquidermo-cresta.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-3-escena-paquidermo-cresta-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "cuerpo": {
+      "titulo": "El cuerpo envuelto",
+      "lugar": "Al pie de la pared del este",
+      "x": 87,
+      "y": 88,
+      "narracion": "Cruzáis la nieve hasta el pie de la pared de roca. El bulto es un cuerpo envuelto en sábanas viejas, tiesas de escarcha y atadas con cuerdas. Bajo la tela se adivina la forma de una espada sobre el pecho. Cuando os acercáis, de las sábanas sale una voz fría y cansada: «Quien me desenvuelva, que no toque mi espada. La gárgola la maldijo. Quien la empuñe cargará con su frío hasta el último de sus días».",
+      "master": "La maldición es real: si alguien coge la espada, pierde 2 de vida máxima para siempre.",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": [
+        {
+          "opcion": "Lo desenvolvemos",
+          "lectura": "Desenvolverlo.",
+          "va_a": "cuerpo-abierto",
+          "nota": "Aparece la espada.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-desenvolverlo.mp3"
+        },
+        {
+          "comunes": "este"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-3-escena-cuerpo.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "cuerpo-abierto": {
+      "titulo": "La espada maldita",
+      "lugar": "Al pie de la pared del este",
+      "x": 87,
+      "y": 89,
+      "narracion": "Cortáis las cuerdas y apartáis las sábanas. Debajo hay un caballero con una armadura vieja, helado y en paz, y alguien le ha grabado a golpes la gárgola de Vórtiga en el pecho, como castigo. Tiene las manos cruzadas sobre una espada larga de hoja azulada, cubierta de escarcha, que brilla como si estuviera recién forjada. Es la mejor espada que habéis visto nunca. La voz repite, más baja: «Quien la empuñe, cargará con su frío».",
+      "master": "Espada larga: +2 de daño, 1 mano (solo la puede usar una clase que tenga espada en su carta). Quien la coja queda maldito: −2 de vida máxima para siempre; no se quita con nada.",
+      "pregunta": "¿Alguien coge la espada?",
+      "opciones": [
+        {
+          "opcion": "Sí, uno de nosotros la coge",
+          "lectura": "Sí, uno la coge.",
+          "va_a": "espada-cogida",
+          "nota": "Espada larga (+2 de daño) y −2 de vida máxima para siempre.",
+          "audio": "narraciones/el-aliento-helado-3-opcion-si-uno-la-coge.mp3"
+        },
+        {
+          "opcion": "No, la dejamos con su dueño",
+          "lectura": "No, dejarla con su dueño.",
+          "va_a": "espada-dejada",
+          "audio": "narraciones/el-aliento-helado-3-opcion-no-dejarla-con-su-dueno.mp3"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-3-escena-cuerpo-abierto.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-alguien-coge-la-espada.mp3"
+    },
+    "espada-cogida": {
+      "titulo": "El frío de la gárgola",
+      "lugar": "Al pie de la pared del este",
+      "x": 87,
+      "y": 89,
+      "narracion": "En cuanto los dedos se cierran sobre la empuñadura, un frío terrible sube por el brazo y se mete en el pecho, como si el corazón se llenara de escarcha. Por un momento cuesta respirar. Luego pasa, pero no del todo: algo de ese frío se queda dentro para siempre. La espada, en cambio, es ligera y perfecta. La voz de las sábanas suspira: «Ya es tuya. Y su frío también». Y se calla.",
+      "master": "El héroe que la cogió gana la Espada larga (+2 de daño) y pierde 2 de vida máxima para siempre. La maldición no se quita con nada.",
+      "marca": [
+        "maldito"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "este",
+      "audio": "narraciones/el-aliento-helado-3-escena-espada-cogida.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "espada-dejada": {
+      "titulo": "En paz",
+      "lugar": "Al pie de la pared del este",
+      "x": 87,
+      "y": 89,
+      "narracion": "Nadie toca la espada. Volvéis a cubrir al caballero con las sábanas y le dejáis las manos cruzadas sobre la empuñadura, como estaba. La voz suspira, aliviada: «Gracias. Que la gárgola no os encuentre nunca». Después, solo se oye el viento contra la pared de roca.",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "este",
+      "audio": "narraciones/el-aliento-helado-3-escena-espada-dejada.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "emboscada-final": {
+      "titulo": "La emboscada del paso",
+      "lugar": "Al pie del final del risco largo",
+      "x": 89,
+      "y": 57,
+      "narracion": "Camináis hacia el paso del este y pasáis bajo el final del risco largo, alto y coronado de pinos. De pronto oís una voz que no suena en el aire, sino dentro de vuestra cabeza: «Os estábamos esperando». Una risa aguda baja del risco. Dos figuras saltan desde lo alto: un ser de piel violeta con tentáculos en la cara y una bruja de melena negra rodeada de llamas, con una calavera en la mano. Caen delante de vosotros, cerrando el paso, y atacan antes de que podáis reaccionar.",
+      "combate": {
+        "enemigos": [
+          "Devorador de Mentes",
+          "Bruja Cazacráneos"
+        ],
+        "nota": "Emboscada: atacan primero.",
+        "despliegue": "Los dos caen del risco entre el grupo y el paso del este."
+      },
+      "despues": "La bruja cae entre sus propias llamas y el emisario se desploma en la nieve, con los tentáculos quietos. La voz de vuestra cabeza se apaga de golpe. En su armadura lleva una orden sellada con la gárgola de Vórtiga: «Mañana, al anochecer, la nave bajará al rellano del otro lado del paso a por los barriles. Que nadie se acerque». Es lo mismo que os mostró el cristal. El paso del este está libre.",
+      "marca": [
+        "emboscada-final"
+      ],
+      "pregunta": "¿Qué hacéis?",
+      "opciones": "este",
+      "audio": "narraciones/el-aliento-helado-3-escena-emboscada-final.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-3-escena-emboscada-final-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+    },
+    "fin": {
+      "titulo": "Rumbo a la nave",
+      "lugar": "Paso del este",
+      "x": 97,
+      "y": 61,
+      "narracion": "Os asomáis al paso del este, entre los pinos y la pared de roca. Al otro lado, más abajo, está el rellano de piedra que os mostró el cristal, con los barriles de la Hermandad apilados. Volvéis a la taberna con el frío metido en los huesos, coméis, dormís un poco y se lo contáis todo a Tormund. El viejo os da un abrazo de oso y una advertencia: «Esa gárgola no baja nunca de su nave». Al caer la tarde siguiente volvéis al rellano, vaciáis unos barriles, os metéis dentro y cerráis las tapas. Al anochecer, una sombra enorme tapa las estrellas: la nave de hueso ha llegado.",
+      "fin": true,
+      "audio": "narraciones/el-aliento-helado-3-escena-fin.mp3"
+    }
+  }
+}

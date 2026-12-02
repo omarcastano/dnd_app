@@ -2,7 +2,7 @@
 // Las demás secciones SOLO importan de aquí, nunca de vistas.js, historia.js, cifrado.js ni datos/puzzles.js.
 // Ojo: las URLs de import (con su ?v=) deben ser las mismas que usa main.js; un mismo módulo con otra
 // query string se carga dos veces y pierde el estado compartido (p. ej. el modo historia).
-import { puzzleCodes } from "../datos/puzzles.js?v=2";
+import { puzzleCodes } from "../datos/puzzles.js?v=4";
 import { openPuzzle, closePuzzle } from "./vistas.js";
 import { cifradoDeHistoria } from "./cifrado.js?v=5";
 import { iniciarHistoria, salirHistoria } from "./historia.js?v=2";

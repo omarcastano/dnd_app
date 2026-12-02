@@ -1,5 +1,5 @@
 import { setPuzzleMsg } from "../nucleo/utilidades.js";
-import { puzzleCodes } from "../datos/puzzles.js?v=2";
+import { puzzleCodes } from "../datos/puzzles.js?v=4";
 
 const ADMIN_PASSWORD = "defare123";
 

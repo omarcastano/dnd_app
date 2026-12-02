@@ -1,10 +1,10 @@
 /* Modo historia de los enigmas (abiertos desde el libro de campañas): la historia del capítulo sustituye a la cabecera
    de práctica, intentos del equipo como sellos de lacre, veredicto y el aspecto propio de cada enigma por [data-tema]:
-   libro (Cifrado) y runas (Lights Out). */
+   libro (Cifrado), runas (Lights Out) y cristal (Hitori). */
 :where(#tab-puzzles) {
   /* Lo de la práctica sobra: la historia ya explica el enigma, y no hay rondas, pistas ni tableros nuevos */
   .modo-historia :is(.enigmas-barra, .enigmas-cabecera-practica, .puzzle-descripcion),
-  .modo-historia :is(#cipherRonda, #cipherPista, #cipherSiguiente, #cipherReset, #lightsNew) { display: none !important; }
+  .modo-historia :is(#cipherRonda, #cipherPista, #cipherSiguiente, #cipherReset, #lightsNew, #hitoriNew) { display: none !important; }
 
   /* El pergamino de la historia (lo pone mapas.js) se funde con la página del libro */
   .enigmas-libro .enigma-historia {
@@ -98,6 +98,26 @@
   .modo-historia[data-tema="runas"] .lightsout .puzzle-cell.luz.on i::before { color: #b8f4ff; text-shadow: 0 0 6px #5fe0ff, 0 0 14px #2aa8d0; animation: runas-pulso 2.4s ease-in-out infinite; }
   .modo-historia[data-tema="runas"] .lightsout .puzzle-cell.luz.plan { box-shadow: inset 0 0 0 3px #f2d27a, 0 0 8px rgba(242, 210, 122, .5); }
   .modo-historia[data-tema="runas"].historia-fallo .lightsout { filter: grayscale(1) brightness(.6); transition: filter 1s; }
+
+  /* ============ HITORI → runas numeradas dentro del cristal azul de las estribaciones ============ */
+  .modo-historia[data-tema="cristal"] .enigmas-mesa {
+    background: linear-gradient(125deg, rgba(255,255,255,.18) 0 12%, transparent 12% 40%, rgba(255,255,255,.1) 40% 46%, transparent 46%), radial-gradient(ellipse at 50% 35%, #5fb8d8, #1f4f72 80%);
+    border-color: #9fdcf0;
+  }
+  .modo-historia[data-tema="cristal"] .hitori { border-spacing: 5px; }
+  .modo-historia[data-tema="cristal"] .hitori .puzzle-cell {
+    background: linear-gradient(145deg, rgba(220,245,255,.55), rgba(110,190,225,.35) 55%, rgba(40,110,160,.5));
+    color: #e9fbff; border-radius: 4px; clip-path: polygon(12% 0, 88% 0, 100% 12%, 100% 88%, 88% 100%, 12% 100%, 0 88%, 0 12%);
+    box-shadow: inset 0 0 0 1px rgba(200,240,255,.7), inset 0 0 10px rgba(255,255,255,.25);
+    text-shadow: 0 0 6px #5fe0ff, 0 0 12px #2aa8d0;
+  }
+  .modo-historia[data-tema="cristal"] .hitori .puzzle-cell.shade {
+    background: linear-gradient(145deg, #2a4256, #14222e); color: #3d5566; text-shadow: none;
+    box-shadow: inset 0 0 0 1px #0d1820, inset 0 0 12px rgba(0,0,0,.6);
+  }
+  .modo-historia[data-tema="cristal"] .hitori .puzzle-cell.circulo span { border-color: #f2d27a; color: #fff8e0; box-shadow: 0 0 6px rgba(242, 210, 122, .7); }
+  .modo-historia[data-tema="cristal"].historia-exito .hitori .puzzle-cell:not(.shade) { box-shadow: inset 0 0 0 2px #f2d27a, 0 0 12px rgba(242, 210, 122, .7); transition: box-shadow 1s; }
+  .modo-historia[data-tema="cristal"].historia-fallo .hitori { filter: saturate(.3) brightness(.6); transition: filter 1s; }
 }
 
 @keyframes veredicto-entra { from { transform: translateY(-8px) scale(.96); opacity: 0; } to { transform: none; opacity: 1; } }

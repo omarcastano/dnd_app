@@ -11,5 +11,10 @@ export const puzzleCodes = [
     id: "lightsout", name: "Lights Out", code: "7309", difficulty: "Difícil", icon: '<i class="fa-solid fa-sun"></i>',
     resumen: "Cada toque cambia una casilla y sus cuatro vecinas. Dejadlas todas apagadas con los toques justos.",
     aparece: [{ campana: "El Aliento Helado", capitulo: "II", titulo: "Las runas de la lente" }]
+  },
+  {
+    id: "hitori", name: "Hitori", code: "4826", difficulty: "Difícil", icon: '<i class="fa-solid fa-table-cells"></i>',
+    resumen: "Tachad casillas hasta que ningún número se repita en su fila ni en su columna, sin tachadas pegadas y con las demás unidas.",
+    aparece: [{ campana: "El Aliento Helado", capitulo: "III", titulo: "Las runas del cristal" }]
   }
 ];

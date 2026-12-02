@@ -1,5 +1,5 @@
 import { setPuzzleMsg } from "../nucleo/utilidades.js";
-import { puzzleCodes } from "../datos/puzzles.js?v=2";
+import { puzzleCodes } from "../datos/puzzles.js?v=4";
 import { openPuzzle } from "./vistas.js";
 
 const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);

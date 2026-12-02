@@ -3,20 +3,20 @@
 // Imágenes en mapas/imagenes/<id>.webp; audios en mapas/narraciones/ (rutas en los campos `audio*` del JSON).
 import { MEDALLON } from '../../../personajes/app/cartas.js';
 import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
-import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=3';
+import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=5';
 import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=3';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=2';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
 const INTENTOS = {};
-const TEMAS = { cipher: 'libro', lightsout: 'runas' };
+const TEMAS = { cipher: 'libro', lightsout: 'runas', hitori: 'cristal' };
 // Botón «Abrir enigma», o un aviso si ese enigma aún no está construido (solo existen los que usa una campaña ya escrita)
 const botonEnigma = (id, datos) => (existeEnigma(id)
   ? `<button type="button" class="boton-enigma" data-enigma="${esc(id)}" ${datos}><i class="fa-solid fa-hat-wizard"></i> Abrir enigma</button>`
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=39';
+const V = '?v=41';
 const ROMANOS = ['I', 'II', 'III', 'IV'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);

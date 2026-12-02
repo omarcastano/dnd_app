@@ -191,281 +191,89 @@
         },
         {
           "mapa": "estribaciones",
-          "titulo": "El Altar de la Escarcha",
-          "objetivo": "Seguir las piedras azules por las laderas, destruir el altar de la Hermandad y averiguar dónde aterrizará la nave de hueso.",
-          "llegada": "Con el mapa de la torre en la mano, dejáis el pueblo y subís a las estribaciones. La nieve cubre las laderas en terrazas, cortadas por grietas profundas, y un arroyo helado serpentea dividiendo el valle en dos. El fragmento del faro se enfría en su manta y el silencio es tan grande que oís vuestra propia respiración. El mapa de la Hermandad marca piedras azules, pero desde aquí arriba veis tres cosas que llaman vuestra atención. Podéis bajar hasta la piedra pintada de azul junto al arroyo, al norte, rodeada de huesos; es la primera señal del mapa, y quien deja ofrendas allí no andará lejos. O quizá preferís subir a las terrazas del este, donde los árboles caen uno tras otro como si algo enorme los arrancara de cuajo; si hay una bestia, mejor verla antes de que os vea. También podríais bajar hacia el resplandor frío que asoma entre los pinos del sur, que parece el final del camino, aunque nadie sabe qué guarda. ¿Qué decidís: la piedra azul, las terrazas o el resplandor del sur?",
-          "pasos": [
-            {
-              "titulo": "La primera piedra",
-              "lugar": "Orilla del arroyo",
-              "ubicacion": "parte superior, junto a las piedras al oeste del arroyo",
-              "cuando": "Al encontrar la primera piedra azul",
-              "narracion": "Os acercáis a la primera piedra azul junto al arroyo. Alguien ha dejado ofrendas de hueso a su alrededor. Del bosque de la ladera oeste bajan dos enanos de barba blanca de escarcha, con picos de minero y los mismos amuletos que ya conocéis. Gritan que el camino al altar está cerrado y que la señora de piedra ya ha visto vuestras caras desde el cielo.",
-              "combate": {
-                "enemigos": [
-                  "Enano Corrompido",
-                  "Enano Corrompido"
-                ],
-                "nota": "Atacan desde la terraza alta; quien los persiga por la ladera debe cuidar la nieve resbaladiza."
-              },
-              "audio": "narraciones/el-aliento-helado-3-paso-1.mp3",
-              "x": 29,
-              "y": 17,
-              "bestias": [
-                {
-                  "nombre": "Enano Corrompido",
-                  "x": 15,
-                  "y": 12
-                },
-                {
-                  "nombre": "Enano Corrompido",
-                  "x": 22,
-                  "y": 8
-                }
-              ],
-              "despliegue": "Enanos en la terraza alta del noroeste; héroes junto a las piedras."
-            },
-            {
-              "titulo": "Cruzar el arroyo",
-              "lugar": "Arroyo helado",
-              "ubicacion": "centro, el arroyo que divide el mapa",
-              "cuando": "Tras el primer combate",
-              "narracion": "El mapa indica que la segunda piedra está al otro lado del arroyo. Sobre el hielo asoman losas planas, cada una con un número pintado por la Hermandad. Tormund os contó que los encapuchados marcan sus pasos así: donde un número se repite en la misma hilera, la losa está rota por debajo. El agua negra corre bajo vuestras botas. Si queréis cruzar sin hundiros, tendréis que descubrir qué losas pisar y cuáles evitar.",
-              "prueba": "Enigma: Hitori. Si lo resolvéis, cruzáis sin mojaros y descubrís al otro lado huellas enormes y redondas que se dirigen hacia la terraza del este. Si no, el hielo cede bajo vuestros pies: cada héroe cae al agua helada y pierde un punto de vida antes de alcanzar la otra orilla.",
-              "pista": "Al otro lado hay huellas enormes y redondas que se dirigen hacia la terraza del este.",
-              "audio": "narraciones/el-aliento-helado-3-paso-2.mp3",
-              "x": 38,
-              "y": 45,
-              "enigma": {
-                "id": "hitori",
-                "titulo": "Las losas del arroyo",
-                "contexto": "Ante vosotros se extiende una cuadrícula de losas numeradas sobre el arroyo helado. Tachad las losas rotas hasta que ningún número se repita en una fila ni en una columna. Nunca hay dos losas rotas juntas, y las losas sanas deben formar un solo camino unido de orilla a orilla.",
-                "recompensa": "Cruzáis sin mojaros y descubrís al otro lado huellas enormes y redondas que se dirigen hacia la terraza del este.",
-                "fallo": "El hielo cede bajo vuestros pies: cada héroe cae al agua helada y pierde un punto de vida antes de alcanzar la otra orilla."
-              }
-            },
-            {
-              "titulo": "La bestia de las terrazas",
-              "lugar": "Terraza central",
-              "ubicacion": "centro derecha, entre las dos grandes grietas",
-              "cuando": "Al seguir las huellas tras cruzar el arroyo",
-              "narracion": "Las huellas os llevan entre las dos grandes grietas. Allí, una mole cubierta de placas de hueso arranca árboles con la trompa como quien arranca hierbas. Lleva sobre el lomo arneses con cajas de la Hermandad: es su bestia de carga. Todavía no os ha olido, porque el viento sopla hacia vosotros, pero eso no durará. Podéis atacarla de frente ahora mismo, antes de que se gire, confiando en vuestras armas. O quizá preferís que uno de vosotros haga de cebo y la atraiga hacia el borde de la grieta para que tropiece y se atasque; quien la provoque recibirá el primer golpe. También podríais acercaros a escondidas y cortar las cuerdas de las cajas que carga, para ver qué lleva la Hermandad, aunque el estruendo la despertará de golpe. ¿Qué hacéis: atacarla de frente, atraerla a la grieta o cortar las cuerdas de su carga?",
-              "combate": {
-                "enemigos": [
-                  "Paquidermo Acorazado"
-                ],
-                "nota": "Embiste en línea recta; las grietas obligan a esquivar hacia los lados."
-              },
-              "audio": "narraciones/el-aliento-helado-3-paso-3.mp3",
-              "x": 72,
-              "y": 48,
-              "bestias": [
-                {
-                  "nombre": "Paquidermo Acorazado",
-                  "x": 80,
-                  "y": 45
-                }
-              ],
-              "despliegue": "Paquidermo al fondo de la terraza; héroes entre las grietas.",
-              "decision": {
-                "pregunta": "¿Cómo afrontáis a la bestia?",
-                "opciones": [
-                  {
-                    "opcion": "La atacamos de frente",
-                    "paso": 2,
-                    "que_pasa": "Combate normal: la bestia barrita y carga.",
-                    "x": 72,
-                    "y": 48,
-                    "narracion": "Decidís atacarla de frente ahora mismo, antes de que se gire. Salís de entre las grietas a la carrera, con la nieve saltando bajo vuestras botas y las armas en alto. La mole sigue de espaldas, arrancando un pino con la trompa, y por un instante parece que llegaréis antes de que reaccione. Pero el viento cambia. La bestia alza la cabeza, olfatea el aire y se gira despacio, con las cajas de la Hermandad balanceándose sobre su lomo. Sus ojillos se clavan en vosotros. Barrita con un estruendo que hace caer la nieve de las ramas, baja la cabeza acorazada y escarba el suelo, lista para cargar.",
-                    "audio": "narraciones/el-aliento-helado-3-paso-3-op-1.mp3"
-                  },
-                  {
-                    "opcion": "La atraemos hacia el borde de la grieta",
-                    "paso": 2,
-                    "que_pasa": "Quien haga de cebo recibe el primer golpe, pero la bestia empieza el combate atascada y sin poder cargar en su primer turno.",
-                    "x": 60,
-                    "y": 42,
-                    "narracion": "Decidís que uno de vosotros haga de cebo y la atraiga hacia el borde de la grieta. El valiente sale a campo abierto, grita y agita los brazos mientras los demás os escondéis tras las rocas. La mole se gira y carga sin pensarlo, con la tierra temblando bajo sus patas. El cebo aguanta hasta el último instante y salta a un lado, pero no lo bastante rápido: un golpe de la trompa lo lanza contra la nieve. La bestia no puede frenar. Sus patas delanteras resbalan en el borde de la grieta y se queda atascada entre las rocas, bramando de rabia. Es vuestro momento.",
-                    "audio": "narraciones/el-aliento-helado-3-paso-3-op-2.mp3"
-                  },
-                  {
-                    "opcion": "Cortamos las cuerdas de su carga",
-                    "paso": null,
-                    "que_pasa": "Desvío: las cajas caen y dentro hay comida de la Hermandad, un objeto menor; el ruido enfurece a la bestia, que carga y empieza el combate atacando primero.",
-                    "x": 84,
-                    "y": 54,
-                    "narracion": "Decidís acercaros a escondidas y cortar las cuerdas de la carga. Os arrastráis por la nieve hasta quedar bajo el vientre de la bestia, tan cerca que oléis su pelaje húmedo. Un tajo, otro, y las cuerdas ceden. Las cajas de la Hermandad caen con un estruendo de madera rota y se abren sobre la nieve: dentro hay pan negro, carne seca y odres de vino, y alcanzáis a coger algo de comida. Pero el ruido despierta a la mole de golpe. Brama de furia, se revuelve y os busca con la trompa. Antes de que podáis alejaros, baja la cabeza acorazada y se lanza contra vosotros.",
-                    "audio": "narraciones/el-aliento-helado-3-paso-3-op-3.mp3"
-                  }
-                ],
-                "consejo": "Premiad la astucia con una pequeña ventaja, pero el combate contra la bestia ocurre siempre."
-              }
-            },
-            {
-              "titulo": "El altar entre los árboles",
-              "lugar": "Altar de la Escarcha",
-              "ubicacion": "esquina inferior derecha, el claro rodeado de rocas y árboles",
-              "cuando": "Tras vencer al paquidermo, siguiendo la tercera piedra",
-              "narracion": "La tercera piedra azul os lleva a un claro cerrado por rocas y pinos. En el centro se alza un altar de hielo como el fragmento del faro, rodeado de eslabones azules: aquí se forjan las cadenas de Velgrima. Una mujer hecha de cristal reza de rodillas, y a su lado una bruja con una ristra de calaveras al cinto canta hacia el cielo. Al veros, la bruja sonríe: dice que Vórtiga ya viene a buscarlas en su nave.",
-              "combate": {
-                "enemigos": [
-                  "Dama de Cristal",
-                  "Bruja Cazacráneos"
-                ],
-                "nota": "La dama protege el altar; la bruja maldice desde detrás de los árboles."
-              },
-              "audio": "narraciones/el-aliento-helado-3-paso-4.mp3",
-              "x": 70,
-              "y": 80,
-              "bestias": [
-                {
-                  "nombre": "Dama de Cristal",
-                  "x": 68,
-                  "y": 74
-                },
-                {
-                  "nombre": "Bruja Cazacráneos",
-                  "x": 82,
-                  "y": 88
-                }
-              ],
-              "despliegue": "Dama ante el altar, bruja tras los árboles; héroes desde el norte."
-            },
-            {
-              "titulo": "La señal en el cielo",
-              "lugar": "Altar de la Escarcha",
-              "ubicacion": "esquina inferior derecha, junto al altar",
-              "cuando": "Al terminar el combate",
-              "narracion": "Rompéis el altar y el fragmento del faro se deshace con él. En la nieve, junto a la bruja, hay una carta sellada con una gárgola: Vórtiga recogerá a sus fieles al anochecer en el claro alto del norte. Mientras la leéis, una sombra larga cruza el valle. Os escondéis entre los peñascos y la veis bajar: una nave de madera y hueso, con alas de dragón, que flota a ras de las copas.",
-              "combate": {
-                "enemigos": [
-                  "Devorador de Mentes"
-                ],
-                "nota": "Baja de la nave para reclamar la carga; si cae, la nave queda esperando con la rampa abierta."
-              },
-              "pista": "La nave de hueso lleva arpones de ballesta capaces de romper las cadenas de hielo de Velgrima, y Vórtiga viaja a bordo.",
-              "audio": "narraciones/el-aliento-helado-3-paso-5.mp3",
-              "x": 72,
-              "y": 85,
-              "bestias": [
-                {
-                  "nombre": "Devorador de Mentes",
-                  "x": 65,
-                  "y": 72
-                }
-              ],
-              "despliegue": "El devorador baja de la nave al claro; héroes alrededor del altar."
-            }
-          ],
-          "cierre": "El devorador cae sobre la nieve y la nave de hueso queda flotando sobre el claro, con la rampa de cuerdas colgando. En lo alto del mástil, algo gris permanece inmóvil como una estatua. Volvéis a la taberna en silencio a por provisiones, porque sabéis que esta es vuestra única oportunidad. Antes de amanecer subís por las cuerdas y os escondéis entre los barriles de la popa. Cuando la nave despega hacia las cumbres, el viento helado de Velgrima os golpea la cara.",
-          "audio_llegada": "narraciones/el-aliento-helado-3-llegada.mp3",
-          "audio_cierre": "narraciones/el-aliento-helado-3-cierre.mp3",
+          "titulo": "El Cristal de la Escarcha",
+          "guion": "guiones/el-aliento-helado-3.json",
           "plano": {
             "entrada": {
-              "x": 40,
-              "y": 5,
-              "texto": "Bajan del cabo por la ladera norte"
+              "x": 2,
+              "y": 28,
+              "texto": "Por el prado del oeste, desde el camino de la costa"
             },
             "salida": {
-              "x": 88,
-              "y": 95,
-              "texto": "Junto al altar, rumbo a la nave de hueso"
+              "x": 97,
+              "y": 61,
+              "texto": "Por el paso del este, hacia el rellano donde baja la nave de hueso"
             },
             "ruta": [
               [
-                40,
-                5
+                2,
+                28
               ],
               [
-                29,
-                17
+                23,
+                44
               ],
               [
                 30,
-                30
+                52
               ],
               [
-                38,
-                45
-              ],
-              [
-                50,
-                55
-              ],
-              [
-                72,
-                48
-              ],
-              [
-                60,
+                31,
                 62
               ],
               [
+                44,
+                76
+              ],
+              [
+                52,
+                77
+              ],
+              [
+                42,
+                50
+              ],
+              [
+                40,
+                24
+              ],
+              [
+                48,
+                22
+              ],
+              [
+                52,
+                38
+              ],
+              [
+                48,
+                22
+              ],
+              [
+                40,
+                24
+              ],
+              [
+                42,
+                60
+              ],
+              [
+                60,
+                65
+              ],
+              [
                 70,
-                78
+                66
               ],
               [
-                72,
-                85
+                87,
+                55
               ],
               [
-                88,
-                95
+                97,
+                61
               ]
             ]
-          },
-          "personajes": [
-            {
-              "nombre": "Vórtiga",
-              "rol": "villano",
-              "quien": "Gárgola de roca agrietada con alas y cuernos que encadenó a la dragona Velgrima y manda la Hermandad del Hueso",
-              "como_interpretarlo": "Inmóvil como una estatua en lo alto del mástil de la nave, nunca habla aquí",
-              "que_sabe": "Su carta sellada revela que recogerá a sus fieles al anochecer en el claro alto del norte, y viaja a bordo de la nave de hueso.",
-              "paso": 4,
-              "x": 72,
-              "y": 80
-            },
-            {
-              "nombre": "Velgrima",
-              "rol": "víctima",
-              "quien": "Dragona blanca de los glaciares, encadenada con hielo azul a la voluntad de Vórtiga",
-              "como_interpretarlo": "No aparece; el fragmento de hielo se enfría como si la llamara",
-              "que_sabe": "En el altar se forjan sus cadenas; romperlo debilita el control de Vórtiga.",
-              "paso": 3
-            }
-          ],
-          "decision_llegada": {
-            "pregunta": "¿Qué hacéis?",
-            "opciones": [
-              {
-                "opcion": "Vamos a la piedra azul del arroyo",
-                "paso": 0,
-                "que_pasa": "Bajan los dos enanos de la Hermandad: primer combate.",
-                "x": 29,
-                "y": 17,
-                "narracion": "Decidís bajar hasta la piedra pintada de azul junto al arroyo, al norte. Descendéis por la ladera nevada con cuidado, hundiéndoos hasta la pantorrilla, mientras el arroyo helado brilla allá abajo como una cinta de vidrio. A medida que os acercáis, la piedra se hace más grande y más azul, como si estuviera mojada de pintura fresca. A su alrededor, medio enterrados en la nieve, asoman huesos pequeños colocados en círculo con mucho cuidado. Alguien ha estado aquí hace muy poco. Las huellas de botas pesadas suben hacia el bosque de la ladera oeste, y de allí os llega el choque metálico de unos picos contra la roca.",
-                "audio": "narraciones/el-aliento-helado-3-llegada-op-1.mp3"
-              },
-              {
-                "opcion": "Subimos a las terrazas donde caen árboles",
-                "paso": null,
-                "que_pasa": "Desvío: ven de lejos una mole con placas de hueso y cajas a cuestas; un tronco rueda ladera abajo y quien falle una tirada pierde un punto de vida. Los enanos los descubren y los persiguen hasta la piedra azul.",
-                "x": 72,
-                "y": 48,
-                "narracion": "Decidís subir a las terrazas del este, donde caen los árboles. Trepáis por los escalones de roca nevada hasta asomaros al borde de una gran grieta. Desde allí la veis a lo lejos: una mole enorme cubierta de placas de hueso, con cajas atadas al lomo, que arranca pinos como si fueran hierbas. Os quedáis inmóviles, pero un tronco arrancado rueda ladera abajo hacia vosotros, saltando sobre las piedras, y tenéis que lanzaros a un lado para que no os aplaste. El estruendo resuena por todo el valle. Cuando os levantáis, sacudiéndoos la nieve, oís gritos a vuestra espalda: dos figuras con picos os han descubierto y bajan corriendo a por vosotros. Huis hacia el arroyo, hasta la piedra azul.",
-                "audio": "narraciones/el-aliento-helado-3-llegada-op-2.mp3"
-              },
-              {
-                "opcion": "Bajamos hacia el resplandor del sur",
-                "paso": null,
-                "que_pasa": "Desvío: un muro de rocas y pinos cierra el claro y no hay paso sin las otras piedras del mapa; al volver, los enanos les cortan el camino junto al arroyo.",
-                "x": 70,
-                "y": 80,
-                "narracion": "Decidís bajar hacia el resplandor frío que asoma entre los pinos del sur. Cruzáis la nieve virgen siguiendo esa luz pálida que late entre los árboles, cada vez más cerca. Pero cuando llegáis, un muro de rocas y pinos cerrados os corta el paso por completo. Rodeáis el claro buscando una grieta, una senda, cualquier hueco, y no hay ninguno. El mapa de la torre os lo recuerda: sin seguir las otras piedras azules, nadie llega al resplandor. Perdéis un buen rato y volvéis sobre vuestros pasos, cansados y con el frío metido en los huesos. Al llegar junto al arroyo, dos figuras con picos y barbas blancas de escarcha os esperan ya junto a la primera piedra.",
-                "audio": "narraciones/el-aliento-helado-3-llegada-op-3.mp3"
-              }
-            ],
-            "consejo": "El mapa marca las piedras en orden: si se adelantan, que el terreno y la Hermandad los devuelvan a la primera."
           }
         },
         {

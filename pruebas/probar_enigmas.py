@@ -194,6 +194,68 @@ def jugar_lightsout(p, en, primero, abrir_otro):
         ctx2.close()
 
 
+def resolver_hitori(v):
+    """Casillas a tachar (r, c) de un Hitori con solución única, por vuelta atrás como lo haría un equipo con paciencia."""
+    n = len(v)
+    s = [[False] * n for _ in range(n)]
+
+    def conectadas():
+        libres = [(r, c) for r in range(n) for c in range(n) if not s[r][c]]
+        visto, pila = {libres[0]}, [libres[0]]
+        while pila:
+            r, c = pila.pop()
+            for dr, dc in DIRS:
+                q = (r + dr, c + dc)
+                if 0 <= q[0] < n and 0 <= q[1] < n and not s[q[0]][q[1]] and q not in visto:
+                    visto.add(q)
+                    pila.append(q)
+        return len(visto) == len(libres)
+
+    def choca(r, c):
+        if s[r][c]:
+            return (r > 0 and s[r - 1][c]) or (c > 0 and s[r][c - 1])
+        return any(not s[r][k] and v[r][k] == v[r][c] for k in range(c)) or any(not s[k][c] and v[k][c] == v[r][c] for k in range(r))
+
+    def rec(i):
+        if i == n * n:
+            return conectadas()
+        r, c = divmod(i, n)
+        for tachar in (False, True):
+            s[r][c] = tachar
+            if not choca(r, c) and rec(i + 1):
+                return True
+        s[r][c] = False
+        return False
+
+    return [(r, c) for r in range(n) for c in range(n) if s[r][c]] if rec(0) else None
+
+
+def jugar_hitori(p, en, primero):
+    v = vista(p, "hitori")
+    filas = leer_tabla(p, "#hitoriBoard")
+    g = [[int(td["txt"]) for td in fila] for fila in filas]
+    afirmar(len(g) == 7 and all(len(f) == 7 for f in g), "Hitori en historia es 7×7")
+    afirmar(p.locator(f"{v} #hitoriNew").is_hidden(), "en historia no se puede pedir otro tablero")
+    if primero:
+        # tanteo: tachar a lo loco no marca errores en rojo ni lo da por resuelto
+        random.seed(3)
+        for _ in range(14):
+            p.click(f'#hitoriBoard [data-r="{random.randrange(7)}"][data-c="{random.randrange(7)}"]')
+        cls = " ".join(td["cls"] for fila in leer_tabla(p, "#hitoriBoard") for td in fila)
+        afirmar("repetido" not in cls and "error" not in cls, "tachar al azar no delata repetidos ni tachadas pegadas")
+        afirmar(not exito(p, "hitori"), "tachar al azar no lo da por resuelto")
+    comprobar(p, "#hitoriCheck")
+    afirmar(intentos(p, "hitori") == 2 and not exito(p, "hitori"), "Comprobar con un tablero malo gasta un intento")
+    p.click("#hitoriReset")
+    sol = resolver_hitori(g)
+    afirmar(sol is not None, "el solucionador encuentra la solución")
+    for r, c in sol or []:
+        p.click(f'#hitoriBoard [data-r="{r}"][data-c="{c}"]')
+    afirmar(not exito(p, "hitori"), "tachar la solución no la da por buena sin Comprobar")
+    comprobar(p, "#hitoriCheck")
+    afirmar(exito(p, "hitori"), "la solución se acepta con Comprobar")
+
+
 def main():
     servidor = socketserver.ThreadingTCPServer(("127.0.0.1", 0), functools.partial(Silencioso, directory=str(PUBLICO)))
     servidor.daemon_threads = True

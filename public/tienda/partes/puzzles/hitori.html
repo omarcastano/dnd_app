@@ -1,0 +1,24 @@
+<div id="view-hitori" class="puzzle-view">
+  <div class="enigmas-barra"><button type="button" class="enigmas-boton secundario" data-cerrar-puzzle><i class="fa-solid fa-arrow-left"></i> Todos los enigmas</button></div>
+  <header class="enigmas-encabezado enigmas-cabecera-practica">
+    <p class="enigmas-antetitulo">Práctica · Difícil · 7×7 · solución única</p>
+    <h3 class="enigmas-titulo">Hitori</h3>
+  </header>
+  <div class="puzzle-descripcion">
+    <p>Tachad casillas hasta que <strong>ningún número se repita</strong> en su fila ni en su columna.</p>
+    <ul>
+      <li>Dos casillas tachadas nunca se tocan por un lado.</li>
+      <li>Las casillas sin tachar forman una sola zona unida.</li>
+      <li>Tocad una casilla: la 1.ª vez la tacháis, la 2.ª la marcáis con un círculo («esta se queda») y la 3.ª la dejáis limpia.</li>
+    </ul>
+  </div>
+  <div class="enigmas-mesa">
+    <table id="hitoriBoard" class="puzzle-table hitori"></table>
+  </div>
+  <div class="puzzle-actions">
+    <button type="button" class="enigmas-boton" id="hitoriCheck"><i class="fa-solid fa-circle-check"></i> Comprobar</button>
+    <button type="button" class="enigmas-boton secundario" id="hitoriReset"><i class="fa-solid fa-arrow-rotate-left"></i> Reiniciar</button>
+    <button type="button" class="enigmas-boton secundario" id="hitoriNew"><i class="fa-solid fa-shuffle"></i> Nuevo tablero</button>
+  </div>
+  <div class="puzzle-message" id="hitoriMessage"></div>
+</div>
