@@ -18,7 +18,7 @@ Lee también `CLAUDE.md` (formato de datos, reglas del juego, convenciones, prue
 5. **Toda necesidad del grupo se explica en la historia.** Si necesitan algo (fuego, una llave, una cuerda), la narración tiene que dejar claro **para qué** y **por qué no vale lo obvio**. En el capítulo I el usuario no entendía por qué hacía falta fuego para la barca. Se resolvió así: la barca es la única forma de llegar al faro; mar adentro hay una niebla helada tan espesa que solo se cruza con el farol de proa encendido; la niebla apaga el fuego normal (la yesca y las brasas de la chimenea fallan) y solo aguanta el fuego de diablo del brasero.
 6. **Cada enemigo tiene un papel y un motivo claros.** Quién es, qué hace allí, por qué ahora y qué relación tiene con el villano de la campaña. En el capítulo I el trovador (sátiro) es el contrabandista de la Hermandad: desde que Tormund desapareció, usa su barca cada noche de niebla para llevar el aceite del almacén al faro. Se cuenta tres veces: el diablillo lo dice si le dan pan, aparece en una hoja de carga tras el combate y el propio sátiro lo canta. Añádelo también a `personajes` (rol, cómo interpretarlo, qué sabe).
 7. **La taberna es el lugar de reposo.** Al volver se dice siempre «volver a la taberna», nunca «volver al pueblo» («Volvemos a la taberna y zarpamos al alba»).
-8. **Pistas que empujan al siguiente capítulo.** Las pistas, objetos y amenazas apuntan al lugar del capítulo siguiente (en el capítulo I: el faro, la llama azul, la moneda con la gárgola de Vórtiga, el gorro y las huellas de garra de Tormund). Las opciones opcionales dan pistas o recursos (comida, información, debilitar al enemigo del capítulo siguiente: «echar el aceite al mar»), pero nunca son obligatorias.
+8. **Pistas que empujan al siguiente capítulo.** Las pistas, objetos y amenazas apuntan al lugar del capítulo siguiente (en el capítulo I: el faro, la llama azul, la moneda con la calavera del Hechicero, el gorro de Tormund y el círculo negro del portal). Las opciones opcionales dan pistas o recursos (comida, información, debilitar al enemigo del capítulo siguiente: «echar el aceite al mar»), pero nunca son obligatorias.
 9. **Marcas coherentes.** Las escenas visitadas y sus `marca` (llave, ruido, chimenea, trasera-abierta…) deciden qué opciones se ven y cómo empieza un combate. Por ejemplo, con `ruido` los esperan y no hay sorpresa: es otra escena distinta (`almacen-grua` frente a `almacen-grua-esperados`). Las marcas que importan al máster van en `estados`, con texto y un icono de Font Awesome. Una marca que esconde un lugar solo la pone la escena que lo explora.
 
 10. **Eventos con recompensa o coste pequeño (al usuario le encantan: dan interacción).** Repartidos por la red, nunca obligatorios. El grupo gana o pierde algo concreto por lo que eligió:
@@ -41,6 +41,8 @@ Lee también `CLAUDE.md` (formato de datos, reglas del juego, convenciones, prue
     - la bodega del aceite, la guarida del engendro y las cuentas del aceite (+1 comida);
     - el pan al diablillo (−1 comida);
     - las tablas sueltas y el mástil (caer al agua: −1 de vida).
+
+11. **«El Aliento Helado», cap. I-IV: monedas y cofres solo en el mapa.** Sustituye a lo dicho en la regla 10 y en «Reglas de juego» sobre monedas y cofres en la taberna: nada se regala; la cifra de la tabla (5/10/15/30, fija, sin simular) y los 4 cofres (2 a la vista, 2 ocultos) se ganan en `eventos` opcionales que van y vuelven a una escena sin tocar la red principal (esquema en `guiones/LEEME.md`). Con PNJ de `pnj.json`, apuestas, trueques, trampas y maldiciones. No repetir el mismo acertijo en dos capítulos.
 
 ## Reglas del mapa (comprobar siempre contra la imagen)
 
@@ -107,6 +109,7 @@ Después:
   - en `mapas.js`, que el contador `combatesHechos(...)/4` no cuente al jefe y muestre una corona cuando el jefe esté vencido;
   - que el icono y el tipo de la escena sean `jefe` (como `tipoPaso`);
   - el validador ya espera exactamente 1 jefe en el capítulo 4.
+  - Si el villano **escapa** (decisión del usuario en «El Aliento Helado»), ese quinto combate es el antefinal: `"antefinal": true` en `combate` (el código y el validador ya lo tratan como al jefe).
 - **Un enigma por capítulo**: el `enigma` que ya tenía el capítulo (id de `tienda/js/datos/puzzles.js` con `titulo`, `contexto`, `recompensa`, `fallo` y los campos propios del puzzle; ver CLAUDE.md, «Modo historia»). Va en la escena del enigma, y su `recompensa` y su `fallo` deben coincidir con las escenas a las que llevan «Sí» y «No».
   - **El enigma tiene que encajar con la historia; si no, se rehace.** No basta con reutilizar el que ya había. Comprueba cuatro cosas:
     - **Objeto real.** Representa algo que está en la escena: las runas de la lente, el cuaderno con el cierre, un candado.

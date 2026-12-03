@@ -44,9 +44,11 @@ with sync_playwright() as pw:
     def contar(n):
         ops = [x.inner_text().split("\n")[1] for x in av.locator(".aventura-opcion").all()]
         est = [x.inner_text().strip() for x in av.locator(".aventura-estados li").all()]
-        botones = [x.inner_text().strip() for x in av.locator("[data-av-sigue], [data-av-ganado]").all()]
+        botones = [x.inner_text().strip() for x in av.locator("[data-av-sigue], [data-av-ganado], [data-av-regresar]").all()]
         print(f"[{n}] {av.locator('.aventura-carta h4').inner_text()} | combates {av.locator('.aventura-contador').inner_text().strip()}")
         if ops: print("     opciones:", ops)
+        botin = [x.inner_text().strip() for x in av.locator(".aventura-botin").all()]
+        if botin: print("     botín:", botin)
         if botones: print("     botón:", botones)
         if est: print("     estados:", est)
         mesa = [x.inner_text().split("\n")[0].strip() for x in av.locator(".mapas-bestia .titulo-enemigo").all()]
@@ -57,6 +59,7 @@ with sync_playwright() as pw:
     for n, paso in enumerate(pasos, 1):
         if paso == "SIGUE": av.locator("[data-av-sigue]").click()
         elif paso == "GANADO": av.locator("[data-av-ganado]").click()
+        elif paso == "VOLVER": av.locator("[data-av-regresar]").click()
         elif paso == "ATRAS": p.keyboard.press("ArrowLeft")
         elif paso == "AUDIO":
             mp3.clear(); av.locator(".aventura-lectura-decision [data-narracion]").click(); p.wait_for_timeout(8000)

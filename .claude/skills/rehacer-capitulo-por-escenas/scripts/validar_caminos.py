@@ -7,10 +7,12 @@ Comprueba (estado = escena + marcas, igual que mapas.js):
   - destinos (`va_a`, `sigue`, `inicio`) que no existen;
   - caminos sin salida (ninguna opción visible) o bucles infinitos;
   - finales con un número de combates distinto del esperado (4; en el capítulo IV, 4 + el jefe:
-    las escenas con `"jefe": true` en `combate` se cuentan aparte y debe haber exactamente 1);
+    las escenas con `"jefe": true` o `"antefinal": true` en `combate` se cuentan aparte y debe haber exactamente 1);
   - escenas inalcanzables;
   - escenas con una sola opción visible (aviso: solo es aceptable cuando ya hicieron todo lo opcional);
-  - enigmas que se pueden saltar: avisa si algún camino llega a `fin` sin pasar por una escena con `enigma`.
+  - enigmas que se pueden saltar: avisa si algún camino llega a `fin` sin pasar por una escena con `enigma`
+    (salvo los marcados con `"opcional": true`, una excepción que solo se usa si el usuario la pide).
+  - eventos opcionales (`eventos`) y economía del mapa (`monedas`, `cofre`, `cofres`): ver eventos.py (al final).
 Termina con código 1 si hay errores (los avisos de «solo 1 opción» no cuentan como error).
 """
 import argparse, json, sys
@@ -19,7 +21,7 @@ from collections import Counter
 ap = argparse.ArgumentParser()
 ap.add_argument("campana"); ap.add_argument("capitulo", type=int)
 ap.add_argument("--combates", type=int, default=4, help="combates normales por final (sin contar el jefe)")
-ap.add_argument("--max-caminos", type=int, default=5_000_000)
+ap.add_argument("--max-caminos", type=int, default=10**12)
 a = ap.parse_args()
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
@@ -27,6 +29,7 @@ from capitulo import cargar
 e = cargar(a.campana, a.capitulo).e
 if "escenas" not in e: sys.exit("Este capítulo aún no está en formato por escenas.")
 E, C = e["escenas"], e.get("opciones_comunes", {})
+if e.get("solo_jefe"): a.combates = 0  # capítulo final de una sola batalla: solo el jefe
 
 def opciones(s):
     r = s.get("opciones", [])
@@ -56,24 +59,35 @@ for sid, s in E.items():
 if errores:
     print("\n".join(errores)); sys.exit(1)
 
-hay_enigma = any(s.get("enigma") for s in E.values())
+hay_enigma = any(s.get("enigma") and not s["enigma"].get("opcional") for s in E.values())
 alcanzadas, finales, maxlen = set(), 0, 0
 sys.setrecursionlimit(10000)
+vistos = {}  # estado ya recorrido -> finales que salen de él (con muchos lugares opcionales hay millones de órdenes)
 
 def dfs(sid, marcas, comb, jefes, enigma, camino):
     global finales, maxlen
     if finales >= a.max_caminos: return
+    clave = (sid, marcas, comb, jefes, enigma)
+    if clave in vistos:
+        finales += vistos[clave]; return
+    antes = finales
+    paso(sid, marcas, comb, jefes, enigma, camino)
+    vistos[clave] = finales - antes
+
+def paso(sid, marcas, comb, jefes, enigma, camino):
+    global finales, maxlen
     if len(camino) > 80: errores.append("bucle: " + " > ".join(camino[-8:])); return
     s = E[sid]; alcanzadas.add(sid)
+    if sid in marcas and (s.get("monedas") or s.get("cofre")): errores.append(f"{sid}: da monedas o cofre y se puede visitar dos veces")
     m = marcas | {sid} | set(s.get("marca", []))
     if s.get("combate"):
-        if s["combate"].get("jefe"): jefes += 1
+        if s["combate"].get("jefe") or s["combate"].get("antefinal"): jefes += 1
         else: comb += 1
     enigma = enigma or bool(s.get("enigma"))
     if s.get("fin"):
         finales += 1; maxlen = max(maxlen, len(camino))
         if comb != a.combates: errores.append(f"final con {comb} combates: " + " > ".join(camino))
-        if a.capitulo == 4 and jefes != 1: errores.append(f"final con {jefes} jefes: " + " > ".join(camino))
+        if (a.capitulo == 4 or e.get("solo_jefe")) and jefes != 1: errores.append(f"final con {jefes} jefes: " + " > ".join(camino))
         if hay_enigma and not enigma: errores.append("final sin pasar por el enigma: " + " > ".join(camino))
         return
     if s.get("sigue"): return dfs(s["sigue"], m, comb, jefes, enigma, camino + [s["sigue"]])
@@ -90,6 +104,10 @@ print(f"Escenas: {len(E)} | finales posibles: {finales}{' (cortado en --max-cami
 if avisos:
     print("\nAVISOS (revisa que solo pase cuando ya hicieron todo lo opcional):")
     for p, n in Counter(avisos).most_common(40): print(f"{n:7}× {p}")
+if e.get("eventos") is not None:
+    from eventos import revisar
+    errores += revisar(e, a.capitulo, visibles)
+
 if errores:
     print("\nERRORES:")
     for p, n in Counter(errores).most_common(60): print(f"{n:7}× {p}")

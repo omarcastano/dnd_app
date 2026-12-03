@@ -174,7 +174,7 @@
   .libro-portada { display: flex; flex-direction: column; text-align: left; padding: 0; cursor: pointer; overflow: hidden; color: var(--texto); font: inherit;
     background: linear-gradient(160deg, #3a2614, #22160c); border: 1px solid var(--oro-oscuro); border-radius: 8px; box-shadow: 0 6px 16px rgba(0,0,0,.45); transition: transform .15s; }
   .libro-portada:hover, .libro-portada:focus-visible { transform: translateY(-3px); border-color: var(--oro); }
-  .portada-mapas { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .portada-mapas { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; }
   .portada-mapas img { width: 100%; aspect-ratio: 1; object-fit: cover; }
   .portada-texto { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 16px; }
   .portada-texto small { font-family: var(--fuente-encabezado); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--cobre); }
@@ -590,6 +590,7 @@
   .aventura-lugar { margin: 0; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: #8a5a1c; }
   .aventura-tipo { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-size: 1.05rem; color: #fff8e2; background: #6b5a3c; }
   .aventura-tipo.combate { background: #9a2a22; }
+  .aventura-tipo.jefe { background: #b8860b; }
   .aventura-tipo.enigma { background: #6a3d9a; }
   .aventura-tipo.fin { background: #2e6b34; }
   .aventura-carta .lectura { margin: 0 0 8px; }
@@ -682,4 +683,54 @@
 }
 @media (prefers-reduced-motion: reduce) {
   :where(#tab-mapas, .mapas-zona) { .aventura-aqui { animation: none; } .aventura-opcion { transition: none; } }
+}
+
+/* Cofres ocultos marcados en el plano */
+:where(#tab-mapas, .mapas-zona) {
+  .plano-cofre { position: absolute; transform: translate(-50%, -50%); width: 28px; line-height: 0; filter: drop-shadow(0 0 2px #000) drop-shadow(0 2px 3px rgba(0,0,0,.7)); z-index: 1; }
+  .plano-cofre svg { width: 100%; height: auto; }
+  .plano-cofre b { position: absolute; right: -7px; bottom: -7px; min-width: 14px; height: 14px; border-radius: 7px; background: #1b120a; border: 1px solid #ffe066; color: #ffe066; font: 700 10px/12px var(--fuente-encabezado); text-align: center; }
+  .capitulo-mapa .plano-cofre, .aventura-mapa .plano-cofre { width: 18px; }
+  .cofre-mini { display: inline-block; width: 18px; line-height: 0; vertical-align: middle; }
+}
+
+/* Puntos de interés del capítulo (emojis sobre el plano) y su leyenda */
+:where(#tab-mapas, .mapas-zona) {
+  .plano-punto { position: absolute; transform: translate(-50%, -50%); width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 17px; line-height: 1; background: rgba(27, 18, 10, .85); border: 2px solid #e8c478; box-shadow: 0 2px 5px rgba(0,0,0,.7); z-index: 1; }
+  .capitulo-mapa .plano-punto, .aventura-mapa .plano-punto { width: 22px; height: 22px; font-size: 12px; border-width: 1px; }
+  .plano-punto.punto-hongos-morados, .punto-mini.punto-hongos-morados { background: #6a2c91; }
+  .plano-punto.punto-hongos-rojos, .punto-mini.punto-hongos-rojos { background: #a8261b; }
+  .puntos-leyenda { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 4px; font-size: .9rem; text-align: left; line-height: 1.3; }
+  .puntos-leyenda li { display: flex; align-items: center; gap: 8px; }
+  .punto-mini { flex: 0 0 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; line-height: 0; background: #1b120a; }
+  .punto-mini svg { width: 16px; height: auto; }
+  .aventura-lado .puntos-leyenda { color: #f3e6c4; }
+}
+
+/* Eventos opcionales: señas de cofres (a la vista / ocultos), botín del mapa, opciones extra y PNJ de la escena */
+:where(#tab-mapas, .mapas-zona) {
+  .plano-cofre em { position: absolute; left: -9px; top: -9px; font-style: normal; font-size: 12px; line-height: 14px; }
+  .plano-cofre.cofre-visible { filter: drop-shadow(0 0 4px #ffe066) drop-shadow(0 0 8px #ffb300); }
+  .plano-cofre.cofre-escondido { opacity: .9; outline: 2px dashed #f3e6c4; outline-offset: 3px; border-radius: 6px; }
+  .plano-cofre.cofre-abierto { filter: grayscale(1); opacity: .45; }
+  .capitulo-mapa .plano-cofre em, .aventura-mapa .plano-cofre em { font-size: 9px; left: -7px; top: -8px; }
+  .plano-punto.punto-evento { background: rgba(24, 66, 48, .92); border-color: #8fe0b0; }
+  .punto-mini.punto-evento { background: #184230; }
+  .plano-punto.punto-hecho { filter: grayscale(1); opacity: .45; }
+  .puntos-leyenda li.leyenda-hecha { opacity: .5; text-decoration: line-through; }
+  .aventura-botin { flex: none; font-family: var(--fuente-encabezado); font-size: .85rem; padding: 4px 10px; border-radius: 20px; background: rgba(190, 140, 30, .35); color: #ffe9b0; white-space: nowrap; }
+  .aventura-gancho { display: block; margin: 8px 0 2px; font-style: normal; color: #24694a; }
+  .aventura-extras-titulo { margin: 14px 0 8px; font-family: var(--fuente-encabezado); font-size: .95rem; color: #24694a; }
+  .aventura-opcion.aventura-extra { border-style: dashed; border-color: rgba(36, 105, 74, .55); }
+  .aventura-extra .aventura-letra { background: #24694a; }
+  .aventura-pnj-ficha { display: flex; align-items: center; gap: 12px; margin: 10px 0; padding: 8px; border: 2px solid rgba(36, 105, 74, .35); border-radius: 8px; background: #fffaf0; }
+  .aventura-pnj-ficha img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top; flex: none; }
+  .aventura-pnj-ficha figcaption { flex: 1; line-height: 1.25; color: #1f3b52; }
+  .aventura-pnj-ficha figcaption small { display: block; color: #6b5a3c; }
+  .aventura-cambio { margin: 8px 0; padding: 8px 12px; border-radius: 8px; font-family: var(--fuente-encabezado); }
+  .aventura-cambio.gana { background: #f6e7b4; color: #4d3500; }
+  .aventura-cambio.pierde { background: #f3d2cc; color: #6d1b10; }
+}
+@media (max-width: 760px) {
+  :where(#tab-mapas, .mapas-zona) { .aventura-barra { flex-wrap: wrap; } .aventura-barra .aventura-migas { order: 5; flex-basis: 100%; } .aventura-botin { font-size: .75rem; padding: 3px 7px; margin-left: auto; } .aventura-botin + .aventura-botin { margin-left: 0; } }
 }

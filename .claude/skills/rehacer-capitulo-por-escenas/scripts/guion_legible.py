@@ -14,7 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from capitulo import cargar, CAMPANAS
 
-ROMANOS = ["I", "II", "III", "IV"]
+ROMANOS = ["I", "II", "III", "IV", "V"]
 LETRAS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
 
@@ -22,15 +22,16 @@ def opciones(e, s):
     """Lista expandida como en mapas.js: [(opción, ¿viene de comunes?, id de la lista común)]."""
     C = e.get("opciones_comunes", {})
     r = s.get("opciones", [])
-    if isinstance(r, str):
-        return [(o, True, r) for o in C[r]["opciones"]]
+    nombre = r if isinstance(r, str) else None
+    if nombre:
+        r = C[nombre]["opciones"]
     out = []
     for o in r:
         if "comunes" in o:
             for c in C[o["comunes"]]["opciones"]:
                 out.append(({**c, "si": c.get("si", []) + o.get("si", []), "salvo": c.get("salvo", []) + o.get("salvo", [])}, True, o["comunes"]))
         else:
-            out.append((o, False, None))
+            out.append((o, bool(nombre), nombre))
     return out
 
 
@@ -119,6 +120,9 @@ def generar(campana, n):
             w("| Opción | Va a | Condición | Nota para el máster |")
             w("|---|---|---|---|")
             for o in ref["opciones"]:
+                if "comunes" in o:
+                    w(f"| *(las de `{o['comunes']}`)* | — | {cond(o)} |  |")
+                    continue
                 w(f"| {o['opcion']} | `{o['va_a']}` | {cond(o)} | {o.get('nota', '')} |")
             w("")
 
@@ -151,6 +155,35 @@ def generar(campana, n):
             if any(c for _, c, _ in opciones(e, s)):
                 w("\nᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.")
             w("")
+    if e.get("eventos"):
+        w("## Cofres del mapa\n")
+        w("| id | Nivel | Se ve | Dónde |\n|---|---|---|---|")
+        for c in e.get("cofres", []):
+            w(f"| `{c.get('id')}` | {c.get('nivel')} | {'a la vista' if c.get('visible') else 'oculto'} | {c.get('texto', '')} |")
+        w("\n## Eventos opcionales\n")
+        w("Cuelgan de las escenas que indican como una opción más y al acabar devuelven al grupo a esa escena.\n")
+        for k, v in e["eventos"].items():
+            w(f"### {v.get('emoji', '')} `{k}` — {v.get('titulo', '')}\n")
+            w(f"Aparece en: {', '.join(f'`{x}`' for x in v['en'])} · Condición: {cond(v)} · Opción: «{v['opcion']}» · Posición: x {v.get('x')} %, y {v.get('y')} % · Empieza en `{v['inicio']}`\n")
+            w(f"**Gancho (se lee antes de la opción):** {v.get('gancho', '')}\n")
+            for x, g in v.get("gancho_en", {}).items(): w(f"- Desde `{x}`: {g['gancho']}")
+            for sid, s in v["escenas"].items():
+                datos = []
+                if s.get("monedas"): datos.append(f"{s['monedas']:+d} monedas")
+                if s.get("cofre"): datos.append(f"abre el cofre `{s['cofre']}`")
+                if s.get("pnj"): datos.append("PNJ: " + ", ".join(s["pnj"]))
+                if s.get("marca"): datos.append("marca " + ", ".join(f"`{m}`" for m in s["marca"]))
+                w(f"#### `{k}.{sid}` — {s.get('titulo', '')}" + (f" ({'; '.join(datos)})" if datos else ""))
+                w(f"> {s.get('narracion', '')}\n")
+                if s.get("master"): w(f"**Para el máster:** {s['master']}\n")
+                if s.get("combate"): w(f"**Combate (opcional):** {' + '.join(s['combate']['enemigos'])}. {s['combate'].get('nota', '')}\n\n**Tras el combate:**\n> {s.get('despues', '')}\n")
+                if s.get("vuelve"): w("↩ **Vuelve** a la escena de la que salieron" + (" (se puede repetir)" if s.get("repetible") else "") + ".\n")
+                elif s.get("sigue"): w(f"**Sigue →** `{s['sigue']}`\n")
+                else:
+                    w(f"**Pregunta:** {s.get('pregunta', '')}\n")
+                    w("| Opción | Va a | Condición | Nota |\n|---|---|---|---|")
+                    for o in s["opciones"]: w(f"| {o['opcion']} | `{o['va_a']}` | {cond(o)} | {o.get('nota', '')} |")
+                    w("")
     destino = Path("guiones") / f"{campana}-{n}.md"
     destino.parent.mkdir(exist_ok=True)
     destino.write_text("\n".join(L) + "\n", encoding="utf-8")

@@ -256,6 +256,37 @@ def jugar_hitori(p, en, primero):
     afirmar(exito(p, "hitori"), "la solución se acepta con Comprobar")
 
 
+def jugar_polvora(p, en, primero):
+    v = vista(p, "polvora")
+    pistas = p.evaluate("""() => [...document.querySelectorAll('#polvoraPistas li')].map(li => ({
+        carga: li.dataset.carga.split(',').map(Number), chispa: +li.dataset.chispa, humo: +li.dataset.humo }))""")
+    afirmar(5 <= len(pistas) <= 7, f"hay entre 5 y 7 apuntes ({len(pistas)})")
+    afirmar(all(q["chispa"] <= 2 for q in pistas), "ningún apunte casi regala la carga")
+    afirmar(p.locator(f"{v} #polvoraNew").is_hidden(), "en historia no se puede pedir otra carga")
+
+    def encaja(c, q):
+        chispa = sum(a == b for a, b in zip(c, q["carga"]))
+        return chispa == q["chispa"] and len(set(c) & set(q["carga"])) - chispa == q["humo"]
+    sols = [c for c in itertools.permutations(range(7), 5) if all(encaja(c, q) for q in pistas)]
+    afirmar(len(sols) == 1, f"los apuntes dejan una sola carga ({len(sols)})")
+
+    def cargar_canon(c):
+        p.click("#polvoraReset")
+        for s in c:
+            p.click(f'#polvoraSacos [data-saco="{s}"]')
+    comprobar(p, "#polvoraCheck")
+    afirmar(intentos(p, "polvora") == 3, "disparar con el cañón a medias no gasta intento")
+    if primero:
+        mala = next(c for c in itertools.permutations(range(7), 5) if c != sols[0])
+        cargar_canon(mala)
+        comprobar(p, "#polvoraCheck")
+        afirmar(intentos(p, "polvora") == 2 and not exito(p, "polvora"), "una carga mala gasta un intento")
+    cargar_canon(sols[0])
+    afirmar(not exito(p, "polvora"), "cargar la solución no la da por buena sin disparar")
+    comprobar(p, "#polvoraCheck")
+    afirmar(exito(p, "polvora"), "la carga buena se acepta")
+
+
 def main():
     servidor = socketserver.ThreadingTCPServer(("127.0.0.1", 0), functools.partial(Silencioso, directory=str(PUBLICO)))
     servidor.daemon_threads = True

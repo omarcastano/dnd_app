@@ -1,0 +1,184 @@
+{
+  "_acerca": "Guion del capítulo V (final) de «El Aliento Helado» («La puerta del abismo»). FUENTE ÚNICA de la historia: la app lo carga (campo `guion` en public/mapas/campanas.json) y lo mezcla con la ficha (mapa, título, plano). Esquema: guiones/LEEME.md. Vista legible generada (no editar): guiones/el-aliento-helado-5.md (make guiones).",
+  "objetivo": "Vencer al Hechicero Demoníaco y a sus dos esbirros antes de que abra del todo la puerta de su mundo.",
+  "geografia": "Un cementerio visto desde arriba. Dos caminos de piedra se cruzan en una plaza redonda, bordeada por un murete, con una gran estatua de alas abiertas en el centro. Cada camino tiene escaleras de piedra. Alrededor, hierba y lápidas torcidas, con terraplenes en las esquinas. Se entra por el camino del sur.",
+  "personajes": [
+    {
+      "nombre": "El Hechicero Demoníaco",
+      "rol": "jefe final",
+      "quien": "El amo de la Hermandad del Hueso. Abre al pie de la estatua la puerta de su mundo con el aliento de la dragona.",
+      "como_interpretarlo": "Pausado y cortés hasta que le hieren; la voz le sale como del fondo de un pozo.",
+      "que_sabe": "Que si le quitan el orbe, la puerta se cierra y lo arrastra con ella."
+    },
+    {
+      "nombre": "Los dos esbirros",
+      "rol": "Wendigo del Musgo y Golem de Piedra",
+      "quien": "Criaturas que el Hechicero ha levantado de la tierra y las piedras del cementerio.",
+      "como_interpretarlo": "No hablan: crujen y avanzan.",
+      "que_sabe": "Nada que cuente."
+    },
+    {
+      "nombre": "Velgrima",
+      "rol": "aliada",
+      "quien": "La dragona blanca, ya libre. Solo acude si la llaman con su escama; al final viene por su aliento.",
+      "como_interpretarlo": "Rugidos y resoplidos de escarcha.",
+      "que_sabe": "Nada que pueda contar."
+    }
+  ],
+  "puntos": [
+    {
+      "x": 50,
+      "y": 46,
+      "tipo": "antefinal",
+      "texto": "Batalla final: Hechicero Demoníaco, Wendigo del Musgo y Golem de Piedra"
+    }
+  ],
+  "inicio": "llegada",
+  "estados": {},
+  "opciones_comunes": {
+    "el-orbe": {
+      "opciones": [
+        {
+          "opcion": "Rompemos el orbe contra la estatua",
+          "lectura": "Romper el orbe contra la estatua.",
+          "va_a": "orbe-roto",
+          "nota": "Fin de la campaña.",
+          "audio": "narraciones/el-aliento-helado-5-opcion-romper-el-orbe-contra-la-estatua.mp3"
+        },
+        {
+          "opcion": "Se lo ofrecemos a la dragona",
+          "lectura": "Ofrecérselo a la dragona.",
+          "va_a": "orbe-velgrima",
+          "nota": "Fin de la campaña.",
+          "audio": "narraciones/el-aliento-helado-5-opcion-ofrecerselo-a-la-dragona.mp3"
+        }
+      ]
+    }
+  },
+  "escenas": {
+    "llegada": {
+      "titulo": "El cementerio de la colina",
+      "lugar": "Entrada sur del cementerio",
+      "x": 47.5,
+      "y": 92,
+      "narracion": "Subís a la colina al caer la noche y, al cruzar la entrada del sur, la nieve se acaba: aquí la hierba está verde y la tierra quema. El camino de piedra sube entre lápidas torcidas hasta una plaza redonda donde se cruza con otro camino. En el centro, bajo la gran estatua de alas abiertas, el Hechicero Demoníaco, apoyado en un báculo nuevo, alza el orbe lleno de aliento azul, y el aire empieza a rasgarse a su alrededor. A un lado se levanta una criatura de corteza y musgo. Al otro, un coloso de roca. La puerta de su mundo se está abriendo.",
+      "master": "Batalla final: el Hechicero Demoníaco (nivel 6) con dos esbirros de nivel 5. Antes de leer las opciones, preguntad si guardan la escama blanca de Velgrima (capítulo IV).",
+      "pregunta": "¿Cómo empezáis la última batalla?",
+      "opciones": [
+        {
+          "opcion": "Subimos de frente por el camino de piedra, hacia la estatua",
+          "lectura": "Subir de frente por el camino de piedra, hacia la estatua.",
+          "va_a": "batalla-frente",
+          "nota": "Combate normal.",
+          "audio": "narraciones/el-aliento-helado-5-opcion-subir-de-frente-por-el-camino-de-piedra-hacia-la-estatua.mp3"
+        },
+        {
+          "opcion": "Rodeamos agachados entre las lápidas de la izquierda",
+          "lectura": "Rodear agachados entre las lápidas de la izquierda.",
+          "va_a": "batalla-lapidas",
+          "nota": "Quien falle una tirada tropieza y empieza tumbado; el resto actúa primero.",
+          "audio": "narraciones/el-aliento-helado-5-opcion-rodear-agachados-entre-las-lapidas-de-la-izquierda.mp3"
+        },
+        {
+          "opcion": "Alzamos al cielo la escama blanca de Velgrima",
+          "lectura": "Alzar al cielo la escama blanca de Velgrima.",
+          "va_a": "batalla-escama",
+          "nota": "SOLO si la consiguieron en el capítulo IV. Los héroes actúan primero.",
+          "audio": "narraciones/el-aliento-helado-5-opcion-alzar-al-cielo-la-escama-blanca-de-velgrima.mp3"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-5-escena-llegada.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-5-pregunta-como-empezais-la-ultima-batalla.mp3"
+    },
+    "batalla-frente": {
+      "titulo": "De frente",
+      "lugar": "El camino sur, ante la plaza",
+      "x": 47.5,
+      "y": 66,
+      "narracion": "Subís por el camino con las armas en alto y cruzáis las escaleras de piedra. El Hechicero baja el báculo y os mira tras la máscara. «Habéis venido hasta mi puerta. Qué amables: así no tengo que ir a buscaros.» Sus dos criaturas avanzan a la vez.",
+      "combate": {
+        "enemigos": [
+          "Hechicero Demoníaco",
+          "Wendigo del Musgo",
+          "Golem de Piedra"
+        ],
+        "jefe": true,
+        "nota": "Combate normal.",
+        "despliegue": "El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la izquierda y el Golem en el camino, al otro lado de la plaza."
+      },
+      "despues": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.",
+      "master": "BATALLA FINAL de la campaña.",
+      "pregunta": "¿Qué hacéis con el orbe?",
+      "opciones": "el-orbe",
+      "audio": "narraciones/el-aliento-helado-5-escena-batalla-frente.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-5-escena-batalla-frente-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-5-pregunta-que-haceis-con-el-orbe.mp3"
+    },
+    "batalla-lapidas": {
+      "titulo": "Entre las tumbas",
+      "lugar": "Las lápidas al suroeste de la plaza",
+      "x": 33,
+      "y": 66,
+      "narracion": "Os metéis entre las lápidas de la izquierda, pisando con cuidado la tierra caliente. Alguna losa baila bajo los pies. Cuando saltáis a la plaza desde el costado, el Hechicero aún mira hacia el camino. «¿Por ahí?», ruge, y sus criaturas se revuelven para cortaros el paso.",
+      "combate": {
+        "enemigos": [
+          "Hechicero Demoníaco",
+          "Wendigo del Musgo",
+          "Golem de Piedra"
+        ],
+        "jefe": true,
+        "nota": "Quien falló la tirada empieza tumbado; el resto de héroes actúa primero.",
+        "despliegue": "El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la derecha y el Golem en el camino, al otro lado de la plaza."
+      },
+      "despues": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.",
+      "master": "BATALLA FINAL de la campaña.",
+      "pregunta": "¿Qué hacéis con el orbe?",
+      "opciones": "el-orbe",
+      "audio": "narraciones/el-aliento-helado-5-escena-batalla-lapidas.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-5-escena-batalla-lapidas-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-5-pregunta-que-haceis-con-el-orbe.mp3"
+    },
+    "batalla-escama": {
+      "titulo": "La llamada",
+      "lugar": "El camino sur, ante la plaza",
+      "x": 47.5,
+      "y": 76,
+      "narracion": "Alzáis la escama blanca. Está tibia, y brilla. Un rugido responde desde las cumbres y una sombra enorme pasa sobre las tumbas: Velgrima. Su resoplido cubre de escarcha la plaza entera y el Hechicero retrocede, cegado, maldiciendo. La dragona remonta el vuelo. El resto es cosa vuestra.",
+      "combate": {
+        "enemigos": [
+          "Hechicero Demoníaco",
+          "Wendigo del Musgo",
+          "Golem de Piedra"
+        ],
+        "jefe": true,
+        "nota": "Los héroes actúan primero.",
+        "despliegue": "El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la izquierda y el Golem en el camino, al otro lado de la plaza."
+      },
+      "despues": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.",
+      "master": "BATALLA FINAL de la campaña.",
+      "pregunta": "¿Qué hacéis con el orbe?",
+      "opciones": "el-orbe",
+      "audio": "narraciones/el-aliento-helado-5-escena-batalla-escama.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-5-escena-batalla-escama-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-5-pregunta-que-haceis-con-el-orbe.mp3"
+    },
+    "orbe-roto": {
+      "titulo": "El aliento vuelve a casa",
+      "lugar": "La plaza de la estatua",
+      "x": 50,
+      "y": 55,
+      "narracion": "Estrelláis el orbe contra el pedestal de la estatua. Estalla en mil esquirlas y el aliento azul sube en un remolino hacia lo alto, donde la dragona blanca lo recibe con las fauces abiertas. El viento deja de oler a hierro. Por primera vez en muchos meses, empieza a caer una lluvia tibia.",
+      "fin": true,
+      "audio": "narraciones/el-aliento-helado-5-escena-orbe-roto.mp3"
+    },
+    "orbe-velgrima": {
+      "titulo": "De vuelta a su dueña",
+      "lugar": "La plaza de la estatua",
+      "x": 52,
+      "y": 55,
+      "narracion": "Levantáis el orbe con las dos manos. Velgrima se posa entre las tumbas con un temblor, acerca el hocico y aspira despacio hasta que el cristal queda vacío. Os mira largo rato, resopla un poco de escarcha sobre vuestras cabezas, como quien da las gracias, y alza el vuelo hacia sus glaciares.",
+      "fin": true,
+      "audio": "narraciones/el-aliento-helado-5-escena-orbe-velgrima.mp3"
+    }
+  }
+}

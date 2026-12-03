@@ -24,6 +24,9 @@ Guiones que hay ahora: `el-aliento-helado-1` («Los muelles callados»), que es 
   "personajes": [{ "nombre", "rol", "quien", "como_interpretarlo", "que_sabe" }],
   "inicio": "id de la primera escena",
   "estados": { "<marca>": { "texto": "lo que ve el máster", "icono": "icono de Font Awesome" } },
+  "accesos": [ { "zona": [x1, y1, x2, y2], "puertas": [ [[x, y], [x, y]] ] } ],   // opcional: puertas (tramo de fuera a dentro) por las que el rastro del mapa entra y sale de un edificio
+  "puntos": [ { "x", "y", "tipo", "texto" } ],   // opcional: iconos de interés en el mapa (combate, cristal, hongos-morados, hongos-rojos, pala, cuerpo)
+  "cofres": [ { "x", "y", "nivel", "texto" } ],   // opcional: cofres ocultos, marcados en el mapa; `nivel` solo si el usuario lo dio
   "opciones_comunes": { "<id>": { "pregunta", "audio_pregunta", "opciones": [ ...opciones ] } },
   "escenas": {
     "<id>": {
@@ -47,7 +50,8 @@ Guiones que hay ahora: `el-aliento-helado-1` («Los muelles callados»), que es 
 
 ```
 { "opcion": "Vamos a ver la barca", "lectura": "Ir a ver la barca.", "audio",
-  "va_a": "<id>", "nota": "para el máster", "si": [marcas], "salvo": [marcas] }
+  "va_a": "<id>", "nota": "para el máster", "si": [marcas], "salvo": [marcas],
+  "x", "y" }   // opcional: dónde va su letra en el mapa (hacia dónde se avanza); si falta, en la escena destino
 ```
 
 Dentro de una lista, `{ "comunes": "<id>", "si", "salvo" }` mete las opciones comunes. Una común que repite el destino de una opción ya visible no se muestra.
@@ -59,6 +63,7 @@ Dentro de una lista, `{ "comunes": "<id>", "si", "salvo" }` mete las opciones co
 Todas las reglas de historia, mapa, coherencia entre capítulos y juego están en `.claude/skills/rehacer-capitulo-por-escenas/SKILL.md`. Resumen:
 - Tras cada evento, narración y nueva decisión. Opciones lógicas, nunca al azar.
 - **Cada camino posible:** 4 combates, sin callejones sin salida y pasando por el enigma.
+- Excepción solo si el usuario la pide (hoy: cap. III de «El Aliento Helado»): `"opcional": true` dentro de `enigma` permite llegar al final sin resolverlo.
 - El enigma no se salta. Si lo fallan, se paga un precio (en el capítulo I, una ofrenda de sangre).
 - Un lugar no se cierra hasta que el grupo lo visita de verdad: se pueden agotar las posibilidades.
 - Toda necesidad del grupo y todo enemigo tienen un porqué claro.
@@ -98,3 +103,51 @@ Para jugar un camino en el navegador:
 ```
 .venv/bin/python .claude/skills/rehacer-capitulo-por-escenas/scripts/recorrer.py <campaña> <n> "opción" SIGUE GANADO ...
 ```
+
+## Eventos opcionales, monedas y cofres del mapa
+
+En los capítulos I-IV de «El Aliento Helado» **no se regala nada**: las monedas y los cofres se ganan dentro del mapa.
+
+| Capítulo | Monedas de eventos (tabla de `simulacion/reporte.html`, dato fijo) | 4 cofres |
+|---|---|---|
+| I | 5 | 2 de nivel 1 y 2 de nivel 2 |
+| II | 10 | 2 de nivel 2 y 2 de nivel 3 |
+| III | 15 | 2 de nivel 3 y 2 de nivel 4 |
+| IV | 30 | 2 de nivel 4 y 2 de nivel 5 |
+
+De cada capítulo, **2 cofres a la vista** (`visible: true`, seña 👁️ en el mapa) y **2 ocultos** (`visible: false`, seña ⛏️).
+
+```jsonc
+"cofres": [ { "id": "roca", "x": 10, "y": 20, "nivel": 2, "visible": false, "texto": "dónde está" } ],  // exactamente 4
+"eventos": {
+  "<id>": {                              // sin puntos en el id
+    "en": ["<escena de la historia>"],   // escenas donde sale como opción extra (con combate: tras ganarlo). Nunca en `sigue`, `fin` o `enigma`
+    "si": [], "salvo": [],               // opcional: marcas (de la historia o de otros eventos)
+    "gancho": "Bajo las tablas algo se queja.",   // OBLIGATORIO: se lee en voz alta antes de la opción; presenta qué se nota
+    "gancho_en": { "<escena>": { "gancho": "…" } },   // opcional: otra frase si desde esa escena se percibe distinto
+    "opcion": "Nos acercamos al enano de la chistera", "lectura": "Acercarse al enano de la chistera.",
+    "emoji": "🎲", "titulo": "El trilero", "x": 50, "y": 70,   // emoji, nombre y sitio en el mapa
+    "inicio": "<id local>",
+    "escenas": {
+      "<id local>": {
+        "titulo", "lugar", "narracion", "master",   // x/y opcionales (si faltan, las del evento)
+        "pnj": ["id de public/pnj/pnj.json"],       // muestra su retrato
+        "monedas": 2,                    // ganadas (o perdidas, en negativo) al llegar aquí; la app lleva la cuenta
+        "cofre": "<id de cofres>",       // aquí se abre ese cofre
+        "marca": ["maldito-x"],          // marcas nuevas (con su texto en `estados`)
+        // y UNA de estas tres: "pregunta" + "opciones" [{opcion, lectura, va_a (id local), nota, si, salvo}],
+        // "sigue": "<id local>", o "vuelve": true   (devuelve al grupo a la escena de la historia de la que salió)
+        "repetible": true                // junto a "vuelve": se echaron atrás; el evento se sigue ofreciendo (sin monedas ni cofre en ese camino)
+      }
+    }
+  }
+}
+```
+
+- **Nada forzado**: cada encuentro tiene un porqué dentro de la historia (quién es, por qué está justo ahí, qué le pasó, qué tiene que ver con la Hermandad, Tormund o la dragona). El lugar está helado y desolado: quien aparece es víctima, prisionero, fugitivo, perdido o alguien con un motivo claro.
+- Las escenas de la historia también pueden llevar `monedas` y `cofre` (las que ya daban algo).
+- Los eventos **no cambian la red principal**: ni sus opciones, ni sus marcas, ni los 4 combates. Un combate dentro de un evento es extra (`combate` + `despues`) y no cuenta.
+- En `si`/`salvo` de dentro de un evento, una escena suya se cita como `<evento>.<id local>`.
+- Las tiradas se resuelven como dos opciones («Sacamos 11 o más» / «Sacamos 10 o menos»), con la cifra en la narración o en la nota.
+- Terminado un evento (por un `vuelve` sin `repetible`) deja de ofrecerse.
+- `make validar-guion` revisa además la forma de los eventos y los cofres, y lista las monedas de cada evento (solo suma; no simula).

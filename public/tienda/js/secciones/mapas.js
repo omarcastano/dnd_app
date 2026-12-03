@@ -3,28 +3,28 @@
 // Imágenes en mapas/imagenes/<id>.webp; audios en mapas/narraciones/ (rutas en los campos `audio*` del JSON).
 import { MEDALLON } from '../../../personajes/app/cartas.js';
 import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
-import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=5';
+import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=6';
 import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=3';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=2';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
 const INTENTOS = {};
-const TEMAS = { cipher: 'libro', lightsout: 'runas', hitori: 'cristal' };
+const TEMAS = { cipher: 'libro', lightsout: 'runas', hitori: 'cristal', polvora: 'polvora' };
 // Botón «Abrir enigma», o un aviso si ese enigma aún no está construido (solo existen los que usa una campaña ya escrita)
 const botonEnigma = (id, datos) => (existeEnigma(id)
   ? `<button type="button" class="boton-enigma" data-enigma="${esc(id)}" ${datos}><i class="fa-solid fa-hat-wizard"></i> Abrir enigma</button>`
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=41';
-const ROMANOS = ['I', 'II', 'III', 'IV'];
+const V = '?v=58';
+const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const img = (id) => new URL(`imagenes/${id}.webp${V}`, RAIZ).href;
 const audio = (ruta) => (ruta ? MEDALLON(new URL(ruta + V, RAIZ).href) : '');
 const leer = (archivo) => fetch(new URL(archivo + V, RAIZ)).then((r) => r.json());
 
-const LETRAS = 'ABCDEFGHIJ';
+const LETRAS = 'ABCDEFGHIJKLMN';
 const enEl = (o) => o && Number.isFinite(o.x) && Number.isFinite(o.y);
 const pos = (o) => `left:${o.x}%;top:${o.y}%`;
 const corto = (t, n = 26) => { const s = String(t ?? ''); return s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s; };
@@ -93,7 +93,45 @@ function capasPlano(e, { capa = 'general', detalle = true, camino = null, extra 
       if (suyo && enEl(q)) marcas.push(marca(q, `marca-pnj ${rolClase(q)}`, '<i class="fa-solid fa-user"></i>', `${q.nombre}: ${q.quien ?? ''}`, q.nombre, `pj-${j}`));
     });
   }
-  return `${rutaSvg(pl.ruta)}${marcas.join('')}${extra}`;
+  return `${rutaSvg(pl.ruta)}${cofresHtml(e)}${puntosHtml(e)}${marcas.join('')}${extra}`;
+}
+
+// Cofres del capítulo (`cofres`: [{ id, x, y, nivel, visible, texto }]): siempre marcados para el máster, con su nivel y la seña
+// de si el grupo lo ve (👁️) o está escondido (⛏️)
+const COFRE = '<svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 9V7a5 5 0 0 1 5-5h10a5 5 0 0 1 5 5v2z" fill="#b5762f"/><path d="M2 9h20v9H2z" fill="#8a5424"/><path d="M2 9h20M7 2.5V18M17 2.5V18" stroke="#f2c94c" stroke-width="1.6"/><rect x="10" y="7.5" width="4" height="5" rx="1" fill="#ffe066"/></svg>';
+const claseCofre = (c, abiertos) => `${c.visible === true ? ' cofre-visible' : c.visible === false ? ' cofre-escondido' : ''}${abiertos?.has(c.id) ? ' cofre-abierto' : ''}`;
+const nombreCofre = (c) => (c.visible === true ? 'Cofre a la vista' : 'Cofre oculto');
+const senaCofre = (c) => (c.visible === true ? '<em aria-hidden="true">👁️</em>' : c.visible === false ? '<em aria-hidden="true">⛏️</em>' : '');
+const cofresHtml = (e, abiertos) => (e.cofres ?? []).filter(enEl).map((c) => `<span class="plano-cofre${claseCofre(c, abiertos)}" style="${pos(c)}" title="${nombreCofre(c)}: ${esc(c.texto ?? '')}${c.nivel ? ` (nivel ${esc(c.nivel)})` : ''}${abiertos?.has(c.id) ? ' · ya abierto' : ''}">${COFRE}${c.nivel ? `<b>${esc(c.nivel)}</b>` : ''}${senaCofre(c)}</span>`).join('');
+
+// Puntos de interés del capítulo (`puntos`: [{ x, y, tipo, texto, emoji? }]) y eventos opcionales (`eventos`, cada uno con su
+// emoji en el mapa): recordatorio para el máster de qué hay en cada sitio
+const ICONO_PUNTO = { combate: '⚔️', antefinal: '👑', enigma: '🧩', monedas: '🪙', cristal: '💎', 'hongos-morados': '🍄', 'hongos-rojos': '🍄', pala: '⛏️', cuerpo: '⚰️' };
+const iconoPunto = (p) => p.emoji ?? ICONO_PUNTO[p.tipo] ?? '📍';
+const puntosDe = (e, hechos) => [...(e.puntos ?? []), ...Object.entries(e.eventos ?? {}).map(([id, v]) => ({ x: v.x, y: v.y, emoji: v.emoji, tipo: 'evento', texto: v.titulo, hecho: hechos?.has(id) }))];
+const puntosHtml = (e, hechos) => puntosDe(e, hechos).filter(enEl).map((p) => `<span class="plano-punto punto-${esc(p.tipo)}${p.hecho ? ' punto-hecho' : ''}" style="${pos(p)}" title="${esc(p.texto ?? '')}${p.hecho ? ' · ya hecho' : ''}">${iconoPunto(p)}</span>`).join('');
+const puntosLeyenda = (e, conCofres = true, abiertos, hechos) => {
+  const lista = [...puntosDe(e, hechos), ...(conCofres ? e.cofres ?? [] : []).map((c) => ({ ...c, cofre: true, hecho: abiertos?.has(c.id) }))];
+  return lista.length ? `<ul class="puntos-leyenda">${lista.map((p) => `<li${p.hecho ? ' class="leyenda-hecha"' : ''}><span class="punto-mini punto-${esc(p.tipo ?? 'cofre')}${p.cofre ? claseCofre(p, abiertos) : ''}">${p.cofre ? COFRE : iconoPunto(p)}</span> <span>${p.cofre && p.visible !== undefined ? `<b>${p.visible ? '👁️ A la vista' : '⛏️ Oculto'} (nivel ${esc(p.nivel)}):</b> ` : ''}${esc(p.texto ?? 'Cofre oculto')}</span></li>`).join('')}</ul>` : '';
+};
+
+// Letras de destino que caen en el mismo sitio del mapa: se abren en fila para que no se tapen entre sí
+// (y suben si ahí mismo está la marca «Estáis aquí»)
+function destinosHtml(e, opciones, actual) {
+  const cerca = (a, b) => Math.abs(a.x - b.x) < 7 && Math.abs(a.y - b.y) < 8;
+  const grupos = [];
+  opciones.forEach(([o, letra]) => {
+    const fijo = enEl(o); // la opción dice dónde va su letra (`x`/`y`): se respeta tal cual
+    const d = fijo ? o : e.escenas[o.va_a];
+    if (!enEl(d)) return;
+    const g = fijo ? null : grupos.find((x) => !enEl(x[0].o) && cerca(x[0].d, d));
+    (g ?? grupos[grupos.push([]) - 1]).push({ o, letra, d });
+  });
+  return grupos.map((g) => {
+    const centro = { x: g.reduce((n, q) => n + q.d.x, 0) / g.length, y: g.reduce((n, q) => n + q.d.y, 0) / g.length };
+    const subir = !enEl(g[0].o) && enEl(actual) && cerca(actual, centro) ? ';margin-top:-34px' : '';
+    return g.map(({ o, letra }, i) => `<span class="aventura-destino" style="${pos(centro)};margin-left:${(i - (g.length - 1) / 2) * 30}px${subir}" data-av-ref="${letra}" title="${letra}: ${esc(o.opcion)}">${letra}</span>`).join('');
+  }).join('');
 }
 
 // Texto para leer en voz alta, con su botón de audio
@@ -147,21 +185,60 @@ const opcionesEscena = (e, s) => {
 };
 const marcasDe = (e, pasos) => {
   const m = new Set();
-  for (const p of pasos) { m.add(p.e); (e.escenas[p.e]?.marca ?? []).forEach((x) => m.add(x)); }
+  for (const p of pasos) {
+    const s = e.escenas[p.e];
+    m.add(p.e); (s?.marca ?? []).forEach((x) => m.add(x));
+    if (s?.vuelve && !s.repetible) m.add(`hecho:${s.evento}`);
+  }
   return m;
 };
 const opcionVisible = (o, m) => (o.si ?? []).every((x) => m.has(x)) && !(o.salvo ?? []).some((x) => m.has(x));
+
+// ---------- Eventos opcionales (`eventos`) ----------
+// Cada evento es un desvío que cuelga de escenas de la historia (`en`) como una opción más y, al acabar (`vuelve`), devuelve
+// al grupo a la escena de la que salió, sin tocar la red principal. Sus escenas se añaden a `escenas` con el id
+// «evento.escena». Una vez terminado no se repite, salvo que acabe en una escena `repetible` (se echaron atrás).
+function aplanarEventos(e) {
+  if (!e.escenas) return;
+  for (const [id, v] of Object.entries(e.eventos ?? {})) {
+    const largo = (x) => `${id}.${x}`;
+    for (const [local, s] of Object.entries(v.escenas)) {
+      e.escenas[largo(local)] = { lugar: v.titulo, x: v.x, y: v.y, ...s, evento: id,
+        ...(s.sigue ? { sigue: largo(s.sigue) } : {}),
+        ...(s.opciones ? { opciones: s.opciones.map((o) => ({ ...o, va_a: largo(o.va_a) })) } : {}) };
+    }
+  }
+}
+const eventosDe = (e, sid, m) => {
+  const s = e.escenas[sid];
+  if (s.evento || s.enigma || s.sigue || s.fin) return [];
+  return Object.entries(e.eventos ?? {}).filter(([id, v]) => v.en.includes(sid) && !m.has(`hecho:${id}`) && opcionVisible(v, m))
+    .map(([id, v]) => ({ id, ...(v.gancho_en?.[sid] ?? { gancho: v.gancho, audio_gancho: v.audio_gancho }), opcion: v.opcion, lectura: v.lectura, audio: v.audio, emoji: v.emoji, x: v.x, y: v.y, va_a: `${id}.${v.inicio}` }));
+};
+// Escenas ya resueltas (una escena de combate cuenta cuando se gana)
+const resueltas = (e, st) => new Set(st.pasos.filter((p, i) => !e.escenas[p.e].combate || i < st.pasos.length - 1 || st.fase === 1).map((p) => p.e));
+// Botín del mapa: monedas (`monedas`: ganadas o perdidas) y cofres (`cofre`) de las escenas resueltas
+const botinMapa = (e, st) => {
+  const ids = [...resueltas(e, st)];
+  return {
+    monedas: ids.reduce((n, id) => n + (e.escenas[id].monedas ?? 0), 0),
+    cofres: new Set(ids.map((id) => e.escenas[id].cofre).filter(Boolean)),
+    hechos: new Set(ids.filter((id) => e.escenas[id].vuelve && !e.escenas[id].repetible).map((id) => e.escenas[id].evento)),
+  };
+};
 
 export async function initMapas() {
   const zonaLibro = document.getElementById('mapas-campanas');
   const zonaCatalogo = document.getElementById('mapas-catalogo');
   if (!zonaLibro || !zonaCatalogo) return;
-  const [{ mapas, ambientes }, { campanas }, bestiario] = await Promise.all([leer('mapas.json'), leer('campanas.json'),
-    fetch(new URL('../enemigos/enemigos.json' + V, RAIZ)).then((r) => r.json()).catch(() => ({ enemigos: [] }))]);
+  const [{ mapas, ambientes }, { campanas }, bestiario, { pnj: listaPnj }] = await Promise.all([leer('mapas.json'), leer('campanas.json'),
+    fetch(new URL('../enemigos/enemigos.json' + V, RAIZ)).then((r) => r.json()).catch(() => ({ enemigos: [] })),
+    fetch(new URL('../pnj/pnj.json' + V, RAIZ)).then((r) => r.json()).catch(() => ({ pnj: [] }))]);
   // Un capítulo puede tener su guion aparte (`guion`: escenas, opciones, estados… en mapas/guiones/<campaña>-<n>.json):
   // se carga y se mezcla con la ficha de campanas.json, así el guion es la única fuente de la historia.
   await Promise.all(campanas.flatMap((c) => c.escenarios.filter((e) => e.guion)
     .map((e) => leer(e.guion).then((g) => { const { _acerca, ...resto } = g; Object.assign(e, resto); }).catch(() => {}))));
+  campanas.forEach((c) => c.escenarios.forEach(aplanarEventos));
   const mapaDe = Object.fromEntries(mapas.map((m) => [m.id, m]));
   const raiz = zonaLibro.closest('.mapas-zona');
 
@@ -252,12 +329,22 @@ export async function initMapas() {
     <li><i class="fa-solid fa-dragon"></i><b>Jefe final</b><span><span class="nivel nivel-7">Nivel 7</span></span></li>
     <li><i class="fa-solid fa-khanda"></i><b>Combates</b><span>${c.escenarios[0].pasos.filter((p) => p.combate).length}, el último contra la Hidra</span></li></ul>`;
   const NIVEL_BESTIA = Object.fromEntries(bestiario.enemigos.map((b) => [b.id, b.nivel]));
-  const ficha = (i, c) => `<ul class="capitulo-ficha">
+  // Capítulo IV con combate «antefinal» (`antefinal: true`): el villano escapa y se le combate en un capítulo posterior
+  const antefinalDe = (e) => Object.values(e?.escenas ?? {}).find((s) => s.combate?.antefinal)?.combate;
+  const fichaAntefinal = (a) => `<li class="ficha-jefe"><i class="fa-solid fa-crown"></i><b>Combate antefinal</b><span>${a.enemigos.map((n) => `${esc(n)} <span class="nivel nivel-${bestiario.enemigos.find((b) => b.nombre === n)?.nivel ?? 6}">Nivel ${bestiario.enemigos.find((b) => b.nombre === n)?.nivel ?? 6}</span>`).join(' + ')}</span></li>`;
+  const cofresDelMapa = (e) => (e?.cofres ?? []).some((c) => c.del_mapa);
+  // Capítulo final de una sola batalla (`solo_jefe: true`): el jefe con sus esbirros, sin los 4 combates ni cofres
+  const fichaSoloJefe = (e) => {
+    const nombres = Object.values(e.escenas ?? {}).find((s) => s.combate?.jefe)?.combate.enemigos ?? [];
+    return `<ul class="capitulo-ficha"><li class="ficha-jefe"><i class="fa-solid fa-crown"></i><b>Batalla final</b><span>${nombres.map((n) => { const nivel = bestiario.enemigos.find((b) => b.nombre === n)?.nivel; return `${esc(n)} <span class="nivel nivel-${nivel}">Nivel ${nivel}</span>`; }).join(' ')}</span></li></ul>`;
+  };
+  const ficha = (i, c) => c.escenarios[i].solo_jefe ? fichaSoloJefe(c.escenarios[i]) : `<ul class="capitulo-ficha">
     <li><i class="fa-solid fa-dragon"></i><b>Bestias</b><span><span class="nivel nivel-${i + 1}">Nivel ${i + 1}</span> <span class="nivel nivel-${i + 2}">Nivel ${i + 2}</span></span></li>
     <li><i class="fa-solid fa-khanda"></i><b>Combates</b><span>4 obligatorios, de 1–2 bestias</span></li>
-    <li><i class="fa-solid fa-box-open"></i><b>Cofres</b><span>2 de nivel ${i + 1} + 2 de nivel ${i + 2}, al superar el mapa</span></li>
-    <li><i class="fa-solid fa-coins"></i><b>Monedas de eventos</b><span>${MONEDAS_EVENTOS[i]} al terminar${i === 3 ? ', antes del jefe final' : ''}</span></li>
-    ${i === 3 && c.villano ? `<li class="ficha-jefe"><i class="fa-solid fa-crown"></i><b>Jefe final</b><span>${esc(c.villano.nombre)} <span class="nivel nivel-${NIVEL_BESTIA[c.villano.bestia] ?? 6}">Nivel ${NIVEL_BESTIA[c.villano.bestia] ?? 6}</span></span></li>` : ''}</ul>`;
+    <li><i class="fa-solid fa-box-open"></i><b>Cofres</b><span>2 de nivel ${i + 1} + 2 de nivel ${i + 2}, ${c.escenarios[i].eventos ? '2 a la vista y 2 ocultos: solo se abren si dan con ellos en el mapa' : cofresDelMapa(c.escenarios[i]) ? 'marcados en el mapa (los que no abran, al superarlo)' : 'al superar el mapa'}</span></li>
+    <li><i class="fa-solid fa-coins"></i><b>Monedas de eventos</b><span>${c.escenarios[i].eventos ? `unas ${MONEDAS_EVENTOS[i]}, solo las que ganen en el mapa (nada se regala)` : `${MONEDAS_EVENTOS[i]} al terminar${i === 3 ? ', antes del jefe final' : ''}`}</span></li>
+    ${antefinalDe(c.escenarios[i]) ? fichaAntefinal(antefinalDe(c.escenarios[i])) : ''}
+    ${i === 3 && c.villano && !antefinalDe(c.escenarios[i]) ? `<li class="ficha-jefe"><i class="fa-solid fa-crown"></i><b>Jefe final</b><span>${esc(c.villano.nombre)} <span class="nivel nivel-${NIVEL_BESTIA[c.villano.bestia] ?? 6}">Nivel ${NIVEL_BESTIA[c.villano.bestia] ?? 6}</span></span></li>` : ''}</ul>`;
 
   const paso = (p, k) => `<li class="libro-paso">
     <div class="paso-num">${k + 1}</div>
@@ -348,7 +435,7 @@ export async function initMapas() {
     const varias = s.combate.enemigos.length > 1;
     return `<section class="mapas-mesa" aria-label="Bestias del combate">
       <header class="mapas-mesa-cabecera">
-        <h4 class="mapas-mesa-titulo"><i class="fa-solid fa-${s.combate.jefe ? 'crown' : 'skull'}"></i> ${varias ? `Las bestias <span class="mapas-mesa-cuenta">(${s.combate.enemigos.length})</span>` : 'La bestia'}</h4>
+        <h4 class="mapas-mesa-titulo"><i class="fa-solid fa-${s.combate.jefe || s.combate.antefinal ? 'crown' : 'skull'}"></i> ${varias ? `Las bestias <span class="mapas-mesa-cuenta">(${s.combate.enemigos.length})</span>` : 'La bestia'}</h4>
         <div class="mapas-mesa-jugadores" role="group" aria-label="Número de jugadores"><span>Jugadores</span>${JUGADORES.map((j) => `<button type="button" data-mesa-jugadores="${j}">${j}</button>`).join('')}</div>
         <p class="mapas-mesa-ayuda">Toca la carta para voltearla · baja su vida con − y +${varias ? '<span class="mapas-mesa-deslizar"> · desliza para pasar de bestia</span>' : ''}</p>
       </header>
@@ -413,29 +500,46 @@ export async function initMapas() {
       else if (paso) irA(actual() + Number(paso.dataset.mesaPaso));
     });
   };
-  const tiposEscena = (s) => (s.combate ? 'combate' : s.enigma ? 'enigma' : s.fin ? 'fin' : 'evento');
-  const ICONO_ESCENA = { combate: 'khanda', enigma: 'puzzle-piece', fin: 'flag-checkered', evento: 'feather' };
-  const combatesHechos = (e, st) => st.pasos.filter((p, i) => e.escenas[p.e].combate && (i < st.pasos.length - 1 || st.fase === 1)).length;
+  const esJefe = (s) => Boolean(s.combate?.jefe || s.combate?.antefinal);
+  const tiposEscena = (s) => (esJefe(s) ? 'jefe' : s.combate ? 'combate' : s.enigma ? 'enigma' : s.fin ? 'fin' : s.evento ? 'extra' : 'evento');
+  const ICONO_ESCENA = { jefe: 'crown', combate: 'khanda', enigma: 'puzzle-piece', fin: 'flag-checkered', evento: 'feather', extra: 'star' };
+  // `jefes`: cuenta aparte el jefe final o el combate antefinal; no entran en los 4 obligatorios
+  const combatesHechos = (e, st, jefes = false) => [...resueltas(e, st)].filter((id) => { const s = e.escenas[id]; return s.combate && !s.evento && esJefe(s) === jefes; }).length;
+
+  // El rastro entra y sale de los edificios por sus puertas: `accesos` = [{ zona: [x1, y1, x2, y2], puertas: [[[x, y]…]] }]
+  // (cada puerta es un tramo de fuera hacia dentro; se usa la que empieza más cerca del punto de fuera)
+  const porPuertas = (puntos, accesos = []) => accesos.reduce((pts, { zona: [x1, y1, x2, y2], puertas }) => {
+    const dentro = ([x, y]) => x >= x1 && x <= x2 && y >= y1 && y <= y2;
+    return pts.flatMap((q, i) => {
+      const p = pts[i - 1];
+      if (!p || dentro(p) === dentro(q)) return [q];
+      const fuera = dentro(p) ? q : p;
+      const lejos = (t) => Math.hypot(t[0][0] - fuera[0], t[0][1] - fuera[1]);
+      const tramo = puertas.reduce((a, b) => (lejos(b) < lejos(a) ? b : a));
+      return [...(dentro(p) ? [...tramo].reverse() : tramo), q];
+    });
+  }, puntos);
 
   // Marcas del mapa: rastro recorrido, escena actual y adónde lleva cada opción
   const marcasAventura = (e, st, opciones = []) => {
     const pts = st.pasos.map((p) => e.escenas[p.e]).filter(enEl);
-    const linea = pts.length > 1 ? `<svg class="aventura-rastro" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts.map((q) => `${q.x},${q.y}`).join(' ')}"/></svg>` : '';
+    const linea = pts.length > 1 ? `<svg class="aventura-rastro" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${porPuertas(pts.map((q) => [q.x, q.y]), e.accesos).map((q) => q.join(',')).join(' ')}"/></svg>` : '';
     const actual = e.escenas[st.pasos.at(-1).e];
     const hechas = st.pasos.slice(0, -1).map((p) => e.escenas[p.e]).filter(enEl)
       .map((q) => `<span class="aventura-huella" style="${pos(q)}" title="${esc(q.titulo)}"></span>`).join('');
-    const ops = opciones.map(([o, letra]) => { const d = e.escenas[o.va_a]; return enEl(d) ? `<span class="aventura-destino" style="${pos(d)}" data-av-ref="${letra}" title="${letra}: ${esc(o.opcion)}">${letra}</span>` : ''; }).join('');
-    return `${linea}${hechas}${ops}${enEl(actual) ? `<span class="aventura-aqui" style="${pos(actual)}" title="Estáis aquí: ${esc(actual.titulo)}"><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(actual)]}"></i></span>` : ''}`;
+    const ops = destinosHtml(e, opciones, actual);
+    const b = botinMapa(e, st);
+    return `${linea}${cofresHtml(e, b.cofres)}${puntosHtml(e, b.hechos)}${hechas}${ops}${enEl(actual) ? `<span class="aventura-aqui" style="${pos(actual)}" title="Estáis aquí: ${esc(actual.titulo)}"><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(actual)]}"></i></span>` : ''}`;
   };
 
   // La pregunta y las opciones que se ven ahora, para leer en voz alta (audio de la pregunta y de cada opción, seguidos)
   const lecturaDecision = (e, s, pregunta, visibles) => {
     const ap = s.audio_pregunta ?? (typeof s.opciones === 'string' ? e.opciones_comunes?.[s.opciones]?.audio_pregunta : null);
-    const rutas = [ap, ...visibles.map(([o]) => o.audio)].filter(Boolean).map((r) => new URL(r + V, RAIZ).href);
+    const rutas = [ap, ...visibles.flatMap(([o]) => [o.audio_gancho, o.audio])].filter(Boolean).map((r) => new URL(r + V, RAIZ).href);
     return `<div class="lectura aventura-lectura-decision">
       <div class="lectura-cabecera"><span><i class="fa-solid fa-signs-post"></i> Leer en voz alta</span>${rutas.length ? MEDALLON(rutas.join('|')) : ''}</div>
       <p class="aventura-pregunta">${esc(pregunta)}</p>
-      <ol class="aventura-lecturas">${visibles.map(([o, letra]) => `<li><b>${letra}.</b> ${esc(o.lectura ?? o.opcion)}</li>`).join('')}</ol></div>`;
+      <ol class="aventura-lecturas">${visibles.map(([o, letra]) => `<li>${o.gancho ? `<span class="aventura-gancho">${esc(o.gancho)}</span>` : ''}<b>${letra}.</b> ${esc(o.lectura ?? o.opcion)}</li>`).join('')}</ol></div>`;
   };
 
   // Estado que se ve ahora (escena, opciones visibles con su letra, estados activos): lo comparten la carta, el mapa pequeño y el plano ampliado
@@ -449,13 +553,16 @@ export async function initMapas() {
     const destinos = new Set();
     const visibles = lista.map((o, i) => [o, i]).filter(([o]) => opcionVisible(o, m) && !(o.comun && destinos.has(o.va_a)) && destinos.add(o.va_a)).map(([o, i], n) => [o, LETRAS[n], i]);
     const estados = Object.entries(e.estados ?? {}).filter(([k]) => m.has(k));
-    const enMapa = antesDelCombate || s.sigue || s.fin ? [] : visibles;
-    return { st, sid, s, antesDelCombate, pregunta, visibles, estados, marcas: marcasAventura(e, st, enMapa) };
+    const extras = antesDelCombate ? [] : eventosDe(e, sid, m).map((o, n) => [o, LETRAS[visibles.length + n], o.id]);
+    const enMapa = antesDelCombate || s.sigue || s.fin || s.vuelve ? [] : [...visibles, ...extras];
+    return { st, sid, s, antesDelCombate, pregunta, visibles, extras, estados, marcas: marcasAventura(e, st, enMapa) };
   };
   const estadosHtml = (estados) => (estados.length ? `<ul class="aventura-estados">${estados.map(([, v]) => `<li><i class="fa-solid fa-${esc(v.icono ?? 'circle-info')}"></i> ${esc(v.texto)}</li>`).join('')}</ul>` : '');
 
   const aventuraHtml = (e) => {
-    const { st, sid, s, antesDelCombate, pregunta, visibles, estados, marcas } = vistaAventura(e);
+    const { st, sid, s, antesDelCombate, pregunta, visibles, extras, estados, marcas } = vistaAventura(e);
+    const botin = botinMapa(e, st);
+    const regreso = st.pasos.at(-1).regreso;
     const prev = st.pasos.at(-2);
     const sPrev = prev ? e.escenas[prev.e] : null;
     const opPrev = sPrev && prev.o >= 0 ? opcionesEscena(e, sPrev).lista[prev.o] : null;
@@ -464,7 +571,7 @@ export async function initMapas() {
     let cuerpo;
     if (antesDelCombate) {
       const como = opPrev?.nota ?? (sPrev?.sigue === sid ? sPrev.master : null);
-      cuerpo = `${lectura(s.narracion, s.audio)}
+      cuerpo = `${lectura(s.narracion, s.audio)}${pnjHtml(s)}
         ${como ? `<p class="aventura-nota aventura-como"><i class="fa-solid fa-route"></i> <b>Cómo empieza:</b> ${esc(como)}</p>` : ''}
         ${nota(s.master)}
         <div class="aventura-combate">
@@ -475,17 +582,29 @@ export async function initMapas() {
           <button type="button" class="aventura-ganado" data-av-ganado><i class="fa-solid fa-trophy"></i> Combate ganado: ¿qué pasa después?</button>
         </div>`;
     } else {
-      const decision = s.fin
-        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> el equipo recibe ${MONEDAS_EVENTOS[pagina - 1] ?? 0} monedas de eventos (al que menos tiene), abre los 4 cofres, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
+      const decision = s.fin && e.solo_jefe
+        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-flag-checkered"></i> <b>Fin de la campaña.</b></p>
+            <button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al epílogo</button></div>`
+        : s.fin && e.eventos
+        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> en este mapa habéis sacado <b>${botin.monedas}</b> monedas de eventos y <b>${botin.cofres.size} de ${e.cofres.length}</b> cofres. Aquí no se regala nada: lo que no encontrasteis se queda atrás. Los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
+            ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>` : ''}</div>`
+        : s.vuelve
+        ? `<button type="button" class="aventura-ganado" data-av-regresar><i class="fa-solid fa-rotate-left"></i> Volver a lo vuestro</button>`
+        : s.fin
+        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> el equipo recibe ${MONEDAS_EVENTOS[pagina - 1] ?? 0} monedas de eventos (al que menos tiene), ${cofresDelMapa(e) ? 'abre los cofres del mapa que le queden sin abrir' : 'abre los 4 cofres'}, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
             ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>` : ''}</div>`
         : s.sigue
           ? `<button type="button" class="aventura-ganado" data-av-sigue>${e.escenas[s.sigue]?.combate ? '<i class="fa-solid fa-khanda"></i> ¡Al combate!' : '<i class="fa-solid fa-arrow-right"></i> Continuar'}</button>`
-          : `${lecturaDecision(e, s, pregunta, visibles)}
+          : `${lecturaDecision(e, s, pregunta, [...visibles, ...extras])}
             <div class="aventura-opciones">${visibles.map(([o, letra, i]) => `<button type="button" class="aventura-opcion" data-av-opcion="${i}" data-av-ref="${letra}">
-              <span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>${esc(o.opcion)}</b>${o.nota ? `<small>${esc(o.nota)}</small>` : ''}</span></button>`).join('')}</div>`;
-      cuerpo = `${s.combate ? `<p class="aventura-tras"><i class="fa-solid fa-trophy"></i> Tras el combate</p>${lectura(s.despues, s.audio_despues)}${nota(s.master_despues)}`
-        : `${lectura(s.narracion, s.audio)}${nota(s.master)}`}
-        ${s.enigma ? `<div class="aventura-enigma"><p><i class="fa-solid fa-puzzle-piece"></i> <b>Enigma: ${esc(s.enigma.titulo ?? nombreEnigma(s.enigma.id))}</b> <small>(${esc(nombreEnigma(s.enigma.id) || s.enigma.id)})</small></p>
+              <span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>${esc(o.opcion)}</b>${o.nota ? `<small>${esc(o.nota)}</small>` : ''}</span></button>`).join('')}</div>
+            ${extras.length ? `<p class="aventura-extras-titulo"><i class="fa-solid fa-star"></i> Además, si queréis (luego volvéis aquí)</p>
+            <div class="aventura-opciones">${extras.map(([o, letra]) => `<button type="button" class="aventura-opcion aventura-extra" data-av-evento="${esc(o.id)}" data-av-ref="${letra}">
+              <span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>${esc(o.emoji ?? '')} ${esc(o.opcion)}</b></span></button>`).join('')}</div>` : ''}`;
+      cuerpo = `${regreso ? `<p class="aventura-tras"><i class="fa-solid fa-rotate-left"></i> Estáis de vuelta aquí. ¿Qué hacéis ahora?</p>`
+        : s.combate ? `<p class="aventura-tras"><i class="fa-solid fa-trophy"></i> Tras el combate</p>${lectura(s.despues, s.audio_despues)}${nota(s.master_despues)}`
+        : `${lectura(s.narracion, s.audio)}${pnjHtml(s)}${botinHtml(e, s)}${nota(s.master)}`}
+        ${s.enigma ? `<div class="aventura-enigma"><p><i class="fa-solid fa-puzzle-piece"></i> <b>Enigma${s.enigma.opcional ? ' opcional' : ''}: ${esc(s.enigma.titulo ?? nombreEnigma(s.enigma.id))}</b> <small>(${esc(nombreEnigma(s.enigma.id) || s.enigma.id)})</small></p>
           ${botonEnigma(s.enigma.id, `data-enigma-escena="${esc(sid)}"`)}</div>` : ''}
         ${decision}`;
     }
@@ -493,13 +612,15 @@ export async function initMapas() {
     return `<div class="aventura-barra">
         <button type="button" class="aventura-boton" data-av-atras${st.pasos.length === 1 && !(s.combate && st.fase === 1) ? ' disabled' : ''} title="Volver a la escena anterior (←)"><i class="fa-solid fa-arrow-left"></i> Atrás</button>
         <ol class="aventura-migas" aria-label="Escenas recorridas">${st.pasos.map((p, i) => `<li><button type="button" data-av-volver="${i}"${i === st.pasos.length - 1 ? ' aria-current="step"' : ''} title="${esc(e.escenas[p.e].titulo)}"><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(e.escenas[p.e])]}"></i> ${esc(corto(e.escenas[p.e].titulo, 22))}</button></li>`).join('')}</ol>
-        <span class="aventura-contador" title="Combates obligatorios ganados"><i class="fa-solid fa-khanda"></i> ${combatesHechos(e, st)}/4</span>
+        <span class="aventura-contador" title="Combates obligatorios ganados">${e.solo_jefe ? `<i class="fa-solid fa-crown"></i> ${combatesHechos(e, st, true)}/1` : `<i class="fa-solid fa-khanda"></i> ${combatesHechos(e, st)}/4${combatesHechos(e, st, true) ? ' <i class="fa-solid fa-crown"></i>' : ''}`}</span>
+        ${e.eventos ? `<span class="aventura-botin" title="Monedas de eventos sacadas en este mapa (meta: ${MONEDAS_EVENTOS[pagina - 1]})">🪙 ${botin.monedas}/${MONEDAS_EVENTOS[pagina - 1]}</span><span class="aventura-botin" title="Cofres abiertos">🧰 ${botin.cofres.size}/${e.cofres.length}</span>` : ''}
         <button type="button" class="aventura-boton" data-av-reiniciar title="Empezar el capítulo de nuevo"><i class="fa-solid fa-rotate-left"></i></button>
       </div>
       <div class="aventura-escenario">
         <div class="aventura-lado">
           <button type="button" class="aventura-mapa" data-ver-paso="-1" aria-label="Ampliar el plano"><span class="plano-lienzo"><img src="${img(e.mapa)}" alt="">${marcas}</span></button>
           ${estadosHtml(estados)}
+          ${puntosLeyenda(e, true, botin.cofres, botin.hechos)}
         </div>
         <article class="aventura-carta" aria-live="polite">
           <header class="aventura-cabecera"><span class="aventura-tipo ${tiposEscena(s)}"><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(s)]}"></i></span>
@@ -510,13 +631,26 @@ export async function initMapas() {
       ${antesDelCombate ? mesaHtml(s) : ''}`;
   };
 
+  // Personajes del juego que aparecen en una escena (`pnj`: ids de pnj/pnj.json): solo el retrato; su saludo de la pestaña PNJ
+  // es de taberna y chocaría con la situación en la que se le encuentra aquí
+  const RAIZ_PNJ = new URL('../pnj/', RAIZ);
+  const pnjHtml = (s) => (s.pnj ?? []).map((id) => listaPnj.find((x) => x.id === id)).filter(Boolean).map((q) => `<figure class="aventura-pnj-ficha">
+      <img src="${new URL(`imagenes/${q.id}.webp`, RAIZ_PNJ).href}" alt="${esc(q.nombre)}" loading="lazy">
+      <figcaption><b>${esc(q.nombre)}</b><small>${esc(q.oficio)} · Nivel ${q.nivel}</small></figcaption>
+      </figure>`).join('');
+  const botinHtml = (e, s) => {
+    const c = (e.cofres ?? []).find((x) => x.id === s.cofre);
+    return `${s.monedas ? `<p class="aventura-cambio ${s.monedas > 0 ? 'gana' : 'pierde'}">🪙 ${s.monedas > 0 ? 'Ganáis' : 'Perdéis'} ${Math.abs(s.monedas)} ${Math.abs(s.monedas) === 1 ? 'moneda' : 'monedas'}</p>` : ''}
+      ${c ? `<p class="aventura-cambio gana">🧰 Cofre de nivel ${esc(c.nivel)}: abridlo ahora en la pestaña Cofres</p>` : ''}`;
+  };
+
   // Guía del máster: todas las escenas, para preparar la sesión
-  const guiaAventura = (e) => `<details class="aventura-guia"><summary><i class="fa-solid fa-book"></i> Guía del máster: las ${Object.keys(e.escenas).length} escenas del capítulo</summary>
+  const guiaAventura = (e) => `<details class="aventura-guia"><summary><i class="fa-solid fa-book"></i> Guía del máster: las ${Object.values(e.escenas).filter((s) => !s.evento).length} escenas del capítulo${e.eventos ? ` y ${Object.keys(e.eventos).length} eventos opcionales` : ''}</summary>
     ${e.geografia ? `<p class="aventura-geografia"><i class="fa-solid fa-map"></i> <b>Cómo es el mapa:</b> ${esc(e.geografia)}</p>` : ''}
     <ol>${Object.entries(e.escenas).map(([id, s]) => {
       const { lista } = opcionesEscena(e, s);
-      const destinos = s.fin ? 'Fin del capítulo' : s.sigue ? `→ ${e.escenas[s.sigue]?.titulo}` : [...new Set(lista.map((o) => `${o.opcion} → ${e.escenas[o.va_a]?.titulo ?? '¿?'}`))].join(' · ');
-      return `<li><b><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(s)]}"></i> ${esc(s.titulo)}</b> <small>(${esc(s.lugar)})</small>${s.combate ? ` — <i>${s.combate.enemigos.map(esc).join(' + ')}</i>` : ''}<br><small>${esc(destinos)}</small></li>`;
+      const destinos = s.fin ? 'Fin del capítulo' : s.vuelve ? '↩ Vuelve a la escena de la que salisteis' : s.sigue ? `→ ${e.escenas[s.sigue]?.titulo}` : [...new Set(lista.map((o) => `${o.opcion} → ${e.escenas[o.va_a]?.titulo ?? '¿?'}`))].join(' · ');
+      return `<li><b><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(s)]}"></i> ${s.evento ? `${esc(e.eventos[s.evento].emoji ?? '')} ` : ''}${esc(s.titulo)}</b> <small>(${esc(s.lugar)})</small>${s.combate ? ` — <i>${s.combate.enemigos.map(esc).join(' + ')}</i>` : ''}<br><small>${esc(destinos)}</small></li>`;
     }).join('')}</ol></details>`;
 
   let direccion = 'adelante';
@@ -542,9 +676,15 @@ export async function initMapas() {
     const d = b.dataset;
     if (d.avOpcion !== undefined) { const o = opcionesEscena(e, s).lista[Number(d.avOpcion)]; if (!e.escenas[o?.va_a]) return true; ir(Number(d.avOpcion), o.va_a); }
     else if (d.avSigue !== undefined) ir(-1, s.sigue);
+    else if (d.avEvento !== undefined) { const v = e.eventos?.[d.avEvento]; if (!v) return true; ir(-2, `${d.avEvento}.${v.inicio}`); }
+    else if (d.avRegresar !== undefined) {
+      const origen = st.pasos.findLast((p) => !e.escenas[p.e].evento)?.e;
+      if (!origen) return true;
+      actual.o = -3; st.pasos.push({ e: origen, o: null, regreso: true }); st.fase = e.escenas[origen].combate ? 1 : 0; direccion = 'adelante';
+    }
     else if (d.avGanado !== undefined) { st.fase = 1; direccion = 'adelante'; }
     else if (d.avAtras !== undefined) {
-      if (s.combate && st.fase === 1) st.fase = 0;
+      if (s.combate && st.fase === 1 && !actual.regreso) st.fase = 0;
       else if (st.pasos.length > 1) { st.pasos.pop(); st.pasos.at(-1).o = null; st.fase = e.escenas[st.pasos.at(-1).e].combate ? 1 : 0; }
       direccion = 'atras';
     } else if (d.avVolver !== undefined) {
@@ -571,7 +711,7 @@ export async function initMapas() {
     ${c.villano?.lugarteniente ? `<div class="libro-villano libro-lugarteniente"><i class="fa-solid fa-crown"></i><div><small>En las sombras · nivel 6</small><b>${esc(c.villano.lugarteniente.nombre)}</b><p>${esc(c.villano.lugarteniente.descripcion)}</p></div></div>` : ''}
     <h4>La ruta</h4><ol class="libro-ruta">${c.escenarios.map((e, i) => `<li><button type="button" data-pagina="${i + 1}">
       <img src="${img(e.mapa)}" alt="" loading="lazy"><span><small>${c.final ? 'Gran final' : `Capítulo ${ROMANOS[i]}`} · ${esc(mapaDe[e.mapa]?.nombre)}</small><b>${esc(e.titulo)}</b>
-      ${c.final ? '<span class="nivel nivel-7">Nivel 7</span>' : `<span class="nivel nivel-${i + 1}">Nivel ${i + 1}–${i + 2}</span>`}</span></button></li>`).join('')}</ol></section>`;
+      ${c.final ? '<span class="nivel nivel-7">Nivel 7</span>' : e.solo_jefe ? `<span class="nivel nivel-${NIVEL_BESTIA[c.villano?.bestia] ?? 6}">Batalla final</span>` : `<span class="nivel nivel-${i + 1}">Nivel ${i + 1}–${i + 2}</span>`}</span></button></li>`).join('')}</ol></section>`;
 
   const epilogo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Epílogo</h3>${lectura(c.epilogo, c.audio_epilogo)}</section>`;
 
@@ -647,14 +787,16 @@ export async function initMapas() {
   const panelGeneral = (e) => {
     const pl = e.plano ?? {};
     if (e.escenas) {
-      const { st, s, pregunta, visibles, estados, marcas } = vistaAventura(e);
+      const { st, s, pregunta, visibles, extras, estados, marcas } = vistaAventura(e);
       const conOpciones = /aventura-destino/.test(marcas);
       return `<section class="plano-bloque"><h4><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(s)]}"></i> Estáis aquí: ${esc(s.titulo)}</h4><p><small>${esc(s.lugar)}</small></p>
-        ${conOpciones ? `<p>${esc(pregunta)}</p><ol class="plano-pasos">${visibles.filter(([o]) => enEl(e.escenas[o.va_a])).map(([o, letra]) => `<li><span class="plano-recorrido-item"><span class="leyenda-num">${letra}</span><span><b>${esc(o.opcion)}</b><small>${esc(e.escenas[o.va_a].titulo)}</small></span></span></li>`).join('')}</ol>` : ''}
+        ${conOpciones ? `<p>${esc(pregunta)}</p><ol class="plano-pasos">${[...visibles, ...extras].filter(([o]) => enEl(e.escenas[o.va_a])).map(([o, letra]) => `<li><span class="plano-recorrido-item"><span class="leyenda-num">${letra}</span><span><b>${esc(o.opcion)}</b><small>${esc(e.escenas[o.va_a].titulo)}</small></span></span></li>`).join('')}</ol>` : ''}
         ${estadosHtml(estados)}</section>
+        ${puntosLeyenda(e, false, null, botinMapa(e, st).hechos)}
         <ul class="plano-claves">
         <li><span class="marca-mini entrada"><i class="fa-solid fa-flag"></i></span> <b>Entrada</b>${pl.entrada?.texto ? `: ${esc(pl.entrada.texto)}` : ''}</li>
-        <li><span class="marca-mini salida"><i class="fa-solid fa-flag-checkered"></i></span> <b>Salida</b>${pl.salida?.texto ? `: ${esc(pl.salida.texto)}` : ''}</li></ul>
+        <li><span class="marca-mini salida"><i class="fa-solid fa-flag-checkered"></i></span> <b>Salida</b>${pl.salida?.texto ? `: ${esc(pl.salida.texto)}` : ''}</li>
+        ${(e.cofres ?? []).map((c) => `<li><span class="cofre-mini">${COFRE}</span> <b>${nombreCofre(c)}${c.nivel ? ` de nivel ${esc(c.nivel)}` : ''}</b>${c.texto ? `: ${esc(c.texto)}` : ''}</li>`).join('')}</ul>
         <h4 class="plano-capa-nombre">Recorrido del grupo</h4>
         <ol class="plano-pasos">${st.pasos.map((p) => { const s = e.escenas[p.e]; return `<li><span class="plano-recorrido-item"><span class="leyenda-num ${tiposEscena(s)}"><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(s)]}"></i></span><span><b>${esc(s.titulo)}</b><small>${esc(s.lugar)}</small></span></span></li>`; }).join('')}</ol>`;
     }
@@ -837,7 +979,7 @@ export async function initMapas() {
     if (!caja || caja.closest('[hidden]') || !caja.offsetParent || ev.ctrlKey || ev.metaKey || ev.altKey) return;
     if (ev.target.closest('input, textarea, select, dialog') || document.querySelector('dialog[open]')) return;
     const tecla = ev.key.toUpperCase();
-    const b = tecla === 'ARROWLEFT' ? caja.querySelector('[data-av-atras]:not([disabled])') : /^[A-J]$/.test(tecla) ? caja.querySelector(`.aventura-opcion[data-av-ref="${tecla}"]`) : null;
+    const b = tecla === 'ARROWLEFT' ? caja.querySelector('[data-av-atras]:not([disabled])') : /^[A-N]$/.test(tecla) ? caja.querySelector(`.aventura-opcion[data-av-ref="${tecla}"]`) : null;
     if (b) { ev.preventDefault(); b.click(); }
   });
 

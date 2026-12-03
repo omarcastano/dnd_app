@@ -3,13 +3,13 @@
     {
       "id": "el-aliento-helado",
       "nombre": "El Aliento Helado",
-      "gancho": "Un invierno que no termina congela la costa: Velgrima, la dragona blanca, ha despertado encadenada a la voluntad de una gárgola que sueña con reinar sobre el hielo.",
+      "gancho": "Un invierno que no termina congela la costa: Velgrima, la dragona blanca, ha despertado encadenada a la voluntad de un hechicero demoníaco que quiere su aliento.",
       "villano": {
-        "nombre": "Vórtiga, la Alabarda del Hielo",
-        "descripcion": "Gárgola de roca agrietada que encadenó a la dragona Velgrima con un hechizo de hielo azul y fundó la Hermandad del Hueso para guiarla hacia la costa; quiere un reino helado donde ella sea la única estatua que no se rompe. Vigila todo desde lo alto, y solo baja a combatir en su nave de hueso cuando sus sirvientes han caído.",
-        "bestia": "gargola-alabardera"
+        "nombre": "El Hechicero Demoníaco",
+        "bestia": "hechicero-demoniaco",
+        "descripcion": "Brujo de túnica larga y máscara de calavera que encadenó a la dragona Velgrima con un hechizo de hielo azul y fundó la Hermandad del Hueso. Hiela la costa con la dragona mientras junta su aliento en el orbe de su báculo: con él quiere abrir de par en par la puerta de su mundo. Se le combate primero en su nave de hueso, de donde escapa, y por última vez en el viejo cementerio de la colina."
       },
-      "introduccion": "Este invierno no termina. Los barcos duermen en el hielo y cada noche baja de las montañas un viento que huele a hierro. En la taberna los viejos susurran que Velgrima, la dragona blanca de los glaciares, ha despertado. Pero Marena la Viajera, que acaba de bajar de las montañas, jura otra cosa: sobre el lomo de la dragona vio posada una silueta alada y cornuda, de piedra gris, que la guiaba con una alabarda como un pastor guía a su rebaño. Bartolo, el tabernero, deja sobre la mesa la bolsa de monedas que ha juntado el pueblo y un encargo sencillo: seguid el rastro del frío hasta quien lo manda. La última noticia llegó del viejo Tormund, el pescador de la costa norte, que dio la alarma hace tres días y no ha vuelto. El camino empieza en su casa.",
+      "introduccion": "Este invierno no termina. Los barcos duermen en el hielo y cada noche baja de las montañas un viento que huele a hierro. En la taberna los viejos susurran que Velgrima, la dragona blanca de los glaciares, ha despertado. Pero Marena la Viajera, que acaba de bajar de las montañas, jura otra cosa: sobre el cuello de la dragona vio de pie una figura de túnica larga y máscara de calavera con cuernos, que la guiaba con un báculo de luz roja como un pastor guía a su rebaño. Bartolo, el tabernero, deja sobre la mesa la bolsa de monedas que ha juntado el pueblo y un encargo sencillo: seguid el rastro del frío hasta quien lo manda. La última noticia llegó del viejo Tormund, el pescador de la costa norte, que dio la alarma hace tres días y no ha vuelto. El camino empieza en su casa.",
       "escenarios": [
         {
           "mapa": "casa-del-pescador",
@@ -40,56 +40,92 @@
                 70
               ],
               [
-                55,
-                62
+                52,
+                61
               ],
               [
-                62,
-                60
+                61,
+                59
               ],
               [
-                72,
-                56
-              ],
-              [
-                90,
-                66
-              ],
-              [
-                94,
-                37
-              ],
-              [
-                72,
-                56
-              ],
-              [
-                62,
-                60
-              ],
-              [
-                50,
-                58
-              ],
-              [
-                46,
-                50
-              ],
-              [
-                35,
-                30
-              ],
-              [
-                30,
+                70,
                 55
               ],
               [
-                18,
-                62
+                72,
+                41
               ],
               [
-                9,
-                44
+                78,
+                40.5
+              ],
+              [
+                90,
+                53
+              ],
+              [
+                89,
+                65
+              ],
+              [
+                90,
+                53
+              ],
+              [
+                95.5,
+                40
+              ],
+              [
+                83,
+                31
+              ],
+              [
+                74,
+                40
+              ],
+              [
+                70,
+                55
+              ],
+              [
+                61,
+                59
+              ],
+              [
+                48,
+                60
+              ],
+              [
+                29,
+                57
+              ],
+              [
+                29,
+                49
+              ],
+              [
+                33,
+                33
+              ],
+              [
+                29,
+                49
+              ],
+              [
+                29,
+                57
+              ],
+              [
+                22,
+                58
+              ],
+              [
+                10,
+                55
+              ],
+              [
+                8,
+                39
               ],
               [
                 3,
@@ -115,162 +151,154 @@
             },
             "ruta": [
               [
-                78,
+                77,
                 97
               ],
               [
-                88,
-                78
+                89,
+                84
               ],
               [
-                90,
+                89,
                 66
               ],
               [
-                80,
-                32
+                77.5,
+                30
               ],
               [
-                66,
-                42
+                70,
+                41
+              ],
+              [
+                67,
+                50
               ],
               [
                 53,
-                62
+                47
               ],
               [
-                51,
-                87
+                53,
+                65
               ],
               [
-                10,
-                88
+                52,
+                80
               ],
               [
-                5,
-                78
+                47.5,
+                94
               ],
               [
-                18,
-                72
+                30,
+                94
               ],
               [
-                38,
-                70
-              ],
-              [
-                18,
-                72
-              ],
-              [
-                16,
-                58
-              ],
-              [
-                13,
-                42
-              ],
-              [
-                5,
-                24
-              ],
-              [
-                10,
-                88
-              ],
-              [
-                56,
+                19,
                 93
               ],
               [
-                72,
-                97
+                6,
+                88
+              ],
+              [
+                4.5,
+                72
+              ],
+              [
+                8,
+                65
+              ],
+              [
+                22,
+                72
+              ],
+              [
+                40,
+                71
+              ],
+              [
+                22,
+                72
+              ],
+              [
+                13,
+                66
+              ],
+              [
+                19.5,
+                55
+              ],
+              [
+                5,
+                23
+              ],
+              [
+                11,
+                44
               ]
             ]
           }
         },
         {
           "mapa": "estribaciones",
-          "titulo": "El Cristal de la Escarcha",
+          "titulo": "El valle del cristal",
           "guion": "guiones/el-aliento-helado-3.json",
           "plano": {
             "entrada": {
-              "x": 2,
+              "x": 3,
               "y": 28,
-              "texto": "Por el prado del oeste, desde el camino de la costa"
+              "texto": "Por el oeste, siguiendo el mapa de la Hermandad"
             },
             "salida": {
-              "x": 97,
+              "x": 96,
               "y": 61,
-              "texto": "Por el paso del este, hacia el rellano donde baja la nave de hueso"
+              "texto": "Por el este, hacia donde carga la nave de hueso"
             },
             "ruta": [
               [
-                2,
+                3,
                 28
               ],
               [
-                23,
-                44
+                14,
+                34
               ],
               [
-                30,
+                23,
+                40
+              ],
+              [
+                29,
+                45
+              ],
+              [
+                35,
                 52
               ],
               [
-                31,
-                62
-              ],
-              [
-                44,
-                76
-              ],
-              [
-                52,
-                77
-              ],
-              [
-                42,
-                50
-              ],
-              [
-                40,
-                24
-              ],
-              [
-                48,
-                22
-              ],
-              [
-                52,
-                38
-              ],
-              [
-                48,
-                22
-              ],
-              [
-                40,
-                24
-              ],
-              [
-                42,
+                45,
                 60
               ],
               [
-                60,
+                55,
+                63
+              ],
+              [
+                66,
                 65
               ],
               [
-                70,
-                66
+                76,
+                63
               ],
               [
                 87,
-                55
+                62
               ],
               [
-                97,
+                96,
                 61
               ]
             ]
@@ -279,313 +307,108 @@
         {
           "mapa": "vuelo-del-dragon",
           "titulo": "El vuelo del dragón",
-          "objetivo": "Tomar la nave de hueso, vencer a su tripulación y derrotar a Vórtiga para liberar a Velgrima de sus cadenas.",
-          "llegada": "Salís de vuestro escondite entre los barriles de la popa. La nave de hueso vuela sobre un mar de nubes rosadas, sostenida por dos alas membranosas que crujen con cada golpe de viento. Delante vuela Velgrima con cadenas de hielo azul al cuello, y en lo alto del mástil la estatua gris de Vórtiga parece observaros. Nadie os ha visto todavía, pero no tardarán. Tenéis que decidir vuestro primer movimiento. Podéis vigilar la compuerta trasera, junto a vosotros, de donde sale un siseo que se acerca; si algo va a dar la alarma, saldrá por ahí. O quizá preferís correr hacia la gran escalera central de la bodega, que huele a pólvora, para llegar cuanto antes al corazón de la nave, aunque tendréis que cruzar la cubierta al descubierto. También podríais ir a las ballestas con arpones de los costados, el arma que quizá libere a la dragona, aunque allí el viento de las alas golpea sin piedad. Y por último, podéis quedaros quietos entre los barriles y esperar a ver quién aparece. ¿Qué decidís: la compuerta, la escalera, las ballestas o seguir escondidos?",
-          "pasos": [
-            {
-              "titulo": "La popa",
-              "lugar": "Popa de la nave",
-              "ubicacion": "parte inferior, entre los barriles y las cajas",
-              "cuando": "Al salir del escondite",
-              "narracion": "Los primeros tripulantes os descubren. Por la compuerta trasera repta una mujer serpiente de escamas doradas, con un amuleto de hueso al cuello, que sisea la alarma y se lanza sobre vosotros. El viento empuja hacia el borde y la cubierta se inclina al menor giro. No tenéis dónde retroceder: detrás solo hay cielo.",
-              "combate": {
-                "enemigos": [
-                  "Lamia Dorada"
-                ],
-                "nota": "El viento empuja hacia el borde; quien quede junto a la barandilla corre peligro de caer."
-              },
-              "audio": "narraciones/el-aliento-helado-4-paso-1.mp3",
-              "x": 48,
-              "y": 80,
-              "bestias": [
-                {
-                  "nombre": "Lamia Dorada",
-                  "x": 48,
-                  "y": 75
-                }
-              ],
-              "despliegue": "Lamia en el centro de popa; héroes entre los barriles."
-            },
-            {
-              "titulo": "La bodega abierta",
-              "lugar": "Escalera central",
-              "ubicacion": "centro, las escaleras que bajan a la bodega",
-              "cuando": "Tras el primer combate",
-              "narracion": "Avanzáis hacia la gran escalera central. Desde la bodega suben pasos y olor a pólvora: la tripulación viene a por vosotros. La compuerta tiene una cerradura de hueso con cinco ranuras y un montón de gemas de colores al lado. Cada vez que probáis una combinación, unas lucecitas azules os dicen cuántas gemas acertasteis. Si queréis cerrar la bodega antes de que suban, tendréis que dar con la combinación secreta.",
-              "prueba": "Enigma: Mastermind. Si lo resolvéis, la compuerta se cierra y el siguiente combate empieza con ventaja para vosotros. Si no, la compuerta queda abierta y el golem de las ballestas os ataca primero, ganando la iniciativa en el siguiente combate.",
-              "audio": "narraciones/el-aliento-helado-4-paso-2.mp3",
-              "x": 50,
-              "y": 62,
-              "enigma": {
-                "id": "mastermind",
-                "titulo": "La cerradura de la bodega",
-                "contexto": "La cerradura de la compuerta tiene cinco ranuras y espera una combinación secreta de cinco gemas de seis colores posibles, sin repetir ninguno. Tras cada intento, la cerradura os dice cuántas gemas tienen el color correcto en su sitio y cuántas son del color correcto pero están en otra ranura. Usad esas pistas para acertar antes de que la tripulación suba.",
-                "recompensa": "La compuerta se cierra y el siguiente combate empieza con ventaja para vosotros.",
-                "fallo": "La compuerta queda abierta y el golem de las ballestas os ataca primero, ganando la iniciativa en el siguiente combate."
-              }
-            },
-            {
-              "titulo": "Las ballestas",
-              "lugar": "Ballestas de los costados",
-              "ubicacion": "costados izquierdo y derecho, las cuatro ballestas",
-              "cuando": "Al llegar al centro de la cubierta",
-              "narracion": "Llegáis junto a las ballestas. Un golem de piedra, cargado de arpones, se interpone en vuestro camino, con la gárgola de Vórtiga grabada en el pecho y los ojos encendidos con el azul del faro. Velgrima ya está tan cerca que su aliento cubre de escarcha las velas. El golem es lento, y a vuestro lado una ballesta sigue cargada. Podéis atacarlo de frente por los flancos, sin más trucos, golpe contra piedra. O quizá preferís que uno de vosotros gire la ballesta cargada y le dispare un arpón antes de que se mueva; empezará herido, pero quien dispare se quedará clavado junto a la ballesta. También podríais lanzaros todos contra él e intentar empujarlo por la borda, al vacío de las nubes, aunque pesa como una montaña. ¿Qué hacéis: atacarlo de frente, dispararle con la ballesta o empujarlo por la borda?",
-              "combate": {
-                "enemigos": [
-                  "Golem de Piedra"
-                ],
-                "nota": "Ocupa media cubierta; atacadlo por los lados mientras otro héroe prepara una ballesta."
-              },
-              "audio": "narraciones/el-aliento-helado-4-paso-3.mp3",
-              "x": 50,
-              "y": 50,
-              "bestias": [
-                {
-                  "nombre": "Golem de Piedra",
-                  "x": 50,
-                  "y": 47
-                }
-              ],
-              "despliegue": "Golem en medio de la cubierta; héroes por los flancos junto a las ballestas.",
-              "decision": {
-                "pregunta": "¿Cómo os enfrentáis al golem?",
-                "opciones": [
-                  {
-                    "opcion": "Lo atacamos de frente",
-                    "paso": 2,
-                    "que_pasa": "Combate normal junto a las ballestas.",
-                    "x": 50,
-                    "y": 50,
-                    "narracion": "Decidís atacarlo de frente por los flancos, golpe contra piedra. Os separáis a los dos lados de la cubierta, junto a las ballestas, y avanzáis hacia el golem mientras el aliento de Velgrima cubre las velas de escarcha. El gigante gira la cabeza despacio, primero hacia un lado y luego hacia el otro, con los ojos encendidos de azul. Los arpones que carga a la espalda tintinean. Levanta un brazo de roca tan grande como un tronco y la cubierta entera tiembla cuando da su primer paso. Sabe que venís, y no piensa apartarse.",
-                    "audio": "narraciones/el-aliento-helado-4-paso-3-op-1.mp3"
-                  },
-                  {
-                    "opcion": "Le disparamos con la ballesta cargada",
-                    "paso": 2,
-                    "que_pasa": "Un héroe dispara el arpón antes del combate y el golem empieza herido, pero ese héroe queda junto a la ballesta y pierde su primer turno de movimiento.",
-                    "x": 40,
-                    "y": 45,
-                    "narracion": "Decidís girar la ballesta cargada y dispararle antes de que se mueva. Uno de vosotros agarra la manivela helada y la gira con todas sus fuerzas, mientras el mecanismo chirría y el viento le arranca lágrimas de los ojos. Apunta al pecho, justo donde brilla la gárgola grabada, y dispara. El arpón sale con un zumbido y se clava en la piedra con un crujido que se oye por toda la nave; saltan esquirlas y una grieta azul recorre el torso del golem. Pero el gigante no cae. Se gira hacia vosotros, arrancándose el arpón con una mano, y quien disparó sigue enganchado a la ballesta.",
-                    "audio": "narraciones/el-aliento-helado-4-paso-3-op-2.mp3"
-                  },
-                  {
-                    "opcion": "Intentamos empujarlo por la borda",
-                    "paso": null,
-                    "que_pasa": "Desvío: es demasiado pesado y no se mueve; quien empuje recibe un golpe de arpón y el combate empieza con el golem atacando primero.",
-                    "x": 60,
-                    "y": 52,
-                    "narracion": "Decidís lanzaros todos contra él e intentar empujarlo por la borda. Cargáis a la vez, hombro con hombro, y chocáis contra su cuerpo de piedra como contra una muralla. Empujáis con los dientes apretados, los pies resbalando sobre la madera helada, y el golem no se mueve ni un dedo. Es como intentar empujar una montaña. Entonces baja la mirada hacia vosotros, casi con curiosidad, y descarga un arpón como si fuera un garrote sobre quien empuja en primera fila. El golpe os separa de él. Os rehacéis con dificultad mientras el gigante ya levanta el brazo para golpear otra vez.",
-                    "audio": "narraciones/el-aliento-helado-4-paso-3-op-3.mp3"
-                  }
-                ],
-                "consejo": "El golem no cae por trucos: cualquier ventaja es pequeña y el combate se libra igual."
-              }
-            },
-            {
-              "titulo": "El ataque del cielo",
-              "lugar": "Proa de la nave",
-              "ubicacion": "parte superior, junto a la calavera del dragón",
-              "cuando": "Tras vencer al golem",
-              "narracion": "Desde las nubes cae en picado un pájaro gigantesco con plumas de hielo, criatura de las cumbres que Vórtiga ha domado con el mismo hielo azul. Aterriza en la proa con un chillido y arranca tablas con el pico. Si no lo derribáis, la nave entera se partirá. Sus alas levantan un remolino de escarcha que ciega a quien mira hacia arriba.",
-              "combate": {
-                "enemigos": [
-                  "Pajarón Coloso"
-                ],
-                "nota": "Golpea desde el borde; puede empujar a un héroe fuera si está junto a la proa."
-              },
-              "audio": "narraciones/el-aliento-helado-4-paso-4.mp3",
-              "x": 50,
-              "y": 24,
-              "bestias": [
-                {
-                  "nombre": "Pajarón Coloso",
-                  "x": 50,
-                  "y": 10
-                }
-              ],
-              "despliegue": "Pajarón sobre la calavera de proa; héroes tras el cañón delantero."
-            },
-            {
-              "titulo": "El capitán de la Hermandad",
-              "lugar": "Cañones de cubierta",
-              "ubicacion": "centro, junto a los dos cañones",
-              "cuando": "Tras derribar al pajarón",
-              "narracion": "De la bodega sube el capitán de la Hermandad, un soldado con armadura de hueso que arrastra un cañón. Se ríe: dice que Vórtiga reinará sobre una costa de hielo y que vosotros seréis su primera ofrenda. Apunta el cañón hacia vosotros. Es el último sirviente que le queda a la gárgola, y Velgrima, a su orden, abre las fauces para soltar su aliento.",
-              "combate": {
-                "enemigos": [
-                  "Soldado Cañonero"
-                ],
-                "nota": "Dispara desde lejos; acercaos a él y usad los cañones como cobertura."
-              },
-              "audio": "narraciones/el-aliento-helado-4-paso-5.mp3",
-              "x": 51,
-              "y": 38,
-              "bestias": [
-                {
-                  "nombre": "Soldado Cañonero",
-                  "x": 51,
-                  "y": 30
-                }
-              ],
-              "despliegue": "Cañonero tras el cañón delantero; héroes cubriéndose con el de popa."
-            },
-            {
-              "titulo": "Vórtiga, la Alabarda del Hielo",
-              "lugar": "Palo mayor de la nave",
-              "ubicacion": "centro, en lo alto del mástil y la cubierta que lo rodea",
-              "cuando": "Tras derrotar al capitán de la Hermandad",
-              "narracion": "Cuando el capitán cae, la estatua del mástil abre los ojos. Vórtiga despliega sus alas de piedra y blande una alabarda enorme de la que cuelgan las cadenas azules de Velgrima. Os dice que la dragona es solo su bestia de tiro, que el faro, el altar y la Hermandad eran piezas de su juego, y que vosotros ya habéis jugado demasiado. Luego se lanza en picado sobre la cubierta.",
-              "combate": {
-                "enemigos": [
-                  "Gárgola Alabardera"
-                ],
-                "nota": "Jefe final: Vórtiga ataca desde el aire y vuelve al mástil; quien rompa sus cadenas con una ballesta distrae a la dragona."
-              },
-              "pista": "La alabarda de Vórtiga, de la que cuelgan las cadenas de hielo azul de Velgrima.",
-              "jefe": true,
-              "audio": "narraciones/el-aliento-helado-4-paso-6.mp3",
-              "x": 50,
-              "y": 45,
-              "bestias": [
-                {
-                  "nombre": "Gárgola Alabardera",
-                  "x": 54,
-                  "y": 42
-                }
-              ],
-              "despliegue": "Vórtiga sobre el mástil central; héroes repartidos junto a las ballestas."
-            }
-          ],
-          "cierre": "Vórtiga se estrella contra la cubierta y se parte como una estatua vieja. Su alabarda cae, y con ella se quiebran las cadenas azules del cuello de Velgrima. La dragona ruge, libre, os mira un largo instante y gira hacia las cumbres sin atacar. La nave de hueso, sin tripulación, desciende despacio hasta posarse en la nieve. A lo lejos, el hielo de la costa empieza a crujir y, por primera vez en meses, a deshacerse.",
-          "audio_llegada": "narraciones/el-aliento-helado-4-llegada.mp3",
-          "audio_cierre": "narraciones/el-aliento-helado-4-cierre.mp3",
+          "guion": "guiones/el-aliento-helado-4.json",
           "plano": {
             "entrada": {
-              "x": 52,
-              "y": 88,
-              "texto": "Salen de su escondite entre los barriles de popa"
+              "x": 50.2,
+              "y": 84,
+              "texto": "Dentro de los barriles vacíos, en la popa"
             },
             "salida": {
               "x": 50,
-              "y": 15,
-              "texto": "Por la proa, hacia la libertad de Velgrima"
+              "y": 94,
+              "texto": "Velgrima baja la nave hasta la costa: vuelta a la taberna"
             },
             "ruta": [
               [
-                52,
-                88
+                50.2,
+                84
+              ],
+              [
+                43.7,
+                76
+              ],
+              [
+                43.7,
+                70
+              ],
+              [
+                50,
+                66
+              ],
+              [
+                50.8,
+                61.5
+              ],
+              [
+                50.4,
+                43.5
+              ],
+              [
+                50.3,
+                37
+              ],
+              [
+                55,
+                34
+              ],
+              [
+                57.8,
+                30
+              ],
+              [
+                54,
+                25
+              ],
+              [
+                51,
+                23.5
+              ],
+              [
+                50,
+                16
+              ]
+            ]
+          }
+        },
+        {
+          "mapa": "cementerio",
+          "titulo": "La puerta del abismo",
+          "guion": "guiones/el-aliento-helado-5.json",
+          "solo_jefe": true,
+          "plano": {
+            "entrada": {
+              "x": 49,
+              "y": 96,
+              "texto": "Por el camino del sur"
+            },
+            "salida": {
+              "x": 3,
+              "y": 49,
+              "texto": "De vuelta a la taberna"
+            },
+            "ruta": [
+              [
+                49,
+                96
               ],
               [
                 48,
-                80
+                76
               ],
               [
-                50,
+                48,
                 62
               ],
               [
-                42,
-                50
-              ],
-              [
-                58,
-                50
-              ],
-              [
                 50,
-                24
-              ],
-              [
-                50,
-                40
-              ],
-              [
-                50,
-                45
-              ],
-              [
-                50,
-                15
+                55
               ]
             ]
-          },
-          "personajes": [
-            {
-              "nombre": "Vórtiga, la Alabarda del Hielo",
-              "rol": "jefe final",
-              "quien": "Gárgola de roca agrietada con alas y cuernos que encadenó a la dragona Velgrima y manda la Hermandad del Hueso, jefa de la nave de hueso",
-              "como_interpretarlo": "Voz grave y burlona de piedra, desprecia a los héroes como piezas de un juego y ataca en picado desde el mástil",
-              "que_sabe": "Confiesa que el faro, el altar y la Hermandad eran piezas de su plan y que Velgrima es solo su bestia de tiro; romper su alabarda quiebra las cadenas.",
-              "paso": 5,
-              "x": 54,
-              "y": 42
-            },
-            {
-              "nombre": "Velgrima",
-              "rol": "víctima",
-              "quien": "Dragona blanca de los glaciares, encadenada con hielo azul a la voluntad de Vórtiga, que vuela junto a la nave",
-              "como_interpretarlo": "Rugidos y aliento helado; obedece a su pesar y, libre, mira a los héroes sin atacar",
-              "que_sabe": "Si se rompen sus cadenas deja de luchar y el invierno termina.",
-              "paso": 2,
-              "x": 50,
-              "y": 6
-            },
-            {
-              "nombre": "El capitán de la Hermandad",
-              "rol": "villano",
-              "quien": "Soldado con armadura de hueso, último sirviente de Vórtiga, que arrastra un cañón",
-              "como_interpretarlo": "Risotada fanática, grita que los héroes serán la primera ofrenda",
-              "que_sabe": "Anuncia que Vórtiga reinará sobre una costa de hielo; tras su caída la gárgola baja a combatir.",
-              "paso": 4,
-              "x": 51,
-              "y": 30
-            }
-          ],
-          "decision_llegada": {
-            "pregunta": "¿Qué hacéis?",
-            "opciones": [
-              {
-                "opcion": "Vigilamos la compuerta trasera",
-                "paso": 0,
-                "que_pasa": "La mujer serpiente sale y da la alarma: primer combate en la popa.",
-                "x": 48,
-                "y": 80,
-                "narracion": "Decidís vigilar la compuerta trasera, junto a vuestro escondite. Os agacháis tras los barriles con las armas preparadas y los ojos fijos en la trampilla de madera. El viento silba entre los huesos de las alas y la nave cruje como un animal vivo. El siseo se hace más fuerte, más cercano, acompañado de un roce lento de escamas contra la madera. La compuerta se mueve. Primero asoma un destello dorado, luego unos ojos rasgados que se clavan directamente en vosotros. No hay tiempo de esconderse: ella también os ha visto, y abre la boca para dar la alarma.",
-                "audio": "narraciones/el-aliento-helado-4-llegada-op-1.mp3"
-              },
-              {
-                "opcion": "Corremos a la escalera central",
-                "paso": null,
-                "que_pasa": "Desvío: a mitad de cubierta la nave se inclina y deben agarrarse; la mujer serpiente los alcanza por la espalda y el combate de la popa empieza con ella atacando primero.",
-                "x": 50,
-                "y": 62,
-                "narracion": "Decidís correr hacia la gran escalera central de la bodega. Salís de detrás de los barriles y cruzáis la cubierta a la carrera, con el viento helado azotándoos la cara. A mitad de camino, la nave gira bruscamente para seguir a la dragona y toda la cubierta se inclina hacia un lado. Os lanzáis a por un cabo, una barandilla, cualquier cosa, mientras los barriles ruedan a vuestro alrededor y el cielo rosado aparece donde antes estaba el suelo. Cuando la nave se endereza, oís un siseo justo detrás de vosotros. Algo con escamas doradas ha salido por la compuerta trasera y os ha alcanzado por la espalda.",
-                "audio": "narraciones/el-aliento-helado-4-llegada-op-2.mp3"
-              },
-              {
-                "opcion": "Vamos a las ballestas de los costados",
-                "paso": null,
-                "que_pasa": "Desvío: el viento de las alas los golpea y quien falle una tirada pierde un punto de vida; desde allí ven cómo la serpiente sale por la compuerta y vuelven a la popa a frenarla.",
-                "x": 42,
-                "y": 48,
-                "narracion": "Decidís ir a las ballestas de los costados. Avanzáis pegados a la borda, pero allí el viento de las enormes alas de hueso golpea sin piedad, como puñetazos de aire helado. Tenéis que agarraros a las ballestas para no salir despedidos al vacío, y alguno se golpea contra la madera. Desde allí, sin embargo, veis toda la cubierta. Y veis algo más: la compuerta trasera, junto a vuestro antiguo escondite, se abre y una figura de escamas doradas repta fuera, olfateando el aire, siguiendo vuestro rastro hacia los barriles. Si da la alarma, toda la nave caerá sobre vosotros. Corréis de vuelta a la popa para frenarla.",
-                "audio": "narraciones/el-aliento-helado-4-llegada-op-3.mp3"
-              },
-              {
-                "opcion": "Nos quedamos escondidos entre los barriles",
-                "paso": null,
-                "que_pasa": "Desvío: encuentran un barril de agua dulce, un objeto menor, pero la serpiente los huele y los descubre: combate en la popa.",
-                "x": 54,
-                "y": 89,
-                "narracion": "Decidís quedaros quietos entre los barriles y esperar a ver quién aparece. Contenéis la respiración mientras la nave cruje y el viento silba entre las alas de hueso. Pasa un rato largo. Uno de vosotros palpa un barril cercano y descubre que está lleno de agua dulce, limpia y fresca, y llenáis un odre a escondidas. Pero el siseo sigue acercándose. Una lengua bífida asoma entre las cajas, saboreando el aire, y se detiene justo delante de vuestro escondite. Una cabeza de escamas doradas se inclina, sonríe con colmillos finos y os mira directamente a los ojos. Os ha olido.",
-                "audio": "narraciones/el-aliento-helado-4-llegada-op-4.mp3"
-              }
-            ],
-            "consejo": "En una nave en vuelo no hay donde esconderse mucho tiempo: cualquier opción acaba con la alarma en la popa."
           }
         }
       ],
-      "epilogo": "Volvéis al pueblo a pie, guiados por el humo de las chimeneas. El mar ya no es una placa de hielo y los barcos vuelven a mecerse en el puerto. Tormund os espera en la taberna con jarras calientes y Bartolo os entrega la bolsa prometida. Colgáis la alabarda de Vórtiga sobre la chimenea, donde por fin se calienta. Esa noche cae una nevada suave, la última del invierno, y desde las cumbres llega un rugido lejano que suena casi a gratitud. Velgrima vuelve a dormir bajo sus glaciares.",
+      "epilogo": "Bajáis de la colina del cementerio y volvéis a la taberna, guiados por el humo de las chimeneas. El mar ya no es una placa de hielo y los barcos vuelven a mecerse en el puerto. Tormund os espera con jarras calientes y Bartolo os entrega la bolsa prometida. Colgáis la máscara de calavera del Hechicero sobre la chimenea, donde ya no asusta a nadie. Esa noche cae una nevada suave, la última del invierno, y desde las cumbres llega un rugido lejano que suena casi a gratitud. Velgrima vuelve a dormir bajo sus glaciares.",
       "audio_introduccion": "narraciones/el-aliento-helado-introduccion.mp3",
       "audio_epilogo": "narraciones/el-aliento-helado-epilogo.mp3"
     },

@@ -12,7 +12,7 @@ from pathlib import Path
 
 CAMPANAS = Path("public/mapas/campanas.json")
 MAPAS = Path("public/mapas")
-CAMPOS_GUION = ["objetivo", "geografia", "personajes", "inicio", "estados", "escenas", "opciones_comunes"]
+CAMPOS_GUION = ["objetivo", "geografia", "personajes", "inicio", "estados", "escenas", "opciones_comunes", "eventos", "cofres", "puntos"]
 
 
 def _leer(ruta, ref):

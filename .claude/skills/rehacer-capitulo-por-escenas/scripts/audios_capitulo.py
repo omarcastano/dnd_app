@@ -18,7 +18,7 @@ Genera narracion/pendiente-<campaña>-<n>.json con los audios que hay que (re)ge
   - el texto cambió respecto a la versión de git --desde (por defecto HEAD).
 Después: make audio-borrador ARGS="narracion/pendiente-<campaña>-<n>.json --salida public/mapas/narraciones"
 """
-import argparse, json, re, subprocess, sys, unicodedata
+import argparse, hashlib, json, re, subprocess, sys, unicodedata
 from pathlib import Path
 
 ap = argparse.ArgumentParser()
@@ -50,9 +50,22 @@ def items(cap):
                 if "comunes" in o: continue
                 t = o.get("lectura") or o.get("opcion")
                 yield o, "lectura" if o.get("lectura") else "opcion", "audio", f"narraciones/{pref}-opcion-{slug(t)}.mp3", True
+    for ev, v in cap.get("eventos", {}).items():
+        t = v.get("lectura") or v["opcion"]
+        yield v, "lectura" if v.get("lectura") else "opcion", "audio", f"narraciones/{pref}-opcion-{slug(t)}.mp3", True
+        for g in [v, *v.get("gancho_en", {}).values()]:
+            if g.get("gancho"): yield g, "gancho", "audio_gancho", f"narraciones/{pref}-gancho-{ev}-{hashlib.sha1(g['gancho'].encode()).hexdigest()[:8]}.mp3", True
+        for sid, s in v["escenas"].items():
+            if s.get("narracion"): yield s, "narracion", "audio", f"narraciones/{pref}-escena-{ev}-{sid}.mp3", False
+            if s.get("despues"): yield s, "despues", "audio_despues", f"narraciones/{pref}-escena-{ev}-{sid}-despues.mp3", False
+            if s.get("pregunta"): yield s, "pregunta", "audio_pregunta", f"narraciones/{pref}-pregunta-{slug(s['pregunta'])}.mp3", True
+            for o in s.get("opciones", []):
+                t = o.get("lectura") or o.get("opcion")
+                yield o, "lectura" if o.get("lectura") else "opcion", "audio", f"narraciones/{pref}-opcion-{slug(t)}.mp3", True
     for ref in cap.get("opciones_comunes", {}).values():
         if ref.get("pregunta"): yield ref, "pregunta", "audio_pregunta", f"narraciones/{pref}-pregunta-{slug(ref['pregunta'])}.mp3", True
         for o in ref.get("opciones", []):
+            if "comunes" in o: continue
             t = o.get("lectura") or o.get("opcion")
             yield o, "lectura" if o.get("lectura") else "opcion", "audio", f"narraciones/{pref}-opcion-{slug(t)}.mp3", True
 

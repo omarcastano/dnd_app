@@ -1,384 +1,1214 @@
 {
-  "pendientes": [
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-camino-este.mp3",
-      "id": "el-aliento-helado-3-escena-camino-este",
-      "texto": "Desde el vado seguís las huellas grandes y redondas hacia el este. Pasáis junto a una piedra redonda y entráis en un pasillo de nieve entre una cresta baja, a la izquierda, y un gran círculo de roca con pinos, a la derecha. En medio del pasillo, de espaldas, hay un guerrero enorme con cabeza de elefante y armadura pesada, con un barril atado a la espalda. Resopla por la trompa y repite: «Barriles al paso. Antes de la nave». Al oíros, se da la vuelta y os cierra el camino con una maza en la mano."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cofre.mp3",
-      "id": "el-aliento-helado-3-escena-cofre",
-      "texto": "Os turnáis con la pala. La tierra está dura de escarcha, pero a un palmo la hoja golpea madera. Sacáis un cofre pequeño, con refuerzos de hierro y la gárgola de la Hermandad grabada en la tapa. Está cerrado con un candado tan helado que se parte de un golpe. Es uno de los escondites que la Hermandad deja en su camino. Os lo lleváis: lo abriréis con calma en la taberna."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cristal-golpes.mp3",
-      "id": "el-aliento-helado-3-escena-cristal-golpes",
-      "texto": "Descargáis las armas contra el cristal con todas vuestras fuerzas. Las hojas rebotan, las manos se os duermen por el golpe y el cristal no tiene ni un rasguño. Las runas ni siquiera parpadean. El trozo de hielo del faro zumba dentro de su manta, como si se riera de vosotros. Este cristal no se abre a golpes: se abre leyendo. No queda otra que estudiar las runas."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cristal-resuelto.mp3",
-      "id": "el-aliento-helado-3-escena-cristal-resuelto",
-      "texto": "La última runa falsa se apaga y el cristal se vuelve claro como el agua de un pozo. Dentro aparece una imagen: el valle hacia el este, un paso entre pinos y una pared de roca y, al otro lado, un rellano de piedra con barriles apilados. Sobre él, al caer la noche, baja una nave enorme hecha de hueso, con alas que crujen, y sube los barriles con cuerdas. Una voz de piedra dice: «Mañana, al anochecer». Luego el cristal se abre con un chasquido y las dos monedas de oro caen en la mano de quien lo resolvió, frías como la nieve. Ya sabéis adónde hay que ir: al paso del este."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cristal-runas.mp3",
-      "id": "el-aliento-helado-3-escena-cristal-runas",
-      "texto": "Os acercáis hasta casi tocar el cristal con la nariz. Las runas forman una cuadrícula de siete por siete, y cada una lleva un número del uno al siete. Al pie del cristal, medio tapada por la nieve, hay una inscripción: «Donde un número se repite en su fila o en su columna, solo uno dice verdad. Apagad las falsas: dos apagadas nunca se tocan y las encendidas siguen un solo camino. Quien no sepa leerme, que me dé su calor»."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cristal-sangre.mp3",
-      "id": "el-aliento-helado-3-escena-cristal-sangre",
-      "texto": "Las runas se encienden todas de golpe y el cristal se cierra como un puño. Recordáis la última línea de la inscripción: «Quien no sepa leerme, que me dé su calor». Uno a uno, os hacéis un corte en la palma y la apoyáis en el cristal. Está tan frío que la sangre se congela al tocarlo, y el cristal se la bebe. Entonces se aclara. Dentro aparece una imagen: el valle hacia el este, un paso entre pinos y una pared de roca y, al otro lado, un rellano de piedra con barriles apilados. Sobre él, al caer la noche, baja una nave enorme hecha de hueso, con alas que crujen, y sube los barriles con cuerdas. Una voz de piedra dice: «Mañana, al anochecer». Las dos monedas se rompen dentro como hielo fino. Ya sabéis adónde hay que ir: al paso del este."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cristal.mp3",
-      "id": "el-aliento-helado-3-escena-cristal",
-      "texto": "Desde el vado subís por la orilla, entre el agua y la cresta curva, y al llegar arriba la rodeáis por el norte. Junto a dos piedras redondas crecen unos hongos morados. Entráis en la hondonada y allí está, junto a dos pinos: un cristal azul del tamaño de un hombre, medio hundido en la nieve. El trozo de hielo del faro se pone tan frío que quema a través de la manta. Dentro del cristal brillan runas con números, en hileras, y en su corazón hay dos monedas de oro con la gárgola grabada. El camino del mapa acaba aquí."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cuerpo-abierto.mp3",
-      "id": "el-aliento-helado-3-escena-cuerpo-abierto",
-      "texto": "Cortáis las cuerdas y apartáis las sábanas. Debajo hay un caballero con una armadura vieja, helado y en paz, y alguien le ha grabado a golpes la gárgola de Vórtiga en el pecho, como castigo. Tiene las manos cruzadas sobre una espada larga de hoja azulada, cubierta de escarcha, que brilla como si estuviera recién forjada. Es la mejor espada que habéis visto nunca. La voz repite, más baja: «Quien la empuñe, cargará con su frío»."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cuerpo.mp3",
-      "id": "el-aliento-helado-3-escena-cuerpo",
-      "texto": "Cruzáis la nieve hasta el pie de la pared de roca. El bulto es un cuerpo envuelto en sábanas viejas, tiesas de escarcha y atadas con cuerdas. Bajo la tela se adivina la forma de una espada sobre el pecho. Cuando os acercáis, de las sábanas sale una voz fría y cansada: «Quien me desenvuelva, que no toque mi espada. La gárgola la maldijo. Quien la empuñe cargará con su frío hasta el último de sus días»."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-emboscada-final-despues.mp3",
-      "id": "el-aliento-helado-3-escena-emboscada-final-despues",
-      "texto": "La bruja cae entre sus propias llamas y el emisario se desploma en la nieve, con los tentáculos quietos. La voz de vuestra cabeza se apaga de golpe. En su armadura lleva una orden sellada con la gárgola de Vórtiga: «Mañana, al anochecer, la nave bajará al rellano del otro lado del paso a por los barriles. Que nadie se acerque». Es lo mismo que os mostró el cristal. El paso del este está libre."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-emboscada-final.mp3",
-      "id": "el-aliento-helado-3-escena-emboscada-final",
-      "texto": "Camináis hacia el paso del este y pasáis bajo el final del risco largo, alto y coronado de pinos. De pronto oís una voz que no suena en el aire, sino dentro de vuestra cabeza: «Os estábamos esperando». Una risa aguda baja del risco. Dos figuras saltan desde lo alto: un ser de piel violeta con tentáculos en la cara y una bruja de melena negra rodeada de llamas, con una calavera en la mano. Caen delante de vosotros, cerrando el paso, y atacan antes de que podáis reaccionar."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-emboscada-hondonada-despues.mp3",
-      "id": "el-aliento-helado-3-escena-emboscada-hondonada-despues",
-      "texto": "Subís de nuevo los escalones hasta el prado. El segundo centinela cae y su yelmo rueda por la nieve. Debajo hay un hombre de ojos grises, sin vida en la mirada, como si hiciera mucho que no fuera dueño de sí mismo. Los dos llevan en el pecho el broche de la gárgola de Vórtiga, y uno guarda un trozo del mismo mapa que lleváis vosotros. Vigilaban el camino al cristal. Al sureste, entre el brazo del risco y el arroyo, la orilla se estrecha hasta quedar en una franja de nieve: el único camino hacia el sur."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-emboscada-hondonada.mp3",
-      "id": "el-aliento-helado-3-escena-emboscada-hondonada",
-      "texto": "Bajáis por los escalones viejos, casi borrados por la nieve, buscando el abrigo de los pinos. A mitad de la bajada, una sombra pasa sobre vosotros. Dos figuras con armadura negra saltan desde lo alto del risco y caen en los escalones, una delante y otra detrás, cerrando el paso arriba y abajo. No dicen ni una palabra: los dos hacen girar un hacha con una hoja en cada extremo del mango. Os han estado esperando, y golpean antes de que podáis desenvainar."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-emboscada-prado-despues.mp3",
-      "id": "el-aliento-helado-3-escena-emboscada-prado-despues",
-      "texto": "El segundo centinela cae y su yelmo rueda por la nieve. Debajo hay un hombre de ojos grises, sin vida en la mirada, como si hiciera mucho que no fuera dueño de sí mismo. Los dos llevan en el pecho el broche de la gárgola de Vórtiga, y uno guarda un trozo del mismo mapa que lleváis vosotros. Vigilaban el camino al cristal. Al sureste, entre el brazo del risco y el arroyo, la orilla se estrecha hasta quedar en una franja de nieve: el único camino hacia el sur."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-emboscada-prado.mp3",
-      "id": "el-aliento-helado-3-escena-emboscada-prado",
-      "texto": "Seguís la orilla hacia el sur, como marca el mapa, con el risco del sur del prado a vuestra derecha. Cae un puñado de nieve desde arriba, luego otro. Antes de que levantéis la vista, dos figuras con armadura negra saltan desde lo alto del risco y caen entre vosotros con un golpe sordo. Llevan el yelmo cerrado y no dicen ni una palabra: los dos hacen girar un hacha con una hoja en cada extremo del mango. Os han estado esperando, y golpean antes de que podáis desenvainar."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-espada-cogida.mp3",
-      "id": "el-aliento-helado-3-escena-espada-cogida",
-      "texto": "En cuanto los dedos se cierran sobre la empuñadura, un frío terrible sube por el brazo y se mete en el pecho, como si el corazón se llenara de escarcha. Por un momento cuesta respirar. Luego pasa, pero no del todo: algo de ese frío se queda dentro para siempre. La espada, en cambio, es ligera y perfecta. La voz de las sábanas suspira: «Ya es tuya. Y su frío también». Y se calla."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-espada-dejada.mp3",
-      "id": "el-aliento-helado-3-escena-espada-dejada",
-      "texto": "Nadie toca la espada. Volvéis a cubrir al caballero con las sábanas y le dejáis las manos cruzadas sobre la empuñadura, como estaba. La voz suspira, aliviada: «Gracias. Que la gárgola no os encuentre nunca». Después, solo se oye el viento contra la pared de roca."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-fin.mp3",
-      "id": "el-aliento-helado-3-escena-fin",
-      "texto": "Os asomáis al paso del este, entre los pinos y la pared de roca. Al otro lado, más abajo, está el rellano de piedra que os mostró el cristal, con los barriles de la Hermandad apilados. Volvéis a la taberna con el frío metido en los huesos, coméis, dormís un poco y se lo contáis todo a Tormund. El viejo os da un abrazo de oso y una advertencia: «Esa gárgola no baja nunca de su nave». Al caer la tarde siguiente volvéis al rellano, vaciáis unos barriles, os metéis dentro y cerráis las tapas. Al anochecer, una sombra enorme tapa las estrellas: la nave de hueso ha llegado."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-hongos-morados-comidos.mp3",
-      "id": "el-aliento-helado-3-escena-hongos-morados-comidos",
-      "texto": "El primer bocado es dulce. El segundo, amargo. Al momento, a quien los ha probado se le revuelve el estómago, se le nubla la vista y cae de rodillas en la nieve, temblando de frío por dentro. Tarda un buen rato en poder levantarse. Ahora entendéis por qué ningún animal se acerca a esas piedras."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-hongos-morados.mp3",
-      "id": "el-aliento-helado-3-escena-hongos-morados",
-      "texto": "Volvéis al norte, a las dos piedras redondas que visteis al subir. Están cubiertas de hongos morados, grandes y carnosos, que brillan un poco, como si estuvieran húmedos. Huelen dulce, casi a fruta. Alrededor la nieve está limpia: ni una huella de liebre, ni de pájaro, ni de nada. Ningún animal se acerca a ellos."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-hongos-rojos.mp3",
-      "id": "el-aliento-helado-3-escena-hongos-rojos",
-      "texto": "Os agacháis junto a la roca. Los hongos son de un rojo vivo y, aunque crecen en la nieve, están tibios al tacto. Huelen a pan recién hecho. Muchos están mordisqueados, y las huellas de liebre llegan hasta ellos y se alejan saltando. Quien se atreve a probar uno nota un calor suave que le baja por la garganta y le llega a las manos heladas. Las heridas dejan de doler un poco."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-llanura.mp3",
-      "id": "el-aliento-helado-3-escena-llanura",
-      "texto": "Pasáis por la franja de nieve donde luchasteis contra los guardianes y bajáis hacia el sur. La orilla se abre a una llanura blanca y abierta, donde el viento levanta remolinos de nieve. Al suroeste asoma el mango de una pala tirada en la nieve. Al este, detrás de un círculo de roca con pinos, se oye el agua correr baja sobre piedras: por ahí está el vado."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-llegada.mp3",
-      "id": "el-aliento-helado-3-escena-llegada",
-      "texto": "Al alba salís de la taberna, donde se queda Tormund reponiéndose, y tras medio día de camino entráis en las estribaciones por un prado de nieve. Hace un frío que muerde. El mapa de la Hermandad marca un camino: orilla abajo, cruzar el arroyo por el sur y subir hasta un cristal azul pintado en mitad del valle. Envuelto en su manta, el trozo de hielo del faro se enfría a cada paso. Delante corre el arroyo, azul y hondo. Al norte se alza un risco desde el que se vería todo el valle. Al sur, otro risco cierra el prado, y desde lo alto unos escalones viejos bajan por el otro lado a una hondonada con pinos."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-orilla.mp3",
-      "id": "el-aliento-helado-3-escena-orilla",
-      "texto": "Os acercáis a la orilla. El arroyo es más ancho de lo que parecía: el agua azul corre honda y rápida entre dos bordes de hielo que crujen al pisarlos. Más arriba, al norte, salta blanca entre piedras y brama tanto que no se oye otra cosa. Por aquí no hay manera de cruzar sin que la corriente os arrastre. En la nieve de la orilla hay huellas de botas pesadas que bajan hacia el sur, pegadas al agua, por donde dice el mapa. Algunas se desvían y suben por la ladera del risco del sur."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-pala.mp3",
-      "id": "el-aliento-helado-3-escena-pala",
-      "texto": "Cruzáis la llanura hasta la pala. Está tirada en la nieve, con el mango helado y la hoja llena de tierra oscura, como si alguien la hubiera soltado con prisa. A su lado, la nieve está hundida en un rectángulo del tamaño de un baúl, y por debajo asoma tierra removida. Alguien enterró algo aquí hace poco y lo tapó deprisa."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paquidermo-cresta-despues.mp3",
-      "id": "el-aliento-helado-3-escena-paquidermo-cresta-despues",
-      "texto": "El porteador se derrumba y el barril de su espalda se parte contra la nieve y suelta un polvo negro que huele a pólvora. En el cinto lleva una tablilla con muchas rayas, una por cada barril llevado al otro lado del paso del este. El pasillo queda libre. Al salir por su extremo este, al sudeste, al pie de la pared de roca, veis un bulto largo envuelto en sábanas blancas, atado con cuerdas. Al este, entre los pinos del final del risco largo y la pared de roca, se abre el paso."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paquidermo-cresta.mp3",
-      "id": "el-aliento-helado-3-escena-paquidermo-cresta",
-      "texto": "Subís a la cresta baja por su extremo oeste y avanzáis por encima, agachados. El porteador os sigue por abajo resoplando, sin poder subir con su peso. Cuando lo tenéis justo debajo, saltáis todos a la vez sobre su espalda y su barril. Se tambalea y brama, pero ya le estáis golpeando."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paquidermo-frente-despues.mp3",
-      "id": "el-aliento-helado-3-escena-paquidermo-frente-despues",
-      "texto": "El porteador se derrumba y el barril de su espalda se parte contra la nieve y suelta un polvo negro que huele a pólvora. En el cinto lleva una tablilla con muchas rayas, una por cada barril llevado al otro lado del paso del este. El pasillo queda libre. Al salir por su extremo este, al sudeste, al pie de la pared de roca, veis un bulto largo envuelto en sábanas blancas, atado con cuerdas. Al este, entre los pinos del final del risco largo y la pared de roca, se abre el paso."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paquidermo-frente.mp3",
-      "id": "el-aliento-helado-3-escena-paquidermo-frente",
-      "texto": "Os lanzáis de frente por el pasillo. El porteador baja la cabeza y carga como una avalancha, con la maza en alto y el barril golpeándole la espalda. La nieve salta a cada paso que da. A un lado, la cresta; al otro, la roca del círculo: no hay sitio para esquivarlo. Aguantad el golpe."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paso-estrecho.mp3",
-      "id": "el-aliento-helado-3-escena-paso-estrecho",
-      "texto": "Bajáis por la orilla hasta donde el brazo del risco se acerca tanto al arroyo que solo queda una franja de nieve. Antes de que os vean, distinguís a dos figuras en medio: un hombre calvo de más de dos metros, sin camisa a pesar del frío, sentado en una roca, y un enano de barba gris que golpea su escudo con la maza y le gruñe: «Por aquí solo pasa la Hermandad». No hay otro camino: a un lado, la roca; al otro, el agua honda."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paso-frente-despues.mp3",
-      "id": "el-aliento-helado-3-escena-paso-frente-despues",
-      "texto": "El gigante se desploma en la nieve y el enano cae a su lado, todavía agarrado al escudo. El paso queda libre. Más abajo, la orilla se abre hacia el sur a una llanura de nieve. Al sudeste, el arroyo corre blanco y bajo sobre piedras planas: es el sitio por donde el mapa dice que hay que cruzar."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paso-frente.mp3",
-      "id": "el-aliento-helado-3-escena-paso-frente",
-      "texto": "Avanzáis de frente por la franja de nieve. «Por aquí solo pasa la Hermandad», os grita el enano, y se planta delante con el escudo y el gigante se lanza sobre vosotros con una maza enorme en la mano izquierda. No hay sitio para rodearlos; a vuestra izquierda el agua honda espera al primero que pierda el pie. Apretad los dientes: hay que pasar por encima de ellos."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paso-risco-despues.mp3",
-      "id": "el-aliento-helado-3-escena-paso-risco-despues",
-      "texto": "El gigante se desploma en la nieve y el enano cae a su lado, todavía agarrado al escudo. El paso queda libre. Más abajo, la orilla se abre hacia el sur a una llanura de nieve. Al sudeste, el arroyo corre blanco y bajo sobre piedras planas: es el sitio por donde el mapa dice que hay que cruzar."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paso-risco.mp3",
-      "id": "el-aliento-helado-3-escena-paso-risco",
-      "texto": "Dais un rodeo y trepáis por el brazo del risco sin que os vean. Desde arriba, los dos guardianes parecen más pequeños: el gigante bosteza y el enano sigue golpeando su escudo, mirando hacia el prado. Os asomáis al borde, contáis hasta tres y saltáis sobre ellos. El enano se gira demasiado tarde. Ahora sois vosotros los que golpeáis primero."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-risco-norte.mp3",
-      "id": "el-aliento-helado-3-escena-risco-norte",
-      "texto": "Subís por la roca helada hasta lo alto del risco. El viento os corta la cara, pero desde aquí se ve todo el valle. El arroyo baja haciendo una ese y, muy al sur, corre blanco y bajo sobre piedras planas: por ahí se podrá cruzar. Al otro lado, dentro de una cresta curva como una herradura, algo brilla con un destello azul entre dos pinos. Más allá, el valle sigue hacia el este entre riscos y pinos. Abajo, en la ladera del risco del sur del prado, unas huellas suben hasta perderse arriba."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-vado-vuelta.mp3",
-      "id": "el-aliento-helado-3-escena-vado-vuelta",
-      "texto": "Volvéis al vado y os metéis otra vez en el agua helada. La corriente no ha perdido fuerza y las piedras siguen igual de resbaladizas. Cruzáis de uno en uno, agarrados unos a otros, y salís a la llanura del suroeste con las piernas entumecidas. Allí sigue asomando el mango de la pala."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-vado.mp3",
-      "id": "el-aliento-helado-3-escena-vado",
-      "texto": "Llegáis al sitio donde el arroyo corre bajo y blanco sobre piedras planas. El agua os llega a las rodillas y está tan fría que duele. Cruzáis de uno en uno, agarrados unos a otros, mientras la corriente empuja y las piedras resbalan bajo las botas. En la otra orilla, junto a una roca con matas, crecen unos hongos rojos sobre la nieve, y alrededor hay huellas de liebre por todas partes. Al este, unas huellas grandes y redondas se pierden por el valle. Al norte, la orilla sube junto al agua hacia una cresta curva."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-acercarse-a-la-orilla-a-mirar-el-arroyo.mp3",
-      "id": "el-aliento-helado-3-opcion-acercarse-a-la-orilla-a-mirar-el-arroyo",
-      "texto": "Acercarse a la orilla a mirar el arroyo."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-asomarse-al-paso-del-este-y-volver-a-la-taberna.mp3",
-      "id": "el-aliento-helado-3-opcion-asomarse-al-paso-del-este-y-volver-a-la-taberna",
-      "texto": "Asomarse al paso del este y volver a la taberna."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-atacarlo-de-frente.mp3",
-      "id": "el-aliento-helado-3-opcion-atacarlo-de-frente",
-      "texto": "Atacarlo de frente."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-atacarlos-de-frente.mp3",
-      "id": "el-aliento-helado-3-opcion-atacarlos-de-frente",
-      "texto": "Atacarlos de frente."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-bajar-a-la-hondonada-por-los-escalones-viejos.mp3",
-      "id": "el-aliento-helado-3-opcion-bajar-a-la-hondonada-por-los-escalones-viejos",
-      "texto": "Bajar a la hondonada por los escalones viejos."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-bajar-por-la-orilla-hasta-el-paso-estrecho.mp3",
-      "id": "el-aliento-helado-3-opcion-bajar-por-la-orilla-hasta-el-paso-estrecho",
-      "texto": "Bajar por la orilla hasta el paso estrecho."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-cavar-con-la-pala.mp3",
-      "id": "el-aliento-helado-3-opcion-cavar-con-la-pala",
-      "texto": "Cavar con la pala."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-cruzar-el-arroyo-por-donde-corre-bajo.mp3",
-      "id": "el-aliento-helado-3-opcion-cruzar-el-arroyo-por-donde-corre-bajo",
-      "texto": "Cruzar el arroyo por donde corre bajo."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-desenvolverlo.mp3",
-      "id": "el-aliento-helado-3-opcion-desenvolverlo",
-      "texto": "Desenvolverlo."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-estudiar-las-runas.mp3",
-      "id": "el-aliento-helado-3-opcion-estudiar-las-runas",
-      "texto": "Estudiar las runas."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-ir-a-ver-el-cuerpo-envuelto-en-sabanas.mp3",
-      "id": "el-aliento-helado-3-opcion-ir-a-ver-el-cuerpo-envuelto-en-sabanas",
-      "texto": "Ir a ver el cuerpo envuelto en sábanas."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-ir-a-ver-la-pala-tirada-en-la-nieve.mp3",
-      "id": "el-aliento-helado-3-opcion-ir-a-ver-la-pala-tirada-en-la-nieve",
-      "texto": "Ir a ver la pala tirada en la nieve."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-ir-a-ver-los-hongos-morados-del-norte.mp3",
-      "id": "el-aliento-helado-3-opcion-ir-a-ver-los-hongos-morados-del-norte",
-      "texto": "Ir a ver los hongos morados del norte."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-ir-al-sur-hacia-la-llanura-y-el-vado.mp3",
-      "id": "el-aliento-helado-3-opcion-ir-al-sur-hacia-la-llanura-y-el-vado",
-      "texto": "Ir al sur, hacia la llanura y el vado."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-ir-hacia-el-paso-del-este-a-salir-de-aqui.mp3",
-      "id": "el-aliento-helado-3-opcion-ir-hacia-el-paso-del-este-a-salir-de-aqui",
-      "texto": "Ir hacia el paso del este, a salir de aquí."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-no-dejarla-con-su-dueno.mp3",
-      "id": "el-aliento-helado-3-opcion-no-dejarla-con-su-dueno",
-      "texto": "No, dejarla con su dueño."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-no-no-hemos-sabido-leerlo.mp3",
-      "id": "el-aliento-helado-3-opcion-no-no-hemos-sabido-leerlo",
-      "texto": "No: no hemos sabido leerlo."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-probar-los-hongos-rojos-de-la-roca.mp3",
-      "id": "el-aliento-helado-3-opcion-probar-los-hongos-rojos-de-la-roca",
-      "texto": "Probar los hongos rojos de la roca."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-romperlo-a-golpes.mp3",
-      "id": "el-aliento-helado-3-opcion-romperlo-a-golpes",
-      "texto": "Romperlo a golpes."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-seguir-el-camino-del-mapa-orilla-abajo.mp3",
-      "id": "el-aliento-helado-3-opcion-seguir-el-camino-del-mapa-orilla-abajo",
-      "texto": "Seguir el camino del mapa, orilla abajo."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-seguir-las-huellas-hacia-el-este-por-el-valle.mp3",
-      "id": "el-aliento-helado-3-opcion-seguir-las-huellas-hacia-el-este-por-el-valle",
-      "texto": "Seguir las huellas hacia el este, por el valle."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-si-el-cristal-se-aclara.mp3",
-      "id": "el-aliento-helado-3-opcion-si-el-cristal-se-aclara",
-      "texto": "Sí: el cristal se aclara."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-si-probarlos.mp3",
-      "id": "el-aliento-helado-3-opcion-si-probarlos",
-      "texto": "Sí, probarlos."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-si-uno-la-coge.mp3",
-      "id": "el-aliento-helado-3-opcion-si-uno-la-coge",
-      "texto": "Sí, uno la coge."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-subir-a-la-cresta-baja-y-caerle-encima.mp3",
-      "id": "el-aliento-helado-3-opcion-subir-a-la-cresta-baja-y-caerle-encima",
-      "texto": "Subir a la cresta baja y caerle encima."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-subir-al-risco-del-norte-a-mirar-el-valle.mp3",
-      "id": "el-aliento-helado-3-opcion-subir-al-risco-del-norte-a-mirar-el-valle",
-      "texto": "Subir al risco del norte a mirar el valle."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-subir-al-risco-y-caerles-encima.mp3",
-      "id": "el-aliento-helado-3-opcion-subir-al-risco-y-caerles-encima",
-      "texto": "Subir al risco y caerles encima."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-subir-por-la-orilla-hasta-el-cristal-del-mapa.mp3",
-      "id": "el-aliento-helado-3-opcion-subir-por-la-orilla-hasta-el-cristal-del-mapa",
-      "texto": "Subir por la orilla hasta el cristal del mapa."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-volver-a-cruzar-el-arroyo-para-ver-la-pala-tirada.mp3",
-      "id": "el-aliento-helado-3-opcion-volver-a-cruzar-el-arroyo-para-ver-la-pala-tirada",
-      "texto": "Volver a cruzar el arroyo para ver la pala tirada."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-volver-al-prado-a-mirar-el-arroyo-de-cerca.mp3",
-      "id": "el-aliento-helado-3-opcion-volver-al-prado-a-mirar-el-arroyo-de-cerca",
-      "texto": "Volver al prado a mirar el arroyo de cerca."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-volver-al-prado-y-subir-al-risco-del-norte.mp3",
-      "id": "el-aliento-helado-3-opcion-volver-al-prado-y-subir-al-risco-del-norte",
-      "texto": "Volver al prado y subir al risco del norte."
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-alguien-coge-la-espada.mp3",
-      "id": "el-aliento-helado-3-pregunta-alguien-coge-la-espada",
-      "texto": "¿Alguien coge la espada?"
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-alguien-se-los-come.mp3",
-      "id": "el-aliento-helado-3-pregunta-alguien-se-los-come",
-      "texto": "¿Alguien se los come?"
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-como-lo-enfrentais.mp3",
-      "id": "el-aliento-helado-3-pregunta-como-lo-enfrentais",
-      "texto": "¿Cómo lo enfrentáis?"
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-como-pasais.mp3",
-      "id": "el-aliento-helado-3-pregunta-como-pasais",
-      "texto": "¿Cómo pasáis?"
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-habeis-apagado-las-runas-falsas.mp3",
-      "id": "el-aliento-helado-3-pregunta-habeis-apagado-las-runas-falsas",
-      "texto": "¿Habéis apagado las runas falsas?"
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-por-donde-empezais.mp3",
-      "id": "el-aliento-helado-3-pregunta-por-donde-empezais",
-      "texto": "¿Por dónde empezáis?"
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-que-haceis-con-el-cristal.mp3",
-      "id": "el-aliento-helado-3-pregunta-que-haceis-con-el-cristal",
-      "texto": "¿Qué hacéis con el cristal?"
-    },
-    {
-      "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3",
-      "id": "el-aliento-helado-3-pregunta-que-haceis",
-      "texto": "¿Qué hacéis?"
-    }
-  ]
+ "pendientes": [
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-arcon-hueco.mp3",
+   "id": "el-aliento-helado-1-escena-arcon-hueco",
+   "texto": "Caváis con puñales y dedos hasta meter el brazo bajo el arcón. La arena cede, el hueco se agranda y ahí está: la tabla del fondo, suelta, sujeta solo por la escarcha. La empujáis hacia arriba sin rozar el cerrojo, y el contenido cae a vuestras manos. El viejo pescador sabía guardar lo suyo, pero vosotros habéis sabido leerle."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-arcon-tapa.mp3",
+   "id": "el-aliento-helado-1-escena-arcon-tapa",
+   "texto": "Os arrodilláis junto al arcón. Tiene hachazos en los costados: alguien intentó reventarlo y desistió. En la tapa, bajo un pez como el sello de Tormund, el viejo grabó a cuchillo: «Cuanto más me quitas, más grande soy. Hazme, y seré tu puerta». No hay ojo de llave. Al apoyar la mano, algo chasquea dentro del cerrojo de hierro, como un muelle que espera."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-cofre-grua-colgado.mp3",
+   "id": "el-aliento-helado-1-escena-cofre-grua-colgado",
+   "texto": "Miráis la soga helada, el cofre y el agua de debajo, y preferís pensarlo mejor. La grúa sigue crujiendo y la red se mece despacio con el viento. Nadie más va a venir a bajarlo por vosotros. Volvéis sobre vuestros pasos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-cofre-grua-soga.mp3",
+   "id": "el-aliento-helado-1-escena-cofre-grua-soga",
+   "texto": "Llegáis al muelle de atrás. El cofre se balancea en su red escarchada, y entre las mallas brilla una moneda suelta. Los de hueso lo izaron para que ningún dedo largo llegara a él. La soga baja de la grúa hasta las tablas, junto al rollo de cuerda, tiesa de hielo. Debajo del cofre no hay madera: solo la corriente."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-cofre-grua-suave.mp3",
+   "id": "el-aliento-helado-1-escena-cofre-grua-suave",
+   "texto": "El cofre se posa en las tablas sin un ruido. Rasgáis la red, cazáis la moneda antes de que ruede entre las rendijas y hacéis saltar el cierre, medio comido por la sal. Quien lo colgó allí arriba confiaba demasiado en su grúa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-cofre-grua-tajo.mp3",
+   "id": "el-aliento-helado-1-escena-cofre-grua-tajo",
+   "texto": "Un tajo y la soga restalla. El cofre cae como una piedra, levanta una columna de espuma y se queda flotando a medias, enredado en su red, golpeando los pilotes. Alguien se tumba sobre las tablas, mete medio cuerpo en el agua helada y lo saca a pulso. La moneda ya no está entre las mallas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-cofre-grua-tiento.mp3",
+   "id": "el-aliento-helado-1-escena-cofre-grua-tiento",
+   "texto": "Desatáis el nudo y la soga cobra vida. La grúa gira un poco, el cofre pesa mucho más de lo que parecía y el hielo hace que la cuerda resbale entre los guantes. Alguien tiene que ir guiando el brazo mientras los demás ceden, palmo a palmo, sin un solo tirón."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-cofre-grua-tiron.mp3",
+   "id": "el-aliento-helado-1-escena-cofre-grua-tiron",
+   "texto": "La cuerda se escapa de golpe y arranca piel por donde pasa. El cofre se estrella contra el borde del muelle, rebota y por poco acaba en el agua: lo agarráis por un asa. La moneda de la red no tiene tanta suerte y se hunde en la corriente, girando."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-dibujo-grua.mp3",
+   "id": "el-aliento-helado-1-escena-dibujo-grua",
+   "texto": "Rodeáis el almacén por la orilla oeste hasta el muelle de la grúa y uno se descuelga entre las tablas. La corriente golpea los pilotes, la espuma le cala hasta la cintura y la madera helada le araña las manos. Ahí abajo no hay caja, ni pez grabado, ni nada que Tormund quisiera guardar."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-marena-mochila.mp3",
+   "id": "el-aliento-helado-1-escena-marena-mochila",
+   "texto": "En el patio está Marena, la viajera de la taberna. Huye de lo que vio en las montañas y vino por las peñas a pagarle a Tormund un pasaje en su barca. Vio telarañas en la casa y no se atrevió a entrar. Perdió las provisiones por el camino. Le quedan unas monedas, una brújula vieja y mucho sueño."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-marena-noticia.mp3",
+   "id": "el-aliento-helado-1-escena-marena-noticia",
+   "texto": "Le habláis del gorro con el pez bordado, de la nieve derretida en un círculo negro y de los talones arrastrados. Marena no pregunta nada más: aprieta los labios y mira al cielo. De la bolsa del pasaje saca una moneda. «Me habéis ahorrado esperar a un hombre que no vuelve». Se carga la mochila y baja por la pasarela curva."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-prisionero-barril.mp3",
+   "id": "el-aliento-helado-1-escena-prisionero-barril",
+   "texto": "Seguís los golpes hasta un barril con la tapa clavada. Por el agujero del tapón asoma un ojo. Dentro está Fortunato, un trilero de camino, que acaba de escupir la mordaza. Esta tarde pidió lumbre en el almacén, retó al diablillo a los tres vasos y le ganó tres veces seguidas. El diablillo no sabe perder: pensaban mandarlo al faro en la barca, como un tonel más. Ofrece una moneda por salir."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-prisionero-burlados.mp3",
+   "id": "el-aliento-helado-1-escena-prisionero-burlados",
+   "texto": "Veis cada vaso, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su zurrón y falta comida. Al menos la moneda del rescate sigue en su sitio."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-prisionero-cobro.mp3",
+   "id": "el-aliento-helado-1-escena-prisionero-cobro",
+   "texto": "Alargáis la mano sin mirar los vasos. Fortunato suspira, os pone la moneda en la palma y guarda sus trastos. «Gente seria. Qué pena». Se cala la chistera y echa a andar hacia el sendero del sur, jurando que no vuelve a pedir lumbre donde huela a azufre."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-prisionero-doble-gana.mp3",
+   "id": "el-aliento-helado-1-escena-prisionero-doble-gana",
+   "texto": "Señaláis el vaso del centro. Ahí está la bolita. Fortunato la mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge los vasos antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-prisionero-doble-pierde.mp3",
+   "id": "el-aliento-helado-1-escena-prisionero-doble-pierde",
+   "texto": "Señaláis el vaso de la derecha. Vacío. La bolita aparece en el de la izquierda, que juraríais que ni había tocado. Fortunato besa su moneda y la devuelve al forro. «Pues sí que me obedecen». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-prisionero-doble.mp3",
+   "id": "el-aliento-helado-1-escena-prisionero-doble",
+   "texto": "Fortunato enseña la bolita, la tapa y empieza a cruzar los vasos sobre el barril. Al principio los dedos van torpes, azules de frío. Luego entran en calor y ya no hay quien los siga: izquierda, centro, derecha, una vuelta en el aire. Se detiene con las manos abiertas. «Uno de los tres»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-prisionero-libre.mp3",
+   "id": "el-aliento-helado-1-escena-prisionero-libre",
+   "texto": "Salta la tapa y sale un enano de piel verde, entumecido, abrazado a una chistera aplastada. El diablillo le quitó la bolsa, pero no miró en el forro del sombrero. De allí saca la moneda prometida. Antes de soltarla mueve los dedos, planta tres vasos de cuero sobre un barril y os mira. «Necesito saber si aún me obedecen. ¿Os la jugáis?»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-prisionero-mangas.mp3",
+   "id": "el-aliento-helado-1-escena-prisionero-mangas",
+   "texto": "Con la moneda ya a buen recaudo, el enano cruza los vasos con una gracia endiablada. No miráis la bolita: miráis sus muñecas, el borde de las mangas, el hueco entre los dedos. Él habla sin parar, se queja del frío, os pregunta por la familia. Quiere que apartéis la vista un solo instante."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-prisionero-pillado.mp3",
+   "id": "el-aliento-helado-1-escena-prisionero-pillado",
+   "texto": "Le atrapáis la muñeca a medio camino de vuestro zurrón. De la manga caen la bolita y un mendrugo que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con otra moneda y se escabulle hacia el sendero del sur."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-prisionero-tapado.mp3",
+   "id": "el-aliento-helado-1-escena-prisionero-tapado",
+   "texto": "Os apartáis del barril. Dentro, la voz pasa de las súplicas a las ofertas y de las ofertas a los insultos, y vuelve a las súplicas. La tapa sigue bien clavada y el prisionero no va a irse a ninguna parte. Volvéis sobre vuestros pasos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-tobias-sollozo.mp3",
+   "id": "el-aliento-helado-1-escena-tobias-sollozo",
+   "texto": "Empujáis la puerta de la despensa. Entre los sacos hay un muchacho flaco, con delantal manchado y un cuchillo en cada mano. El carnicero lo mandó esta mañana a comprarle carne salada a Tormund. Huyó de los lobos, se coló en la casa, vio unas patas en las vigas y se encerró aquí. No sabe que la tarántula ha muerto, y os apunta temblando."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-gancho-arcon-27d43b45.mp3",
+   "id": "el-aliento-helado-1-gancho-arcon-27d43b45",
+   "texto": "En la playa, junto a los arbustos, sigue el arcón cerrado. El viento le ha barrido la nieve de la tapa y se adivina algo grabado en la madera."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-gancho-cofre-grua-9d008901.mp3",
+   "id": "el-aliento-helado-1-gancho-cofre-grua-9d008901",
+   "texto": "Detrás del almacén, la grúa cruje sobre el agua azul. De su brazo cuelga un cofre envuelto en redes, izado donde nadie pueda alcanzarlo sin trabajo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-gancho-dibujo-78222883.mp3",
+   "id": "el-aliento-helado-1-gancho-dibujo-78222883",
+   "texto": "En la habitación de Tormund, la cabecera de la cama de la manta azul está llena de arañazos demasiado ordenados para ser casuales."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-gancho-marena-043d49f5.mp3",
+   "id": "el-aliento-helado-1-gancho-marena-043d49f5",
+   "texto": "Abajo, en el patio de tierra, una figura cargada con una mochila enorme llama con los nudillos a la puerta trasera de la casa y espera respuesta."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-gancho-marena-7d7a2bdb.mp3",
+   "id": "el-aliento-helado-1-gancho-marena-7d7a2bdb",
+   "texto": "En el patio de tierra de detrás de la casa, alguien llama con los nudillos a la puerta trasera y pregunta en voz baja si la bestia ya ha muerto."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-gancho-prisionero-119d4a8a.mp3",
+   "id": "el-aliento-helado-1-gancho-prisionero-119d4a8a",
+   "texto": "Del cobertizo de los barriles, en el costado oeste del almacén, llegan golpes sordos y una voz ronca que suplica que alguien levante una tapa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-gancho-tobias-9c991f85.mp3",
+   "id": "el-aliento-helado-1-gancho-tobias-9c991f85",
+   "texto": "En la despensa de la casa, detrás de su puerta cerrada, algo remueve los sacos y se le escapa un sollozo que intenta tragarse."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-arrancar-los-clavos-y-sacar-al-prisionero.mp3",
+   "id": "el-aliento-helado-1-opcion-arrancar-los-clavos-y-sacar-al-prisionero",
+   "texto": "Arrancar los clavos y sacar al prisionero."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-cobrar-dejarle-hacer-una-partida-de-muestra-y-vigilar-sus-mangas.mp3",
+   "id": "el-aliento-helado-1-opcion-cobrar-dejarle-hacer-una-partida-de-muestra-y-vigilar-sus-mangas",
+   "texto": "Cobrar, dejarle hacer una partida de muestra y vigilar sus mangas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-coger-la-moneda-del-rescate-y-no-jugar.mp3",
+   "id": "el-aliento-helado-1-opcion-coger-la-moneda-del-rescate-y-no-jugar",
+   "texto": "Coger la moneda del rescate y no jugar."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-contarle-lo-del-gorro-de-tormund-y-el-circulo-quemado-a-cambio-de-una-moneda.mp3",
+   "id": "el-aliento-helado-1-opcion-contarle-lo-del-gorro-de-tormund-y-el-circulo-quemado-a-cambio-de-una-moneda",
+   "texto": "Contarle lo del gorro de Tormund y el círculo quemado, a cambio de una moneda."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-cortar-la-soga-de-un-tajo-y-pescar-el-cofre.mp3",
+   "id": "el-aliento-helado-1-opcion-cortar-la-soga-de-un-tajo-y-pescar-el-cofre",
+   "texto": "Cortar la soga de un tajo y pescar el cofre."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-dejar-el-cofre-colgado-de-momento.mp3",
+   "id": "el-aliento-helado-1-opcion-dejar-el-cofre-colgado-de-momento",
+   "texto": "Dejar el cofre colgado de momento."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-dejar-la-tapa-puesta-de-momento.mp3",
+   "id": "el-aliento-helado-1-opcion-dejar-la-tapa-puesta-de-momento",
+   "texto": "Dejar la tapa puesta de momento."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-ir-al-cobertizo-de-los-barriles-a-ver-quien-pide-ayuda.mp3",
+   "id": "el-aliento-helado-1-opcion-ir-al-cobertizo-de-los-barriles-a-ver-quien-pide-ayuda",
+   "texto": "Ir al cobertizo de los barriles a ver quién pide ayuda."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-ir-al-muelle-de-atras-a-bajar-el-cofre-que-cuelga-de-la-grua.mp3",
+   "id": "el-aliento-helado-1-opcion-ir-al-muelle-de-atras-a-bajar-el-cofre-que-cuelga-de-la-grua",
+   "texto": "Ir al muelle de atrás a bajar el cofre que cuelga de la grúa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-ir-al-patio-de-tierra-a-ver-quien-llama-a-la-puerta-trasera.mp3",
+   "id": "el-aliento-helado-1-opcion-ir-al-patio-de-tierra-a-ver-quien-llama-a-la-puerta-trasera",
+   "texto": "Ir al patio de tierra a ver quién llama a la puerta trasera."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-jugarse-la-moneda-del-rescate-a-doble-o-nada.mp3",
+   "id": "el-aliento-helado-1-opcion-jugarse-la-moneda-del-rescate-a-doble-o-nada",
+   "texto": "Jugarse la moneda del rescate a doble o nada."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-opcion-soltar-la-soga-poco-a-poco-sujetandola-entre-todos.mp3",
+   "id": "el-aliento-helado-1-opcion-soltar-la-soga-poco-a-poco-sujetandola-entre-todos",
+   "texto": "Soltar la soga poco a poco, sujetándola entre todos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-pregunta-como-cobrais-el-rescate.mp3",
+   "id": "el-aliento-helado-1-pregunta-como-cobrais-el-rescate",
+   "texto": "¿Cómo cobráis el rescate?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-pregunta-como-lo-bajais.mp3",
+   "id": "el-aliento-helado-1-pregunta-como-lo-bajais",
+   "texto": "¿Cómo lo bajáis?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-pregunta-que-haceis-con-el-barril.mp3",
+   "id": "el-aliento-helado-1-pregunta-que-haceis-con-el-barril",
+   "texto": "¿Qué hacéis con el barril?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-pregunta-que-tratais-con-ella.mp3",
+   "id": "el-aliento-helado-1-pregunta-que-tratais-con-ella",
+   "texto": "¿Qué tratáis con ella?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocinero-abrasados.mp3",
+   "id": "el-aliento-helado-2-escena-cocinero-abrasados",
+   "texto": "El trapo se prende y la mano sale del hogar entre gritos y manotazos. La piedra cae torcida y se hunde en las brasas, imposible ya de agarrar. Ramiro reparte grasa para las quemaduras y declara que el tesoro de Grom se quedará cocinando para siempre."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocinero-atado.mp3",
+   "id": "el-aliento-helado-2-escena-cocinero-atado",
+   "texto": "Apartáis los sacos y aparece un cocinero de gorro alto, atado de pies y manos. En cuanto le quitáis la mordaza os echa a gritos de su cocina, hasta que entiende que los hermanos no van a volver. «Me trajeron del barco partido a guisarles, y hoy me ataron porque picaba demasiado. Soltadme y os cuento dónde guarda Grom sus monedas.»"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocinero-brasas.mp3",
+   "id": "el-aliento-helado-2-escena-cocinero-brasas",
+   "texto": "Quien se atreve se remanga y se arrodilla junto al hogar. Las brasas laten en rojo y la piedra plana apenas asoma entre ellas. Hay que apartar la ceniza, encontrar el borde con los dedos y tirar sin soltar, mientras el calor muerde."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocinero-brasas2.mp3",
+   "id": "el-aliento-helado-2-escena-cocinero-brasas2",
+   "texto": "El segundo valiente se envuelve la muñeca en el trapo mojado, respira hondo y hunde la mano en la ceniza. El trapo empieza a echar humo casi al instante. Los demás contienen el aliento mientras sus dedos buscan el borde de la piedra."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocinero-dejar.mp3",
+   "id": "el-aliento-helado-2-escena-cocinero-dejar",
+   "texto": "Miráis las brasas, os miráis las manos y decidís que las vais a necesitar arriba. Ramiro se encoge de hombros, atiza el fuego y se sienta en el banco a descansar las piernas. «Ahí se quedan. Grom ya no vendrá a por ellas.»"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocinero-luego.mp3",
+   "id": "el-aliento-helado-2-escena-cocinero-luego",
+   "texto": "Le volvéis a dejar entre los sacos, eso sí, sin la mordaza. Ramiro os llama desagradecidos, cabezas de nabo y cosas peores de cocina. «¡Ni una moneda veréis si no cortáis estas cuerdas! Aquí os espero, qué remedio.» Volvéis a lo que estabais haciendo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocinero-monedas.mp3",
+   "id": "el-aliento-helado-2-escena-cocinero-monedas",
+   "texto": "La piedra se levanta de un tirón y debajo aparece un cacharro de barro con dos monedas, tan calientes que hay que pasarlas de mano en mano. Ramiro asiente, satisfecho: Grom ya no las echará de menos. Luego se pone a salvar lo que queda del guiso."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocinero-noticia.mp3",
+   "id": "el-aliento-helado-2-escena-cocinero-noticia",
+   "texto": "Ramiro se queda mudo. Se suena la nariz con el gorro, rebusca en la despensa y os planta en los brazos un hatillo con pan y pescado seco. «Si el capitán respira, esto es lo menos que os debo. Pero las monedas de Grom siguen bajo las brasas, y mi mano ahí no entra.»"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocinero-quemadura.mp3",
+   "id": "el-aliento-helado-2-escena-cocinero-quemadura",
+   "texto": "La piedra pesa más de lo que parece. A medio levantar, una brasa salta a la muñeca y la mano sale disparada del fuego, roja y humeante. La piedra vuelve a caer en su sitio. Ramiro chasquea la lengua y ofrece un trapo mojado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocinero-secreto.mp3",
+   "id": "el-aliento-helado-2-escena-cocinero-secreto",
+   "texto": "Ramiro se frota las muñecas, cojea hasta el hogar redondo y señala el centro. «Ahí, bajo la piedra plana, debajo de las brasas. Grom decía que ningún ladrón mete la mano en el fuego. Yo tampoco: estas manos son mi oficio. Si las queréis, que alguien aguante el calor y levante la piedra.»"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-adios.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-adios",
+   "texto": "Cargáis al corsario en la barca y lo dejáis en la mitad del timón, la que fue suya. Se envuelve en una vela rota, acaricia la madera y os saluda con la mano. «Si veis a la de la guadaña, no le deis recuerdos.» Luego volvéis por donde habéis venido."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-apartarse.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-apartarse",
+   "texto": "Le prometéis volver y empujáis la roca con el remo. El corsario mira el agua, mira su cadena y se arrebuja en lo que le queda de camisa. «Aquí estaré, qué remedio. Pero no tardéis, que la marea no tiene palabra.» Volvéis por donde habéis venido."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-arrimar.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-arrimar",
+   "texto": "Volvéis a la barca y la arrimáis a la roca de donde sale la voz. Un hombre de barba negra larguísima, azul de frío, tiene el tobillo y las asas de un cofre presos en la misma cadena, clavada a la piedra. «Ese barco partido era mío. Me negué a cargarles el aceite, y el gato me dejó aquí, con la marea subiendo, hasta que le enseñe a abrir mi cofre. Arrancad la argolla y hablamos de él.»"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-atascada.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-atascada",
+   "texto": "La cadena se os escurre entre los dedos y quien iba delante cae de espaldas contra la roca. El agua ya moja las botas del corsario. «Queda hacer palanca con un remo», gruñe, tiritando. «Os vais a dejar las manos, pero esa argolla saldrá.»"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-buscar.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-buscar",
+   "texto": "Con el corsario encogido en la popa de vuestra barca, remáis hasta el hueco entre las dos mitades del barco. Las tablas rotas suben y bajan, chocan unas con otras y esconden cuerdas, astillas y espuma. Uno de vosotros se tumba en la punta de la barca y mete los brazos en el agua helada, tanteando por debajo de la madera."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-chapuzon.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-chapuzon",
+   "texto": "La tabla en la que os apoyáis se da la vuelta y quien buscaba acaba en el agua helada. De la botella, ni rastro. El corsario os ayuda a subir a la barca y se ríe hasta toser. «¡El mar se la queda! Dejadme en mi barco, que algo habrá allí para entrar en calor.» Después volvéis por donde habéis venido."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-libre.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-libre",
+   "texto": "La argolla salta y el corsario se frota el tobillo. Aprieta a la vez dos herrajes del cofre y la tapa cede. «El gato no habría dado con eso en cien años. Os lo habéis ganado. Aún me falta algo: la botella de ron que perdí entre las tablas rotas. Sin ella no entro en calor, y la pago en oro.»"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-palanca.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-palanca",
+   "texto": "Encajáis el remo en la argolla y empujáis con todo el cuerpo. La madera cruje, la piedra os abre los nudillos y una ola casi os arranca de la roca. Al tercer empujón, cuando ya no sentís los dedos, el hierro podrido se parte en dos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-rendirse.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-rendirse",
+   "texto": "Soltáis la cadena y miráis al suelo. El corsario no suplica: se sube como puede a lo alto de su cofre, para ganarle un palmo a la marea, y os da la espalda. «Peores noches he pasado. Largo de mi roca.» Volvéis por donde habéis venido."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-ron.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-ron",
+   "texto": "Los dedos tropiezan con una cuerda y, al final, una botella lacrada. El corsario la abraza como a un hijo y saca de la faja dos monedas. «Me quedo en mi barco: ya no hay gato que me eche. Y oíd: hace tres noches vi un círculo negro en lo alto del faro, y desde entonces allí arriba tose un viejo.» Volvéis por donde habéis venido."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-corsario-tiron.mp3",
+   "id": "el-aliento-helado-2-escena-corsario-tiron",
+   "texto": "Os repartís la cadena entre todos y apoyáis los pies en la piedra mojada. El corsario cuenta hasta tres a su manera, empezando por el dos. La argolla, roja de óxido, gime y se mueve apenas un dedo mientras una ola os cubre hasta las rodillas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-plata-cuenco.mp3",
+   "id": "el-aliento-helado-2-escena-plata-cuenco",
+   "texto": "Entre las cajas apiladas contra el muro hay un cuenco de hueso lleno de monedas de plata cubiertas de escarcha negra. Tormund habla sin mirarlo. «Los hermanos le subían lo que sacaban de los bolsillos de los ahogados, y la de la guadaña lo guardaba ahí. Quien coge esa plata la acaba pagando.» Las monedas brillan igual, grandes y tentadoras."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-torno-borde.mp3",
+   "id": "el-aliento-helado-2-escena-torno-borde",
+   "texto": "Desde la escalera de piedra se llega de un salto corto a la tarima donde los fareros izaban la carga. Encadenado al torno hay un arcón con la tapa llena de hachazos: alguien quiso abrirlo a la fuerza y no se atrevió a seguir. Las tablas están grises y blandas de sal, y entre ellas silba el viento."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-zorro-atrapado.mp3",
+   "id": "el-aliento-helado-2-escena-zorro-atrapado",
+   "texto": "Os agacháis junto a los tablones. Debajo, encajado en una grieta donde el hocico del engendro no llegaba, un zorro de gabardina abierta tiene una pata atrapada. «Subí a venderles queso a los hermanos. Bajaba con tres bolsas que no eran mías cuando la bestia me cortó el paso. Sacadme de aquí y vamos a medias.»"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-zorro-bolsas.mp3",
+   "id": "el-aliento-helado-2-escena-zorro-bolsas",
+   "texto": "Entre todos levantáis la madera y Rufo sale cojeando. Pone en el suelo tres bolsas con carteles. «Así las marca el de la armadura negra: dos llevan trampa, y solo un cartel dice la verdad. Yo no me atrevo.» La roja dice: «La plata está aquí». La parda: «La plata no está aquí». La negra: «La plata no está en la roja»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-zorro-negarse.mp3",
+   "id": "el-aliento-helado-2-escena-zorro-negarse",
+   "texto": "Decidís que ya hay bastantes trampas en este cabo y apartáis las manos. Rufo recoge sus tres bolsas, las sopesa una por una y se las guarda en la gabardina con cara de pena. «Gracias por la pata, al menos.» Se aleja cojeando entre las rocas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-zorro-pasar.mp3",
+   "id": "el-aliento-helado-2-escena-zorro-pasar",
+   "texto": "Dejáis los tablones como están. El zorro encoge la pata, ofendido, y se arrebuja en la gabardina. «Vosotros os lo perdéis. Yo de aquí no me muevo, como podéis comprobar. Si cambiáis de idea, la oferta sigue en pie.» Dais media vuelta y volvéis a lo vuestro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-zorro-plata.mp3",
+   "id": "el-aliento-helado-2-escena-zorro-plata",
+   "texto": "El nudo cede sin ningún chasquido y sobre la piedra caen seis monedas. Rufo las cuenta dos veces, suspira como si le arrancaran un diente y os empuja la mitad. «Lo pactado. Y las otras bolsas, que las abra su dueño.» Se aleja cojeando entre las rocas, a esperar que amanezca."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-zorro-trampa.mp3",
+   "id": "el-aliento-helado-2-escena-zorro-trampa",
+   "texto": "Al deshacer el nudo salta un muelle y una nube de polvo de hueso os quema la mano y los ojos. Dentro no hay más que guijarros. Rufo mira las otras dos bolsas, decide que no quiere saber nada de ellas, las tira entre las rocas y se marcha cojeando sin despedirse."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-gancho-cocinero-0fa99338.mp3",
+   "id": "el-aliento-helado-2-gancho-cocinero-0fa99338",
+   "texto": "Detrás de los sacos del rincón de abajo de la cocina, algo se retuerce y gime a través de una mordaza."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-gancho-cocinero-6e813fcf.mp3",
+   "id": "el-aliento-helado-2-gancho-cocinero-6e813fcf",
+   "texto": "Desde la cocina, por el hueco del cuartito, os llega un gemido ahogado y un golpeteo de talones contra el suelo, abajo, entre los sacos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-gancho-corsario-5964bc89.mp3",
+   "id": "el-aliento-helado-2-gancho-corsario-5964bc89",
+   "texto": "El viento os trae desde el norte, más allá de las dos mitades del barco, una voz ronca que pide auxilio y un ruido de cadenas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-gancho-corsario-c3de7a50.mp3",
+   "id": "el-aliento-helado-2-gancho-corsario-c3de7a50",
+   "texto": "Desde la roca grande del norte, junto a la mitad del timón, llega una voz ronca que pide auxilio y un golpeteo de cadena contra la piedra."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-gancho-plata-d57a70fd.mp3",
+   "id": "el-aliento-helado-2-gancho-plata-d57a70fd",
+   "texto": "Entre las cajas del muro, arriba a la derecha, brilla algo cubierto de escarcha negra, y Tormund aparta la mirada en cuanto lo ve."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-gancho-torno-18b17871.mp3",
+   "id": "el-aliento-helado-2-gancho-torno-18b17871",
+   "texto": "Junto a la torre, a la derecha de la escalera de piedra, cruje una tarima con un torno viejo, y encadenado a él asoma un arcón lleno de hachazos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-gancho-torno-ef585515.mp3",
+   "id": "el-aliento-helado-2-gancho-torno-ef585515",
+   "texto": "Tormund señala la tarima que hay a la derecha de la torre: «Mi arcón de farero sigue encadenado al torno. Esos brutos no han sabido abrirlo»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-gancho-zorro-22b37d3f.mp3",
+   "id": "el-aliento-helado-2-gancho-zorro-22b37d3f",
+   "texto": "Junto al camino de piedra, de debajo de unos tablones caídos, sale un «psst» muy bajito y una pata peluda que os hace señas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-apartar-los-tablones-y-sacar-al-zorro.mp3",
+   "id": "el-aliento-helado-2-opcion-apartar-los-tablones-y-sacar-al-zorro",
+   "texto": "Apartar los tablones y sacar al zorro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-contarle-que-habeis-soltado-a-su-capitan-en-la-roca-del-norte.mp3",
+   "id": "el-aliento-helado-2-opcion-contarle-que-habeis-soltado-a-su-capitan-en-la-roca-del-norte",
+   "texto": "Contarle que habéis soltado a su capitán en la roca del norte."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-cortarle-las-cuerdas-y-escuchar-lo-que-sabe.mp3",
+   "id": "el-aliento-helado-2-opcion-cortarle-las-cuerdas-y-escuchar-lo-que-sabe",
+   "texto": "Cortarle las cuerdas y escuchar lo que sabe."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-dejar-las-monedas-donde-estan.mp3",
+   "id": "el-aliento-helado-2-opcion-dejar-las-monedas-donde-estan",
+   "texto": "Dejar las monedas donde están."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-dejarle-atado-mientras-lo-pensais.mp3",
+   "id": "el-aliento-helado-2-opcion-dejarle-atado-mientras-lo-pensais",
+   "texto": "Dejarle atado mientras lo pensáis."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-dejarlo-bajo-los-tablones-por-ahora.mp3",
+   "id": "el-aliento-helado-2-opcion-dejarlo-bajo-los-tablones-por-ahora",
+   "texto": "Dejarlo bajo los tablones por ahora."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-hacer-palanca-con-un-remo-aunque-la-roca-os-destroce-las-manos.mp3",
+   "id": "el-aliento-helado-2-opcion-hacer-palanca-con-un-remo-aunque-la-roca-os-destroce-las-manos",
+   "texto": "Hacer palanca con un remo, aunque la roca os destroce las manos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-ir-a-los-sacos-del-rincon-de-abajo-de-la-cocina-a-ver-quien-gime.mp3",
+   "id": "el-aliento-helado-2-opcion-ir-a-los-sacos-del-rincon-de-abajo-de-la-cocina-a-ver-quien-gime",
+   "texto": "Ir a los sacos del rincón de abajo de la cocina, a ver quién gime."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-ir-a-los-tablones-caidos-del-camino-del-sur-a-ver-quien-os-hace-senas.mp3",
+   "id": "el-aliento-helado-2-opcion-ir-a-los-tablones-caidos-del-camino-del-sur-a-ver-quien-os-hace-senas",
+   "texto": "Ir a los tablones caídos del camino del sur, a ver quién os hace señas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-ir-en-la-barca-hasta-la-roca-grande-del-norte-junto-a-la-mitad-del-timon-a-ver-quien-pide.mp3",
+   "id": "el-aliento-helado-2-opcion-ir-en-la-barca-hasta-la-roca-grande-del-norte-junto-a-la-mitad-del-timon-a-ver-quien-pide",
+   "texto": "Ir en la barca hasta la roca grande del norte, junto a la mitad del timón, a ver quién pide auxilio."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-ir-por-la-escalera-de-piedra-hasta-la-tarima-de-la-derecha-de-la-torre-a-por-el-arcon-enca.mp3",
+   "id": "el-aliento-helado-2-opcion-ir-por-la-escalera-de-piedra-hasta-la-tarima-de-la-derecha-de-la-torre-a-por-el-arcon-enca",
+   "texto": "Ir por la escalera de piedra hasta la tarima de la derecha de la torre, a por el arcón encadenado al torno."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-llevarlo-hasta-su-barco-y-seguir-a-lo-vuestro.mp3",
+   "id": "el-aliento-helado-2-opcion-llevarlo-hasta-su-barco-y-seguir-a-lo-vuestro",
+   "texto": "Llevarlo hasta su barco y seguir a lo vuestro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-no-tocar-ninguna-bolsa-y-seguir-vuestro-camino.mp3",
+   "id": "el-aliento-helado-2-opcion-no-tocar-ninguna-bolsa-y-seguir-vuestro-camino",
+   "texto": "No tocar ninguna bolsa y seguir vuestro camino."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-prometerle-volver-y-apartaros-de-la-roca.mp3",
+   "id": "el-aliento-helado-2-opcion-prometerle-volver-y-apartaros-de-la-roca",
+   "texto": "Prometerle volver y apartaros de la roca."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-que-otro-de-vosotros-lo-intente-con-las-brasas.mp3",
+   "id": "el-aliento-helado-2-opcion-que-otro-de-vosotros-lo-intente-con-las-brasas",
+   "texto": "Que otro de vosotros lo intente con las brasas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-que-uno-de-vosotros-meta-la-mano-entre-las-brasas-y-levante-la-piedra-del-hogar.mp3",
+   "id": "el-aliento-helado-2-opcion-que-uno-de-vosotros-meta-la-mano-entre-las-brasas-y-levante-la-piedra-del-hogar",
+   "texto": "Que uno de vosotros meta la mano entre las brasas y levante la piedra del hogar."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-rendiros-y-dejarlo-encadenado.mp3",
+   "id": "el-aliento-helado-2-opcion-rendiros-y-dejarlo-encadenado",
+   "texto": "Rendiros y dejarlo encadenado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-tirar-todos-de-la-cadena-para-arrancar-la-argolla-de-la-roca.mp3",
+   "id": "el-aliento-helado-2-opcion-tirar-todos-de-la-cadena-para-arrancar-la-argolla-de-la-roca",
+   "texto": "Tirar todos de la cadena para arrancar la argolla de la roca."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-pregunta-le-buscais-la-botella.mp3",
+   "id": "el-aliento-helado-2-pregunta-le-buscais-la-botella",
+   "texto": "¿Le buscáis la botella?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arcon-arcon.mp3",
+   "id": "el-aliento-helado-3-escena-arcon-arcon",
+   "texto": "Os acercáis al cajón. Es de los que la Hermandad manda cargar hacia la nave, pero este lo han dejado bien a la vista de quien vigile desde el acantilado del sur. Por la rendija asoma un brillo de oro y huele a pan. Desde aquí, un surco ancho se aleja por la nieve, como si hubieran arrastrado algo muy pesado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arcon-fuera.mp3",
+   "id": "el-aliento-helado-3-escena-arcon-fuera",
+   "texto": "Os miráis, miráis el cajón y decidís que la Hermandad no regala oro. Retrocedéis sin perderlo de vista y lo dejáis entornado bajo la pared de roca. Si es un descuido, que lo disfrute otro; si no lo es, seguirá ahí cuando queráis comprobarlo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-arquera.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-arquera",
+   "texto": "Os acercáis a la roca. Tumbada encima, una tiefling de piel rojiza os apunta con su última flecha. Tiene un tobillo torcido de mala manera, los labios azules de frío y, pegado al costado, un cofre gris reforzado con hierro. «Ni un paso más», dice. «Los de la Hermandad también saben sonreír»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-arrebato.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-arrebato",
+   "texto": "Uno se abalanza sobre el cofre. La arquera no puede ponerse en pie, pero los brazos le funcionan perfectamente: el cuchillo cruza el antebrazo del ladrón. Os lleváis el cofre a rastras mientras grita que no sois distintos de los que acabáis de tumbar. De ninguna otra cosa quiere hablar."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-bastante.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-bastante",
+   "texto": "Cargáis el cofre y la dejáis probando el pie contra la roca. La arquera se ajusta la capa, comprueba que el entablillado aguanta y empieza a cojear hacia la costa. No da las gracias, pero tampoco os apunta con nada, que en ella ya es mucho."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-bolsa.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-bolsa",
+   "texto": "Un tirón seco y la correa cede con la bolsa entera. Pesa lo suyo. La arquera os ve contar, se echa la capa al hombro y empieza a cojear hacia la costa. «Si llegáis hasta esa nave», dice sin volverse, «disparad primero y saludad después»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-confia.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-confia",
+   "texto": "«Seguí el trineo de una herrera hasta este valle. Anteanoche tumbé al que llevaba la paga a la nave y arrastré su cofre hasta aquí, con el pie así». Lo señala: está hinchado como una hogaza. «Entablilladlo para que pueda marcharme y el cofre es vuestro. A la pata coja no me lo llevo»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-creido.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-creido",
+   "texto": "Algo en vuestra historia encaja con lo que ella ha visto desde la roca. El arco baja poco a poco. «Nadie de la Hermandad inventaría una cosa tan rara sin reírse», decide, y se deja caer contra la piedra, agotada."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-entablillado.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-entablillado",
+   "texto": "Cortáis dos ramas de las matas, las atáis con correas y apretáis mientras ella os insulta en voz baja. Prueba a apoyar el pie, tuerce el gesto y asiente. Empuja el cofre hacia vosotros. «La bolsa de aquel se quedó con él, bajo la nieve, al pie de la roca»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-escarba.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-escarba",
+   "texto": "Escarbáis a manotazos donde ella señala. Aparece primero una bota, luego un cinturón con el broche de la calavera, y la nieve de alrededor está dura como la piedra. La bolsa sigue atada a la correa, congelada, y los dedos dejan de obedecer muy pronto."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-flechazo.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-flechazo",
+   "texto": "La cuerda canta y la flecha le abre un tajo en el brazo a quien hablaba. «Muy bonito el cuento», escupe la arquera. El esfuerzo la deja sin aliento, pero ya busca a tientas el cuchillo y no os quita los ojos de encima."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-habla.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-habla",
+   "texto": "Dejáis las armas en la nieve, bien lejos, y le contáis lo del faro, lo de la dragona y lo de la nave de hueso. La arquera escucha sin parpadear, con la cuerda tensa junto a la oreja y el brazo cada vez más tembloroso."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-luego.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-luego",
+   "texto": "Retrocedéis despacio. La arquera os sigue con la mirada y con el arco hasta que ponéis distancia de por medio, y luego deja caer la cabeza sobre la piedra. Con ese pie y ese cofre, está claro que no va a irse a ninguna parte."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-marcha.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-marcha",
+   "texto": "Os despedís desde lejos. La arquera no contesta: abraza el cofre, se tapa con la capa y vuelve a vigilar el paso, a la espera de alguien con más corazón o con menos prisa. Cuando miráis atrás, sigue exactamente igual de quieta."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-media.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-media",
+   "texto": "La bolsa está pegada al hielo y, al tirar, revienta. Media paga se pierde en la nieve y no quedan dedos que aguanten buscándola. Os guardáis lo que podéis. La arquera suelta una risa sin ganas y empieza a cojear hacia la costa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-noticia.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-noticia",
+   "texto": "Al oír que la enana está viva y sin grillete, la arquera os mira muy fijo, buscando la mentira. Le describís el moño, el delantal y los malos modos. El arco baja solo. «Esa es ella», murmura, y se deja caer contra la piedra, agotada."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-arquera-regalo.mp3",
+   "id": "el-aliento-helado-3-escena-arquera-regalo",
+   "texto": "Lo que lanzáis cae a su lado, en la nieve. La arquera lo huele, desconfía, vuelve a olerlo y acaba dando buena cuenta de ello sin soltar el arco. Cuando termina, le ha vuelto algo de color a la cara. «Esos no comparten», admite, y baja el arma."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-campamento-bajar.mp3",
+   "id": "el-aliento-helado-3-escena-campamento-bajar",
+   "texto": "Nadie quiere estar delante cuando se suelte. Bajáis por las rocas tan despacio como habéis subido, mientras el jabalí brama que le debéis, como mínimo, un cuchillo. El poste cruje, pero aguanta. Por ahora no va a ir a ninguna parte."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-campamento-barriles.mp3",
+   "id": "el-aliento-helado-3-escena-campamento-barriles",
+   "texto": "Trepáis hacia los bramidos. Arriba acampaban los centinelas: nieve aplastada en un gran cuadrado, un fuego apagado y barriles con la calavera con cuernos. Atado a un poste, un jabalí enorme con armadura de cuero tira de las cuerdas y echa vapor por el hocico. Lleva ahí desde ayer, sin comer, y tiene toda la pinta de embestir al primero que se le ponga delante."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-campamento-comida.mp3",
+   "id": "el-aliento-helado-3-escena-campamento-comida",
+   "texto": "El jabalí devora de un bocado lo que le ofrecéis, cierra los ojos y suspira. Con algo en la barriga, se fija en que no lleváis el broche de la calavera. Deja que le cortéis las cuerdas sin moverse, se frota las muñecas y os mira casi con cariño."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-campamento-embiste.mp3",
+   "id": "el-aliento-helado-3-escena-campamento-embiste",
+   "texto": "En cuanto cae la última cuerda, el jabalí embiste sin mirar a quién: lleva un día entero soñando con hacerlo. Quien sostenía el cuchillo sale rodando por la nieve. Luego se frena, parpadea, ve que no lleváis el broche de la calavera y se disculpa a su manera, gruñendo muy bajito."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-campamento-libre.mp3",
+   "id": "el-aliento-helado-3-escena-campamento-libre",
+   "texto": "«Me cazaron con un cajón en el prado: ni lo toquéis por delante», resopla. Luego vuelca un barril de pescado y saca del fondo la paga de los centinelas: «Os la habéis ganado». Descuelga del poste una llave de hierro. «Es del grillete de la herrera que trajeron conmigo». Recoge su maza y baja hacia la costa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-campamento-ofendido.mp3",
+   "id": "el-aliento-helado-3-escena-campamento-ofendido",
+   "texto": "Eso, al parecer, ha sido un insulto gravísimo. El jabalí tira de las cuerdas hasta hacer crujir el poste y jura por su abuela que, en cuanto se suelte, os va a enseñar a gruñir como es debido. De momento sigue atado, y las tripas le suenan más fuerte que las amenazas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-campamento-saqueo.mp3",
+   "id": "el-aliento-helado-3-escena-campamento-saqueo",
+   "texto": "Mientras el jabalí brama, volcáis barriles: pescado, cuerdas y, en el fondo de uno, unas monedas sueltas. Tan ocupados estáis que no oís crujir el poste. El jabalí lo arranca de cuajo, embiste con poste y todo y se marcha dando tumbos, gritando que no sois mejores que la Hermandad."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-campamento-suelto.mp3",
+   "id": "el-aliento-helado-3-escena-campamento-suelto",
+   "texto": "El jabalí se seca una lágrima: dice que gruñes igual que su abuela. Cortáis las cuerdas y, en vez de embestir, os estruja en un abrazo que hace crujir todas las costillas. Después se frota las muñecas, mira los barriles de la Hermandad y se pone muy serio."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-goblin-abierta.mp3",
+   "id": "el-aliento-helado-3-escena-goblin-abierta",
+   "texto": "La costra salta en pedazos y la trampilla se abre de par en par. Abajo, en un hueco estrecho que huele a humo viejo, descansa un cofre gris, enorme, que la Hermandad pensaba recoger mañana. Lo subís entre todos, resoplando."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-goblin-acierto.mp3",
+   "id": "el-aliento-helado-3-escena-goblin-acierto",
+   "texto": "El goblin respira por primera vez en dos días. Le explicáis por dónde habéis entrado y os cuenta tres monedas en la mano. «Y hablando de huellas: las de la Hermandad iban hasta ese gran cuadrado de nieve, al este. Los vi meter una caja bajo las tablas de una cabaña y quemarla encima. Mañana vienen a recogerla»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-goblin-adios.mp3",
+   "id": "el-aliento-helado-3-escena-goblin-adios",
+   "texto": "El goblin se encoge de hombros, cierra el libro de un golpe y se hunde todavía más detrás de su mochila. Su secreto se queda con él, bien guardado. Os marcháis con la duda dándoos vueltas en la cabeza y sin saber qué fue lo que vio."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-goblin-bebida.mp3",
+   "id": "el-aliento-helado-3-escena-goblin-bebida",
+   "texto": "Con todo el dolor del corazón, vaciáis la bebida en las juntas. El hielo sisea y se afloja, y la trampilla sube casi sin esfuerzo. Abajo, en un hueco que huele a humo viejo, descansa un cofre gris, enorme, que la Hermandad pensaba recoger mañana."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-goblin-cerrada.mp3",
+   "id": "el-aliento-helado-3-escena-goblin-cerrada",
+   "texto": "Echáis la nieve encima de las tablas y os alejáis. Lo que hay ahí abajo seguirá esperando bajo el hielo hasta que mañana vengan a recogerlo. Alguno mira atrás dos veces antes de perder de vista el gran cuadrado de la nieve."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-goblin-compra.mp3",
+   "id": "el-aliento-helado-3-escena-goblin-compra",
+   "texto": "El goblin muerde la moneda, la guarda en el bolsillo número doce y por fin baja la voz. «Unos pasos más al este, donde la nieve dibuja un gran cuadrado, los vi meter una caja bajo las tablas de una cabaña y quemarla encima. Mañana vienen a por ella»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-goblin-fallo.mp3",
+   "id": "el-aliento-helado-3-escena-goblin-fallo",
+   "texto": "«No, no, no», se encoge el goblin, y aprieta el libro contra el pecho. «Eso contestaría un bruto». Os estudia un buen rato por encima de los anteojos. «Si queréis que me fíe, dejadme una moneda en prenda de que no venís a hacerme daño, y os cuento lo que vi enterrar»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-goblin-goblin.mp3",
+   "id": "el-aliento-helado-3-escena-goblin-goblin",
+   "texto": "Pasados los dos pinos, entre dos paredes de roca, un goblin de anteojos tirita sentado en una mochila más alta que él. Vino a apuntar cómo carga la nave de hueso y lleva dos días sin atreverse a salir. «A los brutos de la Hermandad no se les ocurre pensar», susurra. «Resolved mi duda, me fiaré y os pagaré por decirme por dónde se sale»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-goblin-luego.mp3",
+   "id": "el-aliento-helado-3-escena-goblin-luego",
+   "texto": "Os alejáis sin hacer ruido. El goblin os mira por encima de los anteojos, apunta «cobardes o con prisa» y vuelve a encogerse detrás de la mochila. De ahí no piensa moverse mientras no sepa que el camino es seguro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-caida.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-caida",
+   "texto": "A media pared el hielo se parte y el trepador baja mucho más deprisa de lo que subió. La nieve no es tan blanda como parece. La enana se asoma, comprueba que respira y le pregunta si ahora querrá un garfio, como la gente con cabeza."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-esquirlas.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-esquirlas",
+   "texto": "El martillo resbala, rebota en el yunque y escupe esquirlas al rojo. A quien golpeaba se le queda la mano dormida hasta el codo. «¡Más abajo, calamidad!», protesta la enana, que ya está colocando otra vez la cadena sin pedir permiso a nadie."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-fragua.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-fragua",
+   "texto": "Seguís el martilleo hasta el paso estrecho entre el acantilado y la peña. Junto a un trineo humea una fragua, y una enana de delantal de cuero remacha eslabones enormes, para sujetar algo muy grande. Tiene el tobillo preso al yunque con un grillete. «La Hermandad me quiere remachando hasta que baje su nave», dice sin dejar de golpear. «Soltadme y os pago»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-golpes.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-golpes",
+   "texto": "Quien se atreve levanta el martillo, que pesa como un saco de piedras. La enana estira la cadena sobre el yunque, señala el pasador con un dedo negro de hollín y aparta la cara. Como falle, el golpe no se lo va a llevar solo el hierro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-insistir.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-insistir",
+   "texto": "Segundo golpe, tercero, cuarto. Las esquirlas vuelan por todas partes y alguien acaba con los brazos llenos de quemaduras, pero al quinto el pasador revienta y el grillete se abre. La enana examina el destrozo y asiente. «Feo, pero vale»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-libre.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-libre",
+   "texto": "La enana ladea el yunque y saca de debajo un trapo anudado con monedas. «Lo he ido sisando. Os lo habéis ganado». Luego señala lo alto de la peña. «Ahí izaban la paga, para que no la tocáramos, y se llevaron la escala. Y una arquera venía detrás de mi trineo: ojalá sepa que sigo viva»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-llave.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-llave",
+   "texto": "La llave entra a la primera y el grillete cae sobre la nieve con un golpe sordo. La enana se queda mirando su tobillo, como si no acabara de creérselo, y luego os mira a vosotros. Se pone en pie despacio, se frota la pierna y escupe sobre el yunque."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-luego.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-luego",
+   "texto": "«Aquí estaré, qué remedio», dice la enana, y vuelve a golpear el eslabón para que nadie venga a ver por qué ha parado. El cofre continúa allá arriba, bien a la vista. El martilleo os acompaña un buen rato mientras os alejáis."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-renuncia.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-renuncia",
+   "texto": "Miráis por última vez el cofre de lo alto y le dais la espalda. La enana se echa el martillo al hombro, apaga la fragua a patadas de nieve y echa a andar hacia la costa sin mirar atrás: de la Hermandad no quiere ni el recuerdo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-roto.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-roto",
+   "texto": "El pasador salta limpio y el grillete se abre. La enana mueve el tobillo, comprueba que sigue entero y suelta un suspiro muy largo. Os mira con algo parecido al respeto, que en ella debe de ser poquísima cosa, y se pone en pie despacio."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-subida.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-subida",
+   "texto": "«Para subir ahí necesitáis un garfio», dice la enana, y le tiemblan las manos. «Puedo forjarlo, pero llevo dos días sin comer. O alguien me aguanta el fuelle como es debido, o me dais algo que llevarme a la boca. O trepad a pulso, que por romperse la cabeza no cobro»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-trueque.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-trueque",
+   "texto": "La enana devora lo que le dais, recupera el color y se planta ante el yunque. En cuatro golpes tiene un garfio. Al segundo lanzamiento muerde la raíz de lo alto. Subís por la cuerda, soltáis el cofre gris y lo bajáis con cuidado hasta el suelo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-tocon-tocon.mp3",
+   "id": "el-aliento-helado-3-escena-tocon-tocon",
+   "texto": "Os acercáis al tocón. Encima hay una pila de monedas de oro muy ordenada, sin un solo copo, todas con la calavera con cuernos. Las huellas descalzas nacen aquí: algún porteador dejó su paga y echó a correr. Antes arañó en la madera, con trazos torcidos: «El oro del amo recuerda la mano que lo toca»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-gancho-arcon-614c65f4.mp3",
+   "id": "el-aliento-helado-3-gancho-arcon-614c65f4",
+   "texto": "En el norte del prado, bajo la pared de roca, asoma de la nieve un cajón con la calavera con cuernos. La tapa está entornada y dentro brilla algo amarillo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-gancho-arquera-63160d06.mp3",
+   "id": "el-aliento-helado-3-gancho-arquera-63160d06",
+   "texto": "Sobre la roca redonda del sudeste se mueve una capa oscura. Asoman un arco que tiembla y, a su lado, el bulto de un cofre."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-gancho-campamento-fec8d577.mp3",
+   "id": "el-aliento-helado-3-gancho-campamento-fec8d577",
+   "texto": "En lo alto del acantilado desde el que saltaron los centinelas, alguien brama con voz ronca y da tirones contra algo de madera, sin descanso."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-gancho-goblin-0516931a.mp3",
+   "id": "el-aliento-helado-3-gancho-goblin-0516931a",
+   "texto": "Al este de los dos pinos, entre las paredes de roca, alguien tose bajito y se manda callar a sí mismo en un susurro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-gancho-goblin-4ee454ee.mp3",
+   "id": "el-aliento-helado-3-gancho-goblin-4ee454ee",
+   "texto": "Al otro lado del riachuelo, más allá de unos pinos, sube un hilillo de humo que alguien apaga a toda prisa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-gancho-herrera-7d193604.mp3",
+   "id": "el-aliento-helado-3-gancho-herrera-7d193604",
+   "texto": "Al pie de la peña del suroeste suena un martilleo lento y cansado. En lo alto de la roca, bien a la vista, asoma un cofre."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-gancho-tocon-1cb63eb5.mp3",
+   "id": "el-aliento-helado-3-gancho-tocon-1cb63eb5",
+   "texto": "A la entrada del paso del este, un tocón sostiene algo que brilla, y unas huellas de pies descalzos se alejan de él hacia el agua."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-aceptar-la-prueba-y-escuchar-su-duda.mp3",
+   "id": "el-aliento-helado-3-opcion-aceptar-la-prueba-y-escuchar-su-duda",
+   "texto": "Aceptar la prueba y escuchar su duda."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-acercarse-a-la-roca-redonda-del-sudeste-donde-asoma-el-arco.mp3",
+   "id": "el-aliento-helado-3-opcion-acercarse-a-la-roca-redonda-del-sudeste-donde-asoma-el-arco",
+   "texto": "Acercarse a la roca redonda del sudeste, donde asoma el arco."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-arrebatarle-el-cofre-ya-que-no-puede-levantarse.mp3",
+   "id": "el-aliento-helado-3-opcion-arrebatarle-el-cofre-ya-que-no-puede-levantarse",
+   "texto": "Arrebatarle el cofre, ya que no puede levantarse."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-bajar-y-dejarlo-ahi-de-momento.mp3",
+   "id": "el-aliento-helado-3-opcion-bajar-y-dejarlo-ahi-de-momento",
+   "texto": "Bajar y dejarlo ahí de momento."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-conformarse-con-el-cofre-y-marcharse.mp3",
+   "id": "el-aliento-helado-3-opcion-conformarse-con-el-cofre-y-marcharse",
+   "texto": "Conformarse con el cofre y marcharse."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-cortarle-las-cuerdas-sin-mas.mp3",
+   "id": "el-aliento-helado-3-opcion-cortarle-las-cuerdas-sin-mas",
+   "texto": "Cortarle las cuerdas sin más."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-darle-algo-de-comer-o-de-beber-para-que-recupere-fuerzas.mp3",
+   "id": "el-aliento-helado-3-opcion-darle-algo-de-comer-o-de-beber-para-que-recupere-fuerzas",
+   "texto": "Darle algo de comer o de beber para que recupere fuerzas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-darle-de-comer-para-que-se-calme-y-luego-soltarlo.mp3",
+   "id": "el-aliento-helado-3-opcion-darle-de-comer-para-que-se-calme-y-luego-soltarlo",
+   "texto": "Darle de comer para que se calme y luego soltarlo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-decirle-que-la-herrera-esta-libre.mp3",
+   "id": "el-aliento-helado-3-opcion-decirle-que-la-herrera-esta-libre",
+   "texto": "Decirle que la herrera está libre."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-dejar-el-cajon-donde-esta-y-apartarse.mp3",
+   "id": "el-aliento-helado-3-opcion-dejar-el-cajon-donde-esta-y-apartarse",
+   "texto": "Dejar el cajón donde está y apartarse."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-dejar-las-armas-en-la-nieve-y-contarle-quienes-sois.mp3",
+   "id": "el-aliento-helado-3-opcion-dejar-las-armas-en-la-nieve-y-contarle-quienes-sois",
+   "texto": "Dejar las armas en la nieve y contarle quiénes sois."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-dejarla-de-momento-y-buscar-como-soltarla.mp3",
+   "id": "el-aliento-helado-3-opcion-dejarla-de-momento-y-buscar-como-soltarla",
+   "texto": "Dejarla de momento y buscar cómo soltarla."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-dejarle-una-moneda-en-prenda-para-que-se-fie.mp3",
+   "id": "el-aliento-helado-3-opcion-dejarle-una-moneda-en-prenda-para-que-se-fie",
+   "texto": "Dejarle una moneda en prenda para que se fíe."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-dejarlo-atado-y-ponerse-a-vaciar-los-barriles.mp3",
+   "id": "el-aliento-helado-3-opcion-dejarlo-atado-y-ponerse-a-vaciar-los-barriles",
+   "texto": "Dejarlo atado y ponerse a vaciar los barriles."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-dejarlo-en-su-escondite-y-marcharse.mp3",
+   "id": "el-aliento-helado-3-opcion-dejarlo-en-su-escondite-y-marcharse",
+   "texto": "Dejarlo en su escondite y marcharse."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-desearle-suerte-y-marcharse-sin-cofre.mp3",
+   "id": "el-aliento-helado-3-opcion-desearle-suerte-y-marcharse-sin-cofre",
+   "texto": "Desearle suerte y marcharse sin cofre."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-entablillarle-el-tobillo-con-cuidado.mp3",
+   "id": "el-aliento-helado-3-opcion-entablillarle-el-tobillo-con-cuidado",
+   "texto": "Entablillarle el tobillo con cuidado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-escarbar-al-pie-de-la-roca-donde-ella-senala.mp3",
+   "id": "el-aliento-helado-3-opcion-escarbar-al-pie-de-la-roca-donde-ella-senala",
+   "texto": "Escarbar al pie de la roca, donde ella señala."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-examinar-bien-el-cajon-antes-de-abrirlo.mp3",
+   "id": "el-aliento-helado-3-opcion-examinar-bien-el-cajon-antes-de-abrirlo",
+   "texto": "Examinar bien el cajón antes de abrirlo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-hacer-caso-al-jabali-y-abrirlo-por-detras-sin-tocar-el-frente.mp3",
+   "id": "el-aliento-helado-3-opcion-hacer-caso-al-jabali-y-abrirlo-por-detras-sin-tocar-el-frente",
+   "texto": "Hacer caso al jabalí y abrirlo por detrás, sin tocar el frente."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-ir-a-ver-el-cajon-de-la-calavera-al-norte-del-prado.mp3",
+   "id": "el-aliento-helado-3-opcion-ir-a-ver-el-cajon-de-la-calavera-al-norte-del-prado",
+   "texto": "Ir a ver el cajón de la calavera, al norte del prado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-ir-al-este-de-los-dos-pinos-donde-alguien-se-esconde.mp3",
+   "id": "el-aliento-helado-3-opcion-ir-al-este-de-los-dos-pinos-donde-alguien-se-esconde",
+   "texto": "Ir al este de los dos pinos, donde alguien se esconde."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-ir-al-tocon-de-la-entrada-del-paso-donde-empiezan-las-huellas-descalzas.mp3",
+   "id": "el-aliento-helado-3-opcion-ir-al-tocon-de-la-entrada-del-paso-donde-empiezan-las-huellas-descalzas",
+   "texto": "Ir al tocón de la entrada del paso, donde empiezan las huellas descalzas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-ir-hacia-el-martilleo-al-pie-de-la-pena-del-suroeste.mp3",
+   "id": "el-aliento-helado-3-opcion-ir-hacia-el-martilleo-al-pie-de-la-pena-del-suroeste",
+   "texto": "Ir hacia el martilleo, al pie de la peña del suroeste."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-lanzarle-algo-de-comer-o-de-beber-antes-de-acercarse.mp3",
+   "id": "el-aliento-helado-3-opcion-lanzarle-algo-de-comer-o-de-beber-antes-de-acercarse",
+   "texto": "Lanzarle algo de comer o de beber antes de acercarse."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-no-dejar-ninguna-moneda-y-que-se-quede-con-su-secreto.mp3",
+   "id": "el-aliento-helado-3-opcion-no-dejar-ninguna-moneda-y-que-se-quede-con-su-secreto",
+   "texto": "No dejar ninguna moneda y que se quede con su secreto."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-probar-la-llave-de-hierro-que-os-dio-el-jabali.mp3",
+   "id": "el-aliento-helado-3-opcion-probar-la-llave-de-hierro-que-os-dio-el-jabali",
+   "texto": "Probar la llave de hierro que os dio el jabalí."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-romper-el-grillete-a-golpes-con-su-propio-martillo.mp3",
+   "id": "el-aliento-helado-3-opcion-romper-el-grillete-a-golpes-con-su-propio-martillo",
+   "texto": "Romper el grillete a golpes con su propio martillo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-sacar-diez-o-mas.mp3",
+   "id": "el-aliento-helado-3-opcion-sacar-diez-o-mas",
+   "texto": "Sacar diez o más."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-sacar-nueve-o-menos.mp3",
+   "id": "el-aliento-helado-3-opcion-sacar-nueve-o-menos",
+   "texto": "Sacar nueve o menos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-saludarlo-a-su-manera-grunendo-antes-de-soltarlo.mp3",
+   "id": "el-aliento-helado-3-opcion-saludarlo-a-su-manera-grunendo-antes-de-soltarlo",
+   "texto": "Saludarlo a su manera, gruñendo, antes de soltarlo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-seguir-golpeando-aunque-salten-esquirlas.mp3",
+   "id": "el-aliento-helado-3-opcion-seguir-golpeando-aunque-salten-esquirlas",
+   "texto": "Seguir golpeando, aunque salten esquirlas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-trepar-al-campamento-de-los-centinelas-de-donde-llegan-los-bramidos.mp3",
+   "id": "el-aliento-helado-3-opcion-trepar-al-campamento-de-los-centinelas-de-donde-llegan-los-bramidos",
+   "texto": "Trepar al campamento de los centinelas, de donde llegan los bramidos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-buscais-tambien-la-bolsa.mp3",
+   "id": "el-aliento-helado-3-pregunta-buscais-tambien-la-bolsa",
+   "texto": "¿Buscáis también la bolsa?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-como-la-ayudais.mp3",
+   "id": "el-aliento-helado-3-pregunta-como-la-ayudais",
+   "texto": "¿Cómo la ayudáis?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-como-os-acercais-a-el.mp3",
+   "id": "el-aliento-helado-3-pregunta-como-os-acercais-a-el",
+   "texto": "¿Cómo os acercáis a él?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-como-os-ganais-su-confianza.mp3",
+   "id": "el-aliento-helado-3-pregunta-como-os-ganais-su-confianza",
+   "texto": "¿Cómo os ganáis su confianza?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-cuanto-saca-quien-escarba.mp3",
+   "id": "el-aliento-helado-3-pregunta-cuanto-saca-quien-escarba",
+   "texto": "¿Cuánto saca quien escarba?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-cuanto-saca-quien-golpea.mp3",
+   "id": "el-aliento-helado-3-pregunta-cuanto-saca-quien-golpea",
+   "texto": "¿Cuánto saca quien golpea?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-cuanto-saca-quien-habla.mp3",
+   "id": "el-aliento-helado-3-pregunta-cuanto-saca-quien-habla",
+   "texto": "¿Cuánto saca quien habla?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-insistis.mp3",
+   "id": "el-aliento-helado-3-pregunta-insistis",
+   "texto": "¿Insistís?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-le-dejais-la-prenda.mp3",
+   "id": "el-aliento-helado-3-pregunta-le-dejais-la-prenda",
+   "texto": "¿Le dejáis la prenda?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-que-haceis-con-el-cajon.mp3",
+   "id": "el-aliento-helado-3-pregunta-que-haceis-con-el-cajon",
+   "texto": "¿Qué hacéis con el cajón?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-ala-borde.mp3",
+   "id": "el-aliento-helado-4-escena-ala-borde",
+   "texto": "Llegáis a la borda derecha y os asomáis. En la articulación del ala, donde se juntan los huesos, el Pajarón había trenzado su nido con jirones de tela y cuerda. En el centro hay un saquillo de cuero enganchado por la correa, lleno a reventar de cosas que suenan a metal. Podéis gatear por el hueso con una cuerda a la cintura, o intentar pescarlo desde aquí con el arpón de una ballesta atado a un cabo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-ala-falla.mp3",
+   "id": "el-aliento-helado-4-escena-ala-falla",
+   "texto": "El arpón roza la correa y la corta limpiamente. El saquillo rueda fuera del nido, se queda un instante en el aire, como si se lo pensara, y se hunde entre las nubes, tintineando cada vez más lejos. Recogéis el cabo vacío sin miraros."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-ala-gatea.mp3",
+   "id": "el-aliento-helado-4-escena-ala-gatea",
+   "texto": "Uno de vosotros avanza a gatas por el hueso mientras los demás sujetan la cuerda. El ala sube, baja y vuelve a subir, y abajo no hay más que cielo. Arranca el saquillo del nido con los dientes apretados y regresa abrazado a él. Dentro, entre botones, cucharas y una hebilla, hay seis monedas: el pájaro robaba a la tripulación todo lo que brillaba."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-ala-luego.mp3",
+   "id": "el-aliento-helado-4-escena-ala-luego",
+   "texto": "Os echáis atrás y volvéis a pisar tablas firmes, con el viento tirando de la ropa. El nido sigue en la articulación del ala, y el saquillo da golpes contra el hueso a cada sacudida. La correa cruje, pero de momento aguanta y os da tiempo a pensarlo mejor."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-ala-pesca.mp3",
+   "id": "el-aliento-helado-4-escena-ala-pesca",
+   "texto": "El arpón silba, pasa la correa de parte a parte y el cabo se tensa. Tiráis con cuidado, sin respirar, mientras el saquillo da bandazos sobre el vacío, hasta que cae a vuestros pies. Dentro, entre botones, cucharas y una hebilla, hay seis monedas: el pájaro robaba a la tripulación todo lo que brillaba."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-ala-resbala.mp3",
+   "id": "el-aliento-helado-4-escena-ala-resbala",
+   "texto": "A medio camino el ala pega un tirón. Quien gateaba pierde el apoyo, cae al vacío y se queda colgando de la cuerda, que le aplasta las costillas contra la borda. Lo subís entre todos. El nido, deshecho por la sacudida, se va con el saquillo entre las nubes."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-atado-escondite.mp3",
+   "id": "el-aliento-helado-4-escena-atado-escondite",
+   "texto": "Al oír hablar del paño negro, la capucha se queda muy quieta. «Así que ya habéis visto lo mío. Entonces sabéis que no miento». Suelta una daga que escondía en la manga y la deja caer al vacío. «Lo que no cupo en el tubo va en el forro, bajo el brazo izquierdo». Hay ocho monedas corrientes. Las cogéis, cortáis las cuerdas y él salta a la primera copa de pino."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-atado-prueba.mp3",
+   "id": "el-aliento-helado-4-escena-atado-prueba",
+   "texto": "«¿Una prueba? Llevo aquí colgado desde que zarpamos», responde. «Con el estómago vacío no recuerdo dónde guardo nada. Dadme algo de comer y os digo dónde está la bolsa antes de que toquéis un solo nudo». Deja caer la cabeza y espera, mientras las ramas pasan cada vez más cerca."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-atado-voz.mp3",
+   "id": "el-aliento-helado-4-escena-atado-voz",
+   "texto": "Os acercáis a la punta de la proa. Bajo el hueso largo, donde antes lo tapaba la cadena, un hombre encapuchado cuelga atado de pies y manos, con el vacío a su espalda. La nave baja hacia los pinos y las ramas pronto le pasarán rozando. «Soltadme», pide con mucha calma. «El amo me colgó antes de zarpar por quedarme con parte de su paga. Aún guardo algo, y lo reparto con quien me ayude»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-dama-bolsa.mp3",
+   "id": "el-aliento-helado-4-escena-dama-bolsa",
+   "texto": "La elfa os entrega la bolsita sin mirar lo que hay dentro. Son seis monedas de plata y oro, lo que su casa le dio para el camino. «Armaos bien», dice. Después se arrebuja en la capa, al abrigo de la ballesta, y vuelve a tararear muy bajo para que la dragona sepa que no está sola."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-dama-candado.mp3",
+   "id": "el-aliento-helado-4-escena-dama-candado",
+   "texto": "La elfa asiente y os acerca las muñecas. Las letras del candado de hueso forman una pregunta: «Estoy cuando todos calláis, y si decís mi nombre me rompéis. ¿Quién soy?». «El amo lo grabó para burlarse», susurra. «A mi voz no responde: tiene que decirlo otro. Y solo admite un intento. La última vez que un guardián probó, el hueso le mordió»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-dama-forzado.mp3",
+   "id": "el-aliento-helado-4-escena-dama-forzado",
+   "texto": "El candado de hueso salta en dos. La elfa se frota las muñecas, mira las marcas del golpe en su manga y os deja en la mano tres monedas de su casa, ni una más. «Por la intención», dice. Luego se arrebuja en la capa, al abrigo de la ballesta, y vuelve a tararear muy bajo, mirando hacia la proa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-dama-libre.mp3",
+   "id": "el-aliento-helado-4-escena-dama-libre",
+   "texto": "El candado se abre sin un ruido. La elfa se frota las muñecas y por primera vez sonríe. «Habéis sido corteses y listos. Estoy demasiado helada para pelear, pero puedo daros una cosa. Pedid solo una». Os muestra la bolsita de seda que esconde bajo la capa, el broche de plata que se la cierra y las yemas de sus dedos, que brillan como estrellas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-dama-lona.mp3",
+   "id": "el-aliento-helado-4-escena-dama-lona",
+   "texto": "Os acercáis agachados y levantáis una punta de la lona. Debajo hay una elfa de vestido regio, helada, encadenada al pie de la ballesta. Su casa vela desde siempre el sueño de la dragona, y la Hermandad la subió a bordo para que la amansara con su canto. Se negó, y ahí la han dejado. Cuelga de la cadena un candado de hueso con letras grabadas. Os mira con desconfianza: quiere saber quién pregunta."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-oro-boca.mp3",
+   "id": "el-aliento-helado-4-escena-oro-boca",
+   "texto": "Os arrimáis a la boca del tubo y tiráis un poco del paño. Alguien escondió ahí un hatillo a toda prisa. Dentro brilla un montón de monedas: casi todas llevan la calavera con cuernos y una escarcha que no se derrite, la paga helada del amo de la nave. Entre ellas hay unas pocas monedas corrientes, de las que usa la gente de la costa. El montón entero parece susurrar."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-paladin-adios.mp3",
+   "id": "el-aliento-helado-4-escena-paladin-adios",
+   "texto": "«Que la Forja os temple», murmura. Se acomoda otra vez en su barril con la maza al hombro y la tapa entornada, lo justo para ver las escaleras. No puede acompañaros, pero os despide con un gesto de la mano y se queda vigilando la popa, inmóvil como una estatua."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-paladin-barril.mp3",
+   "id": "el-aliento-helado-4-escena-paladin-barril",
+   "texto": "Os agacháis junto al barril. Un rollo de cuerda gruesa ha caído sobre la tapa y la ha dejado encajada a presión. «Si sois de los del hueso, ya podéis rezar», avisa desde dentro una voz grave, muy bajita. Alguien se subió a la nave igual que vosotros y no puede salir. Hay que levantar el peso y arrancar la tapa sin que cruja, porque cualquier golpe se oirá arriba."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-paladin-cobro.mp3",
+   "id": "el-aliento-helado-4-escena-paladin-cobro",
+   "texto": "El enano os mira como si hubierais escupido en un altar. «¿Se cobra por sacar a alguien de un barril?» Rebusca en la bolsa que lleva al cinto, os pone dos monedas en la mano y cierra el cordón con un nudo muy apretado. Luego se hunde en el barril, tira de la tapa y no vuelve a miraros."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-paladin-comida.mp3",
+   "id": "el-aliento-helado-4-escena-paladin-comida",
+   "texto": "Come en silencio, sin dejar caer una miga, y al terminar suspira como si volviera a ser persona. Desata de nuevo la bolsa. «La Forja devuelve cada pan», dice, y cuenta otras cuatro monedas en vuestra mano. Después se acomoda en el barril, maza al hombro, y deja la tapa entornada para vigilar la popa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-paladin-fuera.mp3",
+   "id": "el-aliento-helado-4-escena-paladin-fuera",
+   "texto": "La tapa sale sin una queja. De dentro asoma un enano de armadura brillante, encogido junto a su maza, con una rodilla hinchada. Os mide de arriba abajo antes de bajar la voz. La Hermandad saqueó las ofrendas de su templo y él se metió en un barril, allá en el llano, para recuperarlas. Con esa pierna y tanto hierro encima, no puede dar un paso sin despertar a toda la nave."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-paladin-jura.mp3",
+   "id": "el-aliento-helado-4-escena-paladin-jura",
+   "texto": "Escucha el juramento con los ojos cerrados y asiente. «Quien pelea por una causa justa no debe ir con la bolsa vacía». Os entrega cuatro monedas de las ofrendas. «Antes de despegar oí que arrastraban a alguien hacia las ballestas: una voz de mujer, muy altiva». Se frota la rodilla y mira vuestras mochilas. Lleva sin comer desde el llano."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-paladin-luego.mp3",
+   "id": "el-aliento-helado-4-escena-paladin-luego",
+   "texto": "«He esperado cosas peores», gruñe la voz desde dentro del barril. «Una vez velé tres noches seguidas de pie, y con la armadura puesta». Dejáis la tapa como está, con el rollo de cuerda encima para que nadie note nada, y os apartáis agachados. Podéis volver a por él."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-paladin-manos.mp3",
+   "id": "el-aliento-helado-4-escena-paladin-manos",
+   "texto": "El enano apoya sus manos anchas sobre vuestro herido y murmura una oración que apenas mueve el aire. Un calor de fragua pasa de la palma al pecho y cierra los cortes. Cuando termina, está pálido. Se acomoda otra vez en el barril, maza al hombro, y deja la tapa entornada para vigilar la popa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-paladin-pellizco.mp3",
+   "id": "el-aliento-helado-4-escena-paladin-pellizco",
+   "texto": "El aro de hierro salta y muerde los dedos de quien hacía palanca, que aguanta el grito apretando los dientes. De dentro asoma un enano de armadura brillante, con una rodilla hinchada. La Hermandad saqueó las ofrendas de su templo y él se metió en un barril, allá en el llano, para recuperarlas. Con esa pierna y tanto hierro encima, no puede dar un paso sin despertar a toda la nave."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-gancho-ala-73144218.mp3",
+   "id": "el-aliento-helado-4-gancho-ala-73144218",
+   "texto": "En la gran articulación del ala derecha se ve un nido de trapos y plumas rojas, el del pájaro que tumbasteis, y dentro algo brilla a cada sacudida."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-gancho-atado-2ad04c66.mp3",
+   "id": "el-aliento-helado-4-gancho-atado-2ad04c66",
+   "texto": "Allá en la proa, bajo el hueso largo, se agita un bulto atado que antes tapaba la cadena, y el viento os trae una voz que pide ayuda."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-gancho-atado-3a4d5a39.mp3",
+   "id": "el-aliento-helado-4-gancho-atado-3a4d5a39",
+   "texto": "Desde la punta de la proa, bajo el hueso largo por donde corría la cadena, llega una voz muy tranquila que pide que alguien le corte las cuerdas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-gancho-dama-4f85a876.mp3",
+   "id": "el-aliento-helado-4-gancho-dama-4f85a876",
+   "texto": "Junto a la ballesta alta de la izquierda hay una lona atada que se mueve contra el viento, y debajo alguien tararea muy bajito una canción dirigida a la dragona."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-gancho-oro-a9745401.mp3",
+   "id": "el-aliento-helado-4-gancho-oro-a9745401",
+   "texto": "En la boca del grueso tubo de hierro, entre las dos escaleras de popa, asoma la punta de un paño negro, y cada vaivén de la nave arranca un tintineo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-gancho-oro-bd16aa05.mp3",
+   "id": "el-aliento-helado-4-gancho-oro-bd16aa05",
+   "texto": "A vuestra espalda, en el grueso tubo de hierro de popa, asoma la punta de un paño negro, y cada vaivén de la nave arranca un tintineo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-gancho-paladin-f743958e.mp3",
+   "id": "el-aliento-helado-4-gancho-paladin-f743958e",
+   "texto": "En la esquina izquierda de la popa, un rollo de cuerda ha caído sobre uno de los barriles, y desde dentro alguien golpea la tapa muy flojito."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-abrir-sin-ruido-el-barril-atrapado-de-la-esquina-izquierda-de-popa.mp3",
+   "id": "el-aliento-helado-4-opcion-abrir-sin-ruido-el-barril-atrapado-de-la-esquina-izquierda-de-popa",
+   "texto": "Abrir sin ruido el barril atrapado de la esquina izquierda de popa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-compartir-con-el-una-comida.mp3",
+   "id": "el-aliento-helado-4-opcion-compartir-con-el-una-comida",
+   "texto": "Compartir con él una comida."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-decirle-que-se-ha-dado-con-su-escondite-del-tubo-de-popa.mp3",
+   "id": "el-aliento-helado-4-opcion-decirle-que-se-ha-dado-con-su-escondite-del-tubo-de-popa",
+   "texto": "Decirle que se ha dado con su escondite del tubo de popa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-desearle-suerte-y-seguir-adelante.mp3",
+   "id": "el-aliento-helado-4-opcion-desearle-suerte-y-seguir-adelante",
+   "texto": "Desearle suerte y seguir adelante."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-hacer-palanca-despacio-y-sacar-diez-o-menos.mp3",
+   "id": "el-aliento-helado-4-opcion-hacer-palanca-despacio-y-sacar-diez-o-menos",
+   "texto": "Hacer palanca despacio y sacar diez o menos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-hacer-palanca-despacio-y-sacar-once-o-mas.mp3",
+   "id": "el-aliento-helado-4-opcion-hacer-palanca-despacio-y-sacar-once-o-mas",
+   "texto": "Hacer palanca despacio y sacar once o más."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-ir-a-por-lo-que-brilla-en-el-nido-del-ala-derecha.mp3",
+   "id": "el-aliento-helado-4-opcion-ir-a-por-lo-que-brilla-en-el-nido-del-ala-derecha",
+   "texto": "Ir a por lo que brilla en el nido del ala derecha."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-jurarle-en-voz-baja-soltar-a-la-dragona.mp3",
+   "id": "el-aliento-helado-4-opcion-jurarle-en-voz-baja-soltar-a-la-dragona",
+   "texto": "Jurarle en voz baja soltar a la dragona."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-pedirle-algo-a-cambio-de-haberle-sacado.mp3",
+   "id": "el-aliento-helado-4-opcion-pedirle-algo-a-cambio-de-haberle-sacado",
+   "texto": "Pedirle algo a cambio de haberle sacado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-pedirle-paciencia-y-volver-luego.mp3",
+   "id": "el-aliento-helado-4-opcion-pedirle-paciencia-y-volver-luego",
+   "texto": "Pedirle paciencia y volver luego."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-pedirle-que-imponga-las-manos-a-un-herido.mp3",
+   "id": "el-aliento-helado-4-opcion-pedirle-que-imponga-las-manos-a-un-herido",
+   "texto": "Pedirle que imponga las manos a un herido."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-pregunta-que-haceis-antes-de-dejarle.mp3",
+   "id": "el-aliento-helado-4-pregunta-que-haceis-antes-de-dejarle",
+   "texto": "¿Qué hacéis antes de dejarle?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-pregunta-que-le-decis.mp3",
+   "id": "el-aliento-helado-4-pregunta-que-le-decis",
+   "texto": "¿Qué le decís?"
+  }
+ ]
 }

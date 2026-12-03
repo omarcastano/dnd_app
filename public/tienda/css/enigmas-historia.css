@@ -1,10 +1,10 @@
 /* Modo historia de los enigmas (abiertos desde el libro de campañas): la historia del capítulo sustituye a la cabecera
    de práctica, intentos del equipo como sellos de lacre, veredicto y el aspecto propio de cada enigma por [data-tema]:
-   libro (Cifrado), runas (Lights Out) y cristal (Hitori). */
+   libro (Cifrado), runas (Lights Out), cristal (Hitori) y polvora (Las cargas del cañón). */
 :where(#tab-puzzles) {
   /* Lo de la práctica sobra: la historia ya explica el enigma, y no hay rondas, pistas ni tableros nuevos */
   .modo-historia :is(.enigmas-barra, .enigmas-cabecera-practica, .puzzle-descripcion),
-  .modo-historia :is(#cipherRonda, #cipherPista, #cipherSiguiente, #cipherReset, #lightsNew, #hitoriNew) { display: none !important; }
+  .modo-historia :is(#cipherRonda, #cipherPista, #cipherSiguiente, #cipherReset, #lightsNew, #hitoriNew, #polvoraNew) { display: none !important; }
 
   /* El pergamino de la historia (lo pone mapas.js) se funde con la página del libro */
   .enigmas-libro .enigma-historia {
@@ -137,4 +137,16 @@
 }
 @media (prefers-reduced-motion: reduce) {
   :where(#tab-puzzles) { .modo-historia *, .modo-historia::after { animation: none !important; } }
+}
+
+/* ============ CARGAS DEL CAÑÓN → apuntes de tiza sobre la madera del armazón ============ */
+:where(#tab-puzzles) {
+  .modo-historia[data-tema="polvora"] .enigmas-mesa { background: repeating-linear-gradient(180deg, #4b321f 0 34px, #402a1a 34px 36px); border-radius: 8px; box-shadow: inset 0 0 40px rgba(0, 0, 0, .55); padding-left: 10px; padding-right: 10px; }
+  .modo-historia[data-tema="polvora"] .polvora-pistas li { background: rgba(20, 12, 6, .45); border: 1px dashed rgba(240, 232, 215, .4); }
+  .modo-historia[data-tema="polvora"] :is(.polvora-marcas, .polvora-rotulo, .polvora-libreta th) { color: #f0e8d7; }
+  .modo-historia[data-tema="polvora"] .polvora-humo i { color: #c9c4ba; }
+  .modo-historia[data-tema="polvora"] .polvora-chispa i { color: #ffb14a; }
+  .modo-historia[data-tema="polvora"] .polvora-elegir { border-color: rgba(240, 232, 215, .35); }
+  .modo-historia[data-tema="polvora"].historia-exito .polvora-hueco { border-color: #ffb14a; box-shadow: 0 0 16px #ffb14a; transition: box-shadow .6s; }
+  .modo-historia[data-tema="polvora"].historia-fallo .enigmas-mesa { filter: grayscale(.8) brightness(.65); transition: filter 1s; }
 }

@@ -250,3 +250,40 @@
     .puzzle-table { --celda: clamp(34px, calc((100vw - 90px) / var(--n, 5)), 56px); border-spacing: 3px; }
   }
 }
+
+/* Las cargas del cañón */
+:where(#tab-puzzles) {
+  .polvora-pistas { list-style: none; margin: 0 auto 14px; padding: 0; display: grid; gap: 8px; max-width: 560px; }
+  .polvora-pistas li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 7px 10px; border: 1px dashed var(--enigmas-raya); border-radius: 6px; background: var(--enigmas-hoja); }
+  .polvora-fila, .polvora-carga, .polvora-sacos { display: flex; gap: 6px; }
+  .polvora-saco { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 45% 45% 40% 40%; background: var(--saco); color: var(--tinta); box-shadow: inset 0 -5px 8px rgba(0, 0, 0, .3), 0 1px 3px rgba(40, 20, 5, .45); line-height: 1; }
+  .polvora-saco b { font-family: var(--fuente-encabezado); font-size: 1.05rem; }
+  .polvora-saco small { font-size: .58rem; }
+  .polvora-marcas { display: flex; gap: 10px; font-family: var(--fuente-encabezado); font-size: .9rem; color: var(--enigmas-titulo); white-space: nowrap; }
+  .polvora-chispa i { color: #c0521a; }
+  .polvora-humo i { color: #6b6660; }
+  .polvora-rotulo { text-align: center; margin: 12px 0 6px; font-style: italic; color: var(--enigmas-tinta-suave); }
+  .polvora-carga, .polvora-sacos { justify-content: center; flex-wrap: wrap; margin-bottom: 10px; }
+  .polvora-hueco, .polvora-elegir { display: grid; place-items: center; width: 56px; height: 56px; padding: 0; cursor: pointer; border-radius: 50%; }
+  .polvora-hueco { background: radial-gradient(circle, #14100d 55%, #4a3a2a); border: 2px solid #7a5a32; color: #c9b08a; }
+  .polvora-hueco em { font-style: normal; font-family: var(--fuente-encabezado); }
+  .polvora-elegir { background: transparent; border: 1px solid var(--enigmas-raya); }
+  .polvora-elegir:disabled { opacity: .25; cursor: default; }
+  .polvora-libreta { margin: 0 auto; border-collapse: collapse; }
+  .polvora-libreta th { font-weight: 600; font-size: .85rem; padding: 2px 6px; text-align: right; color: var(--enigmas-tinta-suave); }
+  .polvora-libreta td { padding: 1px; }
+  .polvora-nota { width: 34px; height: 30px; cursor: pointer; background: var(--enigmas-hoja); border: 1px solid var(--enigmas-raya); border-radius: 4px; color: var(--enigmas-tinta); font-size: 1rem; }
+  .polvora-nota.n1 { color: #a32020; }
+  .polvora-nota.n2 { background: #dfeacb; color: #2f5a16; }
+}
+
+@media (max-width: 600px) {
+  :where(#tab-puzzles) {
+    .polvora-saco { width: 40px; height: 40px; }
+    .polvora-saco small { font-size: .52rem; }
+    .polvora-fila, .polvora-carga, .polvora-sacos { gap: 4px; }
+    .polvora-hueco, .polvora-elegir { width: 48px; height: 48px; }
+    .polvora-pistas li { justify-content: center; }
+    .polvora-nota { width: 30px; }
+  }
+}

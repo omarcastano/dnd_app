@@ -51,6 +51,8 @@ for f, (y0, y1) in enumerate([(0, 40), (30, 70), (60, 100)]):
 if "escenas" in e:
     img = im.copy(); d = ImageDraw.Draw(img)
     puntos = [(sid, s["x"], s["y"], (255, 200, 0)) for sid, s in e["escenas"].items() if "x" in s]
+    puntos += [(f"EV {k}", v["x"], v["y"], (60, 220, 140)) for k, v in e.get("eventos", {}).items()]
+    puntos += [(f"COFRE {c.get('id', '')} {c.get('nivel', '')}", c["x"], c["y"], (255, 80, 80)) for c in e.get("cofres", [])]
     for k in ("entrada", "salida"):
         if e.get("plano", {}).get(k): puntos.append((k.upper(), e["plano"][k]["x"], e["plano"][k]["y"], (0, 255, 120)))
     for sid, x, y, col in puntos:

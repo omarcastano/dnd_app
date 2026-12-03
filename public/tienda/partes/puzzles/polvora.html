@@ -1,0 +1,29 @@
+<div id="view-polvora" class="puzzle-view">
+  <div class="enigmas-barra"><button type="button" class="enigmas-boton secundario" data-cerrar-puzzle><i class="fa-solid fa-arrow-left"></i> Todos los enigmas</button></div>
+  <header class="enigmas-encabezado enigmas-cabecera-practica">
+    <p class="enigmas-antetitulo">Práctica · Difícil · 5 de 7 saquitos · solución única</p>
+    <h3 class="enigmas-titulo">Las cargas del cañón</h3>
+  </header>
+  <div class="puzzle-descripcion">
+    <p>La carga buena son <strong>cinco saquitos distintos</strong>, de los siete que hay, en un orden exacto. Deducidla con los apuntes de tiza.</p>
+    <ul>
+      <li><strong>Chispa</strong>: cuántos saquitos de esa carga son buenos y están en su sitio.</li>
+      <li><strong>Humo</strong>: cuántos son buenos pero están en otro sitio.</li>
+      <li>La tiza no dice cuáles son. Usad la libreta para ir descartando.</li>
+    </ul>
+  </div>
+  <div class="enigmas-mesa">
+    <ol id="polvoraPistas" class="polvora-pistas"></ol>
+    <p class="polvora-rotulo">La boca del cañón</p>
+    <div id="polvoraCarga" class="polvora-carga"></div>
+    <div id="polvoraSacos" class="polvora-sacos"></div>
+    <p class="polvora-rotulo">Libreta: tocad para marcar ✗ (no va ahí) o ✓ (va ahí)</p>
+    <table id="polvoraLibreta" class="polvora-libreta"></table>
+  </div>
+  <div class="puzzle-actions">
+    <button type="button" class="enigmas-boton" id="polvoraCheck"><i class="fa-solid fa-fire"></i> ¡Fuego!</button>
+    <button type="button" class="enigmas-boton secundario" id="polvoraReset"><i class="fa-solid fa-arrow-rotate-left"></i> Vaciar el cañón</button>
+    <button type="button" class="enigmas-boton secundario" id="polvoraNew"><i class="fa-solid fa-shuffle"></i> Otra carga</button>
+  </div>
+  <div class="puzzle-message" id="polvoraMessage"></div>
+</div>

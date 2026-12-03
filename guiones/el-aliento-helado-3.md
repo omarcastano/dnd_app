@@ -1,14 +1,14 @@
 <!-- GENERADO con `make guiones` desde public/mapas/guiones/el-aliento-helado-3.json. NO EDITAR: los cambios se hacen en el JSON. -->
-# El Aliento Helado · Capítulo III: El Cristal de la Escarcha
+# El Aliento Helado · Capítulo III: El valle del cristal
 
 > **Fuente única:** `public/mapas/guiones/el-aliento-helado-3.json` (la app la carga tal cual). Esquema y flujo de trabajo: `guiones/LEEME.md`.
 > Mapa: `public/mapas/imagenes/estribaciones.webp` · Validar: `make validar-guion CAMPANA=el-aliento-helado CAPITULO=3`
 
-**Objetivo:** Seguir el camino del mapa de la Hermandad por las estribaciones hasta el cristal azul, descubrir dónde baja la nave de hueso y abrirse paso hasta el paso del este.
+**Objetivo:** Cruzar el valle de oeste a este siguiendo el mapa de la Hermandad, para alcanzar el lugar donde carga la nave de hueso.
 
-**Cómo es el mapa:** Ladera nevada de las estribaciones vista desde arriba, partida por riscos de roca oscura. Un arroyo de agua azul, con los bordes helados, baja del norte y cruza el mapa haciendo una S: arriba corre por x≈33-42 y allí el agua salta blanca y rápida entre piedras (y≈12-17); entre y≈20 y y≈55 corre hondo por x≈25-38; luego tuerce al sudeste hasta x≈45 en el borde sur. Entre y≈70 y y≈80 (x≈40-46) el agua corre baja y blanca sobre piedras planas: es el único sitio por donde se puede vadear. OESTE DEL ARROYO: arriba, un risco largo (y≈10-17) con nieve al norte; debajo, el prado por donde se entra (x≈0-25, y≈18-40), con una roca suelta. El prado lo cierra al sur otro risco (de x≈3 y≈40 a x≈25 y≈50), que baja luego junto al arroyo (x≈24-30, y≈50-65) y vuelve al oeste (y≈72-77): encierra una hondonada con pinos, a la que se baja por unos escalones viejos casi borrados (x≈10, y≈46). Entre el brazo este de ese risco y el arroyo queda una franja estrecha de nieve (x≈29-33, y≈48-65): el paso estrecho, el único camino del prado hacia el sur. Al sur, una llanura abierta de nieve (x≈0-35, y≈78-100), donde está la pala tirada y el cofre enterrado (x≈14, y≈90), y un círculo de roca con pinos junto al arroyo (x≈28-40, y≈72-100). ESTE DEL ARROYO: junto al vado, en la orilla este, una roca con matas donde crecen los hongos rojos (x≈52, y≈77). Una franja estrecha de orilla (x≈35-42, y≈20-55) sube al norte entre el arroyo y una cresta curva en forma de herradura (de x≈40 y≈22 baja hasta y≈47 y sigue al este como el risco largo, y≈40-47, hasta x≈88). Arriba, al norte, nieve abierta (x≈40-60, y≈0-30) con dos piedras redondas cubiertas de hongos morados (x≈47 y≈3 y x≈48 y≈10). Dentro de la herradura, abierta al norte y al este, la hondonada del cristal (x≈42-60, y≈30-45): dos pinos y, junto a ellos, el cristal azul medio hundido en la nieve (x≈52, y≈41). Al este de la hondonada sigue una franja alta de nieve (y≈28-40) entre el risco largo y la meseta de roca del noreste (x≈62-97, y≈5-28, cerrada por roca). El risco largo acaba al este (x≈82-90, y≈40-50) entre pinos, alto sobre el camino de salida: es donde espera la emboscada final. Por debajo del risco largo, la terraza de en medio (y≈47-58), cerrada al este por pinos y rocas, y una cresta baja (de x≈53 y≈60 a x≈82 y≈62). Al sur de la cresta baja, el valle: una piedra redonda (x≈55, y≈67) y un pasillo de nieve (x≈55-80, y≈62-70) entre la cresta baja y un gran círculo de roca con pinos (x≈60-78, y≈70-95): ahí espera el porteador. Al sudeste, fuera del círculo, una roca grande y redonda (x≈80, y≈77) y nieve abierta hasta la pared de roca del borde este (x≈93-100, y≈65-100); al pie de esa pared, el cuerpo envuelto en sábanas (x≈87, y≈88). SALIDA: borde este (x≈97, y≈61), un paso entre los pinos del final del risco largo y la pared de roca. QUÉ SE VE: desde el risco del norte, todo el valle (el vado, un destello azul dentro de la herradura, el valle del este), pero no lo que hay encima del risco del sur del prado; desde el vado no se ve el cristal (lo tapa la herradura) ni el cuerpo (lo tapa el círculo de roca con pinos); el cuerpo se ve desde el pasillo del porteador, al este del círculo.
+**Cómo es el mapa:** Valle nevado visto desde arriba. Un riachuelo de agua azul, poco hondo (se cruza caminando), baja de norte a sur haciendo curvas. OESTE: se entra por un prado (izquierda, arriba); al sur del prado hay un acantilado desde cuyo borde saltan las bestias. Entre ese acantilado y el agua la orilla se estrecha: es el paso que guarda el Paquidermo. Desde el prado se puede cruzar al norte (hongos morados y cristal) sin pelear; para ir al sur hay que vencerlo. Abajo a la izquierda, un llano de nieve con la pala y el cofre enterrado. ESTE DEL RIACHUELO: arriba, junto al agua, los hongos morados. Un acantilado curvo en forma de C rodea el centro; por su punta norte se llega al cristal azul, cerca de dos pinos. Abajo, junto al agua, los hongos rojos. Entre los acantilados del centro y las peñas del sur corre hacia el este el paso que lleva a la SALIDA (derecha, un poco abajo del centro). Abajo a la derecha, un rincón entre peñas con el cuerpo amortajado. Sobre la salida, al norte, el acantilado desde el que saltan las últimas bestias. Solo en los eventos opcionales: un cajón de la Hermandad al norte del prado; el campamento de los centinelas, con un jabalí atado, en lo alto del acantilado del oeste; un goblin escondido al este de los dos pinos y, unos pasos más allá, los restos enterrados de una cabaña quemada; al pie de la peña del suroeste, una herrera encadenada a su fragua, con un cofre en lo alto de la peña; un tocón con monedas y huellas descalzas a la entrada del paso del este, y una arquera herida sobre la roca redonda del sudeste.
 
-**Escena inicial:** `llegada` · **Escenas:** 30 · **Combates:** 7 escenas de combate (cada camino pasa por 4)
+**Escena inicial:** `llegada` · **Escenas:** 18 · **Combates:** 4 escenas de combate (cada camino pasa por 4)
 
 ## Marcas (estado del grupo)
 
@@ -16,25 +16,23 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 
 | Marca | La ponen | Se muestra al máster |
 |---|---|---|
-| `emboscada` | `emboscada-prado`, `emboscada-hondonada` | Ya los atacaron los centinelas del risco |
-| `paso-abierto` | `paso-frente`, `paso-risco` | El paso estrecho está libre: pueden ir al sur y al vado |
-| `cofre-secreto` | `cofre` | Desenterraron el cofre secreto: en la taberna abren un cofre más de nivel 3 |
-| `hongos-rojos-comidos` | `hongos-rojos` | — |
-| `vision` | `cristal-resuelto`, `cristal-sangre` | El cristal les mostró dónde baja la nave de hueso |
-| `paso-libre` | `paquidermo-frente`, `paquidermo-cresta` | El porteador ha caído: el camino del este está libre |
-| `maldito` | `espada-cogida` | Un héroe lleva la espada maldita: −2 de vida máxima para siempre |
-| `emboscada-final` | `emboscada-final` | Vencieron la emboscada del paso del este: pueden salir |
+| `cristal-hecho` | `cristal-resuelto`, `cristal-fallado` | — |
+| `vision` | `cristal-resuelto` | El cristal les mostró la nave de hueso |
+| `cofre-abierto` | `cofre` | Desenterraron el cofre de la pala (nivel 3) |
+| `paso-libre` | `este` | El paso del este está libre |
+| `maldito` | `espada-tomada` | Un héroe lleva la espada maldita: −2 de vida máxima para siempre |
 
 ## Personajes
 
-- **Vórtiga** (villano): Gárgola de roca agrietada con alas y cuernos que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No aparece: hablan de ella los guardianes («la señora de piedra»), su voz en el cristal y la orden sellada del emisario. *Qué sabe:* Que alguien apagó su faro. Deja sus órdenes en el cristal de las estribaciones y manda su nave a recoger los barriles del rellano.
-- **Velgrima** (víctima): Dragona blanca de los glaciares, encadenada con hielo azul a la voluntad de Vórtiga. *Cómo interpretarlo:* No aparece: el trozo de hielo del faro se enfría al acercarse al cristal, que está hecho de la misma magia. *Qué sabe:* Nada que cuente.
-- **Los centinelas del risco** (enemigo): Dos Humanos Corrompidos de la Hermandad del Hueso que vigilan la entrada de las estribaciones desde lo alto del risco del sur del prado. *Cómo interpretarlo:* No hablan: saltan desde el risco sin aviso y luchan en silencio, con el yelmo cerrado. *Qué sabe:* Llevan el broche de la gárgola de Vórtiga y un trozo del mismo mapa que los héroes: guardan el camino al cristal.
-- **Los guardianes del paso** (enemigo): Un Coloso Calvo y un Enano Corrompido de la Hermandad: cierran el paso estrecho entre el risco y el arroyo, el único camino del prado hacia el sur. *Cómo interpretarlo:* El enano habla por los dos, gruñón y orgulloso: «Por aquí solo pasa la Hermandad». El coloso se ríe y se hace crujir los nudillos. *Qué sabe:* Que más allá del vado hay un cristal donde la señora de piedra deja sus órdenes, y que nadie de fuera lo puede leer.
-- **El porteador** (enemigo): Paquidermo Acorazado de la Hermandad: carga barriles por el pasillo del valle hacia el paso del este, donde los recoge la nave de hueso. *Cómo interpretarlo:* Lento y obediente; resopla por la trompa y repite su orden: «Barriles al paso. Antes de la nave». *Qué sabe:* Que la nave baja mañana al anochecer. Lleva una tablilla con una raya por cada barril llevado al otro lado del paso.
-- **El caballero amortajado** (neutral): Un caballero que plantó cara a la Hermandad hace años. Lo envolvieron en sábanas y lo dejaron al pie de la pared del este como aviso; Vórtiga maldijo su espada. *Cómo interpretarlo:* Solo es una voz fría y cansada que sale de las sábanas. Avisa de la maldición sin mentir y agradece que lo dejen en paz. *Qué sabe:* Que quien empuñe su espada cargará con el frío de la gárgola para siempre.
-- **El emisario** (enemigo): Devorador de Mentes que la nave de hueso dejó aquí en su último viaje. Con la Bruja Cazacráneos guarda el paso del este desde lo alto del risco largo. *Cómo interpretarlo:* No mueve la boca: su voz suena dentro de las cabezas. Repite en voz alta lo que los héroes piensan. *Qué sabe:* La orden de Vórtiga: mañana al anochecer la nave baja sobre el rellano del otro lado del paso y sube los barriles con cuerdas.
-- **La bruja** (enemigo): Bruja Cazacráneos que acompaña al emisario: espera con él encima del risco largo. *Cómo interpretarlo:* Ríe y canta todo el tiempo; quiere vuestras calaveras para su cinto. *Qué sabe:* Que Vórtiga ya sabe quiénes son desde lo del faro.
+- **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No aparece: solo se le oye en el cristal, con voz hueca. *Qué sabe:* Manda sus órdenes por el cristal azul. Su nave de hueso carga al este del valle y parte mañana al anochecer.
+- **Los centinelas del acantilado** (Humano y Enano Corrompidos): Vigías de la Hermandad apostados sobre el prado. *Cómo interpretarlo:* El enano se burla: «llegáis tarde». *Qué sabe:* La nave baja mañana al anochecer, al otro lado del valle.
+- **El guardián del riachuelo** (Paquidermo Acorazado): Guarda el paso del agua para la Hermandad. *Cómo interpretarlo:* No habla: resopla, brama y golpea el agua. *Qué sabe:* Nada que cuente.
+- **Los que cierran el paso** (Coloso Calvo y Enano Corrompido): Cierran el único camino hacia la salida. *Cómo interpretarlo:* El coloso ríe; el enano maldice. *Qué sabe:* Nada que cuente.
+- **La bruja y el de los tentáculos** (Bruja Cazacráneos y Devorador de Mentes): La última guardia, apostada sobre la salida. *Cómo interpretarlo:* Ella canta entre dientes y grita; él no pronuncia palabra. *Qué sabe:* Tienen orden de que nadie cruce antes de que la nave parta.
+- **Gruñón el Jabalí** (PNJ): Guerrero jabalí que la Hermandad cazó con un cajón de cebo para cargar barriles hasta la nave; sigue atado en el campamento de los centinelas. *Cómo interpretarlo:* Brama y embiste antes de pensar; muy susceptible y sentimental con su abuela. *Qué sabe:* Que el cajón del prado es una trampa, dónde escondían la paga los centinelas y que la llave del grillete de la herrera colgaba del poste.
+- **Pimpo el Erudito** (PNJ): Goblin cronista que entró en el valle para apuntar cómo carga la nave de hueso y lleva dos días escondido al este de los dos pinos. *Cómo interpretarlo:* Susurra, desconfía de todos y lo apunta todo; solo se fía de quien piensa. *Qué sabe:* Que la Hermandad enterró una caja bajo las tablas de una cabaña, la quemó encima y vendrá a por ella mañana.
+- **Hilda Yunquefuerte** (PNJ): Herrera enana secuestrada por la Hermandad para remachar cadenas para la nave; está presa a su yunque al pie de la peña del suroeste. *Cómo interpretarlo:* Seca, orgullosa y práctica: nada gratis, pero cumple lo que promete. *Qué sabe:* Que en lo alto de la peña izaban la caja de la paga y que una arquera venía detrás de su trineo.
+- **Zafira la Arquera** (PNJ): Arquera tiefling que siguió el trineo de la herrera, tumbó al que llevaba la paga a la nave y quedó tirada en la roca del sudeste con el tobillo destrozado. *Cómo interpretarlo:* Desconfiada y cortante, aguantando el dolor; respeta a quien cumple. *Qué sabe:* Que la bolsa del que llevaba la paga quedó bajo la nieve, al pie de la roca.
 
 ## Diagrama
 
@@ -42,208 +40,213 @@ Flecha continua = opción (con su condición); discontinua = `sigue` (sin elecci
 
 ```mermaid
 flowchart TD
-  llegada["El camino del mapa"]
-  orilla["El arroyo"]
-  risco_norte["Desde el risco del norte"]
-  emboscada_prado(["⚔ Los centinelas del risco"])
-  emboscada_hondonada(["⚔ Saltan desde el risco"])
-  paso_estrecho["Los guardianes del paso"]
-  paso_frente(["⚔ A golpes por el paso"])
-  paso_risco(["⚔ Desde lo alto"])
-  llanura["Al sur del paso"]
-  pala["La pala tirada"]
-  cofre["El cofre enterrado"]
-  vado["El vado"]
-  vado_vuelta["Otra vez el vado"]
-  hongos_rojos["Los hongos rojos"]
-  cristal["El cristal del mapa"]
-  cristal_golpes["Ni un rasguño"]
+  llegada(["⚔ El valle de la escarcha"])
+  paquidermo(["⚔ El guardián del riachuelo"])
+  hongos_morados["Hongos morados"]
+  morados_comidos["Un sabor amargo"]
+  cristal["El cristal azul"]
   cristal_runas{{"🧩 Las runas del cristal"}}
-  cristal_resuelto["Lo que guarda el cristal"]
-  cristal_sangre["La ofrenda de sangre"]
-  hongos_morados["Los hongos morados"]
-  hongos_morados_comidos["Un sabor dulce"]
-  camino_este["El porteador"]
-  paquidermo_frente(["⚔ Colmillos y trompa"])
-  paquidermo_cresta(["⚔ Desde la cresta baja"])
+  cristal_resuelto["La voz del cristal"]
+  cristal_fallado["El cristal calla"]
+  hongos_rojos["Hongos rojos"]
+  rojos_comidos["Calor en el cuerpo"]
+  pala["Una pala en la nieve"]
+  cofre["El cofre enterrado"]
+  este(["⚔ Los que cierran el paso"])
   cuerpo["El cuerpo envuelto"]
-  cuerpo_abierto["La espada maldita"]
-  espada_cogida["El frío de la gárgola"]
-  espada_dejada["En paz"]
-  emboscada_final(["⚔ La emboscada del paso"])
-  fin((" Rumbo a la nave "))
-  llegada -->|"Seguimos el camino del mapa, orilla abaj [salvo emboscada]"| emboscada_prado
-  llegada -->|"Bajamos a la hondonada por los escalones [salvo emboscada]"| emboscada_hondonada
-  llegada -->|"Bajamos por la orilla hasta el paso estr [si emboscada; salvo paso-abierto]"| paso_estrecho
-  llegada -->|"Vamos al sur, hacia la llanura y el vado [si paso-abierto]"| llanura
-  llegada -->|"Nos acercamos a la orilla a mirar el arr [salvo orilla]"| orilla
-  llegada -->|"Subimos al risco del norte a mirar el va [salvo risco-norte]"| risco_norte
-  orilla -->|"Seguimos el camino del mapa, orilla abaj [salvo emboscada]"| emboscada_prado
-  orilla -->|"Bajamos a la hondonada por los escalones [salvo emboscada]"| emboscada_hondonada
-  orilla -->|"Bajamos por la orilla hasta el paso estr [si emboscada; salvo paso-abierto]"| paso_estrecho
-  orilla -->|"Vamos al sur, hacia la llanura y el vado [si paso-abierto]"| llanura
-  orilla -->|"Nos acercamos a la orilla a mirar el arr [salvo orilla]"| orilla
-  orilla -->|"Subimos al risco del norte a mirar el va [salvo risco-norte]"| risco_norte
-  risco_norte -->|"Seguimos el camino del mapa, orilla abaj [salvo emboscada]"| emboscada_prado
-  risco_norte -->|"Bajamos a la hondonada por los escalones [salvo emboscada]"| emboscada_hondonada
-  risco_norte -->|"Bajamos por la orilla hasta el paso estr [si emboscada; salvo paso-abierto]"| paso_estrecho
-  risco_norte -->|"Vamos al sur, hacia la llanura y el vado [si paso-abierto]"| llanura
-  risco_norte -->|"Nos acercamos a la orilla a mirar el arr [salvo orilla]"| orilla
-  risco_norte -->|"Subimos al risco del norte a mirar el va [salvo risco-norte]"| risco_norte
-  emboscada_prado -->|"Seguimos el camino del mapa, orilla abaj [salvo emboscada]"| emboscada_prado
-  emboscada_prado -->|"Bajamos a la hondonada por los escalones [salvo emboscada]"| emboscada_hondonada
-  emboscada_prado -->|"Bajamos por la orilla hasta el paso estr [si emboscada; salvo paso-abierto]"| paso_estrecho
-  emboscada_prado -->|"Vamos al sur, hacia la llanura y el vado [si paso-abierto]"| llanura
-  emboscada_prado -->|"Nos acercamos a la orilla a mirar el arr [salvo orilla]"| orilla
-  emboscada_prado -->|"Subimos al risco del norte a mirar el va [salvo risco-norte]"| risco_norte
-  emboscada_hondonada -->|"Seguimos el camino del mapa, orilla abaj [salvo emboscada]"| emboscada_prado
-  emboscada_hondonada -->|"Bajamos a la hondonada por los escalones [salvo emboscada]"| emboscada_hondonada
-  emboscada_hondonada -->|"Bajamos por la orilla hasta el paso estr [si emboscada; salvo paso-abierto]"| paso_estrecho
-  emboscada_hondonada -->|"Vamos al sur, hacia la llanura y el vado [si paso-abierto]"| llanura
-  emboscada_hondonada -->|"Nos acercamos a la orilla a mirar el arr [salvo orilla]"| orilla
-  emboscada_hondonada -->|"Subimos al risco del norte a mirar el va [salvo risco-norte]"| risco_norte
-  paso_estrecho -->|"Los atacamos de frente"| paso_frente
-  paso_estrecho -->|"Subimos al risco y les caemos encima"| paso_risco
-  paso_frente -->|"Vamos a ver la pala tirada en la nieve [salvo pala]"| pala
-  paso_frente -->|"Cruzamos el arroyo por donde corre bajo"| vado
-  paso_frente -->|"Volvemos al prado a mirar el arroyo de c [salvo orilla]"| orilla
-  paso_frente -->|"Volvemos al prado y subimos al risco del [salvo risco-norte]"| risco_norte
-  paso_risco -->|"Vamos a ver la pala tirada en la nieve [salvo pala]"| pala
-  paso_risco -->|"Cruzamos el arroyo por donde corre bajo"| vado
-  paso_risco -->|"Volvemos al prado a mirar el arroyo de c [salvo orilla]"| orilla
-  paso_risco -->|"Volvemos al prado y subimos al risco del [salvo risco-norte]"| risco_norte
-  llanura -->|"Vamos a ver la pala tirada en la nieve [salvo pala]"| pala
-  llanura -->|"Cruzamos el arroyo por donde corre bajo"| vado
-  llanura -->|"Volvemos al prado a mirar el arroyo de c [salvo orilla]"| orilla
-  llanura -->|"Volvemos al prado y subimos al risco del [salvo risco-norte]"| risco_norte
-  pala -->|"Cavamos con la pala"| cofre
-  pala -->|"Vamos a ver la pala tirada en la nieve [salvo pala]"| pala
-  pala -->|"Cruzamos el arroyo por donde corre bajo"| vado
-  pala -->|"Volvemos al prado a mirar el arroyo de c [salvo orilla]"| orilla
-  pala -->|"Volvemos al prado y subimos al risco del [salvo risco-norte]"| risco_norte
-  cofre -->|"Vamos a ver la pala tirada en la nieve [salvo pala]"| pala
-  cofre -->|"Cruzamos el arroyo por donde corre bajo"| vado
-  cofre -->|"Volvemos al prado a mirar el arroyo de c [salvo orilla]"| orilla
-  cofre -->|"Volvemos al prado y subimos al risco del [salvo risco-norte]"| risco_norte
-  vado -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  vado -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  vado -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  vado -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  vado -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  vado -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  vado -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  vado -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  vado_vuelta -->|"Vamos a ver la pala tirada en la nieve [salvo pala]"| pala
-  vado_vuelta -->|"Cruzamos el arroyo por donde corre bajo"| vado
-  vado_vuelta -->|"Volvemos al prado a mirar el arroyo de c [salvo orilla]"| orilla
-  vado_vuelta -->|"Volvemos al prado y subimos al risco del [salvo risco-norte]"| risco_norte
-  hongos_rojos -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  hongos_rojos -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  hongos_rojos -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  hongos_rojos -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  hongos_rojos -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  hongos_rojos -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  hongos_rojos -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  hongos_rojos -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  cristal -->|"Estudiamos las runas"| cristal_runas
-  cristal -->|"Lo rompemos a golpes"| cristal_golpes
-  cristal_golpes -.-> cristal_runas
+  cuerpo_abierto["El acero maldito"]
+  espada_tomada["El precio del acero"]
+  salida(["⚔ Emboscada en la salida"])
+  fin((" Fuera del valle "))
+  llegada -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  llegada -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  llegada -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  llegada -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  llegada -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  llegada -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  llegada -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  llegada -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  llegada -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  llegada -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  llegada -->|"Salimos del valle [si salida]"| fin
+  paquidermo -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  paquidermo -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  paquidermo -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  paquidermo -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  paquidermo -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  paquidermo -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  paquidermo -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  paquidermo -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  paquidermo -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  paquidermo -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  paquidermo -->|"Salimos del valle [si salida]"| fin
+  hongos_morados -->|"Los probamos"| morados_comidos
+  hongos_morados -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  hongos_morados -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  hongos_morados -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  hongos_morados -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  hongos_morados -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  hongos_morados -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  hongos_morados -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  hongos_morados -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  hongos_morados -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  hongos_morados -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  hongos_morados -->|"Salimos del valle [si salida]"| fin
+  morados_comidos -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  morados_comidos -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  morados_comidos -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  morados_comidos -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  morados_comidos -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  morados_comidos -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  morados_comidos -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  morados_comidos -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  morados_comidos -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  morados_comidos -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  morados_comidos -->|"Salimos del valle [si salida]"| fin
+  cristal -->|"Intentamos leer las runas"| cristal_runas
+  cristal -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  cristal -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  cristal -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  cristal -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  cristal -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  cristal -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  cristal -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  cristal -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  cristal -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  cristal -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  cristal -->|"Salimos del valle [si salida]"| fin
   cristal_runas -->|"Sí: el cristal se aclara"| cristal_resuelto
-  cristal_runas -->|"No: no hemos sabido leerlo"| cristal_sangre
-  cristal_resuelto -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  cristal_resuelto -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  cristal_resuelto -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  cristal_resuelto -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  cristal_resuelto -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  cristal_resuelto -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  cristal_resuelto -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  cristal_resuelto -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  cristal_sangre -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  cristal_sangre -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  cristal_sangre -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  cristal_sangre -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  cristal_sangre -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  cristal_sangre -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  cristal_sangre -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  cristal_sangre -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  hongos_morados -->|"Sí, los probamos"| hongos_morados_comidos
-  hongos_morados -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  hongos_morados -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  hongos_morados -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  hongos_morados -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  hongos_morados -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  hongos_morados -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  hongos_morados -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  hongos_morados -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  hongos_morados_comidos -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  hongos_morados_comidos -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  hongos_morados_comidos -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  hongos_morados_comidos -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  hongos_morados_comidos -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  hongos_morados_comidos -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  hongos_morados_comidos -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  hongos_morados_comidos -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  camino_este -->|"Lo atacamos de frente"| paquidermo_frente
-  camino_este -->|"Subimos a la cresta baja y le caemos enc"| paquidermo_cresta
-  paquidermo_frente -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  paquidermo_frente -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  paquidermo_frente -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  paquidermo_frente -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  paquidermo_frente -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  paquidermo_frente -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  paquidermo_frente -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  paquidermo_frente -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  paquidermo_cresta -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  paquidermo_cresta -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  paquidermo_cresta -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  paquidermo_cresta -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  paquidermo_cresta -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  paquidermo_cresta -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  paquidermo_cresta -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  paquidermo_cresta -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  cuerpo -->|"Lo desenvolvemos"| cuerpo_abierto
-  cuerpo -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  cuerpo -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  cuerpo -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  cuerpo -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  cuerpo -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  cuerpo -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  cuerpo -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  cuerpo -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  cuerpo_abierto -->|"Sí, uno de nosotros la coge"| espada_cogida
-  cuerpo_abierto -->|"No, la dejamos con su dueño"| espada_dejada
-  espada_cogida -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  espada_cogida -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  espada_cogida -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  espada_cogida -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  espada_cogida -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  espada_cogida -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  espada_cogida -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  espada_cogida -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  espada_dejada -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  espada_dejada -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  espada_dejada -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  espada_dejada -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  espada_dejada -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  espada_dejada -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  espada_dejada -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  espada_dejada -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  emboscada_final -->|"Probamos los hongos rojos de la roca [salvo hongos-rojos-comidos]"| hongos_rojos
-  emboscada_final -->|"Subimos por la orilla hasta el cristal d [salvo vision]"| cristal
-  emboscada_final -->|"Vamos a ver los hongos morados del norte [si vision; salvo hongos-morados]"| hongos_morados
-  emboscada_final -->|"Seguimos las huellas hacia el este, por  [salvo paso-libre]"| camino_este
-  emboscada_final -->|"Vamos a ver el cuerpo envuelto en sábana [si paso-libre; salvo cuerpo]"| cuerpo
-  emboscada_final -->|"Vamos hacia el paso del este, a salir de [si vision y paso-libre; salvo emboscada-final]"| emboscada_final
-  emboscada_final -->|"Nos asomamos al paso del este y volvemos [si emboscada-final]"| fin
-  emboscada_final -->|"Volvemos a cruzar el arroyo para ver la  [salvo pala o vado-vuelta]"| vado_vuelta
-  class emboscada_prado combate
-  class emboscada_hondonada combate
-  class paso_frente combate
-  class paso_risco combate
+  cristal_runas -->|"No: el cristal se ha cerrado"| cristal_fallado
+  cristal_resuelto -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  cristal_resuelto -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  cristal_resuelto -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  cristal_resuelto -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  cristal_resuelto -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  cristal_resuelto -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  cristal_resuelto -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  cristal_resuelto -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  cristal_resuelto -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  cristal_resuelto -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  cristal_resuelto -->|"Salimos del valle [si salida]"| fin
+  cristal_fallado -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  cristal_fallado -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  cristal_fallado -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  cristal_fallado -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  cristal_fallado -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  cristal_fallado -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  cristal_fallado -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  cristal_fallado -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  cristal_fallado -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  cristal_fallado -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  cristal_fallado -->|"Salimos del valle [si salida]"| fin
+  hongos_rojos -->|"Los probamos"| rojos_comidos
+  hongos_rojos -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  hongos_rojos -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  hongos_rojos -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  hongos_rojos -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  hongos_rojos -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  hongos_rojos -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  hongos_rojos -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  hongos_rojos -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  hongos_rojos -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  hongos_rojos -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  hongos_rojos -->|"Salimos del valle [si salida]"| fin
+  rojos_comidos -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  rojos_comidos -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  rojos_comidos -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  rojos_comidos -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  rojos_comidos -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  rojos_comidos -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  rojos_comidos -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  rojos_comidos -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  rojos_comidos -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  rojos_comidos -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  rojos_comidos -->|"Salimos del valle [si salida]"| fin
+  pala -->|"Cavamos donde la tierra está removida"| cofre
+  pala -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  pala -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  pala -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  pala -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  pala -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  pala -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  pala -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  pala -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  pala -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  pala -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  pala -->|"Salimos del valle [si salida]"| fin
+  cofre -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  cofre -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  cofre -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  cofre -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  cofre -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  cofre -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  cofre -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  cofre -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  cofre -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  cofre -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  cofre -->|"Salimos del valle [si salida]"| fin
+  este -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  este -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  este -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  este -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  este -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  este -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  este -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  este -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  este -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  este -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  este -->|"Salimos del valle [si salida]"| fin
+  cuerpo -->|"Las abrimos"| cuerpo_abierto
+  cuerpo -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  cuerpo -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  cuerpo -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  cuerpo -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  cuerpo -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  cuerpo -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  cuerpo -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  cuerpo -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  cuerpo -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  cuerpo -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  cuerpo -->|"Salimos del valle [si salida]"| fin
+  cuerpo_abierto -->|"Uno de nosotros la toma"| espada_tomada
+  cuerpo_abierto -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  cuerpo_abierto -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  cuerpo_abierto -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  cuerpo_abierto -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  cuerpo_abierto -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  cuerpo_abierto -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  cuerpo_abierto -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  cuerpo_abierto -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  cuerpo_abierto -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  cuerpo_abierto -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  cuerpo_abierto -->|"Salimos del valle [si salida]"| fin
+  espada_tomada -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  espada_tomada -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  espada_tomada -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  espada_tomada -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  espada_tomada -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  espada_tomada -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  espada_tomada -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  espada_tomada -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  espada_tomada -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  espada_tomada -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  espada_tomada -->|"Salimos del valle [si salida]"| fin
+  salida -->|"Vamos a las manchas moradas de la orilla [salvo hongos-morados]"| hongos_morados
+  salida -->|"Vamos al destello azul, tras el acantila [salvo cristal]"| cristal
+  salida -->|"Volvemos al cristal a probar las runas [si cristal; salvo cristal-runas]"| cristal_runas
+  salida -->|"Vamos al paso estrecho del sur, donde al [salvo paquidermo]"| paquidermo
+  salida -->|"Vamos a las manchas rojas junto al agua [si paquidermo; salvo hongos-rojos]"| hongos_rojos
+  salida -->|"Vamos al llano del suroeste [si paquidermo; salvo pala]"| pala
+  salida -->|"Volvemos a la pala y cavamos [si pala; salvo cofre]"| cofre
+  salida -->|"Entramos en el paso entre los acantilado [si paquidermo; salvo este]"| este
+  salida -->|"Vamos al rincón entre las peñas del sude [si paso-libre; salvo cuerpo]"| cuerpo
+  salida -->|"Vamos hacia la salida [si paso-libre; salvo salida]"| salida
+  salida -->|"Salimos del valle [si salida]"| fin
+  class llegada combate
+  class paquidermo combate
   class cristal_runas enigma
-  class paquidermo_frente combate
-  class paquidermo_cresta combate
-  class emboscada_final combate
+  class este combate
+  class salida combate
   class fin fin
   classDef combate fill:#f8d7d7,stroke:#a33
   classDef enigma fill:#e6dcf5,stroke:#63a
@@ -252,736 +255,1168 @@ flowchart TD
 
 ## Opciones comunes
 
-### `prado` — ¿Qué hacéis?
+### `valle` — 
 
 | Opción | Va a | Condición | Nota para el máster |
 |---|---|---|---|
-| Seguimos el camino del mapa, orilla abajo | `emboscada-prado` | salvo `emboscada` | Al pasar bajo el risco del sur, dos centinelas saltan sobre ellos: atacan primero. |
-| Bajamos a la hondonada por los escalones viejos | `emboscada-hondonada` | salvo `emboscada` | A mitad de los escalones, los centinelas saltan desde el risco: atacan primero. |
-| Bajamos por la orilla hasta el paso estrecho | `paso-estrecho` | si `emboscada`; salvo `paso-abierto` | Dos guardianes cierran el paso. |
-| Vamos al sur, hacia la llanura y el vado | `llanura` | si `paso-abierto` |  |
-| Nos acercamos a la orilla a mirar el arroyo | `orilla` | salvo `orilla` | Solo información: aquí no se puede cruzar. |
-| Subimos al risco del norte a mirar el valle | `risco-norte` | salvo `risco-norte` | Solo información: ven el vado, un destello azul y unas huellas que suben al risco del sur. |
-
-### `sur` — ¿Qué hacéis?
-
-| Opción | Va a | Condición | Nota para el máster |
-|---|---|---|---|
-| Vamos a ver la pala tirada en la nieve | `pala` | salvo `pala` | Hay un cofre enterrado. |
-| Cruzamos el arroyo por donde corre bajo | `vado` | siempre | Tirada para cada héroe: quien falle cae al agua y pierde 1 de vida. |
-| Volvemos al prado a mirar el arroyo de cerca | `orilla` | salvo `orilla` | Solo información. |
-| Volvemos al prado y subimos al risco del norte | `risco-norte` | salvo `risco-norte` | Solo información. |
-
-### `este` — ¿Qué hacéis?
-
-| Opción | Va a | Condición | Nota para el máster |
-|---|---|---|---|
-| Probamos los hongos rojos de la roca | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| Subimos por la orilla hasta el cristal del mapa | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| Vamos a ver los hongos morados del norte | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| Seguimos las huellas hacia el este, por el valle | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| Vamos a ver el cuerpo envuelto en sábanas | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| Vamos hacia el paso del este, a salir de aquí | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| Nos asomamos al paso del este y volvemos a la taberna | `fin` | si `emboscada-final` |  |
-| Volvemos a cruzar el arroyo para ver la pala tirada | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
+| Vamos a las manchas moradas de la orilla norte | `hongos-morados` | salvo `hongos-morados` |  |
+| Vamos al destello azul, tras el acantilado curvo | `cristal` | salvo `cristal` | Enigma opcional. |
+| Volvemos al cristal a probar las runas | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| Vamos al paso estrecho del sur, donde algo chapotea | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| Vamos a las manchas rojas junto al agua | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| Vamos al llano del suroeste | `pala` | si `paquidermo`; salvo `pala` |  |
+| Volvemos a la pala y cavamos | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| Entramos en el paso entre los acantilados, rumbo a la salida | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| Vamos al rincón entre las peñas del sudeste | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| Vamos hacia la salida | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| Salimos del valle | `fin` | si `salida` | Fin del capítulo. |
 
 ## Escenas
 
-### `llegada` — El camino del mapa
+### `llegada` — El valle de la escarcha
 
-*Escena* · Lugar: Prado del oeste · Posición: x 5 %, y 28 %
+*Combate* · Lugar: Prado de la entrada, al oeste · Posición: x 9 %, y 31 %
 
 Llegan desde: — (inicio)
 
 **Narración** (leer en voz alta):
-> Al alba salís de la taberna, donde se queda Tormund reponiéndose, y tras medio día de camino entráis en las estribaciones por un prado de nieve. Hace un frío que muerde. El mapa de la Hermandad marca un camino: orilla abajo, cruzar el arroyo por el sur y subir hasta un cristal azul pintado en mitad del valle. Envuelto en su manta, el trozo de hielo del faro se enfría a cada paso. Delante corre el arroyo, azul y hondo. Al norte se alza un risco desde el que se vería todo el valle. Al sur, otro risco cierra el prado, y desde lo alto unos escalones viejos bajan por el otro lado a una hondonada con pinos.
+> Al alba salís de la taberna, donde Tormund se queda reponiéndose, con el trozo de hielo del faro envuelto en su manta. Tras medio día de camino entráis por el oeste en el valle que marca el mapa de la Hermandad. Apenas habéis dado los primeros pasos por el prado nevado cuando cruje la nieve sobre vuestras cabezas. Del acantilado del sur saltan dos figuras: un guerrero de armadura negra, con un hacha de doble filo, y un enano de barba gris con una maza enorme. Caen en medio del grupo. No os da tiempo ni a desenvainar.
 
-**Para el máster:** Los centinelas de la Hermandad esperan encima del risco del sur: vayan por la orilla o por los escalones, les saltan encima y atacan primero. La orilla y el risco del norte son solo información.
+**Para el máster:** Empieza con un combate por sorpresa: no pueden reaccionar. Objetivo obligatorio: cruzar el valle de la entrada (oeste) a la salida (este); todo lo demás es opcional.
 
-**Pregunta:** ¿Por dónde empezáis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 ᶜ | Seguimos el camino del mapa, orilla abajo | Seguir el camino del mapa, orilla abajo. | `emboscada-prado` | salvo `emboscada` | Al pasar bajo el risco del sur, dos centinelas saltan sobre ellos: atacan primero. |
-| 2 ᶜ | Bajamos a la hondonada por los escalones viejos | Bajar a la hondonada por los escalones viejos. | `emboscada-hondonada` | salvo `emboscada` | A mitad de los escalones, los centinelas saltan desde el risco: atacan primero. |
-| 3 ᶜ | Bajamos por la orilla hasta el paso estrecho | Bajar por la orilla hasta el paso estrecho. | `paso-estrecho` | si `emboscada`; salvo `paso-abierto` | Dos guardianes cierran el paso. |
-| 4 ᶜ | Vamos al sur, hacia la llanura y el vado | Ir al sur, hacia la llanura y el vado. | `llanura` | si `paso-abierto` |  |
-| 5 ᶜ | Nos acercamos a la orilla a mirar el arroyo | Acercarse a la orilla a mirar el arroyo. | `orilla` | salvo `orilla` | Solo información: aquí no se puede cruzar. |
-| 6 ᶜ | Subimos al risco del norte a mirar el valle | Subir al risco del norte a mirar el valle. | `risco-norte` | salvo `risco-norte` | Solo información: ven el vado, un destello azul y unas huellas que suben al risco del sur. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `orilla` — El arroyo
-
-*Escena* · Lugar: Orilla oeste del arroyo · Posición: x 26 %, y 24 %
-
-Llegan desde: `cofre`, `emboscada-hondonada`, `emboscada-prado`, `llanura`, `llegada`, `orilla`, `pala`, `paso-frente`, `paso-risco`, `risco-norte`, `vado-vuelta`
-
-**Narración** (leer en voz alta):
-> Os acercáis a la orilla. El arroyo es más ancho de lo que parecía: el agua azul corre honda y rápida entre dos bordes de hielo que crujen al pisarlos. Más arriba, al norte, salta blanca entre piedras y brama tanto que no se oye otra cosa. Por aquí no hay manera de cruzar sin que la corriente os arrastre. En la nieve de la orilla hay huellas de botas pesadas que bajan hacia el sur, pegadas al agua, por donde dice el mapa. Algunas se desvían y suben por la ladera del risco del sur.
-
-**Para el máster:** Solo información. Las huellas que suben al risco son de los centinelas (si aún no los han vencido, esperan arriba).
-
-**Pregunta:** ¿Qué hacéis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 ᶜ | Seguimos el camino del mapa, orilla abajo | Seguir el camino del mapa, orilla abajo. | `emboscada-prado` | salvo `emboscada` | Al pasar bajo el risco del sur, dos centinelas saltan sobre ellos: atacan primero. |
-| 2 ᶜ | Bajamos a la hondonada por los escalones viejos | Bajar a la hondonada por los escalones viejos. | `emboscada-hondonada` | salvo `emboscada` | A mitad de los escalones, los centinelas saltan desde el risco: atacan primero. |
-| 3 ᶜ | Bajamos por la orilla hasta el paso estrecho | Bajar por la orilla hasta el paso estrecho. | `paso-estrecho` | si `emboscada`; salvo `paso-abierto` | Dos guardianes cierran el paso. |
-| 4 ᶜ | Vamos al sur, hacia la llanura y el vado | Ir al sur, hacia la llanura y el vado. | `llanura` | si `paso-abierto` |  |
-| 5 ᶜ | Nos acercamos a la orilla a mirar el arroyo | Acercarse a la orilla a mirar el arroyo. | `orilla` | salvo `orilla` | Solo información: aquí no se puede cruzar. |
-| 6 ᶜ | Subimos al risco del norte a mirar el valle | Subir al risco del norte a mirar el valle. | `risco-norte` | salvo `risco-norte` | Solo información: ven el vado, un destello azul y unas huellas que suben al risco del sur. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `risco-norte` — Desde el risco del norte
-
-*Escena* · Lugar: Lo alto del risco del norte · Posición: x 15 %, y 12 %
-
-Llegan desde: `cofre`, `emboscada-hondonada`, `emboscada-prado`, `llanura`, `llegada`, `orilla`, `pala`, `paso-frente`, `paso-risco`, `risco-norte`, `vado-vuelta`
-
-**Narración** (leer en voz alta):
-> Subís por la roca helada hasta lo alto del risco. El viento os corta la cara, pero desde aquí se ve todo el valle. El arroyo baja haciendo una ese y, muy al sur, corre blanco y bajo sobre piedras planas: por ahí se podrá cruzar. Al otro lado, dentro de una cresta curva como una herradura, algo brilla con un destello azul entre dos pinos. Más allá, el valle sigue hacia el este entre riscos y pinos. Abajo, en la ladera del risco del sur del prado, unas huellas suben hasta perderse arriba.
-
-**Para el máster:** Solo información. Los centinelas están tumbados en el risco del sur: no se les ve, y la emboscada sigue siendo por sorpresa.
-
-**Pregunta:** ¿Qué hacéis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 ᶜ | Seguimos el camino del mapa, orilla abajo | Seguir el camino del mapa, orilla abajo. | `emboscada-prado` | salvo `emboscada` | Al pasar bajo el risco del sur, dos centinelas saltan sobre ellos: atacan primero. |
-| 2 ᶜ | Bajamos a la hondonada por los escalones viejos | Bajar a la hondonada por los escalones viejos. | `emboscada-hondonada` | salvo `emboscada` | A mitad de los escalones, los centinelas saltan desde el risco: atacan primero. |
-| 3 ᶜ | Bajamos por la orilla hasta el paso estrecho | Bajar por la orilla hasta el paso estrecho. | `paso-estrecho` | si `emboscada`; salvo `paso-abierto` | Dos guardianes cierran el paso. |
-| 4 ᶜ | Vamos al sur, hacia la llanura y el vado | Ir al sur, hacia la llanura y el vado. | `llanura` | si `paso-abierto` |  |
-| 5 ᶜ | Nos acercamos a la orilla a mirar el arroyo | Acercarse a la orilla a mirar el arroyo. | `orilla` | salvo `orilla` | Solo información: aquí no se puede cruzar. |
-| 6 ᶜ | Subimos al risco del norte a mirar el valle | Subir al risco del norte a mirar el valle. | `risco-norte` | salvo `risco-norte` | Solo información: ven el vado, un destello azul y unas huellas que suben al risco del sur. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `emboscada-prado` — Los centinelas del risco
-
-*Combate* · Lugar: Al pie del risco del sur del prado · Posición: x 23 %, y 44 % · Pone marcas: `emboscada`
-
-Llegan desde: `emboscada-hondonada`, `emboscada-prado`, `llegada`, `orilla`, `risco-norte`
-
-**Narración** (leer en voz alta):
-> Seguís la orilla hacia el sur, como marca el mapa, con el risco del sur del prado a vuestra derecha. Cae un puñado de nieve desde arriba, luego otro. Antes de que levantéis la vista, dos figuras con armadura negra saltan desde lo alto del risco y caen entre vosotros con un golpe sordo. Llevan el yelmo cerrado y no dicen ni una palabra: los dos hacen girar un hacha con una hoja en cada extremo del mango. Os han estado esperando, y golpean antes de que podáis desenvainar.
-
-**Combate:** Humano Corrompido + Humano Corrompido. Emboscada: los centinelas atacan primero. *Despliegue:* Los dos centinelas caen en medio del grupo, al pie del risco.
+**Combate:** Humano Corrompido + Enano Corrompido. Sorpresa total: las dos bestias actúan primero. *Despliegue:* Los dos saltan desde el acantilado del sur y caen en medio del grupo, en el prado de la entrada.
 
 **Tras el combate:**
-> El segundo centinela cae y su yelmo rueda por la nieve. Debajo hay un hombre de ojos grises, sin vida en la mirada, como si hiciera mucho que no fuera dueño de sí mismo. Los dos llevan en el pecho el broche de la gárgola de Vórtiga, y uno guarda un trozo del mismo mapa que lleváis vosotros. Vigilaban el camino al cristal. Al sureste, entre el brazo del risco y el arroyo, la orilla se estrecha hasta quedar en una franja de nieve: el único camino hacia el sur.
+> El guerrero de armadura negra cae en la nieve y el enano suelta su maza. Ambos llevan al cuello un broche con la calavera con cuernos: son centinelas de la Hermandad. Antes de quedarse sin aliento, el enano se ríe: «Llegáis tarde. La nave del amo viene a cargar mañana al anochecer, al otro lado del valle». Ahora sabéis que tenéis poco tiempo. El prado queda en silencio. Delante, el riachuelo se puede cruzar caminando. Al otro lado, arriba, junto a la orilla, unas manchas moradas asoman en la nieve. Más abajo, tras un acantilado curvo, destella algo azul: el cristal que marca el mapa. Hacia el sur, donde las orillas se estrechan, se oye algo grande chapoteando.
 
-**Pregunta:** ¿Qué hacéis?
+**Pregunta:** ¿Hacia dónde vais?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Seguimos el camino del mapa, orilla abajo | Seguir el camino del mapa, orilla abajo. | `emboscada-prado` | salvo `emboscada` | Al pasar bajo el risco del sur, dos centinelas saltan sobre ellos: atacan primero. |
-| 2 ᶜ | Bajamos a la hondonada por los escalones viejos | Bajar a la hondonada por los escalones viejos. | `emboscada-hondonada` | salvo `emboscada` | A mitad de los escalones, los centinelas saltan desde el risco: atacan primero. |
-| 3 ᶜ | Bajamos por la orilla hasta el paso estrecho | Bajar por la orilla hasta el paso estrecho. | `paso-estrecho` | si `emboscada`; salvo `paso-abierto` | Dos guardianes cierran el paso. |
-| 4 ᶜ | Vamos al sur, hacia la llanura y el vado | Ir al sur, hacia la llanura y el vado. | `llanura` | si `paso-abierto` |  |
-| 5 ᶜ | Nos acercamos a la orilla a mirar el arroyo | Acercarse a la orilla a mirar el arroyo. | `orilla` | salvo `orilla` | Solo información: aquí no se puede cruzar. |
-| 6 ᶜ | Subimos al risco del norte a mirar el valle | Subir al risco del norte a mirar el valle. | `risco-norte` | salvo `risco-norte` | Solo información: ven el vado, un destello azul y unas huellas que suben al risco del sur. |
+| 1 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 2 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 3 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 4 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 5 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 6 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 7 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 8 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 9 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 10 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 11 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `emboscada-hondonada` — Saltan desde el risco
+### `paquidermo` — El guardián del riachuelo
 
-*Combate* · Lugar: Escalones de la hondonada · Posición: x 10 %, y 47 % · Pone marcas: `emboscada`
+*Combate* · Lugar: Paso del riachuelo, al sur del prado · Posición: x 28 %, y 44 %
 
-Llegan desde: `emboscada-hondonada`, `emboscada-prado`, `llegada`, `orilla`, `risco-norte`
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
 
 **Narración** (leer en voz alta):
-> Bajáis por los escalones viejos, casi borrados por la nieve, buscando el abrigo de los pinos. A mitad de la bajada, una sombra pasa sobre vosotros. Dos figuras con armadura negra saltan desde lo alto del risco y caen en los escalones, una delante y otra detrás, cerrando el paso arriba y abajo. No dicen ni una palabra: los dos hacen girar un hacha con una hoja en cada extremo del mango. Os han estado esperando, y golpean antes de que podáis desenvainar.
+> Seguís el riachuelo hacia el sur, hasta donde los acantilados aprietan las dos orillas. Allí, plantado con las patas en el agua azul, hay un guerrero enorme con cabeza de elefante, armadura pesada y una maza en la mano. Del cuello le cuelga el broche de la calavera con cuernos. Domina todo el paso: nadie va hacia el sur sin vérselas con él. Os ve, resopla por la trompa, golpea la corriente con la maza y avanza chapoteando.
 
-**Combate:** Humano Corrompido + Humano Corrompido. Emboscada: los centinelas atacan primero. *Despliegue:* Un centinela arriba y otro abajo de los escalones; el grupo, en medio.
+**Combate:** Paquidermo Acorazado. Combate en el paso, entre la orilla y el agua. *Despliegue:* El Paquidermo dentro del riachuelo; los héroes llegan desde el norte.
 
 **Tras el combate:**
-> Subís de nuevo los escalones hasta el prado. El segundo centinela cae y su yelmo rueda por la nieve. Debajo hay un hombre de ojos grises, sin vida en la mirada, como si hiciera mucho que no fuera dueño de sí mismo. Los dos llevan en el pecho el broche de la gárgola de Vórtiga, y uno guarda un trozo del mismo mapa que lleváis vosotros. Vigilaban el camino al cristal. Al sureste, entre el brazo del risco y el arroyo, la orilla se estrecha hasta quedar en una franja de nieve: el único camino hacia el sur.
+> El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, junto a la orilla, se ven unas manchas rojas; al suroeste se extiende un llano de nieve. A un lado y otro del agua se abre la nieve del sur del valle, y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida.
+
+**Pregunta:** ¿Hacia dónde vais?
+
+| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
+|---|---|---|---|---|---|
+| 1 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 2 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 3 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 4 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 5 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 6 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 7 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 8 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 9 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 10 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 11 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
+
+ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
+
+### `hongos-morados` — Hongos morados
+
+*Escena* · Lugar: Norte del valle, orilla este · Posición: x 48 %, y 9 %
+
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
+
+**Narración** (leer en voz alta):
+> Llegáis al extremo norte del valle, a la orilla este del riachuelo, entre el agua y las rocas. Allí, asomando entre la nieve, crece un corro de hongos de un morado intenso, gordos y brillantes. Huelen dulce, como a fruta madura. Con este frío, y después de tanto caminar, casi dan ganas de probarlos.
+
+**Para el máster:** Cada héroe que los coma pierde 2 de vida. No lo digáis antes de que decidan.
 
 **Pregunta:** ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Seguimos el camino del mapa, orilla abajo | Seguir el camino del mapa, orilla abajo. | `emboscada-prado` | salvo `emboscada` | Al pasar bajo el risco del sur, dos centinelas saltan sobre ellos: atacan primero. |
-| 2 ᶜ | Bajamos a la hondonada por los escalones viejos | Bajar a la hondonada por los escalones viejos. | `emboscada-hondonada` | salvo `emboscada` | A mitad de los escalones, los centinelas saltan desde el risco: atacan primero. |
-| 3 ᶜ | Bajamos por la orilla hasta el paso estrecho | Bajar por la orilla hasta el paso estrecho. | `paso-estrecho` | si `emboscada`; salvo `paso-abierto` | Dos guardianes cierran el paso. |
-| 4 ᶜ | Vamos al sur, hacia la llanura y el vado | Ir al sur, hacia la llanura y el vado. | `llanura` | si `paso-abierto` |  |
-| 5 ᶜ | Nos acercamos a la orilla a mirar el arroyo | Acercarse a la orilla a mirar el arroyo. | `orilla` | salvo `orilla` | Solo información: aquí no se puede cruzar. |
-| 6 ᶜ | Subimos al risco del norte a mirar el valle | Subir al risco del norte a mirar el valle. | `risco-norte` | salvo `risco-norte` | Solo información: ven el vado, un destello azul y unas huellas que suben al risco del sur. |
+| 1 | Los probamos | Probar los hongos. | `morados-comidos` | siempre | Cada héroe que coma pierde 2 de vida. |
+| 2 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 3 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 4 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 5 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 6 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 7 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 8 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 9 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 10 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 11 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 12 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `paso-estrecho` — Los guardianes del paso
+### `morados-comidos` — Un sabor amargo
 
-*Escena* · Lugar: Paso estrecho, entre el risco y el arroyo · Posición: x 30 %, y 52 %
+*Escena* · Lugar: Norte del valle, orilla este · Posición: x 49 %, y 12 %
 
-Llegan desde: `emboscada-hondonada`, `emboscada-prado`, `llegada`, `orilla`, `risco-norte`
+Llegan desde: `hongos-morados`
 
 **Narración** (leer en voz alta):
-> Bajáis por la orilla hasta donde el brazo del risco se acerca tanto al arroyo que solo queda una franja de nieve. Antes de que os vean, distinguís a dos figuras en medio: un hombre calvo de más de dos metros, sin camisa a pesar del frío, sentado en una roca, y un enano de barba gris que golpea su escudo con la maza y le gruñe: «Por aquí solo pasa la Hermandad». No hay otro camino: a un lado, la roca; al otro, el agua honda.
+> El primer bocado sabe dulce. El segundo, a hierro. Un ardor os baja por la garganta, se os revuelve el estómago y las piernas os flaquean. Tardáis un buen rato en dejar de ver la nieve teñida de morado. No ha sido una buena idea.
 
-**Para el máster:** Dos formas: de frente o subiendo al risco para caerles encima (los héroes atacan primero).
+**Para el máster:** Cada héroe que haya comido pierde 2 de vida.
 
-**Pregunta:** ¿Cómo pasáis?
+**Pregunta:** ¿Hacia dónde vais?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Los atacamos de frente | Atacarlos de frente. | `paso-frente` | siempre | Combate normal en la franja estrecha. |
-| 2 | Subimos al risco y les caemos encima | Subir al risco y caerles encima. | `paso-risco` | siempre | Los héroes atacan primero. |
+| 1 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 2 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 3 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 4 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 5 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 6 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 7 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 8 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 9 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 10 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 11 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
-### `paso-frente` — A golpes por el paso
+ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-*Combate* · Lugar: Paso estrecho, entre el risco y el arroyo · Posición: x 31 %, y 58 % · Pone marcas: `paso-abierto`
+### `cristal` — El cristal azul
 
-Llegan desde: `paso-estrecho`
+*Escena* · Lugar: Centro del valle, tras el acantilado curvo · Posición: x 47 %, y 30 %
+
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
 
 **Narración** (leer en voz alta):
-> Avanzáis de frente por la franja de nieve. «Por aquí solo pasa la Hermandad», os grita el enano, y se planta delante con el escudo y el gigante se lanza sobre vosotros con una maza enorme en la mano izquierda. No hay sitio para rodearlos; a vuestra izquierda el agua honda espera al primero que pierda el pie. Apretad los dientes: hay que pasar por encima de ellos.
+> Rodeáis la punta del acantilado curvo y allí está, cerca de dos pinos: el cristal azul del mapa, alto como una persona y medio hundido en la nieve. Es del mismo hielo que la cadena de la dragona, y por él el Hechicero manda sus órdenes a la Hermandad. Dentro brillan hileras de runas con números y, en su corazón, dos monedas de oro. El trozo de hielo del faro se enfría tanto que quema a través de la manta.
 
-**Combate:** Coloso Calvo + Enano Corrompido. Combate normal. La franja es estrecha: no hay sitio para rodearlos. *Despliegue:* Enano delante con el escudo, el coloso detrás; el grupo en fila por la orilla.
-
-**Tras el combate:**
-> El gigante se desploma en la nieve y el enano cae a su lado, todavía agarrado al escudo. El paso queda libre. Más abajo, la orilla se abre hacia el sur a una llanura de nieve. Al sudeste, el arroyo corre blanco y bajo sobre piedras planas: es el sitio por donde el mapa dice que hay que cruzar.
+**Para el máster:** Enigma OPCIONAL. Quien lo resuelva gana 2 monedas. Si fallan, no pagan nada: solo se quedan sin monedas. Si se van sin intentarlo, pueden volver.
 
 **Pregunta:** ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Vamos a ver la pala tirada en la nieve | Ir a ver la pala tirada en la nieve. | `pala` | salvo `pala` | Hay un cofre enterrado. |
-| 2 ᶜ | Cruzamos el arroyo por donde corre bajo | Cruzar el arroyo por donde corre bajo. | `vado` | siempre | Tirada para cada héroe: quien falle cae al agua y pierde 1 de vida. |
-| 3 ᶜ | Volvemos al prado a mirar el arroyo de cerca | Volver al prado a mirar el arroyo de cerca. | `orilla` | salvo `orilla` | Solo información. |
-| 4 ᶜ | Volvemos al prado y subimos al risco del norte | Volver al prado y subir al risco del norte. | `risco-norte` | salvo `risco-norte` | Solo información. |
+| 1 | Intentamos leer las runas | Intentar leer las runas. | `cristal-runas` | siempre | El enigma (Hitori), opcional. |
+| 2 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 3 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 4 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 5 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 6 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 7 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 8 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 9 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 10 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 11 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 12 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `paso-risco` — Desde lo alto
-
-*Combate* · Lugar: Brazo del risco, sobre el paso estrecho · Posición: x 28 %, y 52 % · Pone marcas: `paso-abierto`
-
-Llegan desde: `paso-estrecho`
-
-**Narración** (leer en voz alta):
-> Dais un rodeo y trepáis por el brazo del risco sin que os vean. Desde arriba, los dos guardianes parecen más pequeños: el gigante bosteza y el enano sigue golpeando su escudo, mirando hacia el prado. Os asomáis al borde, contáis hasta tres y saltáis sobre ellos. El enano se gira demasiado tarde. Ahora sois vosotros los que golpeáis primero.
-
-**Combate:** Coloso Calvo + Enano Corrompido. Los héroes atacan primero. *Despliegue:* El grupo cae sobre los guardianes desde el risco, en medio de la franja.
-
-**Tras el combate:**
-> El gigante se desploma en la nieve y el enano cae a su lado, todavía agarrado al escudo. El paso queda libre. Más abajo, la orilla se abre hacia el sur a una llanura de nieve. Al sudeste, el arroyo corre blanco y bajo sobre piedras planas: es el sitio por donde el mapa dice que hay que cruzar.
-
-**Pregunta:** ¿Qué hacéis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 ᶜ | Vamos a ver la pala tirada en la nieve | Ir a ver la pala tirada en la nieve. | `pala` | salvo `pala` | Hay un cofre enterrado. |
-| 2 ᶜ | Cruzamos el arroyo por donde corre bajo | Cruzar el arroyo por donde corre bajo. | `vado` | siempre | Tirada para cada héroe: quien falle cae al agua y pierde 1 de vida. |
-| 3 ᶜ | Volvemos al prado a mirar el arroyo de cerca | Volver al prado a mirar el arroyo de cerca. | `orilla` | salvo `orilla` | Solo información. |
-| 4 ᶜ | Volvemos al prado y subimos al risco del norte | Volver al prado y subir al risco del norte. | `risco-norte` | salvo `risco-norte` | Solo información. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `llanura` — Al sur del paso
-
-*Escena* · Lugar: Llanura del suroeste · Posición: x 22 %, y 84 %
-
-Llegan desde: `emboscada-hondonada`, `emboscada-prado`, `llegada`, `orilla`, `risco-norte`
-
-**Narración** (leer en voz alta):
-> Pasáis por la franja de nieve donde luchasteis contra los guardianes y bajáis hacia el sur. La orilla se abre a una llanura blanca y abierta, donde el viento levanta remolinos de nieve. Al suroeste asoma el mango de una pala tirada en la nieve. Al este, detrás de un círculo de roca con pinos, se oye el agua correr baja sobre piedras: por ahí está el vado.
-
-**Pregunta:** ¿Qué hacéis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 ᶜ | Vamos a ver la pala tirada en la nieve | Ir a ver la pala tirada en la nieve. | `pala` | salvo `pala` | Hay un cofre enterrado. |
-| 2 ᶜ | Cruzamos el arroyo por donde corre bajo | Cruzar el arroyo por donde corre bajo. | `vado` | siempre | Tirada para cada héroe: quien falle cae al agua y pierde 1 de vida. |
-| 3 ᶜ | Volvemos al prado a mirar el arroyo de cerca | Volver al prado a mirar el arroyo de cerca. | `orilla` | salvo `orilla` | Solo información. |
-| 4 ᶜ | Volvemos al prado y subimos al risco del norte | Volver al prado y subir al risco del norte. | `risco-norte` | salvo `risco-norte` | Solo información. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `pala` — La pala tirada
-
-*Escena* · Lugar: Llanura del suroeste · Posición: x 14 %, y 90 %
-
-Llegan desde: `cofre`, `llanura`, `pala`, `paso-frente`, `paso-risco`, `vado-vuelta`
-
-**Narración** (leer en voz alta):
-> Cruzáis la llanura hasta la pala. Está tirada en la nieve, con el mango helado y la hoja llena de tierra oscura, como si alguien la hubiera soltado con prisa. A su lado, la nieve está hundida en un rectángulo del tamaño de un baúl, y por debajo asoma tierra removida. Alguien enterró algo aquí hace poco y lo tapó deprisa.
-
-**Para el máster:** Si cavan, encuentran el cofre secreto.
-
-**Pregunta:** ¿Qué hacéis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 | Cavamos con la pala | Cavar con la pala. | `cofre` | siempre | Un cofre más de nivel 3 para abrir en la taberna. |
-| 2 ᶜ | Vamos a ver la pala tirada en la nieve | Ir a ver la pala tirada en la nieve. | `pala` | salvo `pala` | Hay un cofre enterrado. |
-| 3 ᶜ | Cruzamos el arroyo por donde corre bajo | Cruzar el arroyo por donde corre bajo. | `vado` | siempre | Tirada para cada héroe: quien falle cae al agua y pierde 1 de vida. |
-| 4 ᶜ | Volvemos al prado a mirar el arroyo de cerca | Volver al prado a mirar el arroyo de cerca. | `orilla` | salvo `orilla` | Solo información. |
-| 5 ᶜ | Volvemos al prado y subimos al risco del norte | Volver al prado y subir al risco del norte. | `risco-norte` | salvo `risco-norte` | Solo información. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `cofre` — El cofre enterrado
-
-*Escena* · Lugar: Llanura del suroeste · Posición: x 14 %, y 92 % · Pone marcas: `cofre-secreto`
-
-Llegan desde: `pala`
-
-**Narración** (leer en voz alta):
-> Os turnáis con la pala. La tierra está dura de escarcha, pero a un palmo la hoja golpea madera. Sacáis un cofre pequeño, con refuerzos de hierro y la gárgola de la Hermandad grabada en la tapa. Está cerrado con un candado tan helado que se parte de un golpe. Es uno de los escondites que la Hermandad deja en su camino. Os lo lleváis: lo abriréis con calma en la taberna.
-
-**Para el máster:** Cofre secreto: al volver a la taberna, el equipo abre un cofre más de nivel 3 (pestaña Cofres), además de los 4 del mapa.
-
-**Pregunta:** ¿Qué hacéis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 ᶜ | Vamos a ver la pala tirada en la nieve | Ir a ver la pala tirada en la nieve. | `pala` | salvo `pala` | Hay un cofre enterrado. |
-| 2 ᶜ | Cruzamos el arroyo por donde corre bajo | Cruzar el arroyo por donde corre bajo. | `vado` | siempre | Tirada para cada héroe: quien falle cae al agua y pierde 1 de vida. |
-| 3 ᶜ | Volvemos al prado a mirar el arroyo de cerca | Volver al prado a mirar el arroyo de cerca. | `orilla` | salvo `orilla` | Solo información. |
-| 4 ᶜ | Volvemos al prado y subimos al risco del norte | Volver al prado y subir al risco del norte. | `risco-norte` | salvo `risco-norte` | Solo información. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `vado` — El vado
-
-*Escena* · Lugar: El vado del sur · Posición: x 44 %, y 76 %
-
-Llegan desde: `cofre`, `llanura`, `pala`, `paso-frente`, `paso-risco`, `vado-vuelta`
-
-**Narración** (leer en voz alta):
-> Llegáis al sitio donde el arroyo corre bajo y blanco sobre piedras planas. El agua os llega a las rodillas y está tan fría que duele. Cruzáis de uno en uno, agarrados unos a otros, mientras la corriente empuja y las piedras resbalan bajo las botas. En la otra orilla, junto a una roca con matas, crecen unos hongos rojos sobre la nieve, y alrededor hay huellas de liebre por todas partes. Al este, unas huellas grandes y redondas se pierden por el valle. Al norte, la orilla sube junto al agua hacia una cresta curva.
-
-**Para el máster:** Tirada para cada héroe al cruzar: quien falle resbala, cae al agua helada y pierde 1 de vida.
-
-**Pregunta:** ¿Qué hacéis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 2 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 3 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 4 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 5 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 6 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 7 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 8 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `vado-vuelta` — Otra vez el vado
-
-*Escena* · Lugar: El vado del sur · Posición: x 44 %, y 76 %
-
-Llegan desde: `cristal-resuelto`, `cristal-sangre`, `cuerpo`, `emboscada-final`, `espada-cogida`, `espada-dejada`, `hongos-morados-comidos`, `hongos-morados`, `hongos-rojos`, `paquidermo-cresta`, `paquidermo-frente`, `vado`
-
-**Narración** (leer en voz alta):
-> Volvéis al vado y os metéis otra vez en el agua helada. La corriente no ha perdido fuerza y las piedras siguen igual de resbaladizas. Cruzáis de uno en uno, agarrados unos a otros, y salís a la llanura del suroeste con las piernas entumecidas. Allí sigue asomando el mango de la pala.
-
-**Para el máster:** Tirada para cada héroe al cruzar: quien falle cae al agua y pierde 1 de vida. Para volver al este tendrán que cruzar de nuevo.
-
-**Pregunta:** ¿Qué hacéis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 ᶜ | Vamos a ver la pala tirada en la nieve | Ir a ver la pala tirada en la nieve. | `pala` | salvo `pala` | Hay un cofre enterrado. |
-| 2 ᶜ | Cruzamos el arroyo por donde corre bajo | Cruzar el arroyo por donde corre bajo. | `vado` | siempre | Tirada para cada héroe: quien falle cae al agua y pierde 1 de vida. |
-| 3 ᶜ | Volvemos al prado a mirar el arroyo de cerca | Volver al prado a mirar el arroyo de cerca. | `orilla` | salvo `orilla` | Solo información. |
-| 4 ᶜ | Volvemos al prado y subimos al risco del norte | Volver al prado y subir al risco del norte. | `risco-norte` | salvo `risco-norte` | Solo información. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `hongos-rojos` — Los hongos rojos
-
-*Escena* · Lugar: Roca con matas, junto al vado · Posición: x 52 %, y 77 % · Pone marcas: `hongos-rojos-comidos`
-
-Llegan desde: `cristal-resuelto`, `cristal-sangre`, `cuerpo`, `emboscada-final`, `espada-cogida`, `espada-dejada`, `hongos-morados-comidos`, `hongos-morados`, `hongos-rojos`, `paquidermo-cresta`, `paquidermo-frente`, `vado`
-
-**Narración** (leer en voz alta):
-> Os agacháis junto a la roca. Los hongos son de un rojo vivo y, aunque crecen en la nieve, están tibios al tacto. Huelen a pan recién hecho. Muchos están mordisqueados, y las huellas de liebre llegan hasta ellos y se alejan saltando. Quien se atreve a probar uno nota un calor suave que le baja por la garganta y le llega a las manos heladas. Las heridas dejan de doler un poco.
-
-**Para el máster:** Quien se los coma recupera 2 de vida (cada héroe decide si los prueba).
-
-**Pregunta:** ¿Qué hacéis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 2 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 3 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 4 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 5 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 6 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 7 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 8 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `cristal` — El cristal del mapa
-
-*Escena* · Lugar: Hondonada del cristal · Posición: x 52 %, y 38 %
-
-Llegan desde: `cristal-resuelto`, `cristal-sangre`, `cuerpo`, `emboscada-final`, `espada-cogida`, `espada-dejada`, `hongos-morados-comidos`, `hongos-morados`, `hongos-rojos`, `paquidermo-cresta`, `paquidermo-frente`, `vado`
-
-**Narración** (leer en voz alta):
-> Desde el vado subís por la orilla, entre el agua y la cresta curva, y al llegar arriba la rodeáis por el norte. Junto a dos piedras redondas crecen unos hongos morados. Entráis en la hondonada y allí está, junto a dos pinos: un cristal azul del tamaño de un hombre, medio hundido en la nieve. El trozo de hielo del faro se pone tan frío que quema a través de la manta. Dentro del cristal brillan runas con números, en hileras, y en su corazón hay dos monedas de oro con la gárgola grabada. El camino del mapa acaba aquí.
-
-**Para el máster:** El enigma no se salta: romperlo a golpes no sirve y lleva igualmente a las runas.
-
-**Pregunta:** ¿Qué hacéis con el cristal?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 | Estudiamos las runas | Estudiar las runas. | `cristal-runas` | siempre | El enigma (Hitori). |
-| 2 | Lo rompemos a golpes | Romperlo a golpes. | `cristal-golpes` | siempre | No le hacen ni un rasguño: al final, las runas. |
-
-### `cristal-golpes` — Ni un rasguño
-
-*Escena* · Lugar: Hondonada del cristal · Posición: x 52 %, y 40 %
-
-Llegan desde: `cristal`
-
-**Narración** (leer en voz alta):
-> Descargáis las armas contra el cristal con todas vuestras fuerzas. Las hojas rebotan, las manos se os duermen por el golpe y el cristal no tiene ni un rasguño. Las runas ni siquiera parpadean. El trozo de hielo del faro zumba dentro de su manta, como si se riera de vosotros. Este cristal no se abre a golpes: se abre leyendo. No queda otra que estudiar las runas.
-
-**Sigue sin elegir →** `cristal-runas`
 
 ### `cristal-runas` — Las runas del cristal
 
-*Enigma* · Lugar: Hondonada del cristal · Posición: x 52 %, y 41 %
+*Enigma* · Lugar: Centro del valle, tras el acantilado curvo · Posición: x 49 %, y 32 %
 
-Llegan desde: `cristal-golpes` (sigue), `cristal`
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
 
 **Narración** (leer en voz alta):
-> Os acercáis hasta casi tocar el cristal con la nariz. Las runas forman una cuadrícula de siete por siete, y cada una lleva un número del uno al siete. Al pie del cristal, medio tapada por la nieve, hay una inscripción: «Donde un número se repite en su fila o en su columna, solo uno dice verdad. Apagad las falsas: dos apagadas nunca se tocan y las encendidas siguen un solo camino. Quien no sepa leerme, que me dé su calor».
+> Os plantáis ante el cristal, casi tocándolo con la nariz. Las runas forman un cuadrado de siete por siete, y cada una lleva un número del uno al siete. Recordáis lo que os contó Tormund: donde un número se repite en una hilera, hay una runa que miente. Apagad las falsas y el cristal hablará.
 
-**Para el máster:** Abrid el enigma (Hitori): tres intentos del equipo, y solo «Comprobar» dice si está bien. Volved a esta carta cuando lo resuelvan o se queden sin intentos. Si fallan, no hay atajo: ofrenda de sangre, y el máster decide cuánta vida pierde cada héroe.
+**Para el máster:** Abrid el enigma (Hitori): tres intentos del equipo y solo «Comprobar» dice si está bien. Volved a esta carta cuando lo resuelvan o se queden sin intentos.
 
-**Enigma** `hitori` «Las runas del cristal». Respuesta: `—`. Si lo resuelven: Las runas falsas se apagan, el cristal se vuelve claro como el agua y os muestra dónde baja la nave de hueso. Las dos monedas de oro caen en la mano de quien lo resolvió. Si fallan: Las runas se encienden todas de golpe y el cristal se cierra. Solo queda la ofrenda de sangre: cada héroe pierde la vida que decida el máster, y las monedas se rompen dentro.
+**Enigma** `hitori` «Las runas del cristal». Respuesta: `—`. Si lo resuelven: Las runas falsas se apagan, el cristal os muestra la nave de hueso y deja caer sus dos monedas de oro en la mano de quien lo resolvió. Si fallan: Las runas se apagan todas a la vez y el cristal se vuelve opaco. Las dos monedas se quedan dentro.
 
 **Pregunta:** ¿Habéis apagado las runas falsas?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
 | 1 | Sí: el cristal se aclara | Sí: el cristal se aclara. | `cristal-resuelto` | siempre | Quien lo resolvió gana 2 monedas. |
-| 2 | No: no hemos sabido leerlo | No: no hemos sabido leerlo. | `cristal-sangre` | siempre | El precio del fallo: el máster decide cuánta vida pierde cada héroe. |
+| 2 | No: el cristal se ha cerrado | No: el cristal se ha cerrado. | `cristal-fallado` | siempre | Sin monedas. No hay otro castigo. |
 
-### `cristal-resuelto` — Lo que guarda el cristal
+### `cristal-resuelto` — La voz del cristal
 
-*Escena* · Lugar: Hondonada del cristal · Posición: x 52 %, y 41 % · Pone marcas: `vision`
+*Escena* · Lugar: Centro del valle, tras el acantilado curvo · Posición: x 48 %, y 34 % · Pone marcas: `cristal-hecho`, `vision`
 
 Llegan desde: `cristal-runas`
 
 **Narración** (leer en voz alta):
-> La última runa falsa se apaga y el cristal se vuelve claro como el agua de un pozo. Dentro aparece una imagen: el valle hacia el este, un paso entre pinos y una pared de roca y, al otro lado, un rellano de piedra con barriles apilados. Sobre él, al caer la noche, baja una nave enorme hecha de hueso, con alas que crujen, y sube los barriles con cuerdas. Una voz de piedra dice: «Mañana, al anochecer». Luego el cristal se abre con un chasquido y las dos monedas de oro caen en la mano de quien lo resolvió, frías como la nieve. Ya sabéis adónde hay que ir: al paso del este.
+> La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una nave enorme hecha de hueso, con alas que crujen, que baja del cielo más allá de la salida del este, y en su proa un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos». El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído.
 
 **Para el máster:** Quien resolvió el enigma gana 2 monedas.
 
-**Pregunta:** ¿Qué hacéis?
+**Pregunta:** ¿Hacia dónde vais?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 2 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 3 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 4 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 5 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 6 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 7 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 8 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
+| 1 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 2 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 3 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 4 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 5 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 6 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 7 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 8 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 9 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 10 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 11 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `cristal-sangre` — La ofrenda de sangre
+### `cristal-fallado` — El cristal calla
 
-*Escena* · Lugar: Hondonada del cristal · Posición: x 52 %, y 41 % · Pone marcas: `vision`
+*Escena* · Lugar: Centro del valle, tras el acantilado curvo · Posición: x 48 %, y 34 % · Pone marcas: `cristal-hecho`
 
 Llegan desde: `cristal-runas`
 
 **Narración** (leer en voz alta):
-> Las runas se encienden todas de golpe y el cristal se cierra como un puño. Recordáis la última línea de la inscripción: «Quien no sepa leerme, que me dé su calor». Uno a uno, os hacéis un corte en la palma y la apoyáis en el cristal. Está tan frío que la sangre se congela al tocarlo, y el cristal se la bebe. Entonces se aclara. Dentro aparece una imagen: el valle hacia el este, un paso entre pinos y una pared de roca y, al otro lado, un rellano de piedra con barriles apilados. Sobre él, al caer la noche, baja una nave enorme hecha de hueso, con alas que crujen, y sube los barriles con cuerdas. Una voz de piedra dice: «Mañana, al anochecer». Las dos monedas se rompen dentro como hielo fino. Ya sabéis adónde hay que ir: al paso del este.
+> Las runas se apagan todas a la vez y el cristal se vuelve turbio, del color de la leche. Dentro se adivinan todavía las dos monedas, fuera de vuestro alcance. Sea cual fuera su secreto, hoy no vais a conocerlo.
 
-**Para el máster:** El precio del fallo: el máster decide cuánta vida pierde cada héroe. No hay monedas.
+**Para el máster:** Sin monedas. No hay otro castigo: el enigma era opcional.
+
+**Pregunta:** ¿Hacia dónde vais?
+
+| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
+|---|---|---|---|---|---|
+| 1 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 2 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 3 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 4 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 5 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 6 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 7 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 8 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 9 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 10 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 11 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
+
+ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
+
+### `hongos-rojos` — Hongos rojos
+
+*Escena* · Lugar: Sur del valle, orilla este · Posición: x 53 %, y 84 %
+
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
+
+**Narración** (leer en voz alta):
+> Llegáis al extremo sur de la orilla este, al hueco que queda entre el riachuelo y las rocas. Junto a una piedra con matas, la nieve está salpicada de hongos rojos, redondos y firmes. Desprenden un calorcillo extraño: alrededor de cada uno la escarcha se ha derretido.
+
+**Para el máster:** Cada héroe que los coma recupera 2 de vida. No lo digáis antes de que decidan.
 
 **Pregunta:** ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 2 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 3 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 4 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 5 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 6 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 7 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 8 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
+| 1 | Los probamos | Probar los hongos. | `rojos-comidos` | siempre | Cada héroe que coma recupera 2 de vida. |
+| 2 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 3 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 4 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 5 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 6 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 7 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 8 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 9 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 10 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 11 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 12 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `hongos-morados` — Los hongos morados
+### `rojos-comidos` — Calor en el cuerpo
 
-*Escena* · Lugar: Nieve abierta del norte · Posición: x 48 %, y 8 %
+*Escena* · Lugar: Sur del valle, orilla este · Posición: x 53 %, y 88 %
 
-Llegan desde: `cristal-resuelto`, `cristal-sangre`, `cuerpo`, `emboscada-final`, `espada-cogida`, `espada-dejada`, `hongos-morados-comidos`, `hongos-morados`, `hongos-rojos`, `paquidermo-cresta`, `paquidermo-frente`, `vado`
+Llegan desde: `hongos-rojos`
 
 **Narración** (leer en voz alta):
-> Volvéis al norte, a las dos piedras redondas que visteis al subir. Están cubiertas de hongos morados, grandes y carnosos, que brillan un poco, como si estuvieran húmedos. Huelen dulce, casi a fruta. Alrededor la nieve está limpia: ni una huella de liebre, ni de pájaro, ni de nada. Ningún animal se acerca a ellos.
+> Saben a pan recién hecho y a pimienta. Un calor agradable os llega hasta la punta de los dedos, las heridas dejan de escocer y el cansancio del viaje se aligera. Ojalá hubiera más.
 
-**Para el máster:** Si alguien se los come, pierde 2 de vida (cada héroe decide).
+**Para el máster:** Cada héroe que haya comido recupera 2 de vida (sin pasar de su máximo).
 
-**Pregunta:** ¿Alguien se los come?
+**Pregunta:** ¿Hacia dónde vais?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Sí, los probamos | Sí, probarlos. | `hongos-morados-comidos` | siempre | Quien se los coma pierde 2 de vida. |
-| 2 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 3 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 4 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 5 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 6 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 7 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 8 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 9 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
+| 1 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 2 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 3 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 4 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 5 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 6 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 7 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 8 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 9 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 10 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 11 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `hongos-morados-comidos` — Un sabor dulce
+### `pala` — Una pala en la nieve
 
-*Escena* · Lugar: Nieve abierta del norte · Posición: x 48 %, y 9 %
+*Escena* · Lugar: Llano del suroeste · Posición: x 17 %, y 88 %
 
-Llegan desde: `hongos-morados`
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
 
 **Narración** (leer en voz alta):
-> El primer bocado es dulce. El segundo, amargo. Al momento, a quien los ha probado se le revuelve el estómago, se le nubla la vista y cae de rodillas en la nieve, temblando de frío por dentro. Tarda un buen rato en poder levantarse. Ahora entendéis por qué ningún animal se acerca a esas piedras.
+> Llegáis al llano del suroeste, una extensión de nieve al pie de los acantilados, al oeste del riachuelo. No hay huellas ni ruido. Solo una cosa rompe el blanco: una pala tirada, con el mango medio enterrado. Cerca de ella la nieve forma un bulto suave, como si alguien hubiera removido la tierra y tuviera prisa por marcharse.
 
-**Para el máster:** Quien se los haya comido pierde 2 de vida.
+**Para el máster:** Si se van sin cavar, pueden volver.
 
 **Pregunta:** ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 2 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 3 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 4 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 5 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 6 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 7 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 8 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
+| 1 | Cavamos donde la tierra está removida | Cavar donde la tierra está removida. | `cofre` | siempre | Hay un cofre enterrado de nivel III. |
+| 2 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 3 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 4 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 5 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 6 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 7 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 8 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 9 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 10 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 11 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 12 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `camino-este` — El porteador
+### `cofre` — El cofre enterrado
 
-*Escena* · Lugar: Pasillo del valle, al este del vado · Posición: x 60 %, y 65 %
+*Escena* · Lugar: Llano del suroeste · Posición: x 13 %, y 93 % · Pone marcas: `cofre-abierto`
 
-Llegan desde: `cristal-resuelto`, `cristal-sangre`, `cuerpo`, `emboscada-final`, `espada-cogida`, `espada-dejada`, `hongos-morados-comidos`, `hongos-morados`, `hongos-rojos`, `paquidermo-cresta`, `paquidermo-frente`, `vado`
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
 
 **Narración** (leer en voz alta):
-> Desde el vado seguís las huellas grandes y redondas hacia el este. Pasáis junto a una piedra redonda y entráis en un pasillo de nieve entre una cresta baja, a la izquierda, y un gran círculo de roca con pinos, a la derecha. En medio del pasillo, de espaldas, hay un guerrero enorme con cabeza de elefante y armadura pesada, con un barril atado a la espalda. Resopla por la trompa y repite: «Barriles al paso. Antes de la nave». Al oíros, se da la vuelta y os cierra el camino con una maza en la mano.
+> Junto al bulto de nieve, cogéis la pala y claváis la hoja en la tierra helada. Os turnáis, sudando a pesar del frío, hasta que el metal golpea madera. Apartáis la nieve y el barro con las manos y sacáis un cofre gris, grande y pesado, con los herrajes oxidados. Alguien lo escondió bien. La tapa cede con un crujido.
 
-**Para el máster:** Dos formas: de frente o subiendo a la cresta baja para caerle encima (los héroes atacan primero).
+**Para el máster:** Cofre oculto, uno de los 4 del mapa: abridlo ahora en la pestaña Cofres (nivel 3, «Gris grande»).
 
-**Pregunta:** ¿Cómo lo enfrentáis?
+**Pregunta:** ¿Hacia dónde vais?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Lo atacamos de frente | Atacarlo de frente. | `paquidermo-frente` | siempre | Combate normal en el pasillo. |
-| 2 | Subimos a la cresta baja y le caemos encima | Subir a la cresta baja y caerle encima. | `paquidermo-cresta` | siempre | Los héroes atacan primero; el porteador ya los ha visto, pero no puede subir. |
+| 1 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 2 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 3 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 4 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 5 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 6 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 7 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 8 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 9 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 10 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 11 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
-### `paquidermo-frente` — Colmillos y trompa
+ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-*Combate* · Lugar: Pasillo del valle · Posición: x 66 %, y 66 % · Pone marcas: `paso-libre`
+### `este` — Los que cierran el paso
 
-Llegan desde: `camino-este`
+*Combate* · Lugar: Paso entre los acantilados del este · Posición: x 61 %, y 63 % · Pone marcas: `paso-libre`
+
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
 
 **Narración** (leer en voz alta):
-> Os lanzáis de frente por el pasillo. El porteador baja la cabeza y carga como una avalancha, con la maza en alto y el barril golpeándole la espalda. La nieve salta a cada paso que da. A un lado, la cresta; al otro, la roca del círculo: no hay sitio para esquivarlo. Aguantad el golpe.
+> Tomáis el camino del este, que se mete entre las paredes de roca. Es la única forma de llegar a la salida. No estáis solos: un hombre calvo de más de dos metros, sin camisa a pesar del frío, os espera con una maza en la mano. A su lado, otro enano de barba gris sostiene un escudo redondo. Los dos llevan el broche de la calavera con cuernos. El coloso suelta una carcajada y carga contra vosotros.
 
-**Combate:** Paquidermo Acorazado. Combate normal. El pasillo es estrecho: carga en línea recta. *Despliegue:* El porteador en medio del pasillo; el grupo delante, entre la cresta y el círculo de roca.
+**Combate:** Coloso Calvo + Enano Corrompido. No hay forma de rodearlos: para salir del valle hay que vencerlos. *Despliegue:* Los dos enemigos en mitad del paso; los héroes llegan desde el oeste.
 
 **Tras el combate:**
-> El porteador se derrumba y el barril de su espalda se parte contra la nieve y suelta un polvo negro que huele a pólvora. En el cinto lleva una tablilla con muchas rayas, una por cada barril llevado al otro lado del paso del este. El pasillo queda libre. Al salir por su extremo este, al sudeste, al pie de la pared de roca, veis un bulto largo envuelto en sábanas blancas, atado con cuerdas. Al este, entre los pinos del final del risco largo y la pared de roca, se abre el paso.
+> El coloso cae como un árbol talado y el enano rueda por la nieve. El paso entre los acantilados queda libre. La salida del valle está hacia el este, al pie de otra pared de roca. Antes de llegar, hacia el sudeste, el terreno se mete entre las peñas hasta un rincón apartado.
 
-**Pregunta:** ¿Qué hacéis?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 2 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 3 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 4 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 5 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 6 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 7 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 8 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
-
-ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
-
-### `paquidermo-cresta` — Desde la cresta baja
-
-*Combate* · Lugar: Cresta baja, sobre el pasillo · Posición: x 63 %, y 61 % · Pone marcas: `paso-libre`
-
-Llegan desde: `camino-este`
-
-**Narración** (leer en voz alta):
-> Subís a la cresta baja por su extremo oeste y avanzáis por encima, agachados. El porteador os sigue por abajo resoplando, sin poder subir con su peso. Cuando lo tenéis justo debajo, saltáis todos a la vez sobre su espalda y su barril. Se tambalea y brama, pero ya le estáis golpeando.
-
-**Combate:** Paquidermo Acorazado. Los héroes atacan primero. *Despliegue:* El grupo cae sobre el porteador desde la cresta, en medio del pasillo.
-
-**Tras el combate:**
-> El porteador se derrumba y el barril de su espalda se parte contra la nieve y suelta un polvo negro que huele a pólvora. En el cinto lleva una tablilla con muchas rayas, una por cada barril llevado al otro lado del paso del este. El pasillo queda libre. Al salir por su extremo este, al sudeste, al pie de la pared de roca, veis un bulto largo envuelto en sábanas blancas, atado con cuerdas. Al este, entre los pinos del final del risco largo y la pared de roca, se abre el paso.
-
-**Pregunta:** ¿Qué hacéis?
+**Pregunta:** ¿Hacia dónde vais?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 2 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 3 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 4 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 5 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 6 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 7 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 8 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
+| 1 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 2 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 3 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 4 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 5 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 6 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 7 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 8 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 9 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 10 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 11 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
 ### `cuerpo` — El cuerpo envuelto
 
-*Escena* · Lugar: Al pie de la pared del este · Posición: x 87 %, y 88 %
+*Escena* · Lugar: Rincón del sudeste · Posición: x 88 %, y 91 %
 
-Llegan desde: `cristal-resuelto`, `cristal-sangre`, `cuerpo`, `emboscada-final`, `espada-cogida`, `espada-dejada`, `hongos-morados-comidos`, `hongos-morados`, `hongos-rojos`, `paquidermo-cresta`, `paquidermo-frente`, `vado`
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
 
 **Narración** (leer en voz alta):
-> Cruzáis la nieve hasta el pie de la pared de roca. El bulto es un cuerpo envuelto en sábanas viejas, tiesas de escarcha y atadas con cuerdas. Bajo la tela se adivina la forma de una espada sobre el pecho. Cuando os acercáis, de las sábanas sale una voz fría y cansada: «Quien me desenvuelva, que no toque mi espada. La gárgola la maldijo. Quien la empuñe cargará con su frío hasta el último de sus días».
+> Bajáis hacia el sudeste, entre las peñas, hasta un rincón donde el viento no llega. En el suelo hay un cuerpo envuelto de pies a cabeza en sábanas, atado con cuerdas. Sobre la tela, alguien ha escrito con letras oscuras: «Mi acero está maldito. Quien lo empuñe me entregará parte de su vida, y no la recuperará jamás». Bajo las sábanas se marca algo largo y recto.
 
-**Para el máster:** La maldición es real: si alguien coge la espada, pierde 2 de vida máxima para siempre.
+**Para el máster:** Dentro hay una espada corta. Quien la tome pierde 2 de vida máxima para el resto del juego.
 
 **Pregunta:** ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Lo desenvolvemos | Desenvolverlo. | `cuerpo-abierto` | siempre | Aparece la espada. |
-| 2 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 3 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 4 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 5 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 6 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 7 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 8 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 9 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
+| 1 | Las abrimos | Abrir las sábanas. | `cuerpo-abierto` | siempre |  |
+| 2 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 3 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 4 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 5 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 6 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 7 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 8 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 9 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 10 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 11 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 12 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `cuerpo-abierto` — La espada maldita
+### `cuerpo-abierto` — El acero maldito
 
-*Escena* · Lugar: Al pie de la pared del este · Posición: x 87 %, y 89 %
+*Escena* · Lugar: Rincón del sudeste · Posición: x 87 %, y 94 %
 
 Llegan desde: `cuerpo`
 
 **Narración** (leer en voz alta):
-> Cortáis las cuerdas y apartáis las sábanas. Debajo hay un caballero con una armadura vieja, helado y en paz, y alguien le ha grabado a golpes la gárgola de Vórtiga en el pecho, como castigo. Tiene las manos cruzadas sobre una espada larga de hoja azulada, cubierta de escarcha, que brilla como si estuviera recién forjada. Es la mejor espada que habéis visto nunca. La voz repite, más baja: «Quien la empuñe, cargará con su frío».
+> Cortáis las cuerdas y apartáis la tela. Debajo yace alguien consumido por el frío, que aprieta contra el pecho una espada corta. La hoja está limpia y afilada, sin una mancha de óxido, y despide un vaho helado. Las letras de la sábana parecen ahora más oscuras. La espada es vuestra si alguien se atreve.
 
-**Para el máster:** Espada larga: +2 de daño, 1 mano (solo la puede usar una clase que tenga espada en su carta). Quien la coja queda maldito: −2 de vida máxima para siempre; no se quita con nada.
-
-**Pregunta:** ¿Alguien coge la espada?
-
-| # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
-|---|---|---|---|---|---|
-| 1 | Sí, uno de nosotros la coge | Sí, uno la coge. | `espada-cogida` | siempre | Espada larga (+2 de daño) y −2 de vida máxima para siempre. |
-| 2 | No, la dejamos con su dueño | No, dejarla con su dueño. | `espada-dejada` | siempre |  |
-
-### `espada-cogida` — El frío de la gárgola
-
-*Escena* · Lugar: Al pie de la pared del este · Posición: x 87 %, y 89 % · Pone marcas: `maldito`
-
-Llegan desde: `cuerpo-abierto`
-
-**Narración** (leer en voz alta):
-> En cuanto los dedos se cierran sobre la empuñadura, un frío terrible sube por el brazo y se mete en el pecho, como si el corazón se llenara de escarcha. Por un momento cuesta respirar. Luego pasa, pero no del todo: algo de ese frío se queda dentro para siempre. La espada, en cambio, es ligera y perfecta. La voz de las sábanas suspira: «Ya es tuya. Y su frío también». Y se calla.
-
-**Para el máster:** El héroe que la cogió gana la Espada larga (+2 de daño) y pierde 2 de vida máxima para siempre. La maldición no se quita con nada.
+**Para el máster:** Si alguien la toma: gana una espada corta y pierde 2 de vida máxima para siempre.
 
 **Pregunta:** ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 2 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 3 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 4 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 5 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 6 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 7 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 8 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
+| 1 | Uno de nosotros la toma | Tomar la espada. | `espada-tomada` | siempre | Espada corta para quien la tome; −2 de vida máxima permanente. |
+| 2 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 3 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 4 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 5 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 6 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 7 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 8 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 9 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 10 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 11 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 12 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `espada-dejada` — En paz
+### `espada-tomada` — El precio del acero
 
-*Escena* · Lugar: Al pie de la pared del este · Posición: x 87 %, y 89 %
+*Escena* · Lugar: Rincón del sudeste · Posición: x 85 %, y 92 % · Pone marcas: `maldito`
 
 Llegan desde: `cuerpo-abierto`
 
 **Narración** (leer en voz alta):
-> Nadie toca la espada. Volvéis a cubrir al caballero con las sábanas y le dejáis las manos cruzadas sobre la empuñadura, como estaba. La voz suspira, aliviada: «Gracias. Que la gárgola no os encuentre nunca». Después, solo se oye el viento contra la pared de roca.
+> En cuanto la mano se cierra sobre la empuñadura, el frío sube por el brazo hasta el pecho y se queda allí. Quien la sostiene palidece y le falta el aire un instante. La espada es ligera, perfecta. Pero algo de vuestro compañero se ha quedado en este rincón, y no va a volver.
 
-**Pregunta:** ¿Qué hacéis?
+**Para el máster:** Quien la tomó: añade una espada corta y resta 2 a su vida máxima para el resto del juego.
+
+**Pregunta:** ¿Hacia dónde vais?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 2 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 3 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 4 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 5 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 6 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 7 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 8 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
+| 1 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 2 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 3 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 4 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 5 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 6 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 7 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 8 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 9 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 10 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 11 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `emboscada-final` — La emboscada del paso
+### `salida` — Emboscada en la salida
 
-*Combate* · Lugar: Al pie del final del risco largo · Posición: x 89 %, y 57 % · Pone marcas: `emboscada-final`
+*Combate* · Lugar: A las puertas de la salida · Posición: x 89 %, y 62 %
 
-Llegan desde: `cristal-resuelto`, `cristal-sangre`, `cuerpo`, `emboscada-final`, `espada-cogida`, `espada-dejada`, `hongos-morados-comidos`, `hongos-morados`, `hongos-rojos`, `paquidermo-cresta`, `paquidermo-frente`, `vado`
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
 
 **Narración** (leer en voz alta):
-> Camináis hacia el paso del este y pasáis bajo el final del risco largo, alto y coronado de pinos. De pronto oís una voz que no suena en el aire, sino dentro de vuestra cabeza: «Os estábamos esperando». Una risa aguda baja del risco. Dos figuras saltan desde lo alto: un ser de piel violeta con tentáculos en la cara y una bruja de melena negra rodeada de llamas, con una calavera en la mano. Caen delante de vosotros, cerrando el paso, y atacan antes de que podáis reaccionar.
+> Os encamináis hacia el final del valle. La salida está a la vista, un camino de nieve al pie de un acantilado que se alza al norte. Casi lo habéis conseguido. Entonces el trozo de hielo del faro tiembla en su manta y desde lo alto de la roca llega un canto entre dientes. Dos sombras se dejan caer: un ser de piel violeta con cabeza de pulpo y una mujer de melena negra que alza una calavera. Aterrizan delante de vosotros y os cortan el camino.
 
-**Combate:** Devorador de Mentes + Bruja Cazacráneos. Emboscada: atacan primero. *Despliegue:* Los dos caen del risco entre el grupo y el paso del este.
+**Combate:** Devorador de Mentes + Bruja Cazacráneos. Emboscada: las dos bestias actúan primero. *Despliegue:* Los dos saltan desde el acantilado del norte y caen sobre el camino, entre los héroes y la salida.
 
 **Tras el combate:**
-> La bruja cae entre sus propias llamas y el emisario se desploma en la nieve, con los tentáculos quietos. La voz de vuestra cabeza se apaga de golpe. En su armadura lleva una orden sellada con la gárgola de Vórtiga: «Mañana, al anochecer, la nave bajará al rellano del otro lado del paso a por los barriles. Que nadie se acerque». Es lo mismo que os mostró el cristal. El paso del este está libre.
+> La bruja calla para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada y una sola orden: «Que nadie cruce el valle antes de que la nave parta, mañana al anochecer». Nadie más os corta la salida del valle.
 
-**Pregunta:** ¿Qué hacéis?
+**Para el máster (tras el combate):** Si queda algo sin mirar, pueden volver antes de salir.
+
+**Pregunta:** ¿A dónde vais?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Probamos los hongos rojos de la roca | Probar los hongos rojos de la roca. | `hongos-rojos` | salvo `hongos-rojos-comidos` | Quien se los coma recupera 2 de vida. |
-| 2 ᶜ | Subimos por la orilla hasta el cristal del mapa | Subir por la orilla hasta el cristal del mapa. | `cristal` | salvo `vision` | El enigma del capítulo: no se puede saltar. |
-| 3 ᶜ | Vamos a ver los hongos morados del norte | Ir a ver los hongos morados del norte. | `hongos-morados` | si `vision`; salvo `hongos-morados` | Quien se los coma pierde 2 de vida. |
-| 4 ᶜ | Seguimos las huellas hacia el este, por el valle | Seguir las huellas hacia el este, por el valle. | `camino-este` | salvo `paso-libre` | El porteador cierra el pasillo: combate. |
-| 5 ᶜ | Vamos a ver el cuerpo envuelto en sábanas | Ir a ver el cuerpo envuelto en sábanas. | `cuerpo` | si `paso-libre`; salvo `cuerpo` | Habla de una maldición; dentro hay una espada. |
-| 6 ᶜ | Vamos hacia el paso del este, a salir de aquí | Ir hacia el paso del este, a salir de aquí. | `emboscada-final` | si `vision` y `paso-libre`; salvo `emboscada-final` | Emboscada: saltan desde el risco largo y atacan primero. |
-| 7 ᶜ | Nos asomamos al paso del este y volvemos a la taberna | Asomarse al paso del este y volver a la taberna. | `fin` | si `emboscada-final` |  |
-| 8 ᶜ | Volvemos a cruzar el arroyo para ver la pala tirada | Volver a cruzar el arroyo para ver la pala tirada. | `vado-vuelta` | salvo `pala` o `vado-vuelta` | Otra tirada al cruzar: quien falle pierde 1 de vida. |
+| 1 ᶜ | Vamos a las manchas moradas de la orilla norte | Ir a las manchas moradas de la orilla norte. | `hongos-morados` | salvo `hongos-morados` |  |
+| 2 ᶜ | Vamos al destello azul, tras el acantilado curvo | Ir al destello azul, tras el acantilado curvo. | `cristal` | salvo `cristal` | Enigma opcional. |
+| 3 ᶜ | Volvemos al cristal a probar las runas | Volver al cristal a probar las runas. | `cristal-runas` | si `cristal`; salvo `cristal-runas` |  |
+| 4 ᶜ | Vamos al paso estrecho del sur, donde algo chapotea | Ir al paso estrecho del sur, donde algo chapotea. | `paquidermo` | salvo `paquidermo` | Combate: el guardián cierra el paso al sur. |
+| 5 ᶜ | Vamos a las manchas rojas junto al agua | Ir a las manchas rojas junto al agua. | `hongos-rojos` | si `paquidermo`; salvo `hongos-rojos` |  |
+| 6 ᶜ | Vamos al llano del suroeste | Ir al llano del suroeste. | `pala` | si `paquidermo`; salvo `pala` |  |
+| 7 ᶜ | Volvemos a la pala y cavamos | Volver a la pala y cavar. | `cofre` | si `pala`; salvo `cofre` | Cofre enterrado de nivel III. |
+| 8 ᶜ | Entramos en el paso entre los acantilados, rumbo a la salida | Entrar en el paso entre los acantilados, rumbo a la salida. | `este` | si `paquidermo`; salvo `este` | Combate obligatorio para llegar a la salida. |
+| 9 ᶜ | Vamos al rincón entre las peñas del sudeste | Ir al rincón entre las peñas del sudeste. | `cuerpo` | si `paso-libre`; salvo `cuerpo` |  |
+| 10 ᶜ | Vamos hacia la salida | Ir hacia la salida. | `salida` | si `paso-libre`; salvo `salida` | Último combate. |
+| 11 ᶜ | Salimos del valle | Salir del valle. | `fin` | si `salida` | Fin del capítulo. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `fin` — Rumbo a la nave
+### `fin` — Fuera del valle
 
-*Fin* · Lugar: Paso del este · Posición: x 97 %, y 61 %
+*Fin* · Lugar: Salida del este · Posición: x 96 %, y 61 %
 
-Llegan desde: `cristal-resuelto`, `cristal-sangre`, `cuerpo`, `emboscada-final`, `espada-cogida`, `espada-dejada`, `hongos-morados-comidos`, `hongos-morados`, `hongos-rojos`, `paquidermo-cresta`, `paquidermo-frente`, `vado`
+Llegan desde: `cofre`, `cristal-fallado`, `cristal-resuelto`, `cristal`, `cuerpo-abierto`, `cuerpo`, `espada-tomada`, `este`, `hongos-morados`, `hongos-rojos`, `llegada`, `morados-comidos`, `pala`, `paquidermo`, `rojos-comidos`, `salida`
 
 **Narración** (leer en voz alta):
-> Os asomáis al paso del este, entre los pinos y la pared de roca. Al otro lado, más abajo, está el rellano de piedra que os mostró el cristal, con los barriles de la Hermandad apilados. Volvéis a la taberna con el frío metido en los huesos, coméis, dormís un poco y se lo contáis todo a Tormund. El viejo os da un abrazo de oso y una advertencia: «Esa gárgola no baja nunca de su nave». Al caer la tarde siguiente volvéis al rellano, vaciáis unos barriles, os metéis dentro y cerráis las tapas. Al anochecer, una sombra enorme tapa las estrellas: la nave de hueso ha llegado.
+> Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos, coméis, descansáis y se lo contáis todo a Tormund. Mañana, antes del anochecer, regresaréis, os meteréis en unos barriles vacíos y dejaréis que ellos mismos os suban a bordo.
 
 **Fin del capítulo** (la carta añade la vuelta a la taberna: monedas de eventos, cofres, compras).
+
+## Cofres del mapa
+
+| id | Nivel | Se ve | Dónde |
+|---|---|---|---|
+| `pala` | 3 | oculto | Cofre enterrado junto a la pala del llano del suroeste: hay que cavar |
+| `pena` | 3 | a la vista | Cofre de la paga en lo alto de la peña del suroeste: se llevaron la escala |
+| `cabana` | 4 | oculto | Caja de la Hermandad bajo la cabaña quemada, al este de los pinos: el goblin la vio enterrar |
+| `roca` | 4 | a la vista | Cofre de la paga junto a la arquera herida, en la roca redonda del sudeste |
+
+## Eventos opcionales
+
+Cuelgan de las escenas que indican como una opción más y al acabar devuelven al grupo a esa escena.
+
+### 🪤 `arcon` — El cajón del cebo
+
+Aparece en: `llegada`, `hongos-morados`, `morados-comidos` · Condición: siempre · Opción: «Vamos a ver el cajón de la calavera, al norte del prado» · Posición: x 21 %, y 21 % · Empieza en `arcon`
+
+**Gancho (se lee antes de la opción):** En el norte del prado, bajo la pared de roca, asoma de la nieve un cajón con la calavera con cuernos. La tapa está entornada y dentro brilla algo amarillo.
+
+#### `arcon.arcon` — El cajón del cebo
+> Os acercáis al cajón. Es de los que la Hermandad manda cargar hacia la nave, pero este lo han dejado bien a la vista de quien vigile desde el acantilado del sur. Por la rendija asoma un brillo de oro y huele a pan. Desde aquí, un surco ancho se aleja por la nieve, como si hubieran arrastrado algo muy pesado.
+
+**Para el máster:** Es el cebo de los centinelas para cazar porteadores. No es un cofre del mapa y no da monedas. No lo digáis. Si ya hablaron con el jabalí, sale la forma segura de abrirlo.
+
+**Pregunta:** ¿Qué hacéis con el cajón?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Hacemos caso al jabalí y lo abrimos por detrás, sin tocar el frente | `desarmado` | si `sabe-cebo` |  |
+| Levantamos la tapa de golpe | `golpe` | siempre |  |
+| Uno de nosotros lo examina bien antes de abrirlo | `examen` | siempre | Tirada d20 de quien lo examine. |
+| Lo dejamos donde está y nos apartamos | `fuera` | siempre |  |
+
+#### `arcon.examen` — Con mucho tiento
+> Uno se arrodilla en la nieve y acerca la cara a la rendija sin rozar la madera. Pasa un dedo por las juntas, sopla la escarcha de las bisagras y mira por debajo, mientras los demás contienen la respiración a unos pasos.
+
+**Para el máster:** Tirada d20: 11 o más descubre el resorte; 10 o menos lo dispara.
+
+**Pregunta:** ¿Cuánto saca quien lo examina?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 11 o más | `desarmado` | siempre |  |
+| Sacamos 10 o menos | `golpe` | siempre |  |
+
+#### `arcon.desarmado` — El resorte
+> Ahí está: un hilo fino que va de la tapa a un resorte cargado de agujas de hielo. Lo cortáis con cuidado y abrís. El oro eran piedras pintadas de amarillo. Lo único de verdad es un pan envuelto en un trapo, olvidado por quien montó la trampa. Menos da una piedra.
+
+**Para el máster:** Ganan 1 comida (Panes, cura 2). Ninguna moneda.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `arcon.golpe` — ¡Chas!
+> Salta un resorte y una rociada de agujas de hielo sale disparada de la tapa. Quien la tenía más cerca grita y cae sentado en la nieve. Cuando os asomáis, el oro resulta ser un puñado de piedras pintadas de amarillo. Desde alguna parte, el viento parece reírse de vosotros.
+
+**Para el máster:** Quien abrió o examinó el arcón pierde 3 de vida. No hay nada que ganar.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `arcon.fuera` — Mejor no
+> Os miráis, miráis el cajón y decidís que la Hermandad no regala oro. Retrocedéis sin perderlo de vista y lo dejáis entornado bajo la pared de roca. Si es un descuido, que lo disfrute otro; si no lo es, seguirá ahí cuando queráis comprobarlo.
+
+↩ **Vuelve** a la escena de la que salieron (se puede repetir).
+
+### 🛢️ `campamento` — El porteador amarrado
+
+Aparece en: `llegada`, `paquidermo`, `pala`, `cofre` · Condición: siempre · Opción: «Trepamos al campamento de los centinelas, de donde llegan los bramidos» · Posición: x 13 %, y 52 % · Empieza en `barriles`
+
+**Gancho (se lee antes de la opción):** En lo alto del acantilado desde el que saltaron los centinelas, alguien brama con voz ronca y da tirones contra algo de madera, sin descanso.
+
+#### `campamento.barriles` — El porteador amarrado (PNJ: grunon-el-jabali)
+> Trepáis hacia los bramidos. Arriba acampaban los centinelas: nieve aplastada en un gran cuadrado, un fuego apagado y barriles con la calavera con cuernos. Atado a un poste, un jabalí enorme con armadura de cuero tira de las cuerdas y echa vapor por el hocico. Lleva ahí desde ayer, sin comer, y tiene toda la pinta de embestir al primero que se le ponga delante.
+
+**Para el máster:** La Hermandad cazó a Gruñón para cargar barriles hasta la nave. Si lo sueltan, descubre la paga escondida, entrega la llave del grillete de la herrera y avisa del cajón del prado. Si alguien en la mesa dice «cerdo», embiste a quien lo diga: 4 de daño que la armadura no reduce.
+
+**Pregunta:** ¿Cómo os acercáis a él?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Le cortamos las cuerdas sin más | `embiste` | siempre |  |
+| Antes de soltarlo, lo saludamos a su manera, gruñendo | `grunido` | siempre | Un jugador tiene que gruñir de verdad. |
+| Le damos de comer para que se calme y luego lo soltamos | `comida` | siempre | Gastan 1 comida. |
+| Lo dejamos atado y nos ponemos a vaciar los barriles | `saqueo` | siempre |  |
+| Bajamos y lo dejamos ahí de momento | `bajar` | siempre |  |
+
+#### `campamento.grunido` — Conversación de jabalíes (PNJ: grunon-el-jabali)
+> Un valiente se planta delante del jabalí, hincha el pecho y suelta el mejor gruñido que sabe hacer. El guerrero ladea la cabeza, pensativo. En lo alto del acantilado solo se oye el viento, y los demás ya buscan por dónde salir corriendo.
+
+**Para el máster:** Un jugador gruñe en la mesa y el máster decide si convence. No hay tirada.
+
+**Pregunta:** ¿Le ha convencido el gruñido?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sí: el jabalí se emociona | `suelto` | siempre |  |
+| No: el jabalí se ofende | `ofendido` | siempre |  |
+
+#### `campamento.suelto` — Como de la familia
+> El jabalí se seca una lágrima: dice que gruñes igual que su abuela. Cortáis las cuerdas y, en vez de embestir, os estruja en un abrazo que hace crujir todas las costillas. Después se frota las muñecas, mira los barriles de la Hermandad y se pone muy serio.
+
+**Sigue →** `libre`
+
+#### `campamento.ofendido` — Un insulto gravísimo
+> Eso, al parecer, ha sido un insulto gravísimo. El jabalí tira de las cuerdas hasta hacer crujir el poste y jura por su abuela que, en cuanto se suelte, os va a enseñar a gruñir como es debido. De momento sigue atado, y las tripas le suenan más fuerte que las amenazas.
+
+**Pregunta:** ¿Y ahora?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Le damos de comer para que se calme y luego lo soltamos | `comida` | siempre | Gastan 1 comida. |
+| Le cortamos las cuerdas sin más | `embiste` | siempre |  |
+| Bajamos y lo dejamos ahí de momento | `bajar` | siempre |  |
+
+#### `campamento.embiste` — ¡Groaaar!
+> En cuanto cae la última cuerda, el jabalí embiste sin mirar a quién: lleva un día entero soñando con hacerlo. Quien sostenía el cuchillo sale rodando por la nieve. Luego se frena, parpadea, ve que no lleváis el broche de la calavera y se disculpa a su manera, gruñendo muy bajito.
+
+**Para el máster:** Quien cortó las cuerdas pierde 3 de vida.
+
+**Sigue →** `libre`
+
+#### `campamento.comida` — Con la barriga contenta
+> El jabalí devora de un bocado lo que le ofrecéis, cierra los ojos y suspira. Con algo en la barriga, se fija en que no lleváis el broche de la calavera. Deja que le cortéis las cuerdas sin moverse, se frota las muñecas y os mira casi con cariño.
+
+**Para el máster:** Gastan 1 comida (solo pueden elegirlo si tienen una).
+
+**Sigue →** `libre`
+
+#### `campamento.libre` — La paga y la llave (+4 monedas; PNJ: grunon-el-jabali; marca `llave-grillete`, `sabe-cebo`)
+> «Me cazaron con un cajón en el prado: ni lo toquéis por delante», resopla. Luego vuelca un barril de pescado y saca del fondo la paga de los centinelas: «Os la habéis ganado». Descuelga del poste una llave de hierro. «Es del grillete de la herrera que trajeron conmigo». Recoge su maza y baja hacia la costa.
+
+**Para el máster:** Ganan 4 monedas (al que menos tiene) y la llave del grillete de Hilda.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `campamento.saqueo` — El poste no aguanta (+2 monedas)
+> Mientras el jabalí brama, volcáis barriles: pescado, cuerdas y, en el fondo de uno, unas monedas sueltas. Tan ocupados estáis que no oís crujir el poste. El jabalí lo arranca de cuajo, embiste con poste y todo y se marcha dando tumbos, gritando que no sois mejores que la Hermandad.
+
+**Para el máster:** Ganan 2 monedas (al que menos tiene). Uno de los que registraban pierde 3 de vida. No hay llave ni aviso.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `campamento.bajar` — Que espere
+> Nadie quiere estar delante cuando se suelte. Bajáis por las rocas tan despacio como habéis subido, mientras el jabalí brama que le debéis, como mínimo, un cuchillo. El poste cruje, pero aguanta. Por ahora no va a ir a ninguna parte.
+
+↩ **Vuelve** a la escena de la que salieron (se puede repetir).
+
+### 🧠 `goblin` — El acertijo del goblin
+
+Aparece en: `llegada`, `hongos-morados`, `morados-comidos`, `cristal`, `cristal-resuelto`, `cristal-fallado` · Condición: siempre · Opción: «Vamos al este de los dos pinos, donde alguien se esconde» · Posición: x 68 %, y 33 % · Empieza en `goblin`
+
+**Gancho (se lee antes de la opción):** Al este de los dos pinos, entre las paredes de roca, alguien tose bajito y se manda callar a sí mismo en un susurro.
+
+- Desde `llegada`: Al otro lado del riachuelo, más allá de unos pinos, sube un hilillo de humo que alguien apaga a toda prisa.
+#### `goblin.goblin` — El goblin escondido (PNJ: pimpo-el-erudito)
+> Pasados los dos pinos, entre dos paredes de roca, un goblin de anteojos tirita sentado en una mochila más alta que él. Vino a apuntar cómo carga la nave de hueso y lleva dos días sin atreverse a salir. «A los brutos de la Hermandad no se les ocurre pensar», susurra. «Resolved mi duda, me fiaré y os pagaré por decirme por dónde se sale».
+
+**Para el máster:** Pimpo, cronista escondido. Si aciertan, se fía, paga 3 monedas por saber que el camino del oeste está despejado y cuenta lo que vio enterrar. Si fallan, solo habla si le dejan 1 moneda en prenda. No digáis lo que vio.
+
+**Pregunta:** ¿Qué hacéis?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Aceptamos la prueba y escuchamos su duda | `duda` | siempre | Acertar: +3 monedas. |
+| Lo dejamos en su escondite y nos vamos | `luego` | siempre |  |
+
+#### `goblin.duda` — La duda de Pimpo
+> El goblin lame la punta de la pluma y lee despacio de su libro: «Cuantas más dais, más dejáis atrás. Os siguen a todas partes por la nieve y nunca os alcanzan. ¿Qué son?». Luego se cruza de brazos y empieza a contar copos en voz baja.
+
+**Para el máster:** Respuesta: las huellas (valen pisadas o pasos). El grupo solo puede contestar una vez.
+
+**Pregunta:** ¿Habéis dado con la respuesta?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sí, hemos acertado | `acierto` | siempre |  |
+| No, hemos fallado | `fallo` | siempre |  |
+
+#### `goblin.acierto` — ¡Las huellas! (+3 monedas; PNJ: pimpo-el-erudito)
+> El goblin respira por primera vez en dos días. Le explicáis por dónde habéis entrado y os cuenta tres monedas en la mano. «Y hablando de huellas: las de la Hermandad iban hasta ese gran cuadrado de nieve, al este. Los vi meter una caja bajo las tablas de una cabaña y quemarla encima. Mañana vienen a recogerla».
+
+**Para el máster:** Ganan 3 monedas (al que menos tiene).
+
+**Sigue →** `trampilla`
+
+#### `goblin.fallo` — Desconfianza (PNJ: pimpo-el-erudito)
+> «No, no, no», se encoge el goblin, y aprieta el libro contra el pecho. «Eso contestaría un bruto». Os estudia un buen rato por encima de los anteojos. «Si queréis que me fíe, dejadme una moneda en prenda de que no venís a hacerme daño, y os cuento lo que vi enterrar».
+
+**Para el máster:** Sin la prenda no cuenta nada.
+
+**Pregunta:** ¿Le dejáis la prenda?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Le dejamos una moneda en prenda para que se fíe | `compra` | siempre | −1 moneda. |
+| Ni una moneda: que se quede con su secreto | `adios` | siempre |  |
+
+#### `goblin.compra` — En voz muy baja (-1 monedas; PNJ: pimpo-el-erudito)
+> El goblin muerde la moneda, la guarda en el bolsillo número doce y por fin baja la voz. «Unos pasos más al este, donde la nieve dibuja un gran cuadrado, los vi meter una caja bajo las tablas de una cabaña y quemarla encima. Mañana vienen a por ella».
+
+**Para el máster:** Pierden 1 moneda.
+
+**Sigue →** `trampilla`
+
+#### `goblin.trampilla` — La trampilla helada
+> Apartáis la nieve en el centro del cuadrado y aparecen tablas quemadas y una argolla de hierro. Es una trampilla, pegada al suelo por una costra de hielo. La madera de alrededor cruje cada vez que la pisáis, y debajo suena a hueco.
+
+**Para el máster:** Hay un cofre en la bodega. Con una bebida con alcohol se derrite el hielo sin riesgo; a tirones, 11 o más en el d20.
+
+**Pregunta:** ¿Cómo abrís la trampilla?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Uno tira de la argolla con todas sus fuerzas | `tiron` | siempre | Tirada d20 de quien tire. |
+| Vertemos una bebida con alcohol en las juntas para soltar el hielo | `bebida` | siempre | Gastan 1 bebida con alcohol. |
+| La dejamos cerrada y nos marchamos | `cerrada` | siempre |  |
+
+#### `goblin.tiron` — A tirones
+> Quien tira planta los pies a los lados de la argolla, se frota las manos y tira hacia arriba hasta ponerse rojo. El hielo cruje, la madera también, y no está nada claro cuál de las dos cosas va a ceder primero.
+
+**Para el máster:** Tirada d20: 11 o más abre limpiamente.
+
+**Pregunta:** ¿Cuánto saca quien tira?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 11 o más | `abierta` | siempre |  |
+| Sacamos 10 o menos | `hundida` | siempre |  |
+
+#### `goblin.abierta` — La bodega (abre el cofre `cabana`)
+> La costra salta en pedazos y la trampilla se abre de par en par. Abajo, en un hueco estrecho que huele a humo viejo, descansa un cofre gris, enorme, que la Hermandad pensaba recoger mañana. Lo subís entre todos, resoplando.
+
+**Para el máster:** Cofre oculto: abridlo ahora en la pestaña Cofres (nivel 4, «Gris extra grande»).
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `goblin.hundida` — ¡Crac! (abre el cofre `cabana`)
+> Las que ceden son las tablas bajo los pies. Quien tiraba se hunde en la bodega entre maderos quemados y aterriza de espaldas sobre algo duro y cuadrado. Duele mucho. Lo bueno es que ese algo es un cofre gris, enorme, y ya lo habéis encontrado.
+
+**Para el máster:** Quien tiraba pierde 2 de vida. Cofre oculto: abridlo ahora en la pestaña Cofres (nivel 4, «Gris extra grande»).
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `goblin.bebida` — Un trago para el hielo (abre el cofre `cabana`)
+> Con todo el dolor del corazón, vaciáis la bebida en las juntas. El hielo sisea y se afloja, y la trampilla sube casi sin esfuerzo. Abajo, en un hueco que huele a humo viejo, descansa un cofre gris, enorme, que la Hermandad pensaba recoger mañana.
+
+**Para el máster:** Gastan 1 bebida con alcohol (solo pueden elegir esto si tienen una). Cofre oculto: abridlo ahora en la pestaña Cofres (nivel 4, «Gris extra grande»).
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `goblin.cerrada` — Se queda cerrada
+> Echáis la nieve encima de las tablas y os alejáis. Lo que hay ahí abajo seguirá esperando bajo el hielo hasta que mañana vengan a recogerlo. Alguno mira atrás dos veces antes de perder de vista el gran cuadrado de la nieve.
+
+**Para el máster:** No hay cofre.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `goblin.adios` — Cuaderno cerrado
+> El goblin se encoge de hombros, cierra el libro de un golpe y se hunde todavía más detrás de su mochila. Su secreto se queda con él, bien guardado. Os marcháis con la duda dándoos vueltas en la cabeza y sin saber qué fue lo que vio.
+
+**Para el máster:** No hay más trato.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `goblin.luego` — Otro rato
+> Os alejáis sin hacer ruido. El goblin os mira por encima de los anteojos, apunta «cobardes o con prisa» y vuelve a encogerse detrás de la mochila. De ahí no piensa moverse mientras no sepa que el camino es seguro.
+
+↩ **Vuelve** a la escena de la que salieron (se puede repetir).
+
+### ⛓️ `herrera` — La herrera encadenada
+
+Aparece en: `paquidermo`, `hongos-rojos`, `rojos-comidos`, `pala`, `cofre`, `este` · Condición: siempre · Opción: «Vamos hacia el martilleo, al pie de la peña del suroeste» · Posición: x 26 %, y 72 % · Empieza en `fragua`
+
+**Gancho (se lee antes de la opción):** Al pie de la peña del suroeste suena un martilleo lento y cansado. En lo alto de la roca, bien a la vista, asoma un cofre.
+
+#### `herrera.fragua` — La herrera encadenada (PNJ: hilda-yunquefuerte)
+> Seguís el martilleo hasta el paso estrecho entre el acantilado y la peña. Junto a un trineo humea una fragua, y una enana de delantal de cuero remacha eslabones enormes, para sujetar algo muy grande. Tiene el tobillo preso al yunque con un grillete. «La Hermandad me quiere remachando hasta que baje su nave», dice sin dejar de golpear. «Soltadme y os pago».
+
+**Para el máster:** La Hermandad se llevó a Hilda para forjar cadenas para la nave; el guardián del riachuelo la vigilaba. Con la llave del campamento se abre sin riesgo. Libre, paga 3 monedas que ha escondido bajo el yunque.
+
+**Pregunta:** ¿Cómo la ayudáis?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Probamos la llave de hierro que nos dio el jabalí | `llave` | si `llave-grillete` |  |
+| Rompemos el grillete a golpes con su propio martillo | `golpes` | siempre | Tirada d20: 11 o más. |
+| La dejamos de momento y buscamos cómo soltarla | `luego` | siempre |  |
+
+#### `herrera.llave` — Clac
+> La llave entra a la primera y el grillete cae sobre la nieve con un golpe sordo. La enana se queda mirando su tobillo, como si no acabara de creérselo, y luego os mira a vosotros. Se pone en pie despacio, se frota la pierna y escupe sobre el yunque.
+
+**Sigue →** `libre`
+
+#### `herrera.golpes` — Pulso firme
+> Quien se atreve levanta el martillo, que pesa como un saco de piedras. La enana estira la cadena sobre el yunque, señala el pasador con un dedo negro de hollín y aparta la cara. Como falle, el golpe no se lo va a llevar solo el hierro.
+
+**Para el máster:** Tirada d20: 11 o más rompe el pasador.
+
+**Pregunta:** ¿Cuánto saca quien golpea?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 11 o más | `roto` | siempre |  |
+| Sacamos 10 o menos | `esquirlas` | siempre |  |
+
+#### `herrera.roto` — El pasador salta
+> El pasador salta limpio y el grillete se abre. La enana mueve el tobillo, comprueba que sigue entero y suelta un suspiro muy largo. Os mira con algo parecido al respeto, que en ella debe de ser poquísima cosa, y se pone en pie despacio.
+
+**Sigue →** `libre`
+
+#### `herrera.esquirlas` — Lluvia de esquirlas
+> El martillo resbala, rebota en el yunque y escupe esquirlas al rojo. A quien golpeaba se le queda la mano dormida hasta el codo. «¡Más abajo, calamidad!», protesta la enana, que ya está colocando otra vez la cadena sin pedir permiso a nadie.
+
+**Para el máster:** Quien golpeaba pierde 1 de vida.
+
+**Pregunta:** ¿Insistís?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Seguimos golpeando, aunque salten esquirlas | `insistir` | siempre | Se rompe seguro, pero duele. |
+| La dejamos de momento y buscamos cómo soltarla | `luego` | siempre |  |
+
+#### `herrera.insistir` — A la quinta
+> Segundo golpe, tercero, cuarto. Las esquirlas vuelan por todas partes y alguien acaba con los brazos llenos de quemaduras, pero al quinto el pasador revienta y el grillete se abre. La enana examina el destrozo y asiente. «Feo, pero vale».
+
+**Para el máster:** Quien golpeaba pierde 2 de vida más.
+
+**Sigue →** `libre`
+
+#### `herrera.libre` — Lo prometido (+3 monedas; PNJ: hilda-yunquefuerte; marca `hilda-libre`)
+> La enana ladea el yunque y saca de debajo un trapo anudado con monedas. «Lo he ido sisando. Os lo habéis ganado». Luego señala lo alto de la peña. «Ahí izaban la paga, para que no la tocáramos, y se llevaron la escala. Y una arquera venía detrás de mi trineo: ojalá sepa que sigo viva».
+
+**Para el máster:** Ganan 3 monedas (al que menos tiene).
+
+**Sigue →** `subida`
+
+#### `herrera.subida` — Cómo llegar arriba
+> «Para subir ahí necesitáis un garfio», dice la enana, y le tiemblan las manos. «Puedo forjarlo, pero llevo dos días sin comer. O alguien me aguanta el fuelle como es debido, o me dais algo que llevarme a la boca. O trepad a pulso, que por romperse la cabeza no cobro».
+
+**Para el máster:** Fuelle: d20, 11 o más. A pulso: d20, 13 o más. Con 1 comida o 1 bebida, forja ella sola.
+
+**Pregunta:** ¿Cómo subís a por el cofre?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Uno de nosotros le aguanta el fuelle | `fuelle` | siempre | Tirada d20: 11 o más. |
+| Le damos algo de comer o de beber para que recupere fuerzas | `trueque` | siempre | Gastan 1 comida o 1 bebida. |
+| Uno trepa a pulso por la pared de hielo | `pulso` | siempre | Tirada d20: 13 o más. |
+| Renunciamos al cofre y nos vamos | `renuncia` | siempre |  |
+
+#### `herrera.fuelle` — Al fuelle
+> El elegido se agarra al fuelle y empieza a bombear. La fragua ruge, la cara le arde y la nieve se derrite a su alrededor. La enana marca el ritmo a martillazos sobre el yunque y no admite ni una sola queja.
+
+**Para el máster:** Tirada d20: 11 o más aguanta.
+
+**Pregunta:** ¿Cuánto saca quien aguanta el fuelle?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 11 o más | `forjado` | siempre |  |
+| Sacamos 10 o menos | `chispas` | siempre |  |
+
+#### `herrera.forjado` — Un garfio como es debido (abre el cofre `pena`)
+> El hierro sale al rojo, la enana lo dobla en cuatro golpes y lo apaga en la nieve. Al segundo lanzamiento el garfio muerde la raíz de lo alto. Subís por la cuerda, soltáis el cofre gris y lo bajáis con cuidado hasta el suelo.
+
+**Para el máster:** Cofre a la vista: abridlo ahora en la pestaña Cofres (nivel 3, «Gris grande»).
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `herrera.chispas` — Lluvia de chispas
+> A media tarea se le doblan los brazos, el fuelle tose y la fragua escupe una nube de chispas. Alguien huele a cejas quemadas. La enana rescata el hierro a medio hacer y os mira muy despacio. «El fuelle, no. ¿Qué más sabéis hacer?».
+
+**Para el máster:** Quien aguantaba el fuelle pierde 1 de vida.
+
+**Pregunta:** ¿Y ahora?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Le damos algo de comer o de beber para que recupere fuerzas | `trueque` | siempre | Gastan 1 comida o 1 bebida. |
+| Uno trepa a pulso por la pared de hielo | `pulso` | siempre | Tirada d20: 13 o más. |
+| Renunciamos al cofre y nos vamos | `renuncia` | siempre |  |
+
+#### `herrera.trueque` — Con fuerzas (abre el cofre `pena`)
+> La enana devora lo que le dais, recupera el color y se planta ante el yunque. En cuatro golpes tiene un garfio. Al segundo lanzamiento muerde la raíz de lo alto. Subís por la cuerda, soltáis el cofre gris y lo bajáis con cuidado hasta el suelo.
+
+**Para el máster:** Gastan 1 comida o 1 bebida. Cofre a la vista: abridlo ahora en la pestaña Cofres (nivel 3, «Gris grande»).
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `herrera.pulso` — A pulso
+> El más atrevido escupe en las manos, busca una grieta y empieza a subir pegado al hielo. Desde abajo, la enana comenta en voz alta, a quien quiera oírla, que no llega ni a la mitad de toda la pared.
+
+**Para el máster:** Tirada d20: 13 o más llega arriba.
+
+**Pregunta:** ¿Cuánto saca quien trepa?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 13 o más | `arriba` | siempre |  |
+| Sacamos 12 o menos | `caida` | siempre |  |
+
+#### `herrera.arriba` — Hasta arriba (abre el cofre `pena`)
+> Un dedo, otro dedo, una rodilla. Cuando asoma entre las matas, la enana deja caer el martillo del susto. El trepador suelta el cofre gris de la raíz, lo baja atado a su cinturón y desciende presumiendo como si lo hiciera todos los días.
+
+**Para el máster:** Cofre a la vista: abridlo ahora en la pestaña Cofres (nivel 3, «Gris grande»).
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `herrera.caida` — Hasta abajo
+> A media pared el hielo se parte y el trepador baja mucho más deprisa de lo que subió. La nieve no es tan blanda como parece. La enana se asoma, comprueba que respira y le pregunta si ahora querrá un garfio, como la gente con cabeza.
+
+**Para el máster:** Quien trepaba pierde 3 de vida.
+
+**Pregunta:** ¿Os rendís?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Le damos algo de comer o de beber para que recupere fuerzas | `trueque` | siempre | Gastan 1 comida o 1 bebida. |
+| Renunciamos al cofre y nos vamos | `renuncia` | siempre |  |
+
+#### `herrera.renuncia` — Ahí se queda
+> Miráis por última vez el cofre de lo alto y le dais la espalda. La enana se echa el martillo al hombro, apaga la fragua a patadas de nieve y echa a andar hacia la costa sin mirar atrás: de la Hermandad no quiere ni el recuerdo.
+
+**Para el máster:** No hay cofre.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `herrera.luego` — El martillo sigue
+> «Aquí estaré, qué remedio», dice la enana, y vuelve a golpear el eslabón para que nadie venga a ver por qué ha parado. El cofre continúa allá arriba, bien a la vista. El martilleo os acompaña un buen rato mientras os alejáis.
+
+↩ **Vuelve** a la escena de la que salieron (se puede repetir).
+
+### 💀 `tocon` — El oro del porteador
+
+Aparece en: `paquidermo`, `hongos-rojos`, `rojos-comidos`, `este` · Condición: siempre · Opción: «Vamos al tocón de la entrada del paso, donde empiezan las huellas descalzas» · Posición: x 54 %, y 67 % · Empieza en `tocon`
+
+**Gancho (se lee antes de la opción):** A la entrada del paso del este, un tocón sostiene algo que brilla, y unas huellas de pies descalzos se alejan de él hacia el agua.
+
+#### `tocon.tocon` — El oro del tocón
+> Os acercáis al tocón. Encima hay una pila de monedas de oro muy ordenada, sin un solo copo, todas con la calavera con cuernos. Las huellas descalzas nacen aquí: algún porteador dejó su paga y echó a correr. Antes arañó en la madera, con trazos torcidos: «El oro del amo recuerda la mano que lo toca».
+
+**Para el máster:** Las monedas están malditas al tacto de la mano desnuda. El agua corriente las limpia. El hielo del faro las destruye. No lo digáis.
+
+**Pregunta:** ¿Qué hacéis con las monedas?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Las cogemos a puñados y las guardamos | `punado` | siempre |  |
+| Las echamos a un casco con la punta de un arma y las lavamos en el riachuelo | `lavado` | siempre | Tirada d20 de quien las lave. |
+| Les acercamos el trozo de hielo del faro | `escarcha` | siempre |  |
+| No tocamos nada y nos apartamos | `luego` | siempre |  |
+
+#### `tocon.punado` — La mano marcada (+3 monedas; marca `monedas-malditas`)
+> El oro pesa y tintinea de maravilla. Pero en la palma de quien lo ha cogido queda dibujada, en negro, una calavera con cuernos que no se borra ni frotando con nieve. Siente que le tiran de algo por dentro, muy despacio, y que ese algo ya no es suyo.
+
+**Para el máster:** Ganan 3 monedas (al que menos tiene). Quien las cogió pierde 2 de vida máxima para el resto del juego.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `tocon.lavado` — Agua que corre
+> Sin rozarlas con los dedos, las hacéis caer dentro de un casco y las lleváis hasta la orilla. El agua azul está tan fría que corta la respiración, y la corriente tira con ganas de todo lo que se le acerca.
+
+**Para el máster:** Tirada d20: 9 o más no se le escapa el casco.
+
+**Pregunta:** ¿Cuánto saca quien las lava?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 9 o más | `limpias` | siempre |  |
+| Sacamos 8 o menos | `corriente` | siempre |  |
+
+#### `tocon.limpias` — Oro limpio (+3 monedas)
+> Bajo el agua, las calaveras sueltan un humo negro que la corriente se lleva río abajo. Cuando sacáis el casco, quedan tres monedas lisas, sin marca alguna, y los dedos de quien las lavó colorados como un tomate maduro. Pero enteros.
+
+**Para el máster:** Ganan 3 monedas (al que menos tiene), sin maldición.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `tocon.corriente` — Se las lleva (+1 monedas)
+> La corriente da un tirón, el casco se vuelca y las monedas se esparcen por el fondo. Con los brazos en el agua helada hasta los codos, quien las lavaba solo consigue rescatar una, ya lisa y sin calavera, antes de dejar de sentir las manos.
+
+**Para el máster:** Ganan 1 moneda (al que menos tiene). Quien las lavaba pierde 1 de vida por el frío.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `tocon.escarcha` — Hielo contra oro
+> En cuanto el trozo de hielo sale de la manta, las monedas empiezan a chillar como una tetera. Una tras otra revientan en un polvo negro y una ráfaga de escarcha os golpea la cara. En el tocón no queda nada que valga la pena recoger.
+
+**Para el máster:** Cada héroe pierde 1 de vida. No hay monedas.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `tocon.luego` — Mejor no tocar
+> Dejáis el oro donde está, tan limpio y tan bien ordenado, y os apartáis muy despacio del tocón. A cada paso cuesta más no volver la cabeza para mirar cómo brilla, tan quieto y tan ordenado, sobre la madera vieja.
+
+↩ **Vuelve** a la escena de la que salieron (se puede repetir).
+
+### 🏹 `arquera` — La arquera herida
+
+Aparece en: `este`, `salida`, `cuerpo`, `cuerpo-abierto`, `espada-tomada` · Condición: siempre · Opción: «Nos acercamos a la roca redonda del sudeste, donde asoma el arco» · Posición: x 79 %, y 72 % · Empieza en `arquera`
+
+**Gancho (se lee antes de la opción):** Sobre la roca redonda del sudeste se mueve una capa oscura. Asoman un arco que tiembla y, a su lado, el bulto de un cofre.
+
+#### `arquera.arquera` — La arquera de la roca (PNJ: zafira-la-arquera)
+> Os acercáis a la roca. Tumbada encima, una tiefling de piel rojiza os apunta con su última flecha. Tiene un tobillo torcido de mala manera, los labios azules de frío y, pegado al costado, un cofre gris reforzado con hierro. «Ni un paso más», dice. «Los de la Hermandad también saben sonreír».
+
+**Para el máster:** Zafira vino siguiendo el trineo de la herrera, tumbó al que llevaba la paga a la nave y se destrozó el tobillo. No se fía de nadie. Solo cede el cofre si se fía y la ayudan.
+
+**Pregunta:** ¿Cómo os ganáis su confianza?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Le decimos que la herrera está libre | `noticia` | si `hilda-libre` |  |
+| Dejamos las armas en la nieve y le contamos quiénes somos | `habla` | siempre | Tirada d20 de quien hable: 11 o más. |
+| Le lanzamos algo de comer o de beber antes de acercarnos | `regalo` | siempre | Gastan 1 comida o 1 bebida. |
+| Nos retiramos con las manos a la vista | `luego` | siempre |  |
+
+#### `arquera.noticia` — Sigue viva
+> Al oír que la enana está viva y sin grillete, la arquera os mira muy fijo, buscando la mentira. Le describís el moño, el delantal y los malos modos. El arco baja solo. «Esa es ella», murmura, y se deja caer contra la piedra, agotada.
+
+**Sigue →** `confia`
+
+#### `arquera.habla` — Vuestra historia
+> Dejáis las armas en la nieve, bien lejos, y le contáis lo del faro, lo de la dragona y lo de la nave de hueso. La arquera escucha sin parpadear, con la cuerda tensa junto a la oreja y el brazo cada vez más tembloroso.
+
+**Para el máster:** Tirada d20: 11 o más la convence.
+
+**Pregunta:** ¿Cuánto saca quien habla?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 11 o más | `creido` | siempre |  |
+| Sacamos 10 o menos | `flechazo` | siempre |  |
+
+#### `arquera.creido` — Os cree
+> Algo en vuestra historia encaja con lo que ella ha visto desde la roca. El arco baja poco a poco. «Nadie de la Hermandad inventaría una cosa tan rara sin reírse», decide, y se deja caer contra la piedra, agotada.
+
+**Sigue →** `confia`
+
+#### `arquera.flechazo` — La última flecha
+> La cuerda canta y la flecha le abre un tajo en el brazo a quien hablaba. «Muy bonito el cuento», escupe la arquera. El esfuerzo la deja sin aliento, pero ya busca a tientas el cuchillo y no os quita los ojos de encima.
+
+**Para el máster:** Quien hablaba pierde 2 de vida.
+
+**Pregunta:** ¿Insistís?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Le lanzamos algo de comer o de beber antes de acercarnos | `regalo` | siempre | Gastan 1 comida o 1 bebida. |
+| Nos retiramos con las manos a la vista | `luego` | siempre |  |
+
+#### `arquera.regalo` — Los de la Hermandad no comparten
+> Lo que lanzáis cae a su lado, en la nieve. La arquera lo huele, desconfía, vuelve a olerlo y acaba dando buena cuenta de ello sin soltar el arco. Cuando termina, le ha vuelto algo de color a la cara. «Esos no comparten», admite, y baja el arma.
+
+**Para el máster:** Gastan 1 comida o 1 bebida.
+
+**Sigue →** `confia`
+
+#### `arquera.confia` — El tobillo (PNJ: zafira-la-arquera)
+> «Seguí el trineo de una herrera hasta este valle. Anteanoche tumbé al que llevaba la paga a la nave y arrastré su cofre hasta aquí, con el pie así». Lo señala: está hinchado como una hogaza. «Entablilladlo para que pueda marcharme y el cofre es vuestro. A la pata coja no me lo llevo».
+
+**Pregunta:** ¿Qué hacéis?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Le entablillamos el tobillo con cuidado | `entablillado` | siempre |  |
+| Le arrebatamos el cofre, ya que no puede levantarse | `arrebato` | siempre |  |
+| Le deseamos suerte y nos marchamos sin cofre | `marcha` | siempre |  |
+
+#### `arquera.entablillado` — Palabra cumplida (abre el cofre `roca`)
+> Cortáis dos ramas de las matas, las atáis con correas y apretáis mientras ella os insulta en voz baja. Prueba a apoyar el pie, tuerce el gesto y asiente. Empuja el cofre hacia vosotros. «La bolsa de aquel se quedó con él, bajo la nieve, al pie de la roca».
+
+**Para el máster:** Cofre a la vista: abridlo ahora en la pestaña Cofres (nivel 4, «Gris extra grande»).
+
+**Pregunta:** ¿Buscáis también la bolsa?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Escarbamos al pie de la roca, donde ella señala | `escarba` | siempre |  |
+| Nos basta con el cofre y nos marchamos | `bastante` | siempre |  |
+
+#### `arquera.escarba` — Bajo la nieve
+> Escarbáis a manotazos donde ella señala. Aparece primero una bota, luego un cinturón con el broche de la calavera, y la nieve de alrededor está dura como la piedra. La bolsa sigue atada a la correa, congelada, y los dedos dejan de obedecer muy pronto.
+
+**Para el máster:** Tirada d20: 10 o más saca la bolsa entera.
+
+**Pregunta:** ¿Cuánto saca quien escarba?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 10 o más | `bolsa` | siempre |  |
+| Sacamos 9 o menos | `media` | siempre |  |
+
+#### `arquera.bolsa` — La bolsa entera (+4 monedas)
+> Un tirón seco y la correa cede con la bolsa entera. Pesa lo suyo. La arquera os ve contar, se echa la capa al hombro y empieza a cojear hacia la costa. «Si llegáis hasta esa nave», dice sin volverse, «disparad primero y saludad después».
+
+**Para el máster:** Ganan 4 monedas (al que menos tiene).
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `arquera.media` — La bolsa revienta (+2 monedas)
+> La bolsa está pegada al hielo y, al tirar, revienta. Media paga se pierde en la nieve y no quedan dedos que aguanten buscándola. Os guardáis lo que podéis. La arquera suelta una risa sin ganas y empieza a cojear hacia la costa.
+
+**Para el máster:** Ganan 2 monedas (al que menos tiene). Quien escarbaba pierde 1 de vida por el frío.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `arquera.bastante` — Con el cofre basta
+> Cargáis el cofre y la dejáis probando el pie contra la roca. La arquera se ajusta la capa, comprueba que el entablillado aguanta y empieza a cojear hacia la costa. No da las gracias, pero tampoco os apunta con nada, que en ella ya es mucho.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `arquera.arrebato` — Por las bravas (abre el cofre `roca`)
+> Uno se abalanza sobre el cofre. La arquera no puede ponerse en pie, pero los brazos le funcionan perfectamente: el cuchillo cruza el antebrazo del ladrón. Os lleváis el cofre a rastras mientras grita que no sois distintos de los que acabáis de tumbar. De ninguna otra cosa quiere hablar.
+
+**Para el máster:** El ladrón pierde 4 de vida. Cofre a la vista: abridlo ahora en la pestaña Cofres (nivel 4, «Gris extra grande»). No hay bolsa.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `arquera.marcha` — Sin cofre
+> Os despedís desde lejos. La arquera no contesta: abraza el cofre, se tapa con la capa y vuelve a vigilar el paso, a la espera de alguien con más corazón o con menos prisa. Cuando miráis atrás, sigue exactamente igual de quieta.
+
+**Para el máster:** No hay cofre.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `arquera.luego` — A distancia
+> Retrocedéis despacio. La arquera os sigue con la mirada y con el arco hasta que ponéis distancia de por medio, y luego deja caer la cabeza sobre la piedra. Con ese pie y ese cofre, está claro que no va a irse a ninguna parte.
+
+↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
