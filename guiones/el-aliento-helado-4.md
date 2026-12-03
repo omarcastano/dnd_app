@@ -34,8 +34,8 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 - **Las guardianas de popa** (Lamia Dorada o Dama de Cristal): Vigilan las dos escaleras de popa; el grupo se enfrenta solo a la de la escalera que elija. *Cómo interpretarlo:* La Lamia sisea y se burla; la Dama no dice nada, solo cruje. *Qué sabe:* Nada que cuente.
 - **La tripulación del centro** (Golem de Piedra y Pajarón Coloso): El montón de piedras que se pone en pie si alguien pisa el pasillo, y el ave que patrulla desde el cielo. *Cómo interpretarlo:* El golem avanza sin ruido de voz; el pajarón grazna hasta aturdir. *Qué sabe:* Nada que cuente.
 - **Los guardianes de proa** (Soldado Cañonero o Paquidermo Acorazado): Detrás de la pared de hielo, uno en cada escalera. *Cómo interpretarlo:* El soldado gruñe órdenes; el paquidermo barrita. *Qué sabe:* Nada que cuente.
-- **Durgan Martillo de Fe** (PNJ): Enano paladín de la Forja Sagrada. La Hermandad saqueó las ofrendas de su templo y él se coló en la nave dentro de un barril para recuperarlas; tiene una rodilla herida. *Cómo interpretarlo:* Solemne y muy bajito, como quien reza. Desconfía hasta saber que no sois de los del hueso; le ofende que le cobren un favor. *Qué sabe:* Que antes de despegar arrastraron a una mujer de voz altiva hacia las ballestas.
-- **Lady Elanor** (PNJ): Noble élfica de la casa de las estrellas, que vela el sueño de Velgrima. La Hermandad la subió a bordo para que amansara a la dragona con su canto; se negó y está encadenada bajo una lona, junto a la ballesta alta de la izquierda. *Cómo interpretarlo:* Altiva incluso helada y encadenada. Habla en susurros y exige respeto antes que ayuda. *Qué sabe:* Que el candado de su cadena solo cede si otra voz responde a su inscripción.
+- **Durgan Martillo de Fe** (PNJ): Enano paladín de la Forja Sagrada que se coló en la nave para recuperar las ofrendas saqueadas de su templo. Vigila escondido entre los barriles de popa. *Cómo interpretarlo:* Casi todo con gestos; cuando habla, es un hilo de voz solemne. *Qué sabe:* Ha oído cantar a una mujer junto a las ballestas.
+- **Lady Elanor** (PNJ): Noble élfica de la casa que vela el sueño de Velgrima. Subió a escondidas para calmar a la dragona con su canto y se oculta bajo una lona junto a la ballesta alta de la izquierda. *Cómo interpretarlo:* Altiva y delicada; le ofende el regateo y la conmueve un verso sincero. *Qué sabe:* La nana calma a la dragona, pero le faltan dos versos.
 - **El Encapuchado** (PNJ): Un desconocido que sisaba la paga del Hechicero: escondió un hatillo en el tubo de popa y, al pillarle, lo colgaron bajo el hueso largo de la proa. *Cómo interpretarlo:* Voz baja y amable, nunca enseña la cara. Tiene una mano casi libre y una daga. *Qué sabe:* Dónde guarda el resto de su sisa. No dice su nombre.
 
 ## Diagrama
@@ -1619,67 +1619,71 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 Cuelgan de las escenas que indican como una opción más y al acabar devuelven al grupo a esa escena.
 
-### 🙏 `paladin` — El paladín del barril
+### 🤫 `paladin` — El vigía mudo
 
-Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caja-golpe`, `caja-golpe-tarde`, `esc-izq`, `esc-izq-avisados`, `esc-der`, `esc-der-avisados` · Condición: salvo `libre` · Opción: «Abrimos sin ruido el barril atrapado de la esquina izquierda de popa» · Posición: x 41.8 %, y 87.5 % · Empieza en `barril`
+Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caja-golpe`, `caja-golpe-tarde`, `esc-izq`, `esc-izq-avisados`, `esc-der`, `esc-der-avisados` · Condición: salvo `libre` · Opción: «Vamos sin ruido a los barriles de la esquina izquierda de popa» · Posición: x 41.8 %, y 87.5 % · Empieza en `sombra`
 
-**Gancho (se lee antes de la opción):** En la esquina izquierda de la popa, un rollo de cuerda ha caído sobre uno de los barriles, y desde dentro alguien golpea la tapa muy flojito.
+**Gancho (se lee antes de la opción):** En la esquina izquierda de la popa, entre los barriles, asoma un instante el brillo de un casco y una mano ancha que os pide silencio.
 
-#### `paladin.barril` — Alguien más viaja en barril
-> Os agacháis junto al barril. Un rollo de cuerda gruesa ha caído sobre la tapa y la ha dejado encajada a presión. «Si sois de los del hueso, ya podéis rezar», avisa desde dentro una voz grave, muy bajita. Alguien se subió a la nave igual que vosotros y no puede salir. Hay que levantar el peso y arrancar la tapa sin que cruja, porque cualquier golpe se oirá arriba.
+#### `paladin.sombra` — El vigía de los barriles (PNJ: durgan-martillo-de-fe)
+> Rodeáis los barriles agachados y una maza os corta el paso. Detrás hay un enano de armadura brillante, envuelta en trapos para que no suene. Se lleva un dedo a los labios y señala las escaleras: arriba hay oídos. Luego os señala a vosotros, encoge los hombros y espera. Quiere saber a qué habéis venido, sin una sola palabra.
 
-**Para el máster:** Un jugador hace palanca y tira un d20. Con 10 o menos, el aro de hierro le pilla los dedos: 1 de vida menos, pero el barril se abre igual.
+**Para el máster:** Mímica en la mesa: un jugador explica sin hablar «hemos venido a soltar a la dragona» y los demás no pueden ayudar. El máster (que es el enano) tiene que adivinarlo. Un minuto.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Hacemos palanca despacio y sacamos 11 o más | `fuera` | siempre |  |
-| Hacemos palanca despacio y sacamos 10 o menos | `pellizco` | siempre | Quien hace palanca pierde 1 de vida. |
-| Le pedimos paciencia y volveremos luego | `luego` | siempre |  |
+| Uno de nosotros se lo explica con gestos | `mimica` | siempre | Un jugador hace mímica; el máster adivina. |
+| Le hacemos señas de que ahora no y seguimos | `luego` | siempre |  |
 
-#### `paladin.luego` — Paciencia de paladín
-> «He esperado cosas peores», gruñe la voz desde dentro del barril. «Una vez velé tres noches seguidas de pie, y con la armadura puesta». Dejáis la tapa como está, con el rollo de cuerda encima para que nadie note nada, y os apartáis agachados. Podéis volver a por él.
+#### `paladin.luego` — Sin ruido
+> Le enseñáis la palma de la mano: ahora no. El enano asiente muy serio, retrocede hasta fundirse otra vez entre los barriles y vuelve a vigilar las escaleras. Allí seguirá, quieto como un saco, para cuando queráis explicaros.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-#### `paladin.fuera` — La Forja Sagrada (PNJ: durgan-martillo-de-fe)
-> La tapa sale sin una queja. De dentro asoma un enano de armadura brillante, encogido junto a su maza, con una rodilla hinchada. Os mide de arriba abajo antes de bajar la voz. La Hermandad saqueó las ofrendas de su templo y él se metió en un barril, allá en el llano, para recuperarlas. Con esa pierna y tanto hierro encima, no puede dar un paso sin despertar a toda la nave.
+#### `paladin.mimica` — Sin una palabra
+> Vuestro compañero se remanga, mira a los lados y empieza a mover los brazos con mucho cuidado de no rozar nada. El enano frunce el ceño, ladea la cabeza y sigue cada gesto como si le fuera la vida en ello. Quizá le vaya.
 
-**Para el máster:** Lleva en el cinto la bolsa con las ofrendas que ha podido recuperar.
+**Para el máster:** Un minuto de mímica, sin sonidos.
 
-**Pregunta:** ¿Qué le decís?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Le juramos en voz baja soltar a la dragona | `jura` | siempre | Un jugador pronuncia el juramento. Reciben 4 monedas. |
-| Le pedimos algo a cambio de haberle sacado | `cobro` | siempre |  |
-
-#### `paladin.pellizco` — Los dedos en el aro (PNJ: durgan-martillo-de-fe)
-> El aro de hierro salta y muerde los dedos de quien hacía palanca, que aguanta el grito apretando los dientes. De dentro asoma un enano de armadura brillante, con una rodilla hinchada. La Hermandad saqueó las ofrendas de su templo y él se metió en un barril, allá en el llano, para recuperarlas. Con esa pierna y tanto hierro encima, no puede dar un paso sin despertar a toda la nave.
-
-**Para el máster:** Quien hizo palanca pierde 1 de vida. El enano lleva en el cinto las ofrendas que ha podido recuperar.
-
-**Pregunta:** ¿Qué le decís?
+**Pregunta:** ¿Os ha entendido?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Le juramos en voz baja soltar a la dragona | `jura` | siempre | Un jugador pronuncia el juramento. Reciben 4 monedas. |
-| Le pedimos algo a cambio de haberle sacado | `cobro` | siempre |  |
+| Lo ha entendido | `jura` | siempre |  |
+| No ha entendido nada | `confuso` | siempre |  |
 
-#### `paladin.cobro` — El precio de un rescate (+2 monedas)
-> El enano os mira como si hubierais escupido en un altar. «¿Se cobra por sacar a alguien de un barril?» Rebusca en la bolsa que lleva al cinto, os pone dos monedas en la mano y cierra el cordón con un nudo muy apretado. Luego se hunde en el barril, tira de la tapa y no vuelve a miraros.
+#### `paladin.confuso` — Otra cosa muy distinta
+> El enano abre mucho los ojos. Está claro que ha entendido que venís a robar gallinas. Levanta la maza un palmo y os mira con enorme decepción. Aun así, os concede otra oportunidad con un gesto seco, para otro mimo.
 
-**Para el máster:** Ganan 2 monedas y no consiguen nada más de él.
+**Para el máster:** Queda un último intento con otro jugador.
 
-↩ **Vuelve** a la escena de la que salieron.
+**Pregunta:** ¿Qué hacéis?
 
-#### `paladin.jura` — Palabra dada (+4 monedas)
-> Escucha el juramento con los ojos cerrados y asiente. «Quien pelea por una causa justa no debe ir con la bolsa vacía». Os entrega cuatro monedas de las ofrendas. «Antes de despegar oí que arrastraban a alguien hacia las ballestas: una voz de mujer, muy altiva». Se frota la rodilla y mira vuestras mochilas. Lleva sin comer desde el llano.
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Lo intenta otro de nosotros | `mimica2` | siempre |  |
+| Nos apartamos antes de empeorarlo | `adios` | siempre |  |
 
-**Para el máster:** Ganan 4 monedas. Si comparten 1 comida, les da otras 4. Si piden que imponga las manos, un héroe recupera 3 de vida.
+#### `paladin.mimica2` — Segundo intento
+> El segundo respira hondo, cierra los ojos y decide empezar por la dragona. Extiende los brazos como dos alas enormes y casi tira un barril. El enano lo sujeta a tiempo y sigue mirando, muy atento.
 
-**Pregunta:** ¿Qué hacéis antes de dejarle?
+**Para el máster:** Último minuto de mímica.
+
+**Pregunta:** ¿Os ha entendido?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Lo ha entendido | `tarde` | siempre |  |
+| Tampoco lo ha entendido | `adios` | siempre |  |
+
+#### `paladin.jura` — Entendido (+4 monedas)
+> Al enano se le ilumina la cara. Se golpea el pecho en silencio, se acerca y habla apenas con aliento. Se coló para recuperar las ofrendas de su templo. «Quien viene a eso no debe ir con la bolsa vacía». Os entrega cuatro monedas. «Una voz de mujer canta junto a las ballestas». Y mira vuestras mochilas, hambriento.
+
+**Para el máster:** Ganan 4 monedas. Si comparten 1 comida, otras 4. Si piden que imponga las manos, un héroe recupera 3 de vida.
+
+**Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
@@ -1687,22 +1691,29 @@ Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caj
 | Le pedimos que imponga las manos a un herido | `manos` | siempre | Un héroe recupera 3 de vida. |
 | Le deseamos suerte y seguimos a lo nuestro | `adios` | siempre |  |
 
+#### `paladin.tarde` — Más vale tarde (+2 monedas)
+> Por fin el enano da una palmada muda. Se acerca y habla apenas con aliento: se coló para recuperar las ofrendas de su templo. «Para gente que lo intenta tanto, algo habrá». Os pone dos monedas en la mano y vuelve a su guardia entre los barriles.
+
+**Para el máster:** Ganan 2 monedas.
+
+↩ **Vuelve** a la escena de la que salieron.
+
 #### `paladin.comida` — Pan compartido (+4 monedas)
-> Come en silencio, sin dejar caer una miga, y al terminar suspira como si volviera a ser persona. Desata de nuevo la bolsa. «La Forja devuelve cada pan», dice, y cuenta otras cuatro monedas en vuestra mano. Después se acomoda en el barril, maza al hombro, y deja la tapa entornada para vigilar la popa.
+> Come en silencio, sin dejar caer una miga, y al terminar suspira como si volviera a ser persona. Desata de nuevo la bolsa. «La Forja devuelve cada pan», dice apenas, y cuenta otras cuatro monedas en vuestra mano. Después se agazapa entre los barriles, maza al hombro, a vigilar la popa.
 
 **Para el máster:** Gastan 1 comida y ganan 4 monedas.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
 #### `paladin.manos` — Imposición de manos
-> El enano apoya sus manos anchas sobre vuestro herido y murmura una oración que apenas mueve el aire. Un calor de fragua pasa de la palma al pecho y cierra los cortes. Cuando termina, está pálido. Se acomoda otra vez en el barril, maza al hombro, y deja la tapa entornada para vigilar la popa.
+> El enano apoya sus manos anchas sobre vuestro herido y mueve los labios sin voz. Un calor de fragua pasa de la palma al pecho y cierra los cortes. Cuando termina, está pálido. Se agazapa otra vez entre los barriles, maza al hombro, a vigilar la popa.
 
 **Para el máster:** Un héroe recupera 3 de vida.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
 #### `paladin.adios` — Guardia en la popa
-> «Que la Forja os temple», murmura. Se acomoda otra vez en su barril con la maza al hombro y la tapa entornada, lo justo para ver las escaleras. No puede acompañaros, pero os despide con un gesto de la mano y se queda vigilando la popa, inmóvil como una estatua.
+> El enano suspira sin hacer ruido, se encoge de hombros y vuelve a fundirse entre los barriles, con la maza al hombro y los ojos en las escaleras. Por su cara, no piensa volver a jugar a las adivinanzas con vosotros.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
@@ -1746,93 +1757,91 @@ Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caj
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-### 👸 `dama` — La prisionera de la lona
+### 🎶 `dama` — La nana de la elfa
 
-Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición: si `pajaro-caido`; salvo `libre` · Opción: «Levantamos la lona que se mueve junto a la ballesta alta de la izquierda» · Posición: x 41.8 %, y 43.5 % · Empieza en `lona`
+Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición: si `pajaro-caido`; salvo `libre` · Opción: «Levantamos la lona que canta junto a la ballesta alta de la izquierda» · Posición: x 41.8 %, y 43.5 % · Empieza en `lona`
 
-**Gancho (se lee antes de la opción):** Junto a la ballesta alta de la izquierda hay una lona atada que se mueve contra el viento, y debajo alguien tararea muy bajito una canción dirigida a la dragona.
+**Gancho (se lee antes de la opción):** Junto a la ballesta alta de la izquierda hay una lona que se mueve contra el viento, y debajo alguien canta una nana que siempre se corta en el mismo sitio.
 
-#### `dama.lona` — Una dama bajo la lona (PNJ: lady-elanor)
-> Os acercáis agachados y levantáis una punta de la lona. Debajo hay una elfa de vestido regio, helada, encadenada al pie de la ballesta. Su casa vela desde siempre el sueño de la dragona, y la Hermandad la subió a bordo para que la amansara con su canto. Se negó, y ahí la han dejado. Cuelga de la cadena un candado de hueso con letras grabadas. Os mira con desconfianza: quiere saber quién pregunta.
+#### `dama.lona` — La nana a medias (PNJ: lady-elanor)
+> Levantáis una punta de la lona y una daga fina os recibe. La empuña una elfa de vestido regio, escondida al pie de la ballesta. Su casa vela desde siempre el sueño de la dragona. Está componiendo la nana que la calmará, pero el frío le roba las palabras: «Escarcha en el ala, la noche se cierra…». Le faltan dos versos que rimen.
 
-**Para el máster:** La subieron atada en el llano. Sabe cantar para Velgrima y se ha negado a hacerlo para el Hechicero. Les paga si la sueltan, pero exige modales.
+**Para el máster:** Un jugador inventa dos versos que sigan «Escarcha en el ala, la noche se cierra» y rimen entre sí. El máster, que es la elfa, decide si le gustan. Sin tirada.
 
-**Pregunta:** ¿Cómo la tratáis?
+**Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Hacemos una reverencia y decimos nuestros nombres | `candado` | siempre | Cada jugador dice su nombre con respeto. |
-| Le pedimos el pago antes de tocar la cadena | `ofendida` | siempre |  |
-| Volvemos a taparla y lo dejamos para luego | `luego` | siempre |  |
+| Uno de nosotros completa la nana con dos versos | `versos` | siempre | Un jugador inventa dos versos que rimen. |
+| Le preguntamos qué paga antes de ayudar | `ofendida` | siempre |  |
+| Dejamos caer la lona, por ahora | `luego` | siempre |  |
 
 #### `dama.luego` — La lona otra vez
-> Dejáis caer la lona con cuidado. «Esto no quedará así», dice una voz muy digna desde debajo, sin levantar la voz. La cadena sigue bien sujeta al pie de la ballesta, así que nadie se la va a llevar: podéis volver cuando queráis.
+> Dejáis caer la lona con cuidado. «Esto no quedará así», dice una voz muy digna desde debajo, sin levantar el tono. La oís probar palabras en voz baja, una tras otra, sin dar con la que busca. Podéis volver cuando queráis.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
 #### `dama.ofendida` — Desaire
-> La elfa levanta la barbilla y gira la cara hacia el vacío. «Una hija de las estrellas no compra su libertad por adelantado». No piensa leeros las letras del candado ni dirigiros otra palabra. La cadena es vieja, eso sí, y quizá un buen golpe la venza.
+> La elfa levanta la barbilla. «Se está jugando la vida de la última dragona blanca y preguntáis por el precio». Guarda la daga, se cubre hasta la nariz con la capa y deja de miraros. Lo dice todo sin decir nada más.
 
-**Para el máster:** Forzar el candado: d20.
-
-**Pregunta:** ¿Qué hacéis?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Golpeamos el candado y sacamos 13 o más | `forzado` | siempre | Se suelta y paga 3 monedas. |
-| Golpeamos el candado y sacamos 12 o menos | `chispazo` | siempre | Quien golpea pierde 1 de vida. Sin premio. |
-| La dejamos con su orgullo | `orgullo` | siempre |  |
-
-#### `dama.candado` — La inscripción del candado
-> La elfa asiente y os acerca las muñecas. Las letras del candado de hueso forman una pregunta: «Estoy cuando todos calláis, y si decís mi nombre me rompéis. ¿Quién soy?». «El amo lo grabó para burlarse», susurra. «A mi voz no responde: tiene que decirlo otro. Y solo admite un intento. La última vez que un guardián probó, el hueso le mordió».
-
-**Para el máster:** Acertijo. Respuesta: el silencio. Dad una sola respuesta del grupo. Si fallan, quien toca el candado pierde 2 de vida.
-
-**Pregunta:** ¿Habéis acertado?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Hemos acertado | `libre` | siempre |  |
-| Hemos fallado | `mordisco` | siempre | Quien toca el candado pierde 2 de vida. |
-
-#### `dama.mordisco` — El hueso muerde
-> El candado se cierra sobre los dedos que lo sostenían como una mandíbula y no suelta hasta hacer sangre. Las letras se borran: ya no admite otra respuesta. La elfa suspira. «Probad entonces con la fuerza, si es que os queda algo más que torpeza».
-
-**Para el máster:** Quien tocaba el candado pierde 2 de vida.
+**Para el máster:** No hay trato.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Golpeamos el candado y sacamos 13 o más | `forzado` | siempre | Se suelta y paga 3 monedas. |
-| Golpeamos el candado y sacamos 12 o menos | `chispazo` | siempre | Quien golpea pierde 1 de vida. Sin premio. |
+| Nos disculpamos y le ofrecemos los dos versos | `versos` | siempre |  |
 | La dejamos con su orgullo | `orgullo` | siempre |  |
 
-#### `dama.forzado` — Libre a golpes (+3 monedas)
-> El candado de hueso salta en dos. La elfa se frota las muñecas, mira las marcas del golpe en su manga y os deja en la mano tres monedas de su casa, ni una más. «Por la intención», dice. Luego se arrebuja en la capa, al abrigo de la ballesta, y vuelve a tararear muy bajo, mirando hacia la proa.
+#### `dama.versos` — Dos versos
+> La elfa cierra los ojos y espera. El viento ruge entre las ballestas y delante de la nave la dragona suelta un lamento largo. Vuestro poeta traga saliva, repite para sí el primer verso y busca por dónde continuar.
+
+**Para el máster:** El jugador recita sus dos versos.
+
+**Pregunta:** ¿Qué le parece?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| A la elfa le han gustado | `gratitud` | siempre |  |
+| A la elfa le han dolido los oídos | `ripio` | siempre |  |
+
+#### `dama.ripio` — Qué ripio
+> La elfa abre un ojo. «He oído rimar mejor a los percebes». Aun así, los tararea, cambia tres palabras y frunce el ceño. La necesidad aprieta: os pide que lo intente otro, con más corazón.
+
+**Para el máster:** Queda un último intento con otro jugador.
+
+**Pregunta:** ¿Qué hacéis?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Lo intenta otro de nosotros | `versos2` | siempre |  |
+| La dejamos con sus palabras | `orgullo` | siempre |  |
+
+#### `dama.versos2` — Con más corazón
+> El segundo poeta mira a la dragona, que vuela encadenada delante de la nave, y se le quita de golpe la risa. Baja la voz, se arrodilla junto a la lona y empieza a hablar despacio, como quien le canta a un niño.
+
+**Para el máster:** Escuchad los segundos versos.
+
+**Pregunta:** ¿Qué le parece?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Estos sí le han gustado | `poco` | siempre |  |
+| Tampoco le convencen | `orgullo` | siempre |  |
+
+#### `dama.poco` — Algo es algo (+3 monedas)
+> La elfa repite los versos muy bajito y, esta vez, delante de la nave, la dragona responde con un resoplido manso. «Servirá». Os deja en la mano tres monedas de su casa, ni una más, y sigue cantando bajo la lona.
 
 **Para el máster:** Ganan 3 monedas.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-#### `dama.chispazo` — Hierro y hueso
-> El golpe rebota y la sacudida sube por el brazo de quien lo ha dado. El candado ni se agrieta, y el arma casi sale volando por la borda. La elfa cierra los ojos. «Marchaos antes de que me hagáis daño». Se cubre ella misma con la lona.
-
-**Para el máster:** Quien golpeó pierde 1 de vida.
-
-↩ **Vuelve** a la escena de la que salieron.
-
-#### `dama.orgullo` — Cada cual a lo suyo
-> Os encogéis de hombros y le devolvéis la lona. La elfa no os ruega. Mientras os alejáis la oís recitar nombres de estrellas, uno tras otro y muy despacio, para no tener que pensar ni un instante más en vosotros.
-
-↩ **Vuelve** a la escena de la que salieron.
-
-#### `dama.libre` — La gratitud de la corte
-> El candado se abre sin un ruido. La elfa se frota las muñecas y por primera vez sonríe. «Habéis sido corteses y listos. Estoy demasiado helada para pelear, pero puedo daros una cosa. Pedid solo una». Os muestra la bolsita de seda que esconde bajo la capa, el broche de plata que se la cierra y las yemas de sus dedos, que brillan como estrellas.
+#### `dama.gratitud` — La nana completa
+> La elfa canta la nana entera y, delante de la nave, el aleteo de la dragona se vuelve lento y manso. «Habéis puesto lo que me faltaba. Pedid una sola cosa». Os muestra la bolsita de seda, el broche de plata que le cierra la capa y las yemas de sus dedos, que brillan como estrellas.
 
 **Para el máster:** Una sola cosa. El broche: su dueño no sufre miedo en el próximo combate. La luz rompe la maldición del oro, si la tienen.
 
-**Pregunta:** ¿Qué le pedís?
+**Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
@@ -1858,6 +1867,11 @@ Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición:
 > La elfa posa dos dedos en el pecho del maldito. Una luz blanca le recorre las venas, empuja el frío hacia la mano y lo expulsa en una nube de escarcha que el viento se lleva. Quien estaba maldito respira hondo por primera vez desde el tubo. La elfa, agotada, se sienta al abrigo de la ballesta.
 
 **Para el máster:** La maldición se rompe: recupera los 2 de vida máxima. Las monedas se las quedan.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `dama.orgullo` — Cada cual a lo suyo
+> Os encogéis de hombros y le devolvéis la lona. La elfa no os ruega. Mientras os alejáis la oís probar palabras, una tras otra y muy despacio, para no tener que pensar ni un instante más en vosotros.
 
 ↩ **Vuelve** a la escena de la que salieron.
 

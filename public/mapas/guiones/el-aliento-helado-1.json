@@ -2726,15 +2726,15 @@
             "tobias-el-asustadizo"
           ],
           "narracion": "Empujáis la puerta de la despensa. Entre los sacos hay un muchacho flaco, con delantal manchado y un cuchillo en cada mano. El carnicero lo mandó esta mañana a comprarle carne salada a Tormund. Huyó de los lobos, se coló en la casa, vio unas patas en las vigas y se encerró aquí. No sabe que la tarántula ha muerto, y os apunta temblando.",
-          "master": "Calmarlo: d20, 10 o más. Entrar a la fuerza: pierde 1 de vida quien entre. Si lo calman, paga 1 moneda por escolta o da su cuchillo (+1 de daño en el primer ataque del próximo combate). Si ya registraron la casa a golpes, siguió callado bajo los sacos.",
+          "master": "Calmarlo: un jugador cuenta un chiste de verdad; si el máster se ríe, o al menos sonríe, Tobías baja los cuchillos. Entrar a la fuerza: pierde 1 de vida quien entre. Si lo calman, paga 1 moneda por escolta o da su cuchillo (+1 de daño en el primer ataque del próximo combate). Si ya registraron la casa a golpes, siguió callado bajo los sacos.",
           "pregunta": "¿Cómo lo tratáis?",
           "opciones": [
             {
-              "opcion": "Le hablamos despacio desde la puerta, con las armas guardadas",
-              "lectura": "Hablarle despacio desde la puerta, con las armas guardadas.",
+              "opcion": "Le contamos un chiste desde la puerta para que se le pase el susto",
+              "lectura": "Contarle un chiste desde la puerta para que se le pase el susto.",
               "va_a": "calma",
-              "nota": "Un héroe tira 1d20.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-hablarle-despacio-desde-la-puerta-con-las-armas-guardadas.mp3"
+              "nota": "Un jugador cuenta un chiste en la mesa; decide el máster.",
+              "audio": "narraciones/el-aliento-helado-1-opcion-contarle-un-chiste-desde-la-puerta-para-que-se-le-pase-el-susto.mp3"
             },
             {
               "opcion": "Entramos de golpe y le quitamos los cuchillos",
@@ -2753,33 +2753,33 @@
           "audio": "narraciones/el-aliento-helado-1-escena-tobias-sollozo.mp3"
         },
         "calma": {
-          "titulo": "Voz de cuna",
-          "lugar": "Despensa de la casa",
-          "narracion": "Os agacháis para no parecer grandes y le habláis del carnicero, de la lumbre, de la sopa caliente que habrá en la taberna. Él parpadea deprisa. Las puntas de los cuchillos suben, bajan, vuelven a subir. Un solo gesto brusco y se os echa encima.",
-          "master": "Un héroe tira 1d20: 10 o más lo calma.",
-          "pregunta": "¿Qué sale en el dado?",
+          "titulo": "Un chiste en la despensa",
+          "lugar": "La despensa",
+          "narracion": "Os sentáis en el suelo, lejos de sus cuchillos, y uno carraspea. Tobías os mira por encima de los sacos, con los ojos llenos de lágrimas y las hojas temblando. Dice que su madre siempre le contaba un chiste cuando había tormenta. Se hace un silencio muy largo. Es vuestro turno, y más vale que sea bueno.",
+          "master": "El jugador cuenta el chiste. Si el máster se ríe o sonríe, sale bien. No hay tirada.",
+          "pregunta": "¿Se ha reído?",
           "opciones": [
             {
-              "opcion": "Sacamos 10 o más",
-              "lectura": "Sacar diez o más.",
+              "opcion": "Sí: se le escapa la risa",
+              "lectura": "El chiste le ha hecho reír.",
               "va_a": "trato",
-              "audio": "narraciones/el-aliento-helado-1-opcion-sacar-diez-o-mas.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-el-chiste-le-ha-hecho-reir.mp3"
             },
             {
-              "opcion": "Sacamos 9 o menos",
-              "lectura": "Sacar nueve o menos.",
+              "opcion": "No: se queda mirándonos muy serio",
+              "lectura": "El chiste no le ha hecho ninguna gracia.",
               "va_a": "panico",
-              "audio": "narraciones/el-aliento-helado-1-opcion-sacar-nueve-o-menos.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-el-chiste-no-le-ha-hecho-ninguna-gracia.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-1-escena-tobias-calma.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-sale-en-el-dado.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-se-ha-reido.mp3"
         },
         "panico": {
           "titulo": "Cuchilladas a ciegas",
-          "lugar": "Despensa de la casa",
-          "narracion": "Alguien estornuda. Tobías chilla y reparte tajos al aire con los ojos cerrados; uno encuentra un brazo. Después se encoge otra vez detrás de los sacos, llorando y pidiendo perdón. Entre hipos murmura que lleva sin comer desde que se metió ahí dentro.",
-          "master": "Quien estaba más cerca pierde 1 de vida. Con 1 comida se calma sin tirar.",
+          "lugar": "La despensa",
+          "narracion": "Tobías no se ríe. Hace un puchero, grita que así no eran los chistes de su madre y reparte tajos al aire con los ojos cerrados; uno encuentra un brazo. Después se encoge otra vez detrás de los sacos, hipando. Entre sollozo y sollozo murmura que lleva sin comer desde que se metió ahí dentro.",
+          "master": "Quien estaba más cerca pierde 1 de vida. Con 1 comida se calma.",
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {

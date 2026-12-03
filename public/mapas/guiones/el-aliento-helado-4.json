@@ -41,16 +41,16 @@
     {
       "nombre": "Durgan Martillo de Fe",
       "rol": "PNJ",
-      "quien": "Enano paladín de la Forja Sagrada. La Hermandad saqueó las ofrendas de su templo y él se coló en la nave dentro de un barril para recuperarlas; tiene una rodilla herida.",
-      "como_interpretarlo": "Solemne y muy bajito, como quien reza. Desconfía hasta saber que no sois de los del hueso; le ofende que le cobren un favor.",
-      "que_sabe": "Que antes de despegar arrastraron a una mujer de voz altiva hacia las ballestas."
+      "quien": "Enano paladín de la Forja Sagrada que se coló en la nave para recuperar las ofrendas saqueadas de su templo. Vigila escondido entre los barriles de popa.",
+      "como_interpretarlo": "Casi todo con gestos; cuando habla, es un hilo de voz solemne.",
+      "que_sabe": "Ha oído cantar a una mujer junto a las ballestas."
     },
     {
       "nombre": "Lady Elanor",
       "rol": "PNJ",
-      "quien": "Noble élfica de la casa de las estrellas, que vela el sueño de Velgrima. La Hermandad la subió a bordo para que amansara a la dragona con su canto; se negó y está encadenada bajo una lona, junto a la ballesta alta de la izquierda.",
-      "como_interpretarlo": "Altiva incluso helada y encadenada. Habla en susurros y exige respeto antes que ayuda.",
-      "que_sabe": "Que el candado de su cadena solo cede si otra voz responde a su inscripción."
+      "quien": "Noble élfica de la casa que vela el sueño de Velgrima. Subió a escondidas para calmar a la dragona con su canto y se oculta bajo una lona junto a la ballesta alta de la izquierda.",
+      "como_interpretarlo": "Altiva y delicada; le ofende el regateo y la conmueve un verso sincero.",
+      "que_sabe": "La nana calma a la dragona, pero le faltan dos versos."
     },
     {
       "nombre": "El Encapuchado",
@@ -1255,123 +1255,126 @@
       "salvo": [
         "libre"
       ],
-      "gancho": "En la esquina izquierda de la popa, un rollo de cuerda ha caído sobre uno de los barriles, y desde dentro alguien golpea la tapa muy flojito.",
-      "opcion": "Abrimos sin ruido el barril atrapado de la esquina izquierda de popa",
-      "lectura": "Abrir sin ruido el barril atrapado de la esquina izquierda de popa.",
-      "emoji": "🙏",
-      "titulo": "El paladín del barril",
+      "gancho": "En la esquina izquierda de la popa, entre los barriles, asoma un instante el brillo de un casco y una mano ancha que os pide silencio.",
+      "opcion": "Vamos sin ruido a los barriles de la esquina izquierda de popa",
+      "lectura": "Ir sin ruido a los barriles de la esquina izquierda de popa.",
+      "emoji": "🤫",
+      "titulo": "El vigía mudo",
       "x": 41.8,
       "y": 87.5,
-      "inicio": "barril",
+      "inicio": "sombra",
       "escenas": {
-        "barril": {
-          "titulo": "Alguien más viaja en barril",
-          "lugar": "La popa, el barril de la esquina izquierda",
-          "narracion": "Os agacháis junto al barril. Un rollo de cuerda gruesa ha caído sobre la tapa y la ha dejado encajada a presión. «Si sois de los del hueso, ya podéis rezar», avisa desde dentro una voz grave, muy bajita. Alguien se subió a la nave igual que vosotros y no puede salir. Hay que levantar el peso y arrancar la tapa sin que cruja, porque cualquier golpe se oirá arriba.",
-          "master": "Un jugador hace palanca y tira un d20. Con 10 o menos, el aro de hierro le pilla los dedos: 1 de vida menos, pero el barril se abre igual.",
+        "sombra": {
+          "titulo": "El vigía de los barriles",
+          "lugar": "Esquina izquierda de la popa",
+          "narracion": "Rodeáis los barriles agachados y una maza os corta el paso. Detrás hay un enano de armadura brillante, envuelta en trapos para que no suene. Se lleva un dedo a los labios y señala las escaleras: arriba hay oídos. Luego os señala a vosotros, encoge los hombros y espera. Quiere saber a qué habéis venido, sin una sola palabra.",
+          "master": "Mímica en la mesa: un jugador explica sin hablar «hemos venido a soltar a la dragona» y los demás no pueden ayudar. El máster (que es el enano) tiene que adivinarlo. Un minuto.",
+          "pnj": [
+            "durgan-martillo-de-fe"
+          ],
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Hacemos palanca despacio y sacamos 11 o más",
-              "lectura": "Hacer palanca despacio y sacar once o más.",
-              "va_a": "fuera",
-              "audio": "narraciones/el-aliento-helado-4-opcion-hacer-palanca-despacio-y-sacar-once-o-mas.mp3"
+              "opcion": "Uno de nosotros se lo explica con gestos",
+              "lectura": "Explicárselo con gestos.",
+              "va_a": "mimica",
+              "nota": "Un jugador hace mímica; el máster adivina.",
+              "audio": "narraciones/el-aliento-helado-4-opcion-explicarselo-con-gestos.mp3"
             },
             {
-              "opcion": "Hacemos palanca despacio y sacamos 10 o menos",
-              "lectura": "Hacer palanca despacio y sacar diez o menos.",
-              "va_a": "pellizco",
-              "nota": "Quien hace palanca pierde 1 de vida.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-hacer-palanca-despacio-y-sacar-diez-o-menos.mp3"
-            },
-            {
-              "opcion": "Le pedimos paciencia y volveremos luego",
-              "lectura": "Pedirle paciencia y volver luego.",
+              "opcion": "Le hacemos señas de que ahora no y seguimos",
+              "lectura": "Hacerle señas de que ahora no y seguir.",
               "va_a": "luego",
-              "audio": "narraciones/el-aliento-helado-4-opcion-pedirle-paciencia-y-volver-luego.mp3"
+              "audio": "narraciones/el-aliento-helado-4-opcion-hacerle-senas-de-que-ahora-no-y-seguir.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-4-escena-paladin-barril.mp3",
+          "audio": "narraciones/el-aliento-helado-4-escena-paladin-sombra.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
         },
         "luego": {
-          "titulo": "Paciencia de paladín",
-          "lugar": "La popa, el barril de la esquina izquierda",
-          "narracion": "«He esperado cosas peores», gruñe la voz desde dentro del barril. «Una vez velé tres noches seguidas de pie, y con la armadura puesta». Dejáis la tapa como está, con el rollo de cuerda encima para que nadie note nada, y os apartáis agachados. Podéis volver a por él.",
-          "repetible": true,
+          "titulo": "Sin ruido",
+          "lugar": "Esquina izquierda de la popa",
+          "narracion": "Le enseñáis la palma de la mano: ahora no. El enano asiente muy serio, retrocede hasta fundirse otra vez entre los barriles y vuelve a vigilar las escaleras. Allí seguirá, quieto como un saco, para cuando queráis explicaros.",
           "vuelve": true,
+          "repetible": true,
           "audio": "narraciones/el-aliento-helado-4-escena-paladin-luego.mp3"
         },
-        "fuera": {
-          "titulo": "La Forja Sagrada",
-          "lugar": "La popa, el barril de la esquina izquierda",
-          "narracion": "La tapa sale sin una queja. De dentro asoma un enano de armadura brillante, encogido junto a su maza, con una rodilla hinchada. Os mide de arriba abajo antes de bajar la voz. La Hermandad saqueó las ofrendas de su templo y él se metió en un barril, allá en el llano, para recuperarlas. Con esa pierna y tanto hierro encima, no puede dar un paso sin despertar a toda la nave.",
-          "master": "Lleva en el cinto la bolsa con las ofrendas que ha podido recuperar.",
-          "pnj": [
-            "durgan-martillo-de-fe"
-          ],
-          "pregunta": "¿Qué le decís?",
+        "mimica": {
+          "titulo": "Sin una palabra",
+          "lugar": "Esquina izquierda de la popa",
+          "narracion": "Vuestro compañero se remanga, mira a los lados y empieza a mover los brazos con mucho cuidado de no rozar nada. El enano frunce el ceño, ladea la cabeza y sigue cada gesto como si le fuera la vida en ello. Quizá le vaya.",
+          "master": "Un minuto de mímica, sin sonidos.",
+          "pregunta": "¿Os ha entendido?",
           "opciones": [
             {
-              "opcion": "Le juramos en voz baja soltar a la dragona",
-              "lectura": "Jurarle en voz baja soltar a la dragona.",
+              "opcion": "Lo ha entendido",
+              "lectura": "Os ha entendido.",
               "va_a": "jura",
-              "nota": "Un jugador pronuncia el juramento. Reciben 4 monedas.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-jurarle-en-voz-baja-soltar-a-la-dragona.mp3"
+              "audio": "narraciones/el-aliento-helado-4-opcion-os-ha-entendido.mp3"
             },
             {
-              "opcion": "Le pedimos algo a cambio de haberle sacado",
-              "lectura": "Pedirle algo a cambio de haberle sacado.",
-              "va_a": "cobro",
-              "audio": "narraciones/el-aliento-helado-4-opcion-pedirle-algo-a-cambio-de-haberle-sacado.mp3"
+              "opcion": "No ha entendido nada",
+              "lectura": "No ha entendido nada.",
+              "va_a": "confuso",
+              "audio": "narraciones/el-aliento-helado-4-opcion-no-ha-entendido-nada.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-4-escena-paladin-fuera.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-le-decis.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-paladin-mimica.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-os-ha-entendido.mp3"
         },
-        "pellizco": {
-          "titulo": "Los dedos en el aro",
-          "lugar": "La popa, el barril de la esquina izquierda",
-          "narracion": "El aro de hierro salta y muerde los dedos de quien hacía palanca, que aguanta el grito apretando los dientes. De dentro asoma un enano de armadura brillante, con una rodilla hinchada. La Hermandad saqueó las ofrendas de su templo y él se metió en un barril, allá en el llano, para recuperarlas. Con esa pierna y tanto hierro encima, no puede dar un paso sin despertar a toda la nave.",
-          "master": "Quien hizo palanca pierde 1 de vida. El enano lleva en el cinto las ofrendas que ha podido recuperar.",
-          "pnj": [
-            "durgan-martillo-de-fe"
-          ],
-          "pregunta": "¿Qué le decís?",
+        "confuso": {
+          "titulo": "Otra cosa muy distinta",
+          "lugar": "Esquina izquierda de la popa",
+          "narracion": "El enano abre mucho los ojos. Está claro que ha entendido que venís a robar gallinas. Levanta la maza un palmo y os mira con enorme decepción. Aun así, os concede otra oportunidad con un gesto seco, para otro mimo.",
+          "master": "Queda un último intento con otro jugador.",
+          "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Le juramos en voz baja soltar a la dragona",
-              "lectura": "Jurarle en voz baja soltar a la dragona.",
-              "va_a": "jura",
-              "nota": "Un jugador pronuncia el juramento. Reciben 4 monedas.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-jurarle-en-voz-baja-soltar-a-la-dragona.mp3"
+              "opcion": "Lo intenta otro de nosotros",
+              "lectura": "Que lo intente otro.",
+              "va_a": "mimica2",
+              "audio": "narraciones/el-aliento-helado-4-opcion-que-lo-intente-otro.mp3"
             },
             {
-              "opcion": "Le pedimos algo a cambio de haberle sacado",
-              "lectura": "Pedirle algo a cambio de haberle sacado.",
-              "va_a": "cobro",
-              "audio": "narraciones/el-aliento-helado-4-opcion-pedirle-algo-a-cambio-de-haberle-sacado.mp3"
+              "opcion": "Nos apartamos antes de empeorarlo",
+              "lectura": "Apartaros antes de empeorarlo.",
+              "va_a": "adios",
+              "audio": "narraciones/el-aliento-helado-4-opcion-apartaros-antes-de-empeorarlo.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-4-escena-paladin-pellizco.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-le-decis.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-paladin-confuso.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
         },
-        "cobro": {
-          "titulo": "El precio de un rescate",
-          "lugar": "La popa, el barril de la esquina izquierda",
-          "narracion": "El enano os mira como si hubierais escupido en un altar. «¿Se cobra por sacar a alguien de un barril?» Rebusca en la bolsa que lleva al cinto, os pone dos monedas en la mano y cierra el cordón con un nudo muy apretado. Luego se hunde en el barril, tira de la tapa y no vuelve a miraros.",
-          "master": "Ganan 2 monedas y no consiguen nada más de él.",
-          "monedas": 2,
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-paladin-cobro.mp3"
+        "mimica2": {
+          "titulo": "Segundo intento",
+          "lugar": "Esquina izquierda de la popa",
+          "narracion": "El segundo respira hondo, cierra los ojos y decide empezar por la dragona. Extiende los brazos como dos alas enormes y casi tira un barril. El enano lo sujeta a tiempo y sigue mirando, muy atento.",
+          "master": "Último minuto de mímica.",
+          "pregunta": "¿Os ha entendido?",
+          "opciones": [
+            {
+              "opcion": "Lo ha entendido",
+              "lectura": "Os ha entendido.",
+              "va_a": "tarde",
+              "audio": "narraciones/el-aliento-helado-4-opcion-os-ha-entendido.mp3"
+            },
+            {
+              "opcion": "Tampoco lo ha entendido",
+              "lectura": "Tampoco os ha entendido.",
+              "va_a": "adios",
+              "audio": "narraciones/el-aliento-helado-4-opcion-tampoco-os-ha-entendido.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-4-escena-paladin-mimica2.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-os-ha-entendido.mp3"
         },
         "jura": {
-          "titulo": "Palabra dada",
-          "lugar": "La popa, el barril de la esquina izquierda",
-          "narracion": "Escucha el juramento con los ojos cerrados y asiente. «Quien pelea por una causa justa no debe ir con la bolsa vacía». Os entrega cuatro monedas de las ofrendas. «Antes de despegar oí que arrastraban a alguien hacia las ballestas: una voz de mujer, muy altiva». Se frota la rodilla y mira vuestras mochilas. Lleva sin comer desde el llano.",
-          "master": "Ganan 4 monedas. Si comparten 1 comida, les da otras 4. Si piden que imponga las manos, un héroe recupera 3 de vida.",
+          "titulo": "Entendido",
+          "lugar": "Esquina izquierda de la popa",
+          "narracion": "Al enano se le ilumina la cara. Se golpea el pecho en silencio, se acerca y habla apenas con aliento. Se coló para recuperar las ofrendas de su templo. «Quien viene a eso no debe ir con la bolsa vacía». Os entrega cuatro monedas. «Una voz de mujer canta junto a las ballestas». Y mira vuestras mochilas, hambriento.",
+          "master": "Ganan 4 monedas. Si comparten 1 comida, otras 4. Si piden que imponga las manos, un héroe recupera 3 de vida.",
           "monedas": 4,
-          "pregunta": "¿Qué hacéis antes de dejarle?",
+          "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
               "opcion": "Compartimos con él una comida",
@@ -1395,12 +1398,21 @@
             }
           ],
           "audio": "narraciones/el-aliento-helado-4-escena-paladin-jura.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-antes-de-dejarle.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
+        },
+        "tarde": {
+          "titulo": "Más vale tarde",
+          "lugar": "Esquina izquierda de la popa",
+          "narracion": "Por fin el enano da una palmada muda. Se acerca y habla apenas con aliento: se coló para recuperar las ofrendas de su templo. «Para gente que lo intenta tanto, algo habrá». Os pone dos monedas en la mano y vuelve a su guardia entre los barriles.",
+          "master": "Ganan 2 monedas.",
+          "monedas": 2,
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-4-escena-paladin-tarde.mp3"
         },
         "comida": {
           "titulo": "Pan compartido",
           "lugar": "La popa, el barril de la esquina izquierda",
-          "narracion": "Come en silencio, sin dejar caer una miga, y al terminar suspira como si volviera a ser persona. Desata de nuevo la bolsa. «La Forja devuelve cada pan», dice, y cuenta otras cuatro monedas en vuestra mano. Después se acomoda en el barril, maza al hombro, y deja la tapa entornada para vigilar la popa.",
+          "narracion": "Come en silencio, sin dejar caer una miga, y al terminar suspira como si volviera a ser persona. Desata de nuevo la bolsa. «La Forja devuelve cada pan», dice apenas, y cuenta otras cuatro monedas en vuestra mano. Después se agazapa entre los barriles, maza al hombro, a vigilar la popa.",
           "master": "Gastan 1 comida y ganan 4 monedas.",
           "monedas": 4,
           "vuelve": true,
@@ -1409,21 +1421,21 @@
         "manos": {
           "titulo": "Imposición de manos",
           "lugar": "La popa, el barril de la esquina izquierda",
-          "narracion": "El enano apoya sus manos anchas sobre vuestro herido y murmura una oración que apenas mueve el aire. Un calor de fragua pasa de la palma al pecho y cierra los cortes. Cuando termina, está pálido. Se acomoda otra vez en el barril, maza al hombro, y deja la tapa entornada para vigilar la popa.",
+          "narracion": "El enano apoya sus manos anchas sobre vuestro herido y mueve los labios sin voz. Un calor de fragua pasa de la palma al pecho y cierra los cortes. Cuando termina, está pálido. Se agazapa otra vez entre los barriles, maza al hombro, a vigilar la popa.",
           "master": "Un héroe recupera 3 de vida.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-4-escena-paladin-manos.mp3"
         },
         "adios": {
           "titulo": "Guardia en la popa",
-          "lugar": "La popa, el barril de la esquina izquierda",
-          "narracion": "«Que la Forja os temple», murmura. Se acomoda otra vez en su barril con la maza al hombro y la tapa entornada, lo justo para ver las escaleras. No puede acompañaros, pero os despide con un gesto de la mano y se queda vigilando la popa, inmóvil como una estatua.",
+          "lugar": "Esquina izquierda de la popa",
+          "narracion": "El enano suspira sin hacer ruido, se encoge de hombros y vuelve a fundirse entre los barriles, con la maza al hombro y los ojos en las escaleras. Por su cara, no piensa volver a jugar a las adivinanzas con vosotros.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-4-escena-paladin-adios.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-4-opcion-abrir-sin-ruido-el-barril-atrapado-de-la-esquina-izquierda-de-popa.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-4-gancho-paladin-f743958e.mp3"
+      "audio": "narraciones/el-aliento-helado-4-opcion-ir-sin-ruido-a-los-barriles-de-la-esquina-izquierda-de-popa.mp3",
+      "audio_gancho": "narraciones/el-aliento-helado-4-gancho-paladin-0cf1d2a4.mp3"
     },
     "oro": {
       "en": [
@@ -1535,76 +1547,68 @@
         "cofre-izq",
         "cofre-der"
       ],
-      "gancho": "Junto a la ballesta alta de la izquierda hay una lona atada que se mueve contra el viento, y debajo alguien tararea muy bajito una canción dirigida a la dragona.",
-      "opcion": "Levantamos la lona que se mueve junto a la ballesta alta de la izquierda",
-      "lectura": "Levantar la lona que se mueve junto a la ballesta alta de la izquierda.",
-      "emoji": "👸",
-      "titulo": "La prisionera de la lona",
+      "gancho": "Junto a la ballesta alta de la izquierda hay una lona que se mueve contra el viento, y debajo alguien canta una nana que siempre se corta en el mismo sitio.",
+      "opcion": "Levantamos la lona que canta junto a la ballesta alta de la izquierda",
+      "lectura": "Levantar la lona que canta junto a la ballesta alta de la izquierda.",
+      "emoji": "🎶",
+      "titulo": "La nana de la elfa",
       "x": 41.8,
       "y": 43.5,
       "inicio": "lona",
       "escenas": {
         "lona": {
-          "titulo": "Una dama bajo la lona",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "Os acercáis agachados y levantáis una punta de la lona. Debajo hay una elfa de vestido regio, helada, encadenada al pie de la ballesta. Su casa vela desde siempre el sueño de la dragona, y la Hermandad la subió a bordo para que la amansara con su canto. Se negó, y ahí la han dejado. Cuelga de la cadena un candado de hueso con letras grabadas. Os mira con desconfianza: quiere saber quién pregunta.",
-          "master": "La subieron atada en el llano. Sabe cantar para Velgrima y se ha negado a hacerlo para el Hechicero. Les paga si la sueltan, pero exige modales.",
+          "titulo": "La nana a medias",
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "Levantáis una punta de la lona y una daga fina os recibe. La empuña una elfa de vestido regio, escondida al pie de la ballesta. Su casa vela desde siempre el sueño de la dragona. Está componiendo la nana que la calmará, pero el frío le roba las palabras: «Escarcha en el ala, la noche se cierra…». Le faltan dos versos que rimen.",
+          "master": "Un jugador inventa dos versos que sigan «Escarcha en el ala, la noche se cierra» y rimen entre sí. El máster, que es la elfa, decide si le gustan. Sin tirada.",
           "pnj": [
             "lady-elanor"
           ],
-          "pregunta": "¿Cómo la tratáis?",
+          "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Hacemos una reverencia y decimos nuestros nombres",
-              "lectura": "Hacer una reverencia y decir los nombres.",
-              "va_a": "candado",
-              "nota": "Cada jugador dice su nombre con respeto.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-hacer-una-reverencia-y-decir-los-nombres.mp3"
+              "opcion": "Uno de nosotros completa la nana con dos versos",
+              "lectura": "Completar la nana con dos versos.",
+              "va_a": "versos",
+              "nota": "Un jugador inventa dos versos que rimen.",
+              "audio": "narraciones/el-aliento-helado-4-opcion-completar-la-nana-con-dos-versos.mp3"
             },
             {
-              "opcion": "Le pedimos el pago antes de tocar la cadena",
-              "lectura": "Pedir el pago antes de tocar la cadena.",
+              "opcion": "Le preguntamos qué paga antes de ayudar",
+              "lectura": "Preguntarle qué paga antes de ayudar.",
               "va_a": "ofendida",
-              "audio": "narraciones/el-aliento-helado-4-opcion-pedir-el-pago-antes-de-tocar-la-cadena.mp3"
+              "audio": "narraciones/el-aliento-helado-4-opcion-preguntarle-que-paga-antes-de-ayudar.mp3"
             },
             {
-              "opcion": "Volvemos a taparla y lo dejamos para luego",
-              "lectura": "Volver a taparla y dejarlo para luego.",
+              "opcion": "Dejamos caer la lona, por ahora",
+              "lectura": "Dejar caer la lona, por ahora.",
               "va_a": "luego",
-              "audio": "narraciones/el-aliento-helado-4-opcion-volver-a-taparla-y-dejarlo-para-luego.mp3"
+              "audio": "narraciones/el-aliento-helado-4-opcion-dejar-caer-la-lona-por-ahora.mp3"
             }
           ],
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-como-la-tratais.mp3",
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-lona.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-lona.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
         },
         "luego": {
           "titulo": "La lona otra vez",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "Dejáis caer la lona con cuidado. «Esto no quedará así», dice una voz muy digna desde debajo, sin levantar la voz. La cadena sigue bien sujeta al pie de la ballesta, así que nadie se la va a llevar: podéis volver cuando queráis.",
-          "repetible": true,
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "Dejáis caer la lona con cuidado. «Esto no quedará así», dice una voz muy digna desde debajo, sin levantar el tono. La oís probar palabras en voz baja, una tras otra, sin dar con la que busca. Podéis volver cuando queráis.",
           "vuelve": true,
+          "repetible": true,
           "audio": "narraciones/el-aliento-helado-4-escena-dama-luego.mp3"
         },
         "ofendida": {
           "titulo": "Desaire",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "La elfa levanta la barbilla y gira la cara hacia el vacío. «Una hija de las estrellas no compra su libertad por adelantado». No piensa leeros las letras del candado ni dirigiros otra palabra. La cadena es vieja, eso sí, y quizá un buen golpe la venza.",
-          "master": "Forzar el candado: d20.",
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "La elfa levanta la barbilla. «Se está jugando la vida de la última dragona blanca y preguntáis por el precio». Guarda la daga, se cubre hasta la nariz con la capa y deja de miraros. Lo dice todo sin decir nada más.",
+          "master": "No hay trato.",
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Golpeamos el candado y sacamos 13 o más",
-              "lectura": "Golpear el candado y sacar trece o más.",
-              "va_a": "forzado",
-              "nota": "Se suelta y paga 3 monedas.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-golpear-el-candado-y-sacar-trece-o-mas.mp3"
-            },
-            {
-              "opcion": "Golpeamos el candado y sacamos 12 o menos",
-              "lectura": "Golpear el candado y sacar doce o menos.",
-              "va_a": "chispazo",
-              "nota": "Quien golpea pierde 1 de vida. Sin premio.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-golpear-el-candado-y-sacar-doce-o-menos.mp3"
+              "opcion": "Nos disculpamos y le ofrecemos los dos versos",
+              "lectura": "Disculparos y ofrecerle los dos versos.",
+              "va_a": "versos",
+              "audio": "narraciones/el-aliento-helado-4-opcion-disculparos-y-ofrecerle-los-dos-versos.mp3"
             },
             {
               "opcion": "La dejamos con su orgullo",
@@ -1616,91 +1620,90 @@
           "audio": "narraciones/el-aliento-helado-4-escena-dama-ofendida.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
         },
-        "candado": {
-          "titulo": "La inscripción del candado",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "La elfa asiente y os acerca las muñecas. Las letras del candado de hueso forman una pregunta: «Estoy cuando todos calláis, y si decís mi nombre me rompéis. ¿Quién soy?». «El amo lo grabó para burlarse», susurra. «A mi voz no responde: tiene que decirlo otro. Y solo admite un intento. La última vez que un guardián probó, el hueso le mordió».",
-          "master": "Acertijo. Respuesta: el silencio. Dad una sola respuesta del grupo. Si fallan, quien toca el candado pierde 2 de vida.",
-          "pregunta": "¿Habéis acertado?",
+        "versos": {
+          "titulo": "Dos versos",
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "La elfa cierra los ojos y espera. El viento ruge entre las ballestas y delante de la nave la dragona suelta un lamento largo. Vuestro poeta traga saliva, repite para sí el primer verso y busca por dónde continuar.",
+          "master": "El jugador recita sus dos versos.",
+          "pregunta": "¿Qué le parece?",
           "opciones": [
             {
-              "opcion": "Hemos acertado",
-              "lectura": "Haber acertado.",
-              "va_a": "libre",
-              "audio": "narraciones/el-aliento-helado-4-opcion-haber-acertado.mp3"
+              "opcion": "A la elfa le han gustado",
+              "lectura": "A la elfa le han gustado.",
+              "va_a": "gratitud",
+              "audio": "narraciones/el-aliento-helado-4-opcion-a-la-elfa-le-han-gustado.mp3"
             },
             {
-              "opcion": "Hemos fallado",
-              "lectura": "Haber fallado.",
-              "va_a": "mordisco",
-              "nota": "Quien toca el candado pierde 2 de vida.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-haber-fallado.mp3"
+              "opcion": "A la elfa le han dolido los oídos",
+              "lectura": "A la elfa le han dolido los oídos.",
+              "va_a": "ripio",
+              "audio": "narraciones/el-aliento-helado-4-opcion-a-la-elfa-le-han-dolido-los-oidos.mp3"
             }
           ],
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-habeis-acertado.mp3",
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-candado.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-versos.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-le-parece.mp3"
         },
-        "mordisco": {
-          "titulo": "El hueso muerde",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "El candado se cierra sobre los dedos que lo sostenían como una mandíbula y no suelta hasta hacer sangre. Las letras se borran: ya no admite otra respuesta. La elfa suspira. «Probad entonces con la fuerza, si es que os queda algo más que torpeza».",
-          "master": "Quien tocaba el candado pierde 2 de vida.",
+        "ripio": {
+          "titulo": "Qué ripio",
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "La elfa abre un ojo. «He oído rimar mejor a los percebes». Aun así, los tararea, cambia tres palabras y frunce el ceño. La necesidad aprieta: os pide que lo intente otro, con más corazón.",
+          "master": "Queda un último intento con otro jugador.",
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Golpeamos el candado y sacamos 13 o más",
-              "lectura": "Golpear el candado y sacar trece o más.",
-              "va_a": "forzado",
-              "nota": "Se suelta y paga 3 monedas.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-golpear-el-candado-y-sacar-trece-o-mas.mp3"
+              "opcion": "Lo intenta otro de nosotros",
+              "lectura": "Que lo intente otro.",
+              "va_a": "versos2",
+              "audio": "narraciones/el-aliento-helado-4-opcion-que-lo-intente-otro.mp3"
             },
             {
-              "opcion": "Golpeamos el candado y sacamos 12 o menos",
-              "lectura": "Golpear el candado y sacar doce o menos.",
-              "va_a": "chispazo",
-              "nota": "Quien golpea pierde 1 de vida. Sin premio.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-golpear-el-candado-y-sacar-doce-o-menos.mp3"
-            },
-            {
-              "opcion": "La dejamos con su orgullo",
-              "lectura": "Dejarla con su orgullo.",
+              "opcion": "La dejamos con sus palabras",
+              "lectura": "Dejarla con sus palabras.",
               "va_a": "orgullo",
-              "audio": "narraciones/el-aliento-helado-4-opcion-dejarla-con-su-orgullo.mp3"
+              "audio": "narraciones/el-aliento-helado-4-opcion-dejarla-con-sus-palabras.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-mordisco.mp3",
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-ripio.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
         },
-        "forzado": {
-          "titulo": "Libre a golpes",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "El candado de hueso salta en dos. La elfa se frota las muñecas, mira las marcas del golpe en su manga y os deja en la mano tres monedas de su casa, ni una más. «Por la intención», dice. Luego se arrebuja en la capa, al abrigo de la ballesta, y vuelve a tararear muy bajo, mirando hacia la proa.",
+        "versos2": {
+          "titulo": "Con más corazón",
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "El segundo poeta mira a la dragona, que vuela encadenada delante de la nave, y se le quita de golpe la risa. Baja la voz, se arrodilla junto a la lona y empieza a hablar despacio, como quien le canta a un niño.",
+          "master": "Escuchad los segundos versos.",
+          "pregunta": "¿Qué le parece?",
+          "opciones": [
+            {
+              "opcion": "Estos sí le han gustado",
+              "lectura": "Estos sí le han gustado.",
+              "va_a": "poco",
+              "audio": "narraciones/el-aliento-helado-4-opcion-estos-si-le-han-gustado.mp3"
+            },
+            {
+              "opcion": "Tampoco le convencen",
+              "lectura": "Tampoco le convencen.",
+              "va_a": "orgullo",
+              "audio": "narraciones/el-aliento-helado-4-opcion-tampoco-le-convencen.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-versos2.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-le-parece.mp3"
+        },
+        "poco": {
+          "titulo": "Algo es algo",
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "La elfa repite los versos muy bajito y, esta vez, delante de la nave, la dragona responde con un resoplido manso. «Servirá». Os deja en la mano tres monedas de su casa, ni una más, y sigue cantando bajo la lona.",
           "master": "Ganan 3 monedas.",
           "monedas": 3,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-forzado.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-poco.mp3"
         },
-        "chispazo": {
-          "titulo": "Hierro y hueso",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "El golpe rebota y la sacudida sube por el brazo de quien lo ha dado. El candado ni se agrieta, y el arma casi sale volando por la borda. La elfa cierra los ojos. «Marchaos antes de que me hagáis daño». Se cubre ella misma con la lona.",
-          "master": "Quien golpeó pierde 1 de vida.",
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-chispazo.mp3"
-        },
-        "orgullo": {
-          "titulo": "Cada cual a lo suyo",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "Os encogéis de hombros y le devolvéis la lona. La elfa no os ruega. Mientras os alejáis la oís recitar nombres de estrellas, uno tras otro y muy despacio, para no tener que pensar ni un instante más en vosotros.",
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-orgullo.mp3"
-        },
-        "libre": {
-          "titulo": "La gratitud de la corte",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "El candado se abre sin un ruido. La elfa se frota las muñecas y por primera vez sonríe. «Habéis sido corteses y listos. Estoy demasiado helada para pelear, pero puedo daros una cosa. Pedid solo una». Os muestra la bolsita de seda que esconde bajo la capa, el broche de plata que se la cierra y las yemas de sus dedos, que brillan como estrellas.",
+        "gratitud": {
+          "titulo": "La nana completa",
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "La elfa canta la nana entera y, delante de la nave, el aleteo de la dragona se vuelve lento y manso. «Habéis puesto lo que me faltaba. Pedid una sola cosa». Os muestra la bolsita de seda, el broche de plata que le cierra la capa y las yemas de sus dedos, que brillan como estrellas.",
           "master": "Una sola cosa. El broche: su dueño no sufre miedo en el próximo combate. La luz rompe la maldición del oro, si la tienen.",
-          "pregunta": "¿Qué le pedís?",
+          "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
               "opcion": "Le pedimos la bolsita de la corte",
@@ -1727,8 +1730,8 @@
               "audio": "narraciones/el-aliento-helado-4-opcion-pedir-que-su-luz-rompa-la-maldicion-del-oro.mp3"
             }
           ],
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-le-pedis.mp3",
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-libre.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-gratitud.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
         },
         "bolsa": {
           "titulo": "La bolsita de seda",
@@ -1760,16 +1763,23 @@
           ],
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-4-escena-dama-luz.mp3"
+        },
+        "orgullo": {
+          "titulo": "Cada cual a lo suyo",
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "Os encogéis de hombros y le devolvéis la lona. La elfa no os ruega. Mientras os alejáis la oís probar palabras, una tras otra y muy despacio, para no tener que pensar ni un instante más en vosotros.",
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-orgullo.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-4-opcion-levantar-la-lona-que-se-mueve-junto-a-la-ballesta-alta-de-la-izquierda.mp3",
       "si": [
         "pajaro-caido"
       ],
       "salvo": [
         "libre"
       ],
-      "audio_gancho": "narraciones/el-aliento-helado-4-gancho-dama-4f85a876.mp3"
+      "audio": "narraciones/el-aliento-helado-4-opcion-levantar-la-lona-que-canta-junto-a-la-ballesta-alta-de-la-izquierda.mp3",
+      "audio_gancho": "narraciones/el-aliento-helado-4-gancho-dama-5c5ce70e.mp3"
     },
     "ala": {
       "en": [

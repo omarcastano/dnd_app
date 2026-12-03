@@ -1,7 +1,7 @@
 {
   "_acerca": "Guion del capítulo II de «El Aliento Helado» («La llama azul»). FUENTE ÚNICA de la historia: la app lo carga (campo `guion` en public/mapas/campanas.json) y lo mezcla con la ficha (mapa, título, plano). Esquema, reglas y flujo de trabajo: guiones/LEEME.md. Vista legible generada (no editar): guiones/el-aliento-helado-2.md (make guiones).",
   "objetivo": "Llegar en la barca de Tormund al cabo del faro, tomar el muelle de la Hermandad en el barco partido, subir el acantilado hasta la casa del faro, rescatar a Tormund de la Parca y apagar la llama azul que guía a la dragona hasta la costa.",
-  "geografia": "Cabo del faro visto desde arriba. Al este, el mar azul con rocas y un barco grande partido en dos: la popa al norte (timón y escotilla con escalera a la bodega) y la proa al sur, acabada en punta; entre las dos mitades flotan tablas rotas. Al sur, junto a la entrada, la roca grande y redondeada: parece no tener nada y desde ella no se sube. La barca no puede acercarse al acantilado, así que el único camino es: el mástil caído que sale de la proa hacia el noroeste, su cruce con el palo largo que viene de la popa, la roca alargada en mitad del canal, el borde del acantilado (muescas), la cornisa de musgo pegada a la pared este de la casa (ciega: solo se oye lo de dentro) hacia el sur, la esquina sureste y el camino de piedra clara hacia el oeste hasta la escalera de madera recta del suroeste. Al norte de la cornisa, entre las peñas, un paso de tierra clara que no lleva a ninguna parte. La escalera de madera sube a un rellano de tablas; unos peldaños bajan a la estancia de tablas (barriles, cajas, sacos y lona azul), con la puerta de la cocina al este. Cocina: hogar redondo de piedra en la esquina noroeste y mesa redonda; al norte, por un hueco, un almacén pequeño (dos barriles, un tablón, un banco, una alfombra parda y una piedra grande). Desde el rellano, la escalera de piedra sube abrazada a la torre redonda y reaparece arriba a la izquierda (las últimas escaleras), que desembocan en lo alto del faro: sala redonda con muro de piedra, suelo de ladrillo, cuatro camas, cajas y barriles, y en el centro la gran rueda de hierro con la llama azul. Además hay otra roca grande al norte, pegada a la popa, donde está encadenado un corsario con su cofre, y al este de la torre una tarima de madera con un torno del que cuelga encadenado un arcón de farero. En el camino del sur hay unos tablones caídos, y en el rincón de abajo de la cocina, unos sacos. Estos sitios solo cuentan en eventos opcionales.",
+  "geografia": "Cabo del faro visto desde arriba. Al este, el mar azul con rocas y un barco grande partido en dos: la popa al norte (timón y escotilla con escalera a la bodega) y la proa al sur, acabada en punta; entre las dos mitades flotan tablas rotas. Al sur, junto a la entrada, la roca grande y redondeada: parece no tener nada y desde ella no se sube. La barca no puede acercarse al acantilado, así que el único camino es: el mástil caído que sale de la proa hacia el noroeste, su cruce con el palo largo que viene de la popa, la roca alargada en mitad del canal, el borde del acantilado (muescas), la cornisa de musgo pegada a la pared este de la casa (ciega: solo se oye lo de dentro) hacia el sur, la esquina sureste y el camino de piedra clara hacia el oeste hasta la escalera de madera recta del suroeste. Al norte de la cornisa, entre las peñas, un paso de tierra clara que no lleva a ninguna parte. La escalera de madera sube a un rellano de tablas; unos peldaños bajan a la estancia de tablas (barriles, cajas, sacos y lona azul), con la puerta de la cocina al este. Cocina: hogar redondo de piedra en la esquina noroeste y mesa redonda; al norte, por un hueco, un almacén pequeño (dos barriles, un tablón, un banco, una alfombra parda y una piedra grande). Desde el rellano, la escalera de piedra sube abrazada a la torre redonda y reaparece arriba a la izquierda (las últimas escaleras), que desembocan en lo alto del faro: sala redonda con muro de piedra, suelo de ladrillo, cuatro camas, cajas y barriles, y en el centro la gran rueda de hierro con la llama azul. Además hay otra roca grande al norte, pegada a la popa, donde un corsario sentado sobre su cofre reta a gritos a quien pase, y al este de la torre una tarima de madera con un torno del que cuelga encadenado un arcón de farero. Por el camino del sur huye un zorro con tres bolsas, y en el rincón de abajo de la cocina hay un cocinero metido en un saco. Estos sitios solo cuentan en eventos opcionales.",
   "personajes": [
     {
       "nombre": "Tormund",
@@ -69,23 +69,23 @@
     {
       "nombre": "Barbanegra",
       "rol": "PNJ",
-      "quien": "Corsario dueño del barco partido. Se negó a cargar aceite para la Hermandad, y el gato lo encadenó a la roca grande del norte junto a su cofre hasta que le enseñara a abrirlo.",
-      "como_interpretarlo": "Medio helado, pero bravucón: se ríe y canturrea para no dormirse. Paga sus deudas de mala gana, pero las paga.",
-      "que_sabe": "Hace tres noches vio un círculo negro en lo alto del faro, y desde entonces oye toser a un viejo allí arriba. Sabe abrir su cofre."
+      "quien": "Corsario dueño del barco partido. La Hermandad lo echó a la roca grande del norte para cargar el aceite en su barco; no se mueve de allí sin su venganza.",
+      "como_interpretarlo": "Vozarrón, teatral, orgulloso de su lengua. Respeta a quien le contesta con gracia.",
+      "que_sabe": "Hace tres noches vio un círculo negro en lo alto del faro, y desde entonces oye toser a un viejo."
     },
     {
       "nombre": "Rufo",
       "rol": "PNJ",
-      "quien": "Zorro contrabandista que subió a vender queso a la casa, se llevó tres bolsas del hermano de la armadura negra y, al huir, quedó atrapado bajo unos tablones del camino, donde el engendro no alcanzaba.",
-      "como_interpretarlo": "Susurra, sonríe de lado e intenta vender algo hasta con la pata atrapada. Cumple lo pactado, con mucho dolor.",
-      "que_sabe": "Que el de la armadura negra marca sus bolsas con carteles y pone trampas en las falsas."
+      "quien": "Zorro contrabandista que subió a vender queso a la casa y, aprovechando el jaleo, huye con tres bolsas del hermano de la armadura negra.",
+      "como_interpretarlo": "Susurra deprisa, mira por encima del hombro y regatea hasta corriendo.",
+      "que_sabe": "El de la armadura negra marca sus bolsas con carteles y pone trampas en las falsas."
     },
     {
       "nombre": "Ramiro",
       "rol": "PNJ",
-      "quien": "Cocinero del barco partido, al que la Hermandad se llevó a la casa del faro para guisar. Los hermanos lo ataron y amordazaron detrás de los sacos porque su guiso picaba demasiado.",
-      "como_interpretarlo": "Gruñón y orgulloso. Primero grita que salgan de su cocina; cuando entiende quién ha caído, cambia de tono.",
-      "que_sabe": "Dónde esconde Grom sus monedas: bajo la piedra del hogar, debajo de las brasas."
+      "quien": "Cocinero del barco partido, traído a guisar para los hermanos. Al empezar la pelea se metió en un saco de harina y no se fía de nadie.",
+      "como_interpretarlo": "Muy deprisa, con el cucharón en alto. Adora los trabalenguas.",
+      "que_sabe": "Grom escondía sus ahorros en el saco de la harina."
     }
   ],
   "inicio": "llegada",
@@ -1411,7 +1411,7 @@
       "y": 5,
       "nivel": 2,
       "visible": true,
-      "texto": "El cofre encadenado junto al corsario, en la roca grande del norte"
+      "texto": "El cofre sobre el que se sienta el capitán, en la roca grande del norte"
     },
     {
       "id": "torno",
@@ -1477,148 +1477,128 @@
       "si": [
         "muelle"
       ],
-      "gancho": "Desde la roca grande del norte, junto a la mitad del timón, llega una voz ronca que pide auxilio y un golpeteo de cadena contra la piedra.",
-      "gancho_en": {
-        "roca": {
-          "gancho": "El viento os trae desde el norte, más allá de las dos mitades del barco, una voz ronca que pide auxilio y un ruido de cadenas.",
-          "audio_gancho": "narraciones/el-aliento-helado-2-gancho-corsario-5964bc89.mp3"
-        }
-      },
-      "opcion": "Vamos en la barca hasta la roca grande del norte, junto a la mitad del timón, a ver quién pide auxilio",
-      "lectura": "Ir en la barca hasta la roca grande del norte, junto a la mitad del timón, a ver quién pide auxilio.",
-      "emoji": "💪",
-      "titulo": "El corsario encadenado",
+      "gancho": "Desde la roca grande del norte, junto a la mitad del timón, un vozarrón insulta a las olas con muchísima imaginación y reta a cualquiera a contestarle.",
+      "opcion": "Vamos en la barca hasta la roca grande del norte a ver quién grita",
+      "lectura": "Ir en la barca hasta la roca grande del norte a ver quién grita.",
+      "emoji": "🗯️",
+      "titulo": "El duelo del capitán",
       "x": 72,
       "y": 5,
       "inicio": "arrimar",
       "escenas": {
         "arrimar": {
-          "titulo": "El corsario encadenado",
+          "titulo": "El capitán sin barco",
           "lugar": "Roca grande del norte",
-          "narracion": "Volvéis a la barca y la arrimáis a la roca de donde sale la voz. Un hombre de barba negra larguísima, azul de frío, tiene el tobillo y las asas de un cofre presos en la misma cadena, clavada a la piedra. «Ese barco partido era mío. Me negué a cargarles el aceite, y el gato me dejó aquí, con la marea subiendo, hasta que le enseñe a abrir mi cofre. Arrancad la argolla y hablamos de él.»",
-          "master": "Barbanegra no ataca. Arrancar la argolla: tirada d20 de fuerza, 12 o más.",
+          "narracion": "Arrimáis la barca a la roca. Un hombre de barba negra larguísima está sentado a horcajadas sobre un cofre, lanzando pullas a gritos contra las dos mitades del barco. «Era mío. Los del hueso me echaron a mi propia roca para meter su aceite. Mi tripulación se ganaba el pan con la lengua. ¿Queréis lo que guardo? Dejadme mudo».",
+          "master": "Duelo de pullas: el máster lanza tres, como un viejo marino; un jugador contesta cada una. Sin tiradas: si dos de las tres respuestas hacen reír a la mesa, gana. Ideas: «Peleas como una red vieja, llena de agujeros», «He visto remos con más cabeza que tú», «Hueles a bodega cerrada». Nada de groserías.",
           "pnj": [
             "barbanegra-el-corsario"
           ],
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Tiramos todos de la cadena para arrancar la argolla de la roca",
-              "lectura": "Tirar todos de la cadena para arrancar la argolla de la roca.",
-              "va_a": "tiron",
-              "audio": "narraciones/el-aliento-helado-2-opcion-tirar-todos-de-la-cadena-para-arrancar-la-argolla-de-la-roca.mp3"
+              "opcion": "Uno de nosotros acepta el duelo de pullas",
+              "lectura": "Aceptar el duelo de pullas.",
+              "va_a": "duelo",
+              "nota": "Un jugador contra el máster, tres pullas.",
+              "audio": "narraciones/el-aliento-helado-2-opcion-aceptar-el-duelo-de-pullas.mp3"
             },
             {
-              "opcion": "Le prometemos volver y nos apartamos de la roca",
-              "lectura": "Prometerle volver y apartaros de la roca.",
+              "opcion": "Le dejamos gritando y volvemos a la barca",
+              "lectura": "Dejarlo gritando y volver a la barca.",
               "va_a": "apartarse",
-              "audio": "narraciones/el-aliento-helado-2-opcion-prometerle-volver-y-apartaros-de-la-roca.mp3"
+              "audio": "narraciones/el-aliento-helado-2-opcion-dejarlo-gritando-y-volver-a-la-barca.mp3"
             }
           ],
-          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-haceis.mp3",
-          "audio": "narraciones/el-aliento-helado-2-escena-corsario-arrimar.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-corsario-arrimar.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-haceis.mp3"
         },
         "apartarse": {
-          "titulo": "Con la marea en los talones",
+          "titulo": "Otro día",
           "lugar": "Roca grande del norte",
-          "narracion": "Le prometéis volver y empujáis la roca con el remo. El corsario mira el agua, mira su cadena y se arrebuja en lo que le queda de camisa. «Aquí estaré, qué remedio. Pero no tardéis, que la marea no tiene palabra.» Volvéis por donde habéis venido.",
+          "narracion": "Empujáis la roca con el remo. El capitán se pone de pie sobre el cofre y os despide con un catálogo entero de ofensas marineras, muy bien ordenadas. «¡Huid, huid, lengua de trapo! Aquí estaré cuando se os ocurra algo que contestar». Volvéis por donde habéis venido.",
           "vuelve": true,
           "repetible": true,
           "audio": "narraciones/el-aliento-helado-2-escena-corsario-apartarse.mp3"
         },
-        "tiron": {
-          "titulo": "A la de tres",
+        "duelo": {
+          "titulo": "Tres pullas",
           "lugar": "Roca grande del norte",
-          "narracion": "Os repartís la cadena entre todos y apoyáis los pies en la piedra mojada. El corsario cuenta hasta tres a su manera, empezando por el dos. La argolla, roja de óxido, gime y se mueve apenas un dedo mientras una ola os cubre hasta las rodillas.",
-          "master": "El que tira en cabeza hace una tirada d20.",
-          "pregunta": "¿Qué habéis sacado en la tirada?",
+          "narracion": "El capitán se remanga, se planta con las piernas abiertas sobre la roca mojada y se aclara la garganta. Mira a vuestro campeón de arriba abajo, buscando por dónde empezar. Las olas parecen callarse para escuchar. La primera pulla sale disparada como una piedra, y detrás ya vienen las otras dos.",
+          "master": "Lanzad las tres pullas. Gana quien consiga dos respuestas que hagan reír a la mesa.",
+          "pregunta": "¿Quién ha ganado el duelo?",
           "opciones": [
             {
-              "opcion": "Sacamos 12 o más",
-              "lectura": "Sacar doce o más.",
+              "opcion": "Le hemos dejado sin palabras",
+              "lectura": "Le habéis dejado sin palabras.",
               "va_a": "libre",
-              "audio": "narraciones/el-aliento-helado-2-opcion-sacar-doce-o-mas.mp3"
+              "audio": "narraciones/el-aliento-helado-2-opcion-le-habeis-dejado-sin-palabras.mp3"
             },
             {
-              "opcion": "Sacamos 11 o menos",
-              "lectura": "Sacar once o menos.",
-              "va_a": "atascada",
-              "audio": "narraciones/el-aliento-helado-2-opcion-sacar-once-o-menos.mp3"
+              "opcion": "Nos ha dejado sin palabras",
+              "lectura": "Os ha dejado sin palabras.",
+              "va_a": "derrota",
+              "audio": "narraciones/el-aliento-helado-2-opcion-os-ha-dejado-sin-palabras.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-2-escena-corsario-tiron.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-habeis-sacado-en-la-tirada.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-corsario-duelo.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-quien-ha-ganado-el-duelo.mp3"
         },
-        "atascada": {
-          "titulo": "La argolla aguanta",
+        "derrota": {
+          "titulo": "Remojón de cortesía",
           "lugar": "Roca grande del norte",
-          "narracion": "La cadena se os escurre entre los dedos y quien iba delante cae de espaldas contra la roca. El agua ya moja las botas del corsario. «Queda hacer palanca con un remo», gruñe, tiritando. «Os vais a dejar las manos, pero esa argolla saldrá.»",
-          "master": "Quien tiraba en cabeza pierde 1 de vida.",
+          "narracion": "El capitán remata con una pulla tan redonda que vuestro campeón se queda con la boca abierta. Para celebrarlo, le planta una bota en el pecho y lo manda al agua helada. Luego se sienta otra vez sobre su cofre, muy satisfecho. «Con algo de comer en el estómago, quizá me sienta generoso».",
+          "master": "Quien hizo el duelo pierde 1 de vida.",
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Hacemos palanca con un remo, aunque la roca nos destroce las manos",
-              "lectura": "Hacer palanca con un remo, aunque la roca os destroce las manos.",
-              "va_a": "palanca",
-              "nota": "Uno de ellos pierde 2 de vida y la argolla salta.",
-              "audio": "narraciones/el-aliento-helado-2-opcion-hacer-palanca-con-un-remo-aunque-la-roca-os-destroce-las-manos.mp3"
+              "opcion": "Le damos algo de comer o de beber a cambio del cofre",
+              "lectura": "Darle algo de comer o de beber a cambio del cofre.",
+              "va_a": "libre",
+              "nota": "Gastan 1 comida o 1 bebida. Solo si la tienen.",
+              "audio": "narraciones/el-aliento-helado-2-opcion-darle-algo-de-comer-o-de-beber-a-cambio-del-cofre.mp3"
             },
             {
-              "opcion": "Nos rendimos y lo dejamos encadenado",
-              "lectura": "Rendiros y dejarlo encadenado.",
-              "va_a": "rendirse",
-              "audio": "narraciones/el-aliento-helado-2-opcion-rendiros-y-dejarlo-encadenado.mp3"
+              "opcion": "Le dejamos con su victoria y nos vamos",
+              "lectura": "Dejarlo con su victoria y marcharos.",
+              "va_a": "adios",
+              "audio": "narraciones/el-aliento-helado-2-opcion-dejarlo-con-su-victoria-y-marcharos.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-2-escena-corsario-atascada.mp3",
+          "audio": "narraciones/el-aliento-helado-2-escena-corsario-derrota.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-haceis.mp3"
-        },
-        "palanca": {
-          "titulo": "A fuerza de remo",
-          "lugar": "Roca grande del norte",
-          "narracion": "Encajáis el remo en la argolla y empujáis con todo el cuerpo. La madera cruje, la piedra os abre los nudillos y una ola casi os arranca de la roca. Al tercer empujón, cuando ya no sentís los dedos, el hierro podrido se parte en dos.",
-          "master": "Quien hace palanca pierde 2 de vida.",
-          "sigue": "libre",
-          "audio": "narraciones/el-aliento-helado-2-escena-corsario-palanca.mp3"
-        },
-        "rendirse": {
-          "titulo": "Hasta aquí",
-          "lugar": "Roca grande del norte",
-          "narracion": "Soltáis la cadena y miráis al suelo. El corsario no suplica: se sube como puede a lo alto de su cofre, para ganarle un palmo a la marea, y os da la espalda. «Peores noches he pasado. Largo de mi roca.» Volvéis por donde habéis venido.",
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-2-escena-corsario-rendirse.mp3"
         },
         "libre": {
           "titulo": "El cofre del capitán",
           "lugar": "Roca grande del norte",
-          "narracion": "La argolla salta y el corsario se frota el tobillo. Aprieta a la vez dos herrajes del cofre y la tapa cede. «El gato no habría dado con eso en cien años. Os lo habéis ganado. Aún me falta algo: la botella de ron que perdí entre las tablas rotas. Sin ella no entro en calor, y la pago en oro.»",
+          "narracion": "El capitán mastica el silencio un buen rato y luego suelta una carcajada que espanta a las gaviotas. Se levanta del cofre, aprieta a la vez dos herrajes y la tapa cede. «Trato es trato. Y aún me falta algo: la botella de ron que perdí entre las tablas rotas. El que me la traiga cobra en plata».",
           "master": "Cofre (nivel 2): abridlo ahora en la pestaña Cofres («Gris mediano»).",
           "cofre": "corsario",
-          "pregunta": "¿Le buscáis la botella?",
+          "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Buscamos su botella de ron entre las tablas rotas que flotan entre las dos mitades del barco",
-              "lectura": "Buscar su botella de ron entre las tablas rotas que flotan entre las dos mitades del barco.",
+              "opcion": "Buscamos su botella entre las tablas que flotan entre las dos mitades del barco",
+              "lectura": "Buscar su botella entre las tablas que flotan entre las dos mitades del barco.",
               "va_a": "buscar",
-              "nota": "Tirada d20: con 11 o más la encuentran. Si no, quien busca cae al agua y pierde 1 de vida.",
-              "audio": "narraciones/el-aliento-helado-2-opcion-buscar-su-botella-de-ron-entre-las-tablas-rotas-que-flotan-entre-las-dos-mitades-del-barco.mp3"
+              "nota": "Tirada d20: 11 o más la encuentran. Si no, quien busca pierde 1 de vida.",
+              "audio": "narraciones/el-aliento-helado-2-opcion-buscar-su-botella-entre-las-tablas-que-flotan-entre-las-dos-mitades-del-barco.mp3"
             },
             {
-              "opcion": "Lo llevamos hasta su barco y seguimos a lo nuestro",
-              "lectura": "Llevarlo hasta su barco y seguir a lo vuestro.",
+              "opcion": "Nos despedimos y volvemos a lo nuestro",
+              "lectura": "Despediros y volver a lo vuestro.",
               "va_a": "adios",
-              "audio": "narraciones/el-aliento-helado-2-opcion-llevarlo-hasta-su-barco-y-seguir-a-lo-vuestro.mp3"
+              "audio": "narraciones/el-aliento-helado-2-opcion-despediros-y-volver-a-lo-vuestro.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-2-escena-corsario-libre.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-le-buscais-la-botella.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-haceis.mp3"
         },
         "buscar": {
           "titulo": "Entre las tablas",
-          "lugar": "Tablas flotantes entre las dos mitades",
-          "narracion": "Con el corsario encogido en la popa de vuestra barca, remáis hasta el hueco entre las dos mitades del barco. Las tablas rotas suben y bajan, chocan unas con otras y esconden cuerdas, astillas y espuma. Uno de vosotros se tumba en la punta de la barca y mete los brazos en el agua helada, tanteando por debajo de la madera.",
+          "lugar": "Entre las dos mitades del barco",
+          "narracion": "Remáis hasta el hueco entre las dos mitades del barco. Las tablas rotas suben y bajan, chocan unas con otras y esconden cuerdas, astillas y espuma. Uno de vosotros se tumba en la punta de la barca y mete los brazos en el agua helada, tanteando por debajo de la madera.",
           "master": "Quien busca tira un d20.",
-          "pregunta": "¿Qué habéis sacado en la tirada?",
+          "pregunta": "¿Qué dice el dado?",
           "opciones": [
             {
               "opcion": "Sacamos 11 o más",
@@ -1633,81 +1613,101 @@
               "audio": "narraciones/el-aliento-helado-2-opcion-sacar-diez-o-menos.mp3"
             }
           ],
-          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-habeis-sacado-en-la-tirada.mp3",
-          "audio": "narraciones/el-aliento-helado-2-escena-corsario-buscar.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-corsario-buscar.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-dice-el-dado.mp3"
         },
         "ron": {
-          "titulo": "Oro pirata",
+          "titulo": "Plata de capitán",
           "lugar": "Roca grande del norte",
-          "narracion": "Los dedos tropiezan con una cuerda y, al final, una botella lacrada. El corsario la abraza como a un hijo y saca de la faja dos monedas. «Me quedo en mi barco: ya no hay gato que me eche. Y oíd: hace tres noches vi un círculo negro en lo alto del faro, y desde entonces allí arriba tose un viejo.» Volvéis por donde habéis venido.",
-          "master": "Ganan 2 monedas (se reparten al que menos tiene). El viejo es Tormund.",
+          "narracion": "Los dedos tropiezan con una cuerda y, al final, una botella lacrada. El capitán la abraza como a un hijo y saca de la faja dos monedas. Luego baja la voz. «Y oíd: hace tres noches vi un círculo negro en lo alto del faro, y desde entonces allí arriba tose un viejo». Volvéis por donde habéis venido.",
+          "master": "Ganan 2 monedas (al que menos tiene). El viejo es Tormund.",
           "monedas": 2,
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-2-escena-corsario-ron.mp3"
         },
         "chapuzon": {
           "titulo": "Al agua",
-          "lugar": "Roca grande del norte",
-          "narracion": "La tabla en la que os apoyáis se da la vuelta y quien buscaba acaba en el agua helada. De la botella, ni rastro. El corsario os ayuda a subir a la barca y se ríe hasta toser. «¡El mar se la queda! Dejadme en mi barco, que algo habrá allí para entrar en calor.» Después volvéis por donde habéis venido.",
+          "lugar": "Entre las dos mitades del barco",
+          "narracion": "La tabla en la que os apoyáis se da la vuelta y quien buscaba acaba en el agua helada. De la botella, ni rastro. A lo lejos, el capitán os grita que hasta para ahogaros sois torpes. Subís al compañero a la barca, tiritando, y volvéis por donde habéis venido.",
           "master": "Quien buscaba pierde 1 de vida. No hay monedas.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-2-escena-corsario-chapuzon.mp3"
         },
         "adios": {
-          "titulo": "De vuelta a bordo",
+          "titulo": "Hasta la vista",
           "lugar": "Roca grande del norte",
-          "narracion": "Cargáis al corsario en la barca y lo dejáis en la mitad del timón, la que fue suya. Se envuelve en una vela rota, acaricia la madera y os saluda con la mano. «Si veis a la de la guadaña, no le deis recuerdos.» Luego volvéis por donde habéis venido.",
+          "narracion": "Soltáis la barca de la roca y remáis de vuelta por donde habéis venido. A vuestra espalda, el capitán se pone en pie sobre la piedra y os grita que sois los peores marineros que ha visto en su vida, y que ojalá volváis vivos para contárselo.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-2-escena-corsario-adios.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-2-opcion-ir-en-la-barca-hasta-la-roca-grande-del-norte-junto-a-la-mitad-del-timon-a-ver-quien-pide.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-2-gancho-corsario-c3de7a50.mp3"
+      "gancho_en": {
+        "roca": {
+          "gancho": "El viento os trae desde el norte, más allá de las dos mitades del barco, un vozarrón que insulta a las olas con muchísima imaginación.",
+          "audio_gancho": "narraciones/el-aliento-helado-2-gancho-corsario-8ded66ea.mp3"
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-2-opcion-ir-en-la-barca-hasta-la-roca-grande-del-norte-a-ver-quien-grita.mp3",
+      "audio_gancho": "narraciones/el-aliento-helado-2-gancho-corsario-757092ee.mp3"
     },
     "zorro": {
       "en": [
         "engendro",
         "guarida"
       ],
-      "gancho": "Junto al camino de piedra, de debajo de unos tablones caídos, sale un «psst» muy bajito y una pata peluda que os hace señas.",
-      "opcion": "Vamos a los tablones caídos del camino del sur, a ver quién nos hace señas",
-      "lectura": "Ir a los tablones caídos del camino del sur, a ver quién os hace señas.",
+      "gancho": "Por el camino de piedra del sur suenan pasos cortos y apresurados, el tintineo de algo pesado y una voz que se manda callar a sí misma.",
+      "opcion": "Vamos al camino del sur a ver quién corre con tanta prisa",
+      "lectura": "Ir al camino del sur a ver quién corre con tanta prisa.",
       "emoji": "🤝",
-      "titulo": "Las tres bolsas del zorro",
+      "titulo": "Las tres bolsas del ladrón",
       "x": 36,
       "y": 96,
-      "inicio": "atrapado",
+      "inicio": "pillado",
       "escenas": {
-        "atrapado": {
-          "titulo": "Psst, forasteros",
-          "lugar": "Tablones caídos del camino del sur",
-          "narracion": "Os agacháis junto a los tablones. Debajo, encajado en una grieta donde el hocico del engendro no llegaba, un zorro de gabardina abierta tiene una pata atrapada. «Subí a venderles queso a los hermanos. Bajaba con tres bolsas que no eran mías cuando la bestia me cortó el paso. Sacadme de aquí y vamos a medias.»",
-          "master": "Rufo no ataca.",
+        "pillado": {
+          "titulo": "Pillado con las manos llenas",
+          "lugar": "Camino de piedra del sur",
+          "narracion": "Dobláis hacia el ruido y os dais de bruces con un zorro de gabardina abierta que venía corriendo con tres bolsas apretadas contra el pecho. Frena en seco. «¡Bajad la voz! Se las acabo de quitar al de la armadura negra. Si no gritáis ni me delatáis, vamos a medias. Pero abrirla os toca a vosotros».",
+          "master": "Rufo no ataca. Si intentan quitarle todo, huye con las bolsas.",
           "pnj": [
             "rufo-el-zorro"
           ],
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Apartamos los tablones y sacamos al zorro",
-              "lectura": "Apartar los tablones y sacar al zorro.",
+              "opcion": "Aceptamos ir a medias",
+              "lectura": "Aceptar ir a medias.",
               "va_a": "bolsas",
-              "audio": "narraciones/el-aliento-helado-2-opcion-apartar-los-tablones-y-sacar-al-zorro.mp3"
+              "audio": "narraciones/el-aliento-helado-2-opcion-aceptar-ir-a-medias.mp3"
             },
             {
-              "opcion": "Lo dejamos bajo los tablones por ahora",
-              "lectura": "Dejarlo bajo los tablones por ahora.",
+              "opcion": "Le agarramos de la gabardina para quedarnos con todo",
+              "lectura": "Agarrarlo de la gabardina para quedaros con todo.",
+              "va_a": "tiron",
+              "audio": "narraciones/el-aliento-helado-2-opcion-agarrarlo-de-la-gabardina-para-quedaros-con-todo.mp3"
+            },
+            {
+              "opcion": "No queremos líos con él, por ahora",
+              "lectura": "No meteros en líos con él, por ahora.",
               "va_a": "pasar",
-              "audio": "narraciones/el-aliento-helado-2-opcion-dejarlo-bajo-los-tablones-por-ahora.mp3"
+              "audio": "narraciones/el-aliento-helado-2-opcion-no-meteros-en-lios-con-el-por-ahora.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-2-escena-zorro-atrapado.mp3",
+          "audio": "narraciones/el-aliento-helado-2-escena-zorro-pillado.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-haceis.mp3"
         },
+        "tiron": {
+          "titulo": "La gabardina vacía",
+          "lugar": "Camino de piedra del sur",
+          "narracion": "Cerráis el puño sobre la gabardina y tiráis. Os quedáis con la gabardina. El zorro, en mangas de camisa, salta entre las rocas con sus tres bolsas y os dedica una reverencia desde lo alto. En un bolsillo olvidado encontráis un trozo de queso duro, que algo es algo.",
+          "master": "Ganan 1 comida. No hay monedas.",
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-2-escena-zorro-tiron.mp3"
+        },
         "pasar": {
-          "titulo": "Sin trato",
-          "lugar": "Tablones caídos del camino del sur",
-          "narracion": "Dejáis los tablones como están. El zorro encoge la pata, ofendido, y se arrebuja en la gabardina. «Vosotros os lo perdéis. Yo de aquí no me muevo, como podéis comprobar. Si cambiáis de idea, la oferta sigue en pie.» Dais media vuelta y volvéis a lo vuestro.",
+          "titulo": "Cada uno a lo suyo",
+          "lugar": "Camino de piedra del sur",
+          "narracion": "Levantáis las manos y le dejáis paso. El zorro os mira con desconfianza, retrocede hasta unos tablones caídos y se acurruca detrás, abrazado a sus bolsas. «Aquí me quedo hasta que se calme la cosa. La oferta sigue en pie». Volvéis a lo vuestro.",
           "vuelve": true,
           "repetible": true,
           "audio": "narraciones/el-aliento-helado-2-escena-zorro-pasar.mp3"
@@ -1715,7 +1715,7 @@
         "bolsas": {
           "titulo": "Tres bolsas y tres carteles",
           "lugar": "Tablones caídos del camino del sur",
-          "narracion": "Entre todos levantáis la madera y Rufo sale cojeando. Pone en el suelo tres bolsas con carteles. «Así las marca el de la armadura negra: dos llevan trampa, y solo un cartel dice la verdad. Yo no me atrevo.» La roja dice: «La plata está aquí». La parda: «La plata no está aquí». La negra: «La plata no está en la roja».",
+          "narracion": "El zorro se agacha detrás de los tablones y alinea las tres bolsas, cada una con su cartel. «Así las marca el de la armadura negra: dos llevan trampa, y solo un cartel dice la verdad. Por eso no las he abierto». La roja dice: «La plata está aquí». La parda: «La plata no está aquí». La negra: «La plata no está en la roja».",
           "master": "Respuesta (no la digáis): la parda. Es la única con la que solo un cartel dice la verdad (el de la negra). Las otras dos tienen trampa.",
           "pregunta": "¿Qué bolsa abrís?",
           "opciones": [
@@ -1750,7 +1750,7 @@
         "trampa": {
           "titulo": "Polvo de hueso",
           "lugar": "Tablones caídos del camino del sur",
-          "narracion": "Al deshacer el nudo salta un muelle y una nube de polvo de hueso os quema la mano y los ojos. Dentro no hay más que guijarros. Rufo mira las otras dos bolsas, decide que no quiere saber nada de ellas, las tira entre las rocas y se marcha cojeando sin despedirse.",
+          "narracion": "Al deshacer el nudo salta un muelle y una nube de polvo de hueso os quema la mano y los ojos. Dentro no hay más que guijarros. El zorro mira las otras dos bolsas, decide que no quiere saber nada de ellas, las tira entre las rocas y se escabulle sin despedirse.",
           "master": "Quien abrió la bolsa pierde 2 de vida. No ganan nada.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-2-escena-zorro-trampa.mp3"
@@ -1758,7 +1758,7 @@
         "plata": {
           "titulo": "A medias",
           "lugar": "Tablones caídos del camino del sur",
-          "narracion": "El nudo cede sin ningún chasquido y sobre la piedra caen seis monedas. Rufo las cuenta dos veces, suspira como si le arrancaran un diente y os empuja la mitad. «Lo pactado. Y las otras bolsas, que las abra su dueño.» Se aleja cojeando entre las rocas, a esperar que amanezca.",
+          "narracion": "El nudo cede sin ningún chasquido y sobre la piedra caen seis monedas. El zorro las cuenta dos veces, suspira como si le arrancaran un diente y os empuja la mitad. «Lo pactado. Y las otras bolsas, que las abra su dueño». Desaparece entre las rocas, silbando muy bajito.",
           "master": "Ganan 3 monedas (se reparten al que menos tiene).",
           "monedas": 3,
           "vuelve": true,
@@ -1767,13 +1767,13 @@
         "negarse": {
           "titulo": "Cada uno por su lado",
           "lugar": "Tablones caídos del camino del sur",
-          "narracion": "Decidís que ya hay bastantes trampas en este cabo y apartáis las manos. Rufo recoge sus tres bolsas, las sopesa una por una y se las guarda en la gabardina con cara de pena. «Gracias por la pata, al menos.» Se aleja cojeando entre las rocas.",
+          "narracion": "Decidís que ya hay bastantes trampas en este cabo y apartáis las manos. El zorro recoge sus tres bolsas, las sopesa una por una y se las guarda en la gabardina con cara de pena. «Gracias por no gritar, al menos». Se aleja entre las rocas sin hacer ruido.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-2-escena-zorro-negarse.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-2-opcion-ir-a-los-tablones-caidos-del-camino-del-sur-a-ver-quien-os-hace-senas.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-2-gancho-zorro-22b37d3f.mp3"
+      "audio": "narraciones/el-aliento-helado-2-opcion-ir-al-camino-del-sur-a-ver-quien-corre-con-tanta-prisa.mp3",
+      "audio_gancho": "narraciones/el-aliento-helado-2-gancho-zorro-2936c923.mp3"
     },
     "cocinero": {
       "en": [
@@ -1784,237 +1784,181 @@
         "buscar-alfombra",
         "buscar-piedra"
       ],
-      "gancho": "Detrás de los sacos del rincón de abajo de la cocina, algo se retuerce y gime a través de una mordaza.",
-      "gancho_en": {
-        "almacen": {
-          "gancho": "Desde la cocina, por el hueco del cuartito, os llega un gemido ahogado y un golpeteo de talones contra el suelo, abajo, entre los sacos.",
-          "audio_gancho": "narraciones/el-aliento-helado-2-gancho-cocinero-6e813fcf.mp3"
-        },
-        "buscar-barriles": {
-          "gancho": "Desde la cocina, por el hueco del cuartito, os llega un gemido ahogado y un golpeteo de talones contra el suelo, abajo, entre los sacos.",
-          "audio_gancho": "narraciones/el-aliento-helado-2-gancho-cocinero-6e813fcf.mp3"
-        },
-        "buscar-alfombra": {
-          "gancho": "Desde la cocina, por el hueco del cuartito, os llega un gemido ahogado y un golpeteo de talones contra el suelo, abajo, entre los sacos.",
-          "audio_gancho": "narraciones/el-aliento-helado-2-gancho-cocinero-6e813fcf.mp3"
-        },
-        "buscar-piedra": {
-          "gancho": "Desde la cocina, por el hueco del cuartito, os llega un gemido ahogado y un golpeteo de talones contra el suelo, abajo, entre los sacos.",
-          "audio_gancho": "narraciones/el-aliento-helado-2-gancho-cocinero-6e813fcf.mp3"
-        }
-      },
-      "opcion": "Vamos a los sacos del rincón de abajo de la cocina, a ver quién gime",
-      "lectura": "Ir a los sacos del rincón de abajo de la cocina, a ver quién gime.",
-      "emoji": "🧑‍🍳",
-      "titulo": "El cocinero atado",
+      "gancho": "En el rincón de abajo de la cocina, uno de los sacos estornuda, tiembla y suelta en voz baja una retahíla de palabras muy difíciles.",
+      "opcion": "Vamos al saco que estornuda en el rincón de la cocina",
+      "lectura": "Ir al saco que estornuda en el rincón de la cocina.",
+      "emoji": "👅",
+      "titulo": "El trabalenguas del cocinero",
       "x": 35,
       "y": 80,
-      "inicio": "atado",
+      "inicio": "saco",
       "escenas": {
-        "atado": {
-          "titulo": "El cocinero atado",
+        "saco": {
+          "titulo": "El saco que tiembla",
           "lugar": "Rincón de abajo de la cocina",
-          "narracion": "Apartáis los sacos y aparece un cocinero de gorro alto, atado de pies y manos. En cuanto le quitáis la mordaza os echa a gritos de su cocina, hasta que entiende que los hermanos no van a volver. «Me trajeron del barco partido a guisarles, y hoy me ataron porque picaba demasiado. Soltadme y os cuento dónde guarda Grom sus monedas.»",
-          "master": "Ramiro no ataca. Era el cocinero del barco del corsario.",
+          "narracion": "Destapáis el saco grande y asoma un gorro alto seguido de un cucharón que os apunta a la nariz. Un cocinero cubierto de harina os mira con terror. «¡Sois de los del hueso! ¿No? Demostradlo. Esos brutos no saben decir esto tres veces seguidas sin morderse la lengua». Y lo suelta de corrido: «Pepe Pecas pica papas con un pico, con un pico pica papas Pepe Pecas».",
+          "master": "Trabalenguas en la mesa: «Pepe Pecas pica papas con un pico, con un pico pica papas Pepe Pecas» Un jugador lo dice tres veces seguidas y deprisa; el máster decide si se ha trabado. No hay tirada.",
           "pnj": [
             "ramiro-el-cocinero"
           ],
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Le cortamos las cuerdas y escuchamos lo que sabe",
-              "lectura": "Cortarle las cuerdas y escuchar lo que sabe.",
-              "va_a": "secreto",
-              "audio": "narraciones/el-aliento-helado-2-opcion-cortarle-las-cuerdas-y-escuchar-lo-que-sabe.mp3"
+              "opcion": "Uno de nosotros repite el trabalenguas tres veces",
+              "lectura": "Repetir el trabalenguas tres veces seguidas.",
+              "va_a": "turno",
+              "audio": "narraciones/el-aliento-helado-2-opcion-repetir-el-trabalenguas-tres-veces-seguidas.mp3"
             },
             {
-              "opcion": "Le dejamos atado mientras lo pensamos",
-              "lectura": "Dejarle atado mientras lo pensáis.",
+              "opcion": "Le decimos que su capitán, el de la roca del norte, nos ha dado su cofre",
+              "lectura": "Decirle que su capitán os ha dado su cofre.",
+              "va_a": "noticia",
+              "si": [
+                "corsario.libre"
+              ],
+              "audio": "narraciones/el-aliento-helado-2-opcion-decirle-que-su-capitan-os-ha-dado-su-cofre.mp3"
+            },
+            {
+              "opcion": "Volvemos a taparlo con el saco, por ahora",
+              "lectura": "Volver a taparlo con el saco, por ahora.",
               "va_a": "luego",
-              "audio": "narraciones/el-aliento-helado-2-opcion-dejarle-atado-mientras-lo-pensais.mp3"
+              "audio": "narraciones/el-aliento-helado-2-opcion-volver-a-taparlo-con-el-saco-por-ahora.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-atado.mp3",
+          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-saco.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-haceis.mp3"
         },
         "luego": {
-          "titulo": "Sin prisa",
+          "titulo": "De vuelta al saco",
           "lugar": "Rincón de abajo de la cocina",
-          "narracion": "Le volvéis a dejar entre los sacos, eso sí, sin la mordaza. Ramiro os llama desagradecidos, cabezas de nabo y cosas peores de cocina. «¡Ni una moneda veréis si no cortáis estas cuerdas! Aquí os espero, qué remedio.» Volvéis a lo que estabais haciendo.",
+          "narracion": "Le bajáis el saco sobre el gorro con mucha delicadeza. Desde dentro, el cocinero declara que no piensa salir hasta que alguien le demuestre con la lengua que es persona decente, y que mientras tanto agradecería menos corrientes de aire. Volvéis a lo que estabais haciendo.",
           "vuelve": true,
           "repetible": true,
           "audio": "narraciones/el-aliento-helado-2-escena-cocinero-luego.mp3"
         },
-        "secreto": {
-          "titulo": "Bajo las brasas",
-          "lugar": "Hogar de la cocina",
-          "narracion": "Ramiro se frota las muñecas, cojea hasta el hogar redondo y señala el centro. «Ahí, bajo la piedra plana, debajo de las brasas. Grom decía que ningún ladrón mete la mano en el fuego. Yo tampoco: estas manos son mi oficio. Si las queréis, que alguien aguante el calor y levante la piedra.»",
-          "master": "Sacar las monedas: tirada d20, 12 o más. Hay dos intentos como mucho.",
+        "turno": {
+          "titulo": "Tres veces seguidas",
+          "lugar": "Rincón de abajo de la cocina",
+          "narracion": "El cocinero se cruza de brazos, con el cucharón bajo el sobaco, y marca el ritmo con el pie. Uno de vosotros toma aire. Los demás aprietan los labios. Basta una sílaba fuera de sitio para que el cucharón entre en combate.",
+          "master": "Escuchad el trabalenguas tres veces.",
+          "pregunta": "¿Ha salido limpio?",
+          "opciones": [
+            {
+              "opcion": "Lo ha dicho sin trabarse",
+              "lectura": "Lo habéis dicho sin trabaros.",
+              "va_a": "bien",
+              "audio": "narraciones/el-aliento-helado-2-opcion-lo-habeis-dicho-sin-trabaros.mp3"
+            },
+            {
+              "opcion": "Se ha trabado",
+              "lectura": "Os habéis trabado.",
+              "va_a": "mal",
+              "audio": "narraciones/el-aliento-helado-2-opcion-os-habeis-trabado.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-turno.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-ha-salido-limpio.mp3"
+        },
+        "mal": {
+          "titulo": "Cucharonazo",
+          "lugar": "Rincón de abajo de la cocina",
+          "narracion": "A la segunda vuelta las papas se convierten en otra cosa y el cucharón cae sin piedad. El cocinero os mira muy ofendido, con el arma en alto. «Esa boca es de bruto. Que pruebe otro, y despacio no vale».",
+          "master": "Quien se trabó pierde 1 de vida. Queda un último intento, con otro jugador.",
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Le contamos que hemos soltado a su capitán en la roca del norte",
-              "lectura": "Contarle que habéis soltado a su capitán en la roca del norte.",
-              "va_a": "noticia",
-              "nota": "Ramiro les regala provisiones: 1 comida.",
-              "si": [
-                "corsario.libre"
-              ],
-              "audio": "narraciones/el-aliento-helado-2-opcion-contarle-que-habeis-soltado-a-su-capitan-en-la-roca-del-norte.mp3"
+              "opcion": "Lo intenta otro de nosotros",
+              "lectura": "Que lo intente otro de vosotros.",
+              "va_a": "turno2",
+              "audio": "narraciones/el-aliento-helado-2-opcion-que-lo-intente-otro-de-vosotros.mp3"
             },
             {
-              "opcion": "Uno de nosotros mete la mano entre las brasas y levanta la piedra del hogar",
-              "lectura": "Que uno de vosotros meta la mano entre las brasas y levante la piedra del hogar.",
-              "va_a": "brasas",
-              "nota": "Tirada d20: con 12 o más sacan las monedas; si no, pierde 1 de vida.",
-              "audio": "narraciones/el-aliento-helado-2-opcion-que-uno-de-vosotros-meta-la-mano-entre-las-brasas-y-levante-la-piedra-del-hogar.mp3"
-            },
-            {
-              "opcion": "Dejamos las monedas donde están",
-              "lectura": "Dejar las monedas donde están.",
-              "va_a": "dejar",
-              "audio": "narraciones/el-aliento-helado-2-opcion-dejar-las-monedas-donde-estan.mp3"
+              "opcion": "Nos rendimos y le dejamos en paz",
+              "lectura": "Rendiros y dejarlo en paz.",
+              "va_a": "adios",
+              "audio": "narraciones/el-aliento-helado-2-opcion-rendiros-y-dejarlo-en-paz.mp3"
             }
           ],
-          "x": 35,
-          "y": 64,
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-secreto.mp3",
+          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-mal.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-haceis.mp3"
         },
-        "noticia": {
-          "titulo": "Noticias del capitán",
-          "lugar": "Hogar de la cocina",
-          "narracion": "Ramiro se queda mudo. Se suena la nariz con el gorro, rebusca en la despensa y os planta en los brazos un hatillo con pan y pescado seco. «Si el capitán respira, esto es lo menos que os debo. Pero las monedas de Grom siguen bajo las brasas, y mi mano ahí no entra.»",
-          "master": "Ganan 1 comida.",
-          "pregunta": "¿Qué hacéis?",
+        "turno2": {
+          "titulo": "La última oportunidad",
+          "lugar": "Rincón de abajo de la cocina",
+          "narracion": "El segundo valiente se frota la mandíbula, mueve la lengua en círculos y mira el cucharón de reojo. El cocinero vuelve a marcar el ritmo con el pie, esta vez más deprisa, porque le ha cogido el gusto.",
+          "master": "Último intento.",
+          "pregunta": "¿Ha salido limpio?",
           "opciones": [
             {
-              "opcion": "Uno de nosotros mete la mano entre las brasas y levanta la piedra del hogar",
-              "lectura": "Que uno de vosotros meta la mano entre las brasas y levante la piedra del hogar.",
-              "va_a": "brasas",
-              "nota": "Tirada d20: con 12 o más sacan las monedas; si no, pierde 1 de vida.",
-              "audio": "narraciones/el-aliento-helado-2-opcion-que-uno-de-vosotros-meta-la-mano-entre-las-brasas-y-levante-la-piedra-del-hogar.mp3"
+              "opcion": "Lo ha dicho sin trabarse",
+              "lectura": "Lo habéis dicho sin trabaros.",
+              "va_a": "bien",
+              "audio": "narraciones/el-aliento-helado-2-opcion-lo-habeis-dicho-sin-trabaros.mp3"
             },
             {
-              "opcion": "Dejamos las monedas donde están",
-              "lectura": "Dejar las monedas donde están.",
-              "va_a": "dejar",
-              "audio": "narraciones/el-aliento-helado-2-opcion-dejar-las-monedas-donde-estan.mp3"
+              "opcion": "También se ha trabado",
+              "lectura": "También os habéis trabado.",
+              "va_a": "negado",
+              "audio": "narraciones/el-aliento-helado-2-opcion-tambien-os-habeis-trabado.mp3"
             }
           ],
-          "x": 35,
-          "y": 64,
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-noticia.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-haceis.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-turno2.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-ha-salido-limpio.mp3"
         },
-        "brasas": {
-          "titulo": "La mano en el fuego",
-          "lugar": "Hogar de la cocina",
-          "narracion": "Quien se atreve se remanga y se arrodilla junto al hogar. Las brasas laten en rojo y la piedra plana apenas asoma entre ellas. Hay que apartar la ceniza, encontrar el borde con los dedos y tirar sin soltar, mientras el calor muerde.",
-          "master": "Quien mete la mano tira un d20.",
-          "pregunta": "¿Qué habéis sacado en la tirada?",
-          "opciones": [
-            {
-              "opcion": "Sacamos 12 o más",
-              "lectura": "Sacar doce o más.",
-              "va_a": "monedas",
-              "audio": "narraciones/el-aliento-helado-2-opcion-sacar-doce-o-mas.mp3"
-            },
-            {
-              "opcion": "Sacamos 11 o menos",
-              "lectura": "Sacar once o menos.",
-              "va_a": "quemadura",
-              "audio": "narraciones/el-aliento-helado-2-opcion-sacar-once-o-menos.mp3"
-            }
-          ],
-          "x": 35,
-          "y": 64,
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-brasas.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-habeis-sacado-en-la-tirada.mp3"
-        },
-        "quemadura": {
-          "titulo": "Quema demasiado",
-          "lugar": "Hogar de la cocina",
-          "narracion": "La piedra pesa más de lo que parece. A medio levantar, una brasa salta a la muñeca y la mano sale disparada del fuego, roja y humeante. La piedra vuelve a caer en su sitio. Ramiro chasquea la lengua y ofrece un trapo mojado.",
-          "master": "Quien metió la mano pierde 1 de vida. Queda un último intento, con otro héroe.",
-          "pregunta": "¿Probáis otra vez?",
-          "opciones": [
-            {
-              "opcion": "Otro de nosotros lo intenta con las brasas",
-              "lectura": "Que otro de vosotros lo intente con las brasas.",
-              "va_a": "brasas2",
-              "audio": "narraciones/el-aliento-helado-2-opcion-que-otro-de-vosotros-lo-intente-con-las-brasas.mp3"
-            },
-            {
-              "opcion": "Dejamos las monedas donde están",
-              "lectura": "Dejar las monedas donde están.",
-              "va_a": "dejar",
-              "audio": "narraciones/el-aliento-helado-2-opcion-dejar-las-monedas-donde-estan.mp3"
-            }
-          ],
-          "x": 35,
-          "y": 64,
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-quemadura.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-probais-otra-vez.mp3"
-        },
-        "brasas2": {
-          "titulo": "El último intento",
-          "lugar": "Hogar de la cocina",
-          "narracion": "El segundo valiente se envuelve la muñeca en el trapo mojado, respira hondo y hunde la mano en la ceniza. El trapo empieza a echar humo casi al instante. Los demás contienen el aliento mientras sus dedos buscan el borde de la piedra.",
-          "master": "Quien mete la mano tira un d20.",
-          "pregunta": "¿Qué habéis sacado en la tirada?",
-          "opciones": [
-            {
-              "opcion": "Sacamos 12 o más",
-              "lectura": "Sacar doce o más.",
-              "va_a": "monedas",
-              "audio": "narraciones/el-aliento-helado-2-opcion-sacar-doce-o-mas.mp3"
-            },
-            {
-              "opcion": "Sacamos 11 o menos",
-              "lectura": "Sacar once o menos.",
-              "va_a": "abrasados",
-              "audio": "narraciones/el-aliento-helado-2-opcion-sacar-once-o-menos.mp3"
-            }
-          ],
-          "x": 35,
-          "y": 64,
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-brasas2.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-habeis-sacado-en-la-tirada.mp3"
-        },
-        "monedas": {
-          "titulo": "La bolsa de Grom",
-          "lugar": "Hogar de la cocina",
-          "narracion": "La piedra se levanta de un tirón y debajo aparece un cacharro de barro con dos monedas, tan calientes que hay que pasarlas de mano en mano. Ramiro asiente, satisfecho: Grom ya no las echará de menos. Luego se pone a salvar lo que queda del guiso.",
-          "master": "Ganan 2 monedas (se reparten al que menos tiene).",
+        "bien": {
+          "titulo": "Persona decente",
+          "lugar": "Rincón de abajo de la cocina",
+          "narracion": "El cocinero baja el cucharón, emocionado. «Con esa lengua no se puede ser mala gente». Mete el brazo hasta el hombro en el saco de la harina y saca un cacharrito de barro. «Los ahorros de Grom. Se creía que nadie miraría ahí. A mí me deben tres guisos».",
+          "master": "Ganan 2 monedas (al que menos tiene).",
           "monedas": 2,
           "vuelve": true,
-          "x": 35,
-          "y": 64,
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-monedas.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-bien.mp3"
         },
-        "abrasados": {
-          "titulo": "El fuego gana",
-          "lugar": "Hogar de la cocina",
-          "narracion": "El trapo se prende y la mano sale del hogar entre gritos y manotazos. La piedra cae torcida y se hunde en las brasas, imposible ya de agarrar. Ramiro reparte grasa para las quemaduras y declara que el tesoro de Grom se quedará cocinando para siempre.",
-          "master": "Quien metió la mano pierde 1 de vida. No hay monedas.",
+        "negado": {
+          "titulo": "Ni una miga",
+          "lugar": "Rincón de abajo de la cocina",
+          "narracion": "El cocinero niega con la cabeza, muy triste, se mete de nuevo en su saco y se lo ata por dentro. Desde ahí os informa de que lo que guarda no es para gente que no sabe hablar, y de que la harina está muy calentita.",
+          "master": "No hay monedas.",
           "vuelve": true,
-          "x": 35,
-          "y": 64,
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-abrasados.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-negado.mp3"
         },
-        "dejar": {
-          "titulo": "Con las manos a salvo",
-          "lugar": "Hogar de la cocina",
-          "narracion": "Miráis las brasas, os miráis las manos y decidís que las vais a necesitar arriba. Ramiro se encoge de hombros, atiza el fuego y se sienta en el banco a descansar las piernas. «Ahí se quedan. Grom ya no vendrá a por ellas.»",
+        "noticia": {
+          "titulo": "Gente del capitán",
+          "lugar": "Rincón de abajo de la cocina",
+          "narracion": "El cocinero se queda mudo, se suena la nariz con el gorro y suelta el cucharón. «Si el capitán os ha dado su cofre, sois de casa». Mete el brazo en el saco de la harina y saca un cacharrito de barro. «Los ahorros de Grom. Decidle al viejo que sigo vivo».",
+          "master": "Ganan 2 monedas (al que menos tiene).",
+          "monedas": 2,
           "vuelve": true,
-          "x": 35,
-          "y": 64,
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-dejar.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-noticia.mp3"
+        },
+        "adios": {
+          "titulo": "Con la boca a salvo",
+          "lugar": "Rincón de abajo de la cocina",
+          "narracion": "Levantáis las manos: ya habéis tenido bastante cucharón. El cocinero asiente con dignidad, se sacude la harina y se mete otra vez en su saco. «Practicad», os aconseja antes de desaparecer del todo.",
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-adios.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-2-opcion-ir-a-los-sacos-del-rincon-de-abajo-de-la-cocina-a-ver-quien-gime.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-2-gancho-cocinero-0fa99338.mp3"
+      "gancho_en": {
+        "almacen": {
+          "gancho": "Desde la cocina, por el hueco del cuartito, os llega un estornudo, un golpe de cucharón y una retahíla de palabras muy difíciles.",
+          "audio_gancho": "narraciones/el-aliento-helado-2-gancho-cocinero-b0b37ebf.mp3"
+        },
+        "buscar-barriles": {
+          "gancho": "Desde la cocina, por el hueco del cuartito, os llega un estornudo, un golpe de cucharón y una retahíla de palabras muy difíciles.",
+          "audio_gancho": "narraciones/el-aliento-helado-2-gancho-cocinero-b0b37ebf.mp3"
+        },
+        "buscar-alfombra": {
+          "gancho": "Desde la cocina, por el hueco del cuartito, os llega un estornudo, un golpe de cucharón y una retahíla de palabras muy difíciles.",
+          "audio_gancho": "narraciones/el-aliento-helado-2-gancho-cocinero-b0b37ebf.mp3"
+        },
+        "buscar-piedra": {
+          "gancho": "Desde la cocina, por el hueco del cuartito, os llega un estornudo, un golpe de cucharón y una retahíla de palabras muy difíciles.",
+          "audio_gancho": "narraciones/el-aliento-helado-2-gancho-cocinero-b0b37ebf.mp3"
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-2-opcion-ir-al-saco-que-estornuda-en-el-rincon-de-la-cocina.mp3",
+      "audio_gancho": "narraciones/el-aliento-helado-2-gancho-cocinero-e1d0d130.mp3"
     },
     "torno": {
       "en": [

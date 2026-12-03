@@ -6,7 +6,7 @@
 
 **Objetivo:** Cruzar el valle de oeste a este siguiendo el mapa de la Hermandad, para alcanzar el lugar donde carga la nave de hueso.
 
-**Cómo es el mapa:** Valle nevado visto desde arriba. Un riachuelo de agua azul, poco hondo (se cruza caminando), baja de norte a sur haciendo curvas. OESTE: se entra por un prado (izquierda, arriba); al sur del prado hay un acantilado desde cuyo borde saltan las bestias. Entre ese acantilado y el agua la orilla se estrecha: es el paso que guarda el Paquidermo. Desde el prado se puede cruzar al norte (hongos morados y cristal) sin pelear; para ir al sur hay que vencerlo. Abajo a la izquierda, un llano de nieve con la pala y el cofre enterrado. ESTE DEL RIACHUELO: arriba, junto al agua, los hongos morados. Un acantilado curvo en forma de C rodea el centro; por su punta norte se llega al cristal azul, cerca de dos pinos. Abajo, junto al agua, los hongos rojos. Entre los acantilados del centro y las peñas del sur corre hacia el este el paso que lleva a la SALIDA (derecha, un poco abajo del centro). Abajo a la derecha, un rincón entre peñas con el cuerpo amortajado. Sobre la salida, al norte, el acantilado desde el que saltan las últimas bestias. Solo en los eventos opcionales: un cajón de la Hermandad al norte del prado; el campamento de los centinelas, con un jabalí atado, en lo alto del acantilado del oeste; un goblin escondido al este de los dos pinos y, unos pasos más allá, los restos enterrados de una cabaña quemada; al pie de la peña del suroeste, una herrera encadenada a su fragua, con un cofre en lo alto de la peña; un tocón con monedas y huellas descalzas a la entrada del paso del este, y una arquera herida sobre la roca redonda del sudeste.
+**Cómo es el mapa:** Valle nevado visto desde arriba. Un riachuelo de agua azul, poco hondo (se cruza caminando), baja de norte a sur haciendo curvas. OESTE: se entra por un prado (izquierda, arriba); al sur del prado hay un acantilado desde cuyo borde saltan las bestias. Entre ese acantilado y el agua la orilla se estrecha: es el paso que guarda el Paquidermo. Desde el prado se puede cruzar al norte (hongos morados y cristal) sin pelear; para ir al sur hay que vencerlo. Abajo a la izquierda, un llano de nieve con la pala y el cofre enterrado. ESTE DEL RIACHUELO: arriba, junto al agua, los hongos morados. Un acantilado curvo en forma de C rodea el centro; por su punta norte se llega al cristal azul, cerca de dos pinos. Abajo, junto al agua, los hongos rojos. Entre los acantilados del centro y las peñas del sur corre hacia el este el paso que lleva a la SALIDA (derecha, un poco abajo del centro). Abajo a la derecha, un rincón entre peñas con el cuerpo amortajado. Sobre la salida, al norte, el acantilado desde el que saltan las últimas bestias. Solo en los eventos opcionales: un cajón de la Hermandad al norte del prado; el campamento de los centinelas, donde un jabalí parte barriles a mazazos, en lo alto del acantilado del oeste; un goblin escondido al este de los dos pinos y, unos pasos más allá, los restos enterrados de una cabaña quemada; al pie de la peña del suroeste, una herrera desertora con su fragua y su trineo, con un cofre en lo alto de la peña; un tocón con monedas y huellas descalzas a la entrada del paso del este, y una arquera herida sobre la roca redonda del sudeste.
 
 **Escena inicial:** `llegada` · **Escenas:** 18 · **Combates:** 4 escenas de combate (cada camino pasa por 4)
 
@@ -29,9 +29,9 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 - **El guardián del riachuelo** (Paquidermo Acorazado): Guarda el paso del agua para la Hermandad. *Cómo interpretarlo:* No habla: resopla, brama y golpea el agua. *Qué sabe:* Nada que cuente.
 - **Los que cierran el paso** (Coloso Calvo y Enano Corrompido): Cierran el único camino hacia la salida. *Cómo interpretarlo:* El coloso ríe; el enano maldice. *Qué sabe:* Nada que cuente.
 - **La bruja y el de los tentáculos** (Bruja Cazacráneos y Devorador de Mentes): La última guardia, apostada sobre la salida. *Cómo interpretarlo:* Ella canta entre dientes y grita; él no pronuncia palabra. *Qué sabe:* Tienen orden de que nadie cruce antes de que la nave parta.
-- **Gruñón el Jabalí** (PNJ): Guerrero jabalí que la Hermandad cazó con un cajón de cebo para cargar barriles hasta la nave; sigue atado en el campamento de los centinelas. *Cómo interpretarlo:* Brama y embiste antes de pensar; muy susceptible y sentimental con su abuela. *Qué sabe:* Que el cajón del prado es una trampa, dónde escondían la paga los centinelas y que la llave del grillete de la herrera colgaba del poste.
+- **Gruñón el Jabalí** (PNJ): Guerrero jabalí que cargaba barriles a sueldo para la Hermandad. No le han pagado y está ajustando cuentas con el campamento de los centinelas. *Cómo interpretarlo:* Resopla y embiste antes de pensar; sentimental con su abuela. *Qué sabe:* El cajón del prado es una trampa por delante. La herrera plantó a la Hermandad y se dejó el martillo.
 - **Pimpo el Erudito** (PNJ): Goblin cronista que entró en el valle para apuntar cómo carga la nave de hueso y lleva dos días escondido al este de los dos pinos. *Cómo interpretarlo:* Susurra, desconfía de todos y lo apunta todo; solo se fía de quien piensa. *Qué sabe:* Que la Hermandad enterró una caja bajo las tablas de una cabaña, la quemó encima y vendrá a por ella mañana.
-- **Hilda Yunquefuerte** (PNJ): Herrera enana secuestrada por la Hermandad para remachar cadenas para la nave; está presa a su yunque al pie de la peña del suroeste. *Cómo interpretarlo:* Seca, orgullosa y práctica: nada gratis, pero cumple lo que promete. *Qué sabe:* Que en lo alto de la peña izaban la caja de la paga y que una arquera venía detrás de su trineo.
+- **Hilda Yunquefuerte** (PNJ): Herrera enana contratada por la Hermandad para forjar cadenas. Al saber que eran para la dragona se marchó; arregla su trineo al pie de la peña del suroeste. *Cómo interpretarlo:* Seca y desconfiada; se ablanda con las historias sinceras. *Qué sabe:* La paga se izaba a lo alto de la peña. Una arquera venía siguiendo su trineo.
 - **Zafira la Arquera** (PNJ): Arquera tiefling que siguió el trineo de la herrera, tumbó al que llevaba la paga a la nave y quedó tirada en la roca del sudeste con el tobillo destrozado. *Cómo interpretarlo:* Desconfiada y cortante, aguantando el dolor; respeta a quien cumple. *Qué sabe:* Que la bolsa del que llevaba la paga quedó bajo la nieve, al pie de la roca.
 
 ## Diagrama
@@ -854,29 +854,28 @@ Aparece en: `llegada`, `hongos-morados`, `morados-comidos` · Condición: siempr
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-### 🛢️ `campamento` — El porteador amarrado
+### 🛢️ `campamento` — El porteador sin paga
 
-Aparece en: `llegada`, `paquidermo`, `pala`, `cofre` · Condición: siempre · Opción: «Trepamos al campamento de los centinelas, de donde llegan los bramidos» · Posición: x 13 %, y 52 % · Empieza en `barriles`
+Aparece en: `llegada`, `paquidermo`, `pala`, `cofre` · Condición: siempre · Opción: «Trepamos al campamento de los centinelas, de donde llegan los mazazos» · Posición: x 13 %, y 52 % · Empieza en `saqueo`
 
-**Gancho (se lee antes de la opción):** En lo alto del acantilado desde el que saltaron los centinelas, alguien brama con voz ronca y da tirones contra algo de madera, sin descanso.
+**Gancho (se lee antes de la opción):** En lo alto del acantilado desde el que saltaron los centinelas, alguien parte barriles a mazazos y reclama a voces una paga que le deben.
 
-#### `campamento.barriles` — El porteador amarrado (PNJ: grunon-el-jabali)
-> Trepáis hacia los bramidos. Arriba acampaban los centinelas: nieve aplastada en un gran cuadrado, un fuego apagado y barriles con la calavera con cuernos. Atado a un poste, un jabalí enorme con armadura de cuero tira de las cuerdas y echa vapor por el hocico. Lleva ahí desde ayer, sin comer, y tiene toda la pinta de embestir al primero que se le ponga delante.
+#### `campamento.saqueo` — El jabalí que ajusta cuentas (PNJ: grunon-el-jabali)
+> Trepáis hacia el estruendo. Arriba acampaban los centinelas, y un jabalí enorme con armadura de cuero está volcando sus barriles a mazazos. «¡Tres lunas cargando para la Hermandad y ni una moneda!». Al veros, agacha la cabeza y escarba la nieve. Solo se fía de quien habla como en su casa.
 
-**Para el máster:** La Hermandad cazó a Gruñón para cargar barriles hasta la nave. Si lo sueltan, descubre la paga escondida, entrega la llave del grillete de la herrera y avisa del cajón del prado. Si alguien en la mesa dice «cerdo», embiste a quien lo diga: 4 de daño que la armadura no reduce.
+**Para el máster:** Gruñón fue porteador a sueldo de la Hermandad y no le pagaron. Si le convencen, reparte la paga, les da el martillo que se trajo de la fragua y avisa del cajón del prado. Si alguien en la mesa dice «cerdo», embiste: 4 de daño que la armadura no reduce.
 
-**Pregunta:** ¿Cómo os acercáis a él?
+**Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Le cortamos las cuerdas sin más | `embiste` | siempre |  |
-| Antes de soltarlo, lo saludamos a su manera, gruñendo | `grunido` | siempre | Un jugador tiene que gruñir de verdad. |
-| Le damos de comer para que se calme y luego lo soltamos | `comida` | siempre | Gastan 1 comida. |
-| Lo dejamos atado y nos ponemos a vaciar los barriles | `saqueo` | siempre |  |
-| Bajamos y lo dejamos ahí de momento | `bajar` | siempre |  |
+| Le saludamos a su manera, gruñendo | `grunido` | siempre | Un jugador tiene que gruñir de verdad. |
+| Le ofrecemos algo de comer para que se calme | `comida` | siempre | Gastan 1 comida. |
+| Rebuscamos en los barriles a su espalda | `robo` | siempre |  |
+| Bajamos y le dejamos desahogarse | `bajar` | siempre |  |
 
 #### `campamento.grunido` — Conversación de jabalíes (PNJ: grunon-el-jabali)
-> Un valiente se planta delante del jabalí, hincha el pecho y suelta el mejor gruñido que sabe hacer. El guerrero ladea la cabeza, pensativo. En lo alto del acantilado solo se oye el viento, y los demás ya buscan por dónde salir corriendo.
+> Un valiente se planta delante del jabalí, hincha el pecho y suelta el mejor gruñido que sabe hacer. El guerrero detiene la maza en el aire y ladea la cabeza, pensativo. En lo alto del acantilado solo se oye el viento, y los demás ya buscan por dónde salir corriendo.
 
 **Para el máster:** Un jugador gruñe en la mesa y el máster decide si convence. No hay tirada.
 
@@ -887,52 +886,53 @@ Aparece en: `llegada`, `paquidermo`, `pala`, `cofre` · Condición: siempre · O
 | Sí: el jabalí se emociona | `suelto` | siempre |  |
 | No: el jabalí se ofende | `ofendido` | siempre |  |
 
-#### `campamento.suelto` — Como de la familia
-> El jabalí se seca una lágrima: dice que gruñes igual que su abuela. Cortáis las cuerdas y, en vez de embestir, os estruja en un abrazo que hace crujir todas las costillas. Después se frota las muñecas, mira los barriles de la Hermandad y se pone muy serio.
-
-**Sigue →** `libre`
-
 #### `campamento.ofendido` — Un insulto gravísimo
-> Eso, al parecer, ha sido un insulto gravísimo. El jabalí tira de las cuerdas hasta hacer crujir el poste y jura por su abuela que, en cuanto se suelte, os va a enseñar a gruñir como es debido. De momento sigue atado, y las tripas le suenan más fuerte que las amenazas.
+> Eso, al parecer, ha sido un insulto gravísimo. El jabalí embiste al que gruñó, lo manda rodando por la nieve y se queda resoplando encima de un barril, jurando por su abuela. Las tripas le suenan más fuerte que las amenazas.
 
-**Pregunta:** ¿Y ahora?
+**Para el máster:** Quien gruñó pierde 3 de vida.
+
+**Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Le damos de comer para que se calme y luego lo soltamos | `comida` | siempre | Gastan 1 comida. |
-| Le cortamos las cuerdas sin más | `embiste` | siempre |  |
-| Bajamos y lo dejamos ahí de momento | `bajar` | siempre |  |
+| Le ofrecemos algo de comer para que se calme | `comida` | siempre | Gastan 1 comida. |
+| Bajamos antes de que repita | `huida` | siempre |  |
 
-#### `campamento.embiste` — ¡Groaaar!
-> En cuanto cae la última cuerda, el jabalí embiste sin mirar a quién: lleva un día entero soñando con hacerlo. Quien sostenía el cuchillo sale rodando por la nieve. Luego se frena, parpadea, ve que no lleváis el broche de la calavera y se disculpa a su manera, gruñendo muy bajito.
+#### `campamento.huida` — Retirada
+> Os dejáis caer por las rocas sin mirar atrás. Arriba, el jabalí sigue repartiendo mazazos entre sus barriles y os pregunta a gritos si pensáis volver. Con los huesos doloridos, ninguno tiene ganas de contestarle.
 
-**Para el máster:** Quien cortó las cuerdas pierde 3 de vida.
+**Para el máster:** No ganan nada.
 
-**Sigue →** `libre`
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `campamento.suelto` — Como de la familia
+> El jabalí se seca una lágrima: dice que gruñes igual que su abuela. Suelta la maza, os estruja en un abrazo que hace crujir todas las costillas y se sienta en un barril, de pronto muy sociable.
+
+**Sigue →** `reparto`
 
 #### `campamento.comida` — Con la barriga contenta
-> El jabalí devora de un bocado lo que le ofrecéis, cierra los ojos y suspira. Con algo en la barriga, se fija en que no lleváis el broche de la calavera. Deja que le cortéis las cuerdas sin moverse, se frota las muñecas y os mira casi con cariño.
+> El jabalí devora de un bocado lo que le ofrecéis, cierra los ojos y suspira. Con algo en la barriga se fija en que no lleváis el broche de la calavera. Suelta la maza y se sienta en un barril, de pronto muy sociable.
 
 **Para el máster:** Gastan 1 comida (solo pueden elegirlo si tienen una).
 
-**Sigue →** `libre`
+**Sigue →** `reparto`
 
-#### `campamento.libre` — La paga y la llave (+4 monedas; PNJ: grunon-el-jabali; marca `llave-grillete`, `sabe-cebo`)
-> «Me cazaron con un cajón en el prado: ni lo toquéis por delante», resopla. Luego vuelca un barril de pescado y saca del fondo la paga de los centinelas: «Os la habéis ganado». Descuelga del poste una llave de hierro. «Es del grillete de la herrera que trajeron conmigo». Recoge su maza y baja hacia la costa.
+#### `campamento.reparto` — Reparto entre colegas (+4 monedas; marca `martillo-hilda`, `sabe-cebo`)
+> «A mí me cazaron el hambre con un cajón en el prado: ni lo toquéis por delante». Vuelca el barril del pescado, saca la paga de los centinelas y os pasa vuestra parte. Después os tiende un martillo pequeño. «Es de la herrera. Se plantó y se largó sin él. Devolvédselo».
 
-**Para el máster:** Ganan 4 monedas (al que menos tiene) y la llave del grillete de Hilda.
-
-↩ **Vuelve** a la escena de la que salieron.
-
-#### `campamento.saqueo` — El poste no aguanta (+2 monedas)
-> Mientras el jabalí brama, volcáis barriles: pescado, cuerdas y, en el fondo de uno, unas monedas sueltas. Tan ocupados estáis que no oís crujir el poste. El jabalí lo arranca de cuajo, embiste con poste y todo y se marcha dando tumbos, gritando que no sois mejores que la Hermandad.
-
-**Para el máster:** Ganan 2 monedas (al que menos tiene). Uno de los que registraban pierde 3 de vida. No hay llave ni aviso.
+**Para el máster:** Ganan 4 monedas (al que menos tiene) y el martillo de Hilda.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-#### `campamento.bajar` — Que espere
-> Nadie quiere estar delante cuando se suelte. Bajáis por las rocas tan despacio como habéis subido, mientras el jabalí brama que le debéis, como mínimo, un cuchillo. El poste cruje, pero aguanta. Por ahora no va a ir a ninguna parte.
+#### `campamento.robo` — Manos largas (+2 monedas)
+> Mientras el jabalí destroza un barril, metéis las manos en el de al lado y sacáis un puñado de monedas. Justo entonces se da la vuelta. La maza describe un arco precioso y alguien baja del acantilado mucho más deprisa de lo que subió.
+
+**Para el máster:** Ganan 2 monedas (al que menos tiene). Uno de los que registraban pierde 3 de vida. No hay martillo ni aviso.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `campamento.bajar` — Que se desahogue
+> Nadie quiere ponerse delante de esa maza. Bajáis por las rocas tan despacio como habéis subido, mientras arriba vuelan las tablas de otro barril. Cuando se canse, quizá se pueda hablar con él.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
@@ -1058,68 +1058,68 @@ Aparece en: `llegada`, `hongos-morados`, `morados-comidos`, `cristal`, `cristal-
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-### ⛓️ `herrera` — La herrera encadenada
+### 📖 `herrera` — La herrera desertora
 
-Aparece en: `paquidermo`, `hongos-rojos`, `rojos-comidos`, `pala`, `cofre`, `este` · Condición: siempre · Opción: «Vamos hacia el martilleo, al pie de la peña del suroeste» · Posición: x 26 %, y 72 % · Empieza en `fragua`
+Aparece en: `paquidermo`, `hongos-rojos`, `rojos-comidos`, `pala`, `cofre`, `este` · Condición: siempre · Opción: «Vamos hacia el golpeteo, al pie de la peña del suroeste» · Posición: x 26 %, y 72 % · Empieza en `fragua`
 
-**Gancho (se lee antes de la opción):** Al pie de la peña del suroeste suena un martilleo lento y cansado. En lo alto de la roca, bien a la vista, asoma un cofre.
+**Gancho (se lee antes de la opción):** Al pie de la peña del suroeste suena un golpeteo torpe de piedra contra hierro y una voz que maldice. En lo alto de la roca asoma un cofre.
 
-#### `herrera.fragua` — La herrera encadenada (PNJ: hilda-yunquefuerte)
-> Seguís el martilleo hasta el paso estrecho entre el acantilado y la peña. Junto a un trineo humea una fragua, y una enana de delantal de cuero remacha eslabones enormes, para sujetar algo muy grande. Tiene el tobillo preso al yunque con un grillete. «La Hermandad me quiere remachando hasta que baje su nave», dice sin dejar de golpear. «Soltadme y os pago».
+#### `herrera.fragua` — La herrera desertora (PNJ: hilda-yunquefuerte)
+> Junto a un trineo humea una fragua, y una enana de delantal de cuero golpea con una piedra a falta de martillo. «Me contrataron para forjar una cadena. Cuando supe que era para la dragona, me largué». Os mira de reojo. «Pagué caro fiarme de caras nuevas. Contadme algo vuestro, algo que pasó de verdad. Yo sabré si mentís».
 
-**Para el máster:** La Hermandad se llevó a Hilda para forjar cadenas para la nave; el guardián del riachuelo la vigilaba. Con la llave del campamento se abre sin riesgo. Libre, paga 3 monedas que ha escondido bajo el yunque.
+**Para el máster:** Un jugador cuenta una historia del pasado de su héroe. Sin tirada: el máster decide si suena creíble y sentida. Con el martillo de Hilda no hace falta historia.
 
-**Pregunta:** ¿Cómo la ayudáis?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Probamos la llave de hierro que nos dio el jabalí | `llave` | si `llave-grillete` |  |
-| Rompemos el grillete a golpes con su propio martillo | `golpes` | siempre | Tirada d20: 11 o más. |
-| La dejamos de momento y buscamos cómo soltarla | `luego` | siempre |  |
-
-#### `herrera.llave` — Clac
-> La llave entra a la primera y el grillete cae sobre la nieve con un golpe sordo. La enana se queda mirando su tobillo, como si no acabara de creérselo, y luego os mira a vosotros. Se pone en pie despacio, se frota la pierna y escupe sobre el yunque.
-
-**Sigue →** `libre`
-
-#### `herrera.golpes` — Pulso firme
-> Quien se atreve levanta el martillo, que pesa como un saco de piedras. La enana estira la cadena sobre el yunque, señala el pasador con un dedo negro de hollín y aparta la cara. Como falle, el golpe no se lo va a llevar solo el hierro.
-
-**Para el máster:** Tirada d20: 11 o más rompe el pasador.
-
-**Pregunta:** ¿Cuánto saca quien golpea?
+**Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Sacamos 11 o más | `roto` | siempre |  |
-| Sacamos 10 o menos | `esquirlas` | siempre |  |
+| Le devolvemos el martillo que nos dio el jabalí | `martillo` | si `martillo-hilda` |  |
+| Uno de nosotros le cuenta un recuerdo de su pasado | `relato` | siempre | Un jugador narra; decide el máster. |
+| La dejamos con su fragua, por ahora | `luego` | siempre |  |
 
-#### `herrera.roto` — El pasador salta
-> El pasador salta limpio y el grillete se abre. La enana mueve el tobillo, comprueba que sigue entero y suelta un suspiro muy largo. Os mira con algo parecido al respeto, que en ella debe de ser poquísima cosa, y se pone en pie despacio.
+#### `herrera.martillo` — Lo que es suyo
+> La enana toma el martillo, lo pesa en la mano y se le ablanda la cara entera. «Quien devuelve una herramienta no necesita contar nada». Lo besa, escupe en las palmas y mira el yunque como se mira a un viejo amigo.
 
 **Sigue →** `libre`
 
-#### `herrera.esquirlas` — Lluvia de esquirlas
-> El martillo resbala, rebota en el yunque y escupe esquirlas al rojo. A quien golpeaba se le queda la mano dormida hasta el codo. «¡Más abajo, calamidad!», protesta la enana, que ya está colocando otra vez la cadena sin pedir permiso a nadie.
+#### `herrera.relato` — Junto al fuego
+> La enana aparta un hierro de las brasas, se sienta en el borde del trineo y clava los ojos en quien habla. No interrumpe ni asiente. Solo escucha, con la fragua crujiendo entre palabra y palabra.
 
-**Para el máster:** Quien golpeaba pierde 1 de vida.
+**Para el máster:** El jugador cuenta su historia (un minuto basta).
 
-**Pregunta:** ¿Insistís?
+**Pregunta:** ¿Os cree?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Seguimos golpeando, aunque salten esquirlas | `insistir` | siempre | Se rompe seguro, pero duele. |
-| La dejamos de momento y buscamos cómo soltarla | `luego` | siempre |  |
+| Se la ha creído | `libre` | siempre |  |
+| No se la ha creído | `duda` | siempre |  |
 
-#### `herrera.insistir` — A la quinta
-> Segundo golpe, tercero, cuarto. Las esquirlas vuelan por todas partes y alguien acaba con los brazos llenos de quemaduras, pero al quinto el pasador revienta y el grillete se abre. La enana examina el destrozo y asiente. «Feo, pero vale».
+#### `herrera.duda` — Eso suena a cuento
+> La enana tuerce la boca. «Eso se lo he oído a un juglar, y lo contaba mejor». Se levanta, remueve las brasas y os da la espalda. «Que pruebe otro. Y esta vez algo que le duela un poco recordar».
 
-**Para el máster:** Quien golpeaba pierde 2 de vida más.
+**Para el máster:** Queda un último intento con otro jugador.
 
-**Sigue →** `libre`
+**Pregunta:** ¿Qué hacéis?
 
-#### `herrera.libre` — Lo prometido (+3 monedas; PNJ: hilda-yunquefuerte; marca `hilda-libre`)
-> La enana ladea el yunque y saca de debajo un trapo anudado con monedas. «Lo he ido sisando. Os lo habéis ganado». Luego señala lo alto de la peña. «Ahí izaban la paga, para que no la tocáramos, y se llevaron la escala. Y una arquera venía detrás de mi trineo: ojalá sepa que sigo viva».
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Otro de nosotros le cuenta algo que le duele recordar | `relato2` | siempre |  |
+| La dejamos tranquila | `renuncia` | siempre |  |
+
+#### `herrera.relato2` — Algo que duele
+> El segundo se queda de pie, mirando la nieve un buen rato antes de empezar. La enana deja de atizar el fuego. Esta vez no le da la espalda a nadie, y el viento parece bajar la voz para dejar oír.
+
+**Para el máster:** Escuchad la segunda historia.
+
+**Pregunta:** ¿Os cree?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Se la ha creído | `libre` | siempre |  |
+| Tampoco se la cree | `renuncia` | siempre |  |
+
+#### `herrera.libre` — De vuestro lado (+3 monedas; PNJ: hilda-yunquefuerte; marca `hilda-libre`)
+> La enana saca de debajo del yunque un trapo anudado. «El anticipo de esos desgraciados. En mis manos quema; en las vuestras hará algo bueno». Luego señala lo alto de la peña. «Ahí izaban la paga, y se llevaron la escala. Y si veis a la arquera que venía tras mi trineo, decidle que los he plantado».
 
 **Para el máster:** Ganan 3 monedas (al que menos tiene).
 
@@ -1210,14 +1210,14 @@ Aparece en: `paquidermo`, `hongos-rojos`, `rojos-comidos`, `pala`, `cofre`, `est
 | Renunciamos al cofre y nos vamos | `renuncia` | siempre |  |
 
 #### `herrera.renuncia` — Ahí se queda
-> Miráis por última vez el cofre de lo alto y le dais la espalda. La enana se echa el martillo al hombro, apaga la fragua a patadas de nieve y echa a andar hacia la costa sin mirar atrás: de la Hermandad no quiere ni el recuerdo.
+> La enana apaga la fragua a patadas de nieve, ata sus cosas al trineo y echa a andar hacia la costa sin mirar atrás. El cofre sigue en lo alto de la peña, y nadie se ha quedado para ayudaros a bajarlo.
 
 **Para el máster:** No hay cofre.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-#### `herrera.luego` — El martillo sigue
-> «Aquí estaré, qué remedio», dice la enana, y vuelve a golpear el eslabón para que nadie venga a ver por qué ha parado. El cofre continúa allá arriba, bien a la vista. El martilleo os acompaña un buen rato mientras os alejáis.
+#### `herrera.luego` — La piedra sigue sonando
+> «Aquí estaré hasta que arregle el patín del trineo», dice la enana, y vuelve a golpear con la piedra, maldiciendo cada vez. El cofre continúa allá arriba, bien a la vista. Los golpes os acompañan un buen rato mientras os alejáis.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
@@ -1301,13 +1301,13 @@ Aparece en: `este`, `salida`, `cuerpo`, `cuerpo-abierto`, `espada-tomada` · Con
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Le decimos que la herrera está libre | `noticia` | si `hilda-libre` |  |
+| Le decimos que la herrera ha plantado a la Hermandad | `noticia` | si `hilda-libre` |  |
 | Dejamos las armas en la nieve y le contamos quiénes somos | `habla` | siempre | Tirada d20 de quien hable: 11 o más. |
 | Le lanzamos algo de comer o de beber antes de acercarnos | `regalo` | siempre | Gastan 1 comida o 1 bebida. |
 | Nos retiramos con las manos a la vista | `luego` | siempre |  |
 
 #### `arquera.noticia` — Sigue viva
-> Al oír que la enana está viva y sin grillete, la arquera os mira muy fijo, buscando la mentira. Le describís el moño, el delantal y los malos modos. El arco baja solo. «Esa es ella», murmura, y se deja caer contra la piedra, agotada.
+> Al oír que la enana ha plantado a la Hermandad y está a salvo, la arquera os mira muy fijo, buscando la mentira. Le describís el moño, el delantal y los malos modos. El arco baja solo. «Esa es ella», murmura, y se deja caer contra la piedra, agotada.
 
 **Sigue →** `confia`
 

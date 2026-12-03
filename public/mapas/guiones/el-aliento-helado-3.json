@@ -1,7 +1,7 @@
 {
   "_acerca": "Guion del capítulo III de «El Aliento Helado» («El valle del cristal»). FUENTE ÚNICA de la historia: la app lo carga (campo `guion` en public/mapas/campanas.json) y lo mezcla con la ficha (mapa, título, plano). Esquema, reglas y flujo de trabajo: guiones/LEEME.md. Vista legible generada (no editar): guiones/el-aliento-helado-3.md (make guiones).",
   "objetivo": "Cruzar el valle de oeste a este siguiendo el mapa de la Hermandad, para alcanzar el lugar donde carga la nave de hueso.",
-  "geografia": "Valle nevado visto desde arriba. Un riachuelo de agua azul, poco hondo (se cruza caminando), baja de norte a sur haciendo curvas. OESTE: se entra por un prado (izquierda, arriba); al sur del prado hay un acantilado desde cuyo borde saltan las bestias. Entre ese acantilado y el agua la orilla se estrecha: es el paso que guarda el Paquidermo. Desde el prado se puede cruzar al norte (hongos morados y cristal) sin pelear; para ir al sur hay que vencerlo. Abajo a la izquierda, un llano de nieve con la pala y el cofre enterrado. ESTE DEL RIACHUELO: arriba, junto al agua, los hongos morados. Un acantilado curvo en forma de C rodea el centro; por su punta norte se llega al cristal azul, cerca de dos pinos. Abajo, junto al agua, los hongos rojos. Entre los acantilados del centro y las peñas del sur corre hacia el este el paso que lleva a la SALIDA (derecha, un poco abajo del centro). Abajo a la derecha, un rincón entre peñas con el cuerpo amortajado. Sobre la salida, al norte, el acantilado desde el que saltan las últimas bestias. Solo en los eventos opcionales: un cajón de la Hermandad al norte del prado; el campamento de los centinelas, con un jabalí atado, en lo alto del acantilado del oeste; un goblin escondido al este de los dos pinos y, unos pasos más allá, los restos enterrados de una cabaña quemada; al pie de la peña del suroeste, una herrera encadenada a su fragua, con un cofre en lo alto de la peña; un tocón con monedas y huellas descalzas a la entrada del paso del este, y una arquera herida sobre la roca redonda del sudeste.",
+  "geografia": "Valle nevado visto desde arriba. Un riachuelo de agua azul, poco hondo (se cruza caminando), baja de norte a sur haciendo curvas. OESTE: se entra por un prado (izquierda, arriba); al sur del prado hay un acantilado desde cuyo borde saltan las bestias. Entre ese acantilado y el agua la orilla se estrecha: es el paso que guarda el Paquidermo. Desde el prado se puede cruzar al norte (hongos morados y cristal) sin pelear; para ir al sur hay que vencerlo. Abajo a la izquierda, un llano de nieve con la pala y el cofre enterrado. ESTE DEL RIACHUELO: arriba, junto al agua, los hongos morados. Un acantilado curvo en forma de C rodea el centro; por su punta norte se llega al cristal azul, cerca de dos pinos. Abajo, junto al agua, los hongos rojos. Entre los acantilados del centro y las peñas del sur corre hacia el este el paso que lleva a la SALIDA (derecha, un poco abajo del centro). Abajo a la derecha, un rincón entre peñas con el cuerpo amortajado. Sobre la salida, al norte, el acantilado desde el que saltan las últimas bestias. Solo en los eventos opcionales: un cajón de la Hermandad al norte del prado; el campamento de los centinelas, donde un jabalí parte barriles a mazazos, en lo alto del acantilado del oeste; un goblin escondido al este de los dos pinos y, unos pasos más allá, los restos enterrados de una cabaña quemada; al pie de la peña del suroeste, una herrera desertora con su fragua y su trineo, con un cofre en lo alto de la peña; un tocón con monedas y huellas descalzas a la entrada del paso del este, y una arquera herida sobre la roca redonda del sudeste.",
   "personajes": [
     {
       "nombre": "El Hechicero Demoníaco",
@@ -41,9 +41,9 @@
     {
       "nombre": "Gruñón el Jabalí",
       "rol": "PNJ",
-      "quien": "Guerrero jabalí que la Hermandad cazó con un cajón de cebo para cargar barriles hasta la nave; sigue atado en el campamento de los centinelas.",
-      "como_interpretarlo": "Brama y embiste antes de pensar; muy susceptible y sentimental con su abuela.",
-      "que_sabe": "Que el cajón del prado es una trampa, dónde escondían la paga los centinelas y que la llave del grillete de la herrera colgaba del poste."
+      "quien": "Guerrero jabalí que cargaba barriles a sueldo para la Hermandad. No le han pagado y está ajustando cuentas con el campamento de los centinelas.",
+      "como_interpretarlo": "Resopla y embiste antes de pensar; sentimental con su abuela.",
+      "que_sabe": "El cajón del prado es una trampa por delante. La herrera plantó a la Hermandad y se dejó el martillo."
     },
     {
       "nombre": "Pimpo el Erudito",
@@ -55,9 +55,9 @@
     {
       "nombre": "Hilda Yunquefuerte",
       "rol": "PNJ",
-      "quien": "Herrera enana secuestrada por la Hermandad para remachar cadenas para la nave; está presa a su yunque al pie de la peña del suroeste.",
-      "como_interpretarlo": "Seca, orgullosa y práctica: nada gratis, pero cumple lo que promete.",
-      "que_sabe": "Que en lo alto de la peña izaban la caja de la paga y que una arquera venía detrás de su trineo."
+      "quien": "Herrera enana contratada por la Hermandad para forjar cadenas. Al saber que eran para la dragona se marchó; arregla su trineo al pie de la peña del suroeste.",
+      "como_interpretarlo": "Seca y desconfiada; se ablanda con las historias sinceras.",
+      "que_sabe": "La paga se izaba a lo alto de la peña. Una arquera venía siguiendo su trineo."
     },
     {
       "nombre": "Zafira la Arquera",
@@ -183,17 +183,17 @@
       "texto": "Un héroe cogió el oro del tocón: −2 de vida máxima para siempre",
       "icono": "coins"
     },
-    "llave-grillete": {
-      "texto": "Tienen la llave del grillete de la herrera",
-      "icono": "key"
-    },
     "sabe-cebo": {
       "texto": "El jabalí les avisó: el cajón del prado es una trampa por delante",
       "icono": "eye"
     },
     "hilda-libre": {
-      "texto": "Soltaron a Hilda, la herrera: la arquera querrá saberlo",
+      "texto": "La herrera está de su lado: la arquera querrá saberlo",
       "icono": "unlock"
+    },
+    "martillo-hilda": {
+      "texto": "Llevan el martillo de la herrera",
+      "icono": "hammer"
     }
   },
   "opciones_comunes": {
@@ -841,64 +841,58 @@
         "pala",
         "cofre"
       ],
-      "opcion": "Trepamos al campamento de los centinelas, de donde llegan los bramidos",
-      "lectura": "Trepar al campamento de los centinelas, de donde llegan los bramidos.",
+      "opcion": "Trepamos al campamento de los centinelas, de donde llegan los mazazos",
+      "lectura": "Trepar al campamento de los centinelas, de donde llegan los mazazos.",
       "emoji": "🛢️",
-      "titulo": "El porteador amarrado",
+      "titulo": "El porteador sin paga",
       "x": 13,
       "y": 52,
-      "inicio": "barriles",
+      "inicio": "saqueo",
       "escenas": {
-        "barriles": {
-          "titulo": "El porteador amarrado",
-          "lugar": "Lo alto del acantilado, al sur del prado",
-          "narracion": "Trepáis hacia los bramidos. Arriba acampaban los centinelas: nieve aplastada en un gran cuadrado, un fuego apagado y barriles con la calavera con cuernos. Atado a un poste, un jabalí enorme con armadura de cuero tira de las cuerdas y echa vapor por el hocico. Lleva ahí desde ayer, sin comer, y tiene toda la pinta de embestir al primero que se le ponga delante.",
-          "master": "La Hermandad cazó a Gruñón para cargar barriles hasta la nave. Si lo sueltan, descubre la paga escondida, entrega la llave del grillete de la herrera y avisa del cajón del prado. Si alguien en la mesa dice «cerdo», embiste a quien lo diga: 4 de daño que la armadura no reduce.",
+        "saqueo": {
+          "titulo": "El jabalí que ajusta cuentas",
+          "lugar": "Campamento de los centinelas",
+          "narracion": "Trepáis hacia el estruendo. Arriba acampaban los centinelas, y un jabalí enorme con armadura de cuero está volcando sus barriles a mazazos. «¡Tres lunas cargando para la Hermandad y ni una moneda!». Al veros, agacha la cabeza y escarba la nieve. Solo se fía de quien habla como en su casa.",
+          "master": "Gruñón fue porteador a sueldo de la Hermandad y no le pagaron. Si le convencen, reparte la paga, les da el martillo que se trajo de la fragua y avisa del cajón del prado. Si alguien en la mesa dice «cerdo», embiste: 4 de daño que la armadura no reduce.",
           "pnj": [
             "grunon-el-jabali"
           ],
-          "pregunta": "¿Cómo os acercáis a él?",
+          "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Le cortamos las cuerdas sin más",
-              "lectura": "Cortarle las cuerdas sin más.",
-              "va_a": "embiste",
-              "audio": "narraciones/el-aliento-helado-3-opcion-cortarle-las-cuerdas-sin-mas.mp3"
-            },
-            {
-              "opcion": "Antes de soltarlo, lo saludamos a su manera, gruñendo",
-              "lectura": "Saludarlo a su manera, gruñendo, antes de soltarlo.",
+              "opcion": "Le saludamos a su manera, gruñendo",
+              "lectura": "Saludarlo a su manera, gruñendo.",
               "va_a": "grunido",
               "nota": "Un jugador tiene que gruñir de verdad.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-saludarlo-a-su-manera-grunendo-antes-de-soltarlo.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-saludarlo-a-su-manera-grunendo.mp3"
             },
             {
-              "opcion": "Le damos de comer para que se calme y luego lo soltamos",
-              "lectura": "Darle de comer para que se calme y luego soltarlo.",
+              "opcion": "Le ofrecemos algo de comer para que se calme",
+              "lectura": "Ofrecerle algo de comer para que se calme.",
               "va_a": "comida",
               "nota": "Gastan 1 comida.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-darle-de-comer-para-que-se-calme-y-luego-soltarlo.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-ofrecerle-algo-de-comer-para-que-se-calme.mp3"
             },
             {
-              "opcion": "Lo dejamos atado y nos ponemos a vaciar los barriles",
-              "lectura": "Dejarlo atado y ponerse a vaciar los barriles.",
-              "va_a": "saqueo",
-              "audio": "narraciones/el-aliento-helado-3-opcion-dejarlo-atado-y-ponerse-a-vaciar-los-barriles.mp3"
+              "opcion": "Rebuscamos en los barriles a su espalda",
+              "lectura": "Rebuscar en los barriles a su espalda.",
+              "va_a": "robo",
+              "audio": "narraciones/el-aliento-helado-3-opcion-rebuscar-en-los-barriles-a-su-espalda.mp3"
             },
             {
-              "opcion": "Bajamos y lo dejamos ahí de momento",
-              "lectura": "Bajar y dejarlo ahí de momento.",
+              "opcion": "Bajamos y le dejamos desahogarse",
+              "lectura": "Bajar y dejarlo desahogarse.",
               "va_a": "bajar",
-              "audio": "narraciones/el-aliento-helado-3-opcion-bajar-y-dejarlo-ahi-de-momento.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-bajar-y-dejarlo-desahogarse.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-3-escena-campamento-barriles.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-como-os-acercais-a-el.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-campamento-saqueo.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
         },
         "grunido": {
           "titulo": "Conversación de jabalíes",
           "lugar": "Lo alto del acantilado, al sur del prado",
-          "narracion": "Un valiente se planta delante del jabalí, hincha el pecho y suelta el mejor gruñido que sabe hacer. El guerrero ladea la cabeza, pensativo. En lo alto del acantilado solo se oye el viento, y los demás ya buscan por dónde salir corriendo.",
+          "narracion": "Un valiente se planta delante del jabalí, hincha el pecho y suelta el mejor gruñido que sabe hacer. El guerrero detiene la maza en el aire y ladea la cabeza, pensativo. En lo alto del acantilado solo se oye el viento, y los demás ya buscan por dónde salir corriendo.",
           "master": "Un jugador gruñe en la mesa y el máster decide si convence. No hay tirada.",
           "pnj": [
             "grunon-el-jabali"
@@ -907,109 +901,101 @@
           "opciones": [
             {
               "opcion": "Sí: el jabalí se emociona",
-              "lectura": "Sí: el jabalí se emociona.",
+              "lectura": "El jabalí se emociona.",
               "va_a": "suelto",
-              "audio": "narraciones/el-aliento-helado-3-opcion-si-el-jabali-se-emociona.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-el-jabali-se-emociona.mp3"
             },
             {
               "opcion": "No: el jabalí se ofende",
-              "lectura": "No: el jabalí se ofende.",
+              "lectura": "El jabalí se ofende.",
               "va_a": "ofendido",
-              "audio": "narraciones/el-aliento-helado-3-opcion-no-el-jabali-se-ofende.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-el-jabali-se-ofende.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-3-escena-campamento-grunido.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-le-ha-convencido-el-grunido.mp3"
-        },
-        "suelto": {
-          "titulo": "Como de la familia",
-          "lugar": "Lo alto del acantilado, al sur del prado",
-          "narracion": "El jabalí se seca una lágrima: dice que gruñes igual que su abuela. Cortáis las cuerdas y, en vez de embestir, os estruja en un abrazo que hace crujir todas las costillas. Después se frota las muñecas, mira los barriles de la Hermandad y se pone muy serio.",
-          "sigue": "libre",
-          "audio": "narraciones/el-aliento-helado-3-escena-campamento-suelto.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-le-ha-convencido-el-grunido.mp3",
+          "audio": "narraciones/el-aliento-helado-3-escena-campamento-grunido.mp3"
         },
         "ofendido": {
           "titulo": "Un insulto gravísimo",
-          "lugar": "Lo alto del acantilado, al sur del prado",
-          "narracion": "Eso, al parecer, ha sido un insulto gravísimo. El jabalí tira de las cuerdas hasta hacer crujir el poste y jura por su abuela que, en cuanto se suelte, os va a enseñar a gruñir como es debido. De momento sigue atado, y las tripas le suenan más fuerte que las amenazas.",
-          "pregunta": "¿Y ahora?",
+          "lugar": "Campamento de los centinelas",
+          "narracion": "Eso, al parecer, ha sido un insulto gravísimo. El jabalí embiste al que gruñó, lo manda rodando por la nieve y se queda resoplando encima de un barril, jurando por su abuela. Las tripas le suenan más fuerte que las amenazas.",
+          "master": "Quien gruñó pierde 3 de vida.",
+          "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Le damos de comer para que se calme y luego lo soltamos",
-              "lectura": "Darle de comer para que se calme y luego soltarlo.",
+              "opcion": "Le ofrecemos algo de comer para que se calme",
+              "lectura": "Ofrecerle algo de comer para que se calme.",
               "va_a": "comida",
               "nota": "Gastan 1 comida.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-darle-de-comer-para-que-se-calme-y-luego-soltarlo.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-ofrecerle-algo-de-comer-para-que-se-calme.mp3"
             },
             {
-              "opcion": "Le cortamos las cuerdas sin más",
-              "lectura": "Cortarle las cuerdas sin más.",
-              "va_a": "embiste",
-              "audio": "narraciones/el-aliento-helado-3-opcion-cortarle-las-cuerdas-sin-mas.mp3"
-            },
-            {
-              "opcion": "Bajamos y lo dejamos ahí de momento",
-              "lectura": "Bajar y dejarlo ahí de momento.",
-              "va_a": "bajar",
-              "audio": "narraciones/el-aliento-helado-3-opcion-bajar-y-dejarlo-ahi-de-momento.mp3"
+              "opcion": "Bajamos antes de que repita",
+              "lectura": "Bajar antes de que repita.",
+              "va_a": "huida",
+              "audio": "narraciones/el-aliento-helado-3-opcion-bajar-antes-de-que-repita.mp3"
             }
           ],
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-y-ahora.mp3",
-          "audio": "narraciones/el-aliento-helado-3-escena-campamento-ofendido.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-campamento-ofendido.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
         },
-        "embiste": {
-          "titulo": "¡Groaaar!",
-          "lugar": "Lo alto del acantilado, al sur del prado",
-          "narracion": "En cuanto cae la última cuerda, el jabalí embiste sin mirar a quién: lleva un día entero soñando con hacerlo. Quien sostenía el cuchillo sale rodando por la nieve. Luego se frena, parpadea, ve que no lleváis el broche de la calavera y se disculpa a su manera, gruñendo muy bajito.",
-          "master": "Quien cortó las cuerdas pierde 3 de vida.",
-          "sigue": "libre",
-          "audio": "narraciones/el-aliento-helado-3-escena-campamento-embiste.mp3"
+        "huida": {
+          "titulo": "Retirada",
+          "lugar": "Campamento de los centinelas",
+          "narracion": "Os dejáis caer por las rocas sin mirar atrás. Arriba, el jabalí sigue repartiendo mazazos entre sus barriles y os pregunta a gritos si pensáis volver. Con los huesos doloridos, ninguno tiene ganas de contestarle.",
+          "master": "No ganan nada.",
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-3-escena-campamento-huida.mp3"
+        },
+        "suelto": {
+          "titulo": "Como de la familia",
+          "lugar": "Campamento de los centinelas",
+          "narracion": "El jabalí se seca una lágrima: dice que gruñes igual que su abuela. Suelta la maza, os estruja en un abrazo que hace crujir todas las costillas y se sienta en un barril, de pronto muy sociable.",
+          "sigue": "reparto",
+          "audio": "narraciones/el-aliento-helado-3-escena-campamento-suelto.mp3"
         },
         "comida": {
           "titulo": "Con la barriga contenta",
-          "lugar": "Lo alto del acantilado, al sur del prado",
-          "narracion": "El jabalí devora de un bocado lo que le ofrecéis, cierra los ojos y suspira. Con algo en la barriga, se fija en que no lleváis el broche de la calavera. Deja que le cortéis las cuerdas sin moverse, se frota las muñecas y os mira casi con cariño.",
+          "lugar": "Campamento de los centinelas",
+          "narracion": "El jabalí devora de un bocado lo que le ofrecéis, cierra los ojos y suspira. Con algo en la barriga se fija en que no lleváis el broche de la calavera. Suelta la maza y se sienta en un barril, de pronto muy sociable.",
           "master": "Gastan 1 comida (solo pueden elegirlo si tienen una).",
-          "sigue": "libre",
+          "sigue": "reparto",
           "audio": "narraciones/el-aliento-helado-3-escena-campamento-comida.mp3"
         },
-        "libre": {
-          "titulo": "La paga y la llave",
-          "lugar": "Lo alto del acantilado, al sur del prado",
-          "narracion": "«Me cazaron con un cajón en el prado: ni lo toquéis por delante», resopla. Luego vuelca un barril de pescado y saca del fondo la paga de los centinelas: «Os la habéis ganado». Descuelga del poste una llave de hierro. «Es del grillete de la herrera que trajeron conmigo». Recoge su maza y baja hacia la costa.",
-          "master": "Ganan 4 monedas (al que menos tiene) y la llave del grillete de Hilda.",
+        "reparto": {
+          "titulo": "Reparto entre colegas",
+          "lugar": "Campamento de los centinelas",
+          "narracion": "«A mí me cazaron el hambre con un cajón en el prado: ni lo toquéis por delante». Vuelca el barril del pescado, saca la paga de los centinelas y os pasa vuestra parte. Después os tiende un martillo pequeño. «Es de la herrera. Se plantó y se largó sin él. Devolvédselo».",
+          "master": "Ganan 4 monedas (al que menos tiene) y el martillo de Hilda.",
           "monedas": 4,
           "marca": [
-            "llave-grillete",
+            "martillo-hilda",
             "sabe-cebo"
           ],
           "vuelve": true,
-          "pnj": [
-            "grunon-el-jabali"
-          ],
-          "audio": "narraciones/el-aliento-helado-3-escena-campamento-libre.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-campamento-reparto.mp3"
         },
-        "saqueo": {
-          "titulo": "El poste no aguanta",
-          "lugar": "Lo alto del acantilado, al sur del prado",
-          "narracion": "Mientras el jabalí brama, volcáis barriles: pescado, cuerdas y, en el fondo de uno, unas monedas sueltas. Tan ocupados estáis que no oís crujir el poste. El jabalí lo arranca de cuajo, embiste con poste y todo y se marcha dando tumbos, gritando que no sois mejores que la Hermandad.",
-          "master": "Ganan 2 monedas (al que menos tiene). Uno de los que registraban pierde 3 de vida. No hay llave ni aviso.",
+        "robo": {
+          "titulo": "Manos largas",
+          "lugar": "Campamento de los centinelas",
+          "narracion": "Mientras el jabalí destroza un barril, metéis las manos en el de al lado y sacáis un puñado de monedas. Justo entonces se da la vuelta. La maza describe un arco precioso y alguien baja del acantilado mucho más deprisa de lo que subió.",
+          "master": "Ganan 2 monedas (al que menos tiene). Uno de los que registraban pierde 3 de vida. No hay martillo ni aviso.",
           "monedas": 2,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-campamento-saqueo.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-campamento-robo.mp3"
         },
         "bajar": {
-          "titulo": "Que espere",
-          "lugar": "Lo alto del acantilado, al sur del prado",
-          "narracion": "Nadie quiere estar delante cuando se suelte. Bajáis por las rocas tan despacio como habéis subido, mientras el jabalí brama que le debéis, como mínimo, un cuchillo. El poste cruje, pero aguanta. Por ahora no va a ir a ninguna parte.",
+          "titulo": "Que se desahogue",
+          "lugar": "Campamento de los centinelas",
+          "narracion": "Nadie quiere ponerse delante de esa maza. Bajáis por las rocas tan despacio como habéis subido, mientras arriba vuelan las tablas de otro barril. Cuando se canse, quizá se pueda hablar con él.",
           "vuelve": true,
           "repetible": true,
           "audio": "narraciones/el-aliento-helado-3-escena-campamento-bajar.mp3"
         }
       },
-      "gancho": "En lo alto del acantilado desde el que saltaron los centinelas, alguien brama con voz ronca y da tirones contra algo de madera, sin descanso.",
-      "audio": "narraciones/el-aliento-helado-3-opcion-trepar-al-campamento-de-los-centinelas-de-donde-llegan-los-bramidos.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-3-gancho-campamento-fec8d577.mp3"
+      "gancho": "En lo alto del acantilado desde el que saltaron los centinelas, alguien parte barriles a mazazos y reclama a voces una paga que le deben.",
+      "audio": "narraciones/el-aliento-helado-3-opcion-trepar-al-campamento-de-los-centinelas-de-donde-llegan-los-mazazos.mp3",
+      "audio_gancho": "narraciones/el-aliento-helado-3-gancho-campamento-5e0d739e.mp3"
     },
     "goblin": {
       "en": [
@@ -1266,123 +1252,130 @@
         "cofre",
         "este"
       ],
-      "opcion": "Vamos hacia el martilleo, al pie de la peña del suroeste",
-      "lectura": "Ir hacia el martilleo, al pie de la peña del suroeste.",
-      "emoji": "⛓️",
-      "titulo": "La herrera encadenada",
+      "opcion": "Vamos hacia el golpeteo, al pie de la peña del suroeste",
+      "lectura": "Ir hacia el golpeteo, al pie de la peña del suroeste.",
+      "emoji": "📖",
+      "titulo": "La herrera desertora",
       "x": 26,
       "y": 72,
       "inicio": "fragua",
       "escenas": {
         "fragua": {
-          "titulo": "La herrera encadenada",
-          "lugar": "Paso estrecho del suroeste, al pie de la peña",
-          "narracion": "Seguís el martilleo hasta el paso estrecho entre el acantilado y la peña. Junto a un trineo humea una fragua, y una enana de delantal de cuero remacha eslabones enormes, para sujetar algo muy grande. Tiene el tobillo preso al yunque con un grillete. «La Hermandad me quiere remachando hasta que baje su nave», dice sin dejar de golpear. «Soltadme y os pago».",
-          "master": "La Hermandad se llevó a Hilda para forjar cadenas para la nave; el guardián del riachuelo la vigilaba. Con la llave del campamento se abre sin riesgo. Libre, paga 3 monedas que ha escondido bajo el yunque.",
+          "titulo": "La herrera desertora",
+          "lugar": "Peña del suroeste",
+          "narracion": "Junto a un trineo humea una fragua, y una enana de delantal de cuero golpea con una piedra a falta de martillo. «Me contrataron para forjar una cadena. Cuando supe que era para la dragona, me largué». Os mira de reojo. «Pagué caro fiarme de caras nuevas. Contadme algo vuestro, algo que pasó de verdad. Yo sabré si mentís».",
+          "master": "Un jugador cuenta una historia del pasado de su héroe. Sin tirada: el máster decide si suena creíble y sentida. Con el martillo de Hilda no hace falta historia.",
           "pnj": [
             "hilda-yunquefuerte"
           ],
-          "pregunta": "¿Cómo la ayudáis?",
+          "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Probamos la llave de hierro que nos dio el jabalí",
-              "lectura": "Probar la llave de hierro que os dio el jabalí.",
-              "va_a": "llave",
+              "opcion": "Le devolvemos el martillo que nos dio el jabalí",
+              "lectura": "Devolverle el martillo que os dio el jabalí.",
+              "va_a": "martillo",
               "si": [
-                "llave-grillete"
+                "martillo-hilda"
               ],
-              "audio": "narraciones/el-aliento-helado-3-opcion-probar-la-llave-de-hierro-que-os-dio-el-jabali.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-devolverle-el-martillo-que-os-dio-el-jabali.mp3"
             },
             {
-              "opcion": "Rompemos el grillete a golpes con su propio martillo",
-              "lectura": "Romper el grillete a golpes con su propio martillo.",
-              "va_a": "golpes",
-              "nota": "Tirada d20: 11 o más.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-romper-el-grillete-a-golpes-con-su-propio-martillo.mp3"
+              "opcion": "Uno de nosotros le cuenta un recuerdo de su pasado",
+              "lectura": "Contarle un recuerdo del pasado de vuestro héroe.",
+              "va_a": "relato",
+              "nota": "Un jugador narra; decide el máster.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-contarle-un-recuerdo-del-pasado-de-vuestro-heroe.mp3"
             },
             {
-              "opcion": "La dejamos de momento y buscamos cómo soltarla",
-              "lectura": "Dejarla de momento y buscar cómo soltarla.",
+              "opcion": "La dejamos con su fragua, por ahora",
+              "lectura": "Dejarla con su fragua, por ahora.",
               "va_a": "luego",
-              "audio": "narraciones/el-aliento-helado-3-opcion-dejarla-de-momento-y-buscar-como-soltarla.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejarla-con-su-fragua-por-ahora.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-herrera-fragua.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-como-la-ayudais.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
         },
-        "llave": {
-          "titulo": "Clac",
-          "lugar": "Paso estrecho del suroeste, al pie de la peña",
-          "narracion": "La llave entra a la primera y el grillete cae sobre la nieve con un golpe sordo. La enana se queda mirando su tobillo, como si no acabara de creérselo, y luego os mira a vosotros. Se pone en pie despacio, se frota la pierna y escupe sobre el yunque.",
+        "martillo": {
+          "titulo": "Lo que es suyo",
+          "lugar": "Peña del suroeste",
+          "narracion": "La enana toma el martillo, lo pesa en la mano y se le ablanda la cara entera. «Quien devuelve una herramienta no necesita contar nada». Lo besa, escupe en las palmas y mira el yunque como se mira a un viejo amigo.",
           "sigue": "libre",
-          "audio": "narraciones/el-aliento-helado-3-escena-herrera-llave.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-herrera-martillo.mp3"
         },
-        "golpes": {
-          "titulo": "Pulso firme",
-          "lugar": "Paso estrecho del suroeste, al pie de la peña",
-          "narracion": "Quien se atreve levanta el martillo, que pesa como un saco de piedras. La enana estira la cadena sobre el yunque, señala el pasador con un dedo negro de hollín y aparta la cara. Como falle, el golpe no se lo va a llevar solo el hierro.",
-          "master": "Tirada d20: 11 o más rompe el pasador.",
-          "pregunta": "¿Cuánto saca quien golpea?",
+        "relato": {
+          "titulo": "Junto al fuego",
+          "lugar": "Peña del suroeste",
+          "narracion": "La enana aparta un hierro de las brasas, se sienta en el borde del trineo y clava los ojos en quien habla. No interrumpe ni asiente. Solo escucha, con la fragua crujiendo entre palabra y palabra.",
+          "master": "El jugador cuenta su historia (un minuto basta).",
+          "pregunta": "¿Os cree?",
           "opciones": [
             {
-              "opcion": "Sacamos 11 o más",
-              "lectura": "Sacar once o más.",
-              "va_a": "roto",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-once-o-mas.mp3"
+              "opcion": "Se la ha creído",
+              "lectura": "Se ha creído la historia.",
+              "va_a": "libre",
+              "audio": "narraciones/el-aliento-helado-3-opcion-se-ha-creido-la-historia.mp3"
             },
             {
-              "opcion": "Sacamos 10 o menos",
-              "lectura": "Sacar diez o menos.",
-              "va_a": "esquirlas",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-diez-o-menos.mp3"
+              "opcion": "No se la ha creído",
+              "lectura": "No se ha creído la historia.",
+              "va_a": "duda",
+              "audio": "narraciones/el-aliento-helado-3-opcion-no-se-ha-creido-la-historia.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-3-escena-herrera-golpes.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-cuanto-saca-quien-golpea.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-herrera-relato.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-os-cree.mp3"
         },
-        "roto": {
-          "titulo": "El pasador salta",
-          "lugar": "Paso estrecho del suroeste, al pie de la peña",
-          "narracion": "El pasador salta limpio y el grillete se abre. La enana mueve el tobillo, comprueba que sigue entero y suelta un suspiro muy largo. Os mira con algo parecido al respeto, que en ella debe de ser poquísima cosa, y se pone en pie despacio.",
-          "sigue": "libre",
-          "audio": "narraciones/el-aliento-helado-3-escena-herrera-roto.mp3"
-        },
-        "esquirlas": {
-          "titulo": "Lluvia de esquirlas",
-          "lugar": "Paso estrecho del suroeste, al pie de la peña",
-          "narracion": "El martillo resbala, rebota en el yunque y escupe esquirlas al rojo. A quien golpeaba se le queda la mano dormida hasta el codo. «¡Más abajo, calamidad!», protesta la enana, que ya está colocando otra vez la cadena sin pedir permiso a nadie.",
-          "master": "Quien golpeaba pierde 1 de vida.",
-          "pregunta": "¿Insistís?",
+        "duda": {
+          "titulo": "Eso suena a cuento",
+          "lugar": "Peña del suroeste",
+          "narracion": "La enana tuerce la boca. «Eso se lo he oído a un juglar, y lo contaba mejor». Se levanta, remueve las brasas y os da la espalda. «Que pruebe otro. Y esta vez algo que le duela un poco recordar».",
+          "master": "Queda un último intento con otro jugador.",
+          "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Seguimos golpeando, aunque salten esquirlas",
-              "lectura": "Seguir golpeando, aunque salten esquirlas.",
-              "va_a": "insistir",
-              "nota": "Se rompe seguro, pero duele.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-seguir-golpeando-aunque-salten-esquirlas.mp3"
+              "opcion": "Otro de nosotros le cuenta algo que le duele recordar",
+              "lectura": "Que otro le cuente algo que le duele recordar.",
+              "va_a": "relato2",
+              "audio": "narraciones/el-aliento-helado-3-opcion-que-otro-le-cuente-algo-que-le-duele-recordar.mp3"
             },
             {
-              "opcion": "La dejamos de momento y buscamos cómo soltarla",
-              "lectura": "Dejarla de momento y buscar cómo soltarla.",
-              "va_a": "luego",
-              "audio": "narraciones/el-aliento-helado-3-opcion-dejarla-de-momento-y-buscar-como-soltarla.mp3"
+              "opcion": "La dejamos tranquila",
+              "lectura": "Dejarla tranquila.",
+              "va_a": "renuncia",
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejarla-tranquila.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-3-escena-herrera-esquirlas.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-insistis.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-herrera-duda.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
         },
-        "insistir": {
-          "titulo": "A la quinta",
-          "lugar": "Paso estrecho del suroeste, al pie de la peña",
-          "narracion": "Segundo golpe, tercero, cuarto. Las esquirlas vuelan por todas partes y alguien acaba con los brazos llenos de quemaduras, pero al quinto el pasador revienta y el grillete se abre. La enana examina el destrozo y asiente. «Feo, pero vale».",
-          "master": "Quien golpeaba pierde 2 de vida más.",
-          "sigue": "libre",
-          "audio": "narraciones/el-aliento-helado-3-escena-herrera-insistir.mp3"
+        "relato2": {
+          "titulo": "Algo que duele",
+          "lugar": "Peña del suroeste",
+          "narracion": "El segundo se queda de pie, mirando la nieve un buen rato antes de empezar. La enana deja de atizar el fuego. Esta vez no le da la espalda a nadie, y el viento parece bajar la voz para dejar oír.",
+          "master": "Escuchad la segunda historia.",
+          "pregunta": "¿Os cree?",
+          "opciones": [
+            {
+              "opcion": "Se la ha creído",
+              "lectura": "Se ha creído la historia.",
+              "va_a": "libre",
+              "audio": "narraciones/el-aliento-helado-3-opcion-se-ha-creido-la-historia.mp3"
+            },
+            {
+              "opcion": "Tampoco se la cree",
+              "lectura": "Tampoco se cree la historia.",
+              "va_a": "renuncia",
+              "audio": "narraciones/el-aliento-helado-3-opcion-tampoco-se-cree-la-historia.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-3-escena-herrera-relato2.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-os-cree.mp3"
         },
         "libre": {
-          "titulo": "Lo prometido",
-          "lugar": "Paso estrecho del suroeste, al pie de la peña",
-          "narracion": "La enana ladea el yunque y saca de debajo un trapo anudado con monedas. «Lo he ido sisando. Os lo habéis ganado». Luego señala lo alto de la peña. «Ahí izaban la paga, para que no la tocáramos, y se llevaron la escala. Y una arquera venía detrás de mi trineo: ojalá sepa que sigo viva».",
+          "titulo": "De vuestro lado",
+          "lugar": "Peña del suroeste",
+          "narracion": "La enana saca de debajo del yunque un trapo anudado. «El anticipo de esos desgraciados. En mis manos quema; en las vuestras hará algo bueno». Luego señala lo alto de la peña. «Ahí izaban la paga, y se llevaron la escala. Y si veis a la arquera que venía tras mi trineo, decidle que los he plantado».",
           "master": "Ganan 3 monedas (al que menos tiene).",
           "monedas": 3,
           "marca": [
@@ -1562,24 +1555,24 @@
         },
         "renuncia": {
           "titulo": "Ahí se queda",
-          "lugar": "Paso estrecho del suroeste, al pie de la peña",
-          "narracion": "Miráis por última vez el cofre de lo alto y le dais la espalda. La enana se echa el martillo al hombro, apaga la fragua a patadas de nieve y echa a andar hacia la costa sin mirar atrás: de la Hermandad no quiere ni el recuerdo.",
+          "lugar": "Peña del suroeste",
+          "narracion": "La enana apaga la fragua a patadas de nieve, ata sus cosas al trineo y echa a andar hacia la costa sin mirar atrás. El cofre sigue en lo alto de la peña, y nadie se ha quedado para ayudaros a bajarlo.",
           "master": "No hay cofre.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-3-escena-herrera-renuncia.mp3"
         },
         "luego": {
-          "titulo": "El martillo sigue",
-          "lugar": "Paso estrecho del suroeste, al pie de la peña",
-          "narracion": "«Aquí estaré, qué remedio», dice la enana, y vuelve a golpear el eslabón para que nadie venga a ver por qué ha parado. El cofre continúa allá arriba, bien a la vista. El martilleo os acompaña un buen rato mientras os alejáis.",
+          "titulo": "La piedra sigue sonando",
+          "lugar": "Peña del suroeste",
+          "narracion": "«Aquí estaré hasta que arregle el patín del trineo», dice la enana, y vuelve a golpear con la piedra, maldiciendo cada vez. El cofre continúa allá arriba, bien a la vista. Los golpes os acompañan un buen rato mientras os alejáis.",
           "vuelve": true,
           "repetible": true,
           "audio": "narraciones/el-aliento-helado-3-escena-herrera-luego.mp3"
         }
       },
-      "gancho": "Al pie de la peña del suroeste suena un martilleo lento y cansado. En lo alto de la roca, bien a la vista, asoma un cofre.",
-      "audio": "narraciones/el-aliento-helado-3-opcion-ir-hacia-el-martilleo-al-pie-de-la-pena-del-suroeste.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-3-gancho-herrera-7d193604.mp3"
+      "gancho": "Al pie de la peña del suroeste suena un golpeteo torpe de piedra contra hierro y una voz que maldice. En lo alto de la roca asoma un cofre.",
+      "audio": "narraciones/el-aliento-helado-3-opcion-ir-hacia-el-golpeteo-al-pie-de-la-pena-del-suroeste.mp3",
+      "audio_gancho": "narraciones/el-aliento-helado-3-gancho-herrera-cb00f45d.mp3"
     },
     "tocon": {
       "en": [
@@ -1733,13 +1726,13 @@
           "pregunta": "¿Cómo os ganáis su confianza?",
           "opciones": [
             {
-              "opcion": "Le decimos que la herrera está libre",
-              "lectura": "Decirle que la herrera está libre.",
+              "opcion": "Le decimos que la herrera ha plantado a la Hermandad",
+              "lectura": "Decirle que la herrera ha plantado a la Hermandad.",
               "va_a": "noticia",
               "si": [
                 "hilda-libre"
               ],
-              "audio": "narraciones/el-aliento-helado-3-opcion-decirle-que-la-herrera-esta-libre.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-decirle-que-la-herrera-ha-plantado-a-la-hermandad.mp3"
             },
             {
               "opcion": "Dejamos las armas en la nieve y le contamos quiénes somos",
@@ -1768,7 +1761,7 @@
         "noticia": {
           "titulo": "Sigue viva",
           "lugar": "Roca redonda del sudeste",
-          "narracion": "Al oír que la enana está viva y sin grillete, la arquera os mira muy fijo, buscando la mentira. Le describís el moño, el delantal y los malos modos. El arco baja solo. «Esa es ella», murmura, y se deja caer contra la piedra, agotada.",
+          "narracion": "Al oír que la enana ha plantado a la Hermandad y está a salvo, la arquera os mira muy fijo, buscando la mentira. Le describís el moño, el delantal y los malos modos. El arco baja solo. «Esa es ella», murmura, y se deja caer contra la piedra, agotada.",
           "sigue": "confia",
           "audio": "narraciones/el-aliento-helado-3-escena-arquera-noticia.mp3"
         },

@@ -1,124 +1,132 @@
 {
  "mapas": [
   {
-   "id": "el-aliento-helado-4-opcion-abrir-sin-ruido-el-barril-atrapado-de-la-esquina-izquierda-de-popa",
-   "descripcion": "Abrir sin ruido el barril atrapado de la esquina izquierda de popa."
+   "id": "el-aliento-helado-4-opcion-ir-sin-ruido-a-los-barriles-de-la-esquina-izquierda-de-popa",
+   "descripcion": "Ir sin ruido a los barriles de la esquina izquierda de popa."
   },
   {
-   "id": "el-aliento-helado-4-gancho-paladin-f743958e",
-   "descripcion": "En la esquina izquierda de la popa, un rollo de cuerda ha caído sobre uno de los barriles, y desde dentro alguien golpea la tapa muy flojito."
+   "id": "el-aliento-helado-4-gancho-paladin-0cf1d2a4",
+   "descripcion": "En la esquina izquierda de la popa, entre los barriles, asoma un instante el brillo de un casco y una mano ancha que os pide silencio."
   },
   {
-   "id": "el-aliento-helado-4-escena-paladin-barril",
-   "descripcion": "Os agacháis junto al barril. Un rollo de cuerda gruesa ha caído sobre la tapa y la ha dejado encajada a presión. «Si sois de los del hueso, ya podéis rezar», avisa desde dentro una voz grave, muy bajita. Alguien se subió a la nave igual que vosotros y no puede salir. Hay que levantar el peso y arrancar la tapa sin que cruja, porque cualquier golpe se oirá arriba."
+   "id": "el-aliento-helado-4-escena-paladin-sombra",
+   "descripcion": "Rodeáis los barriles agachados y una maza os corta el paso. Detrás hay un enano de armadura brillante, envuelta en trapos para que no suene. Se lleva un dedo a los labios y señala las escaleras: arriba hay oídos. Luego os señala a vosotros, encoge los hombros y espera. Quiere saber a qué habéis venido, sin una sola palabra."
   },
   {
-   "id": "el-aliento-helado-4-opcion-hacer-palanca-despacio-y-sacar-once-o-mas",
-   "descripcion": "Hacer palanca despacio y sacar once o más."
+   "id": "el-aliento-helado-4-opcion-explicarselo-con-gestos",
+   "descripcion": "Explicárselo con gestos."
   },
   {
-   "id": "el-aliento-helado-4-opcion-hacer-palanca-despacio-y-sacar-diez-o-menos",
-   "descripcion": "Hacer palanca despacio y sacar diez o menos."
+   "id": "el-aliento-helado-4-opcion-hacerle-senas-de-que-ahora-no-y-seguir",
+   "descripcion": "Hacerle señas de que ahora no y seguir."
   },
   {
-   "id": "el-aliento-helado-4-opcion-pedirle-paciencia-y-volver-luego",
-   "descripcion": "Pedirle paciencia y volver luego."
+   "id": "el-aliento-helado-4-escena-paladin-mimica",
+   "descripcion": "Vuestro compañero se remanga, mira a los lados y empieza a mover los brazos con mucho cuidado de no rozar nada. El enano frunce el ceño, ladea la cabeza y sigue cada gesto como si le fuera la vida en ello. Quizá le vaya."
   },
   {
-   "id": "el-aliento-helado-4-escena-paladin-luego",
-   "descripcion": "«He esperado cosas peores», gruñe la voz desde dentro del barril. «Una vez velé tres noches seguidas de pie, y con la armadura puesta». Dejáis la tapa como está, con el rollo de cuerda encima para que nadie note nada, y os apartáis agachados. Podéis volver a por él."
+   "id": "el-aliento-helado-4-pregunta-os-ha-entendido",
+   "descripcion": "¿Os ha entendido?"
   },
   {
-   "id": "el-aliento-helado-4-escena-paladin-fuera",
-   "descripcion": "La tapa sale sin una queja. De dentro asoma un enano de armadura brillante, encogido junto a su maza, con una rodilla hinchada. Os mide de arriba abajo antes de bajar la voz. La Hermandad saqueó las ofrendas de su templo y él se metió en un barril, allá en el llano, para recuperarlas. Con esa pierna y tanto hierro encima, no puede dar un paso sin despertar a toda la nave."
+   "id": "el-aliento-helado-4-opcion-os-ha-entendido",
+   "descripcion": "Os ha entendido."
   },
   {
-   "id": "el-aliento-helado-4-pregunta-que-le-decis",
-   "descripcion": "¿Qué le decís?"
+   "id": "el-aliento-helado-4-opcion-no-ha-entendido-nada",
+   "descripcion": "No ha entendido nada."
   },
   {
-   "id": "el-aliento-helado-4-opcion-jurarle-en-voz-baja-soltar-a-la-dragona",
-   "descripcion": "Jurarle en voz baja soltar a la dragona."
+   "id": "el-aliento-helado-4-escena-paladin-confuso",
+   "descripcion": "El enano abre mucho los ojos. Está claro que ha entendido que venís a robar gallinas. Levanta la maza un palmo y os mira con enorme decepción. Aun así, os concede otra oportunidad con un gesto seco, para otro mimo."
   },
   {
-   "id": "el-aliento-helado-4-opcion-pedirle-algo-a-cambio-de-haberle-sacado",
-   "descripcion": "Pedirle algo a cambio de haberle sacado."
+   "id": "el-aliento-helado-4-opcion-que-lo-intente-otro",
+   "descripcion": "Que lo intente otro."
   },
   {
-   "id": "el-aliento-helado-4-escena-paladin-pellizco",
-   "descripcion": "El aro de hierro salta y muerde los dedos de quien hacía palanca, que aguanta el grito apretando los dientes. De dentro asoma un enano de armadura brillante, con una rodilla hinchada. La Hermandad saqueó las ofrendas de su templo y él se metió en un barril, allá en el llano, para recuperarlas. Con esa pierna y tanto hierro encima, no puede dar un paso sin despertar a toda la nave."
+   "id": "el-aliento-helado-4-opcion-apartaros-antes-de-empeorarlo",
+   "descripcion": "Apartaros antes de empeorarlo."
   },
   {
-   "id": "el-aliento-helado-4-escena-paladin-cobro",
-   "descripcion": "El enano os mira como si hubierais escupido en un altar. «¿Se cobra por sacar a alguien de un barril?» Rebusca en la bolsa que lleva al cinto, os pone dos monedas en la mano y cierra el cordón con un nudo muy apretado. Luego se hunde en el barril, tira de la tapa y no vuelve a miraros."
+   "id": "el-aliento-helado-4-escena-paladin-mimica2",
+   "descripcion": "El segundo respira hondo, cierra los ojos y decide empezar por la dragona. Extiende los brazos como dos alas enormes y casi tira un barril. El enano lo sujeta a tiempo y sigue mirando, muy atento."
   },
   {
-   "id": "el-aliento-helado-4-escena-paladin-jura",
-   "descripcion": "Escucha el juramento con los ojos cerrados y asiente. «Quien pelea por una causa justa no debe ir con la bolsa vacía». Os entrega cuatro monedas de las ofrendas. «Antes de despegar oí que arrastraban a alguien hacia las ballestas: una voz de mujer, muy altiva». Se frota la rodilla y mira vuestras mochilas. Lleva sin comer desde el llano."
+   "id": "el-aliento-helado-4-opcion-tampoco-os-ha-entendido",
+   "descripcion": "Tampoco os ha entendido."
   },
   {
-   "id": "el-aliento-helado-4-pregunta-que-haceis-antes-de-dejarle",
-   "descripcion": "¿Qué hacéis antes de dejarle?"
+   "id": "el-aliento-helado-4-escena-paladin-tarde",
+   "descripcion": "Por fin el enano da una palmada muda. Se acerca y habla apenas con aliento: se coló para recuperar las ofrendas de su templo. «Para gente que lo intenta tanto, algo habrá». Os pone dos monedas en la mano y vuelve a su guardia entre los barriles."
   },
   {
-   "id": "el-aliento-helado-4-opcion-compartir-con-el-una-comida",
-   "descripcion": "Compartir con él una comida."
+   "id": "el-aliento-helado-4-opcion-levantar-la-lona-que-canta-junto-a-la-ballesta-alta-de-la-izquierda",
+   "descripcion": "Levantar la lona que canta junto a la ballesta alta de la izquierda."
   },
   {
-   "id": "el-aliento-helado-4-opcion-pedirle-que-imponga-las-manos-a-un-herido",
-   "descripcion": "Pedirle que imponga las manos a un herido."
+   "id": "el-aliento-helado-4-gancho-dama-5c5ce70e",
+   "descripcion": "Junto a la ballesta alta de la izquierda hay una lona que se mueve contra el viento, y debajo alguien canta una nana que siempre se corta en el mismo sitio."
   },
   {
-   "id": "el-aliento-helado-4-opcion-desearle-suerte-y-seguir-adelante",
-   "descripcion": "Desearle suerte y seguir adelante."
+   "id": "el-aliento-helado-4-opcion-completar-la-nana-con-dos-versos",
+   "descripcion": "Completar la nana con dos versos."
   },
   {
-   "id": "el-aliento-helado-4-escena-paladin-comida",
-   "descripcion": "Come en silencio, sin dejar caer una miga, y al terminar suspira como si volviera a ser persona. Desata de nuevo la bolsa. «La Forja devuelve cada pan», dice, y cuenta otras cuatro monedas en vuestra mano. Después se acomoda en el barril, maza al hombro, y deja la tapa entornada para vigilar la popa."
+   "id": "el-aliento-helado-4-opcion-preguntarle-que-paga-antes-de-ayudar",
+   "descripcion": "Preguntarle qué paga antes de ayudar."
   },
   {
-   "id": "el-aliento-helado-4-escena-paladin-manos",
-   "descripcion": "El enano apoya sus manos anchas sobre vuestro herido y murmura una oración que apenas mueve el aire. Un calor de fragua pasa de la palma al pecho y cierra los cortes. Cuando termina, está pálido. Se acomoda otra vez en el barril, maza al hombro, y deja la tapa entornada para vigilar la popa."
+   "id": "el-aliento-helado-4-opcion-dejar-caer-la-lona-por-ahora",
+   "descripcion": "Dejar caer la lona, por ahora."
   },
   {
-   "id": "el-aliento-helado-4-escena-paladin-adios",
-   "descripcion": "«Que la Forja os temple», murmura. Se acomoda otra vez en su barril con la maza al hombro y la tapa entornada, lo justo para ver las escaleras. No puede acompañaros, pero os despide con un gesto de la mano y se queda vigilando la popa, inmóvil como una estatua."
+   "id": "el-aliento-helado-4-opcion-disculparos-y-ofrecerle-los-dos-versos",
+   "descripcion": "Disculparos y ofrecerle los dos versos."
   },
   {
-   "id": "el-aliento-helado-4-gancho-oro-a9745401",
-   "descripcion": "En la boca del grueso tubo de hierro, entre las dos escaleras de popa, asoma la punta de un paño negro, y cada vaivén de la nave arranca un tintineo."
+   "id": "el-aliento-helado-4-escena-dama-versos",
+   "descripcion": "La elfa cierra los ojos y espera. El viento ruge entre las ballestas y delante de la nave la dragona suelta un lamento largo. Vuestro poeta traga saliva, repite para sí el primer verso y busca por dónde continuar."
   },
   {
-   "id": "el-aliento-helado-4-gancho-oro-bd16aa05",
-   "descripcion": "A vuestra espalda, en el grueso tubo de hierro de popa, asoma la punta de un paño negro, y cada vaivén de la nave arranca un tintineo."
+   "id": "el-aliento-helado-4-pregunta-que-le-parece",
+   "descripcion": "¿Qué le parece?"
   },
   {
-   "id": "el-aliento-helado-4-gancho-dama-4f85a876",
-   "descripcion": "Junto a la ballesta alta de la izquierda hay una lona atada que se mueve contra el viento, y debajo alguien tararea muy bajito una canción dirigida a la dragona."
+   "id": "el-aliento-helado-4-opcion-a-la-elfa-le-han-gustado",
+   "descripcion": "A la elfa le han gustado."
   },
   {
-   "id": "el-aliento-helado-4-opcion-ir-a-por-lo-que-brilla-en-el-nido-del-ala-derecha",
-   "descripcion": "Ir a por lo que brilla en el nido del ala derecha."
+   "id": "el-aliento-helado-4-opcion-a-la-elfa-le-han-dolido-los-oidos",
+   "descripcion": "A la elfa le han dolido los oídos."
   },
   {
-   "id": "el-aliento-helado-4-gancho-ala-73144218",
-   "descripcion": "En la gran articulación del ala derecha se ve un nido de trapos y plumas rojas, el del pájaro que tumbasteis, y dentro algo brilla a cada sacudida."
+   "id": "el-aliento-helado-4-escena-dama-ripio",
+   "descripcion": "La elfa abre un ojo. «He oído rimar mejor a los percebes». Aun así, los tararea, cambia tres palabras y frunce el ceño. La necesidad aprieta: os pide que lo intente otro, con más corazón."
   },
   {
-   "id": "el-aliento-helado-4-gancho-atado-3a4d5a39",
-   "descripcion": "Desde la punta de la proa, bajo el hueso largo por donde corría la cadena, llega una voz muy tranquila que pide que alguien le corte las cuerdas."
+   "id": "el-aliento-helado-4-opcion-dejarla-con-sus-palabras",
+   "descripcion": "Dejarla con sus palabras."
   },
   {
-   "id": "el-aliento-helado-4-gancho-atado-2ad04c66",
-   "descripcion": "Allá en la proa, bajo el hueso largo, se agita un bulto atado que antes tapaba la cadena, y el viento os trae una voz que pide ayuda."
+   "id": "el-aliento-helado-4-escena-dama-versos2",
+   "descripcion": "El segundo poeta mira a la dragona, que vuela encadenada delante de la nave, y se le quita de golpe la risa. Baja la voz, se arrodilla junto a la lona y empieza a hablar despacio, como quien le canta a un niño."
   },
   {
-   "id": "el-aliento-helado-4-opcion-decirle-que-se-ha-dado-con-su-escondite-del-tubo-de-popa",
-   "descripcion": "Decirle que se ha dado con su escondite del tubo de popa."
+   "id": "el-aliento-helado-4-opcion-estos-si-le-han-gustado",
+   "descripcion": "Estos sí le han gustado."
   },
   {
-   "id": "el-aliento-helado-4-escena-atado-escondite",
-   "descripcion": "Al oír hablar del paño negro, la capucha se queda muy quieta. «Así que ya habéis visto lo mío. Entonces sabéis que no miento». Suelta una daga que escondía en la manga y la deja caer al vacío. «Lo que no cupo en el tubo va en el forro, bajo el brazo izquierdo». Hay ocho monedas corrientes. Las cogéis, cortáis las cuerdas y él salta a la primera copa de pino."
+   "id": "el-aliento-helado-4-opcion-tampoco-le-convencen",
+   "descripcion": "Tampoco le convencen."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-dama-poco",
+   "descripcion": "La elfa repite los versos muy bajito y, esta vez, delante de la nave, la dragona responde con un resoplido manso. «Servirá». Os deja en la mano tres monedas de su casa, ni una más, y sigue cantando bajo la lona."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-dama-gratitud",
+   "descripcion": "La elfa canta la nana entera y, delante de la nave, el aleteo de la dragona se vuelve lento y manso. «Habéis puesto lo que me faltaba. Pedid una sola cosa». Os muestra la bolsita de seda, el broche de plata que le cierra la capa y las yemas de sus dedos, que brillan como estrellas."
   }
  ]
 }

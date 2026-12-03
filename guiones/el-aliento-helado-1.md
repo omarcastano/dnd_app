@@ -1582,32 +1582,32 @@ Aparece en: `casa`, `mesa-tormund`, `habitacion`, `llave-silencio`, `llave-tras-
 #### `tobias.sollozo` — Dos cuchillos temblando (PNJ: tobias-el-asustadizo)
 > Empujáis la puerta de la despensa. Entre los sacos hay un muchacho flaco, con delantal manchado y un cuchillo en cada mano. El carnicero lo mandó esta mañana a comprarle carne salada a Tormund. Huyó de los lobos, se coló en la casa, vio unas patas en las vigas y se encerró aquí. No sabe que la tarántula ha muerto, y os apunta temblando.
 
-**Para el máster:** Calmarlo: d20, 10 o más. Entrar a la fuerza: pierde 1 de vida quien entre. Si lo calman, paga 1 moneda por escolta o da su cuchillo (+1 de daño en el primer ataque del próximo combate). Si ya registraron la casa a golpes, siguió callado bajo los sacos.
+**Para el máster:** Calmarlo: un jugador cuenta un chiste de verdad; si el máster se ríe, o al menos sonríe, Tobías baja los cuchillos. Entrar a la fuerza: pierde 1 de vida quien entre. Si lo calman, paga 1 moneda por escolta o da su cuchillo (+1 de daño en el primer ataque del próximo combate). Si ya registraron la casa a golpes, siguió callado bajo los sacos.
 
 **Pregunta:** ¿Cómo lo tratáis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Le hablamos despacio desde la puerta, con las armas guardadas | `calma` | siempre | Un héroe tira 1d20. |
+| Le contamos un chiste desde la puerta para que se le pase el susto | `calma` | siempre | Un jugador cuenta un chiste en la mesa; decide el máster. |
 | Entramos de golpe y le quitamos los cuchillos | `fuerza` | siempre |  |
 | Cerramos la puerta de la despensa y lo dejamos tranquilo | `cerrar` | siempre |  |
 
-#### `tobias.calma` — Voz de cuna
-> Os agacháis para no parecer grandes y le habláis del carnicero, de la lumbre, de la sopa caliente que habrá en la taberna. Él parpadea deprisa. Las puntas de los cuchillos suben, bajan, vuelven a subir. Un solo gesto brusco y se os echa encima.
+#### `tobias.calma` — Un chiste en la despensa
+> Os sentáis en el suelo, lejos de sus cuchillos, y uno carraspea. Tobías os mira por encima de los sacos, con los ojos llenos de lágrimas y las hojas temblando. Dice que su madre siempre le contaba un chiste cuando había tormenta. Se hace un silencio muy largo. Es vuestro turno, y más vale que sea bueno.
 
-**Para el máster:** Un héroe tira 1d20: 10 o más lo calma.
+**Para el máster:** El jugador cuenta el chiste. Si el máster se ríe o sonríe, sale bien. No hay tirada.
 
-**Pregunta:** ¿Qué sale en el dado?
+**Pregunta:** ¿Se ha reído?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Sacamos 10 o más | `trato` | siempre |  |
-| Sacamos 9 o menos | `panico` | siempre |  |
+| Sí: se le escapa la risa | `trato` | siempre |  |
+| No: se queda mirándonos muy serio | `panico` | siempre |  |
 
 #### `tobias.panico` — Cuchilladas a ciegas
-> Alguien estornuda. Tobías chilla y reparte tajos al aire con los ojos cerrados; uno encuentra un brazo. Después se encoge otra vez detrás de los sacos, llorando y pidiendo perdón. Entre hipos murmura que lleva sin comer desde que se metió ahí dentro.
+> Tobías no se ríe. Hace un puchero, grita que así no eran los chistes de su madre y reparte tajos al aire con los ojos cerrados; uno encuentra un brazo. Después se encoge otra vez detrás de los sacos, hipando. Entre sollozo y sollozo murmura que lleva sin comer desde que se metió ahí dentro.
 
-**Para el máster:** Quien estaba más cerca pierde 1 de vida. Con 1 comida se calma sin tirar.
+**Para el máster:** Quien estaba más cerca pierde 1 de vida. Con 1 comida se calma.
 
 **Pregunta:** ¿Qué hacéis?
 

@@ -1,164 +1,20 @@
 {
  "mapas": [
   {
-   "id": "el-aliento-helado-1-gancho-arcon-27d43b45",
-   "descripcion": "En la playa, junto a los arbustos, sigue el arcón cerrado. El viento le ha barrido la nieve de la tapa y se adivina algo grabado en la madera."
+   "id": "el-aliento-helado-1-opcion-contarle-un-chiste-desde-la-puerta-para-que-se-le-pase-el-susto",
+   "descripcion": "Contarle un chiste desde la puerta para que se le pase el susto."
   },
   {
-   "id": "el-aliento-helado-1-opcion-ir-al-cobertizo-de-los-barriles-a-ver-quien-pide-ayuda",
-   "descripcion": "Ir al cobertizo de los barriles a ver quién pide ayuda."
+   "id": "el-aliento-helado-1-pregunta-se-ha-reido",
+   "descripcion": "¿Se ha reído?"
   },
   {
-   "id": "el-aliento-helado-1-gancho-prisionero-119d4a8a",
-   "descripcion": "Del cobertizo de los barriles, en el costado oeste del almacén, llegan golpes sordos y una voz ronca que suplica que alguien levante una tapa."
+   "id": "el-aliento-helado-1-opcion-el-chiste-le-ha-hecho-reir",
+   "descripcion": "El chiste le ha hecho reír."
   },
   {
-   "id": "el-aliento-helado-1-escena-prisionero-barril",
-   "descripcion": "Seguís los golpes hasta un barril con la tapa clavada. Por el agujero del tapón asoma un ojo. Dentro está Fortunato, un trilero de camino, que acaba de escupir la mordaza. Esta tarde pidió lumbre en el almacén, retó al diablillo a los tres vasos y le ganó tres veces seguidas. El diablillo no sabe perder: pensaban mandarlo al faro en la barca, como un tonel más. Ofrece una moneda por salir."
-  },
-  {
-   "id": "el-aliento-helado-1-pregunta-que-haceis-con-el-barril",
-   "descripcion": "¿Qué hacéis con el barril?"
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-arrancar-los-clavos-y-sacar-al-prisionero",
-   "descripcion": "Arrancar los clavos y sacar al prisionero."
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-dejar-la-tapa-puesta-de-momento",
-   "descripcion": "Dejar la tapa puesta de momento."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-prisionero-libre",
-   "descripcion": "Salta la tapa y sale un enano de piel verde, entumecido, abrazado a una chistera aplastada. El diablillo le quitó la bolsa, pero no miró en el forro del sombrero. De allí saca la moneda prometida. Antes de soltarla mueve los dedos, planta tres vasos de cuero sobre un barril y os mira. «Necesito saber si aún me obedecen. ¿Os la jugáis?»."
-  },
-  {
-   "id": "el-aliento-helado-1-pregunta-como-cobrais-el-rescate",
-   "descripcion": "¿Cómo cobráis el rescate?"
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-coger-la-moneda-del-rescate-y-no-jugar",
-   "descripcion": "Coger la moneda del rescate y no jugar."
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-jugarse-la-moneda-del-rescate-a-doble-o-nada",
-   "descripcion": "Jugarse la moneda del rescate a doble o nada."
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-cobrar-dejarle-hacer-una-partida-de-muestra-y-vigilar-sus-mangas",
-   "descripcion": "Cobrar, dejarle hacer una partida de muestra y vigilar sus mangas."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-prisionero-cobro",
-   "descripcion": "Alargáis la mano sin mirar los vasos. Fortunato suspira, os pone la moneda en la palma y guarda sus trastos. «Gente seria. Qué pena». Se cala la chistera y echa a andar hacia el sendero del sur, jurando que no vuelve a pedir lumbre donde huela a azufre."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-prisionero-doble",
-   "descripcion": "Fortunato enseña la bolita, la tapa y empieza a cruzar los vasos sobre el barril. Al principio los dedos van torpes, azules de frío. Luego entran en calor y ya no hay quien los siga: izquierda, centro, derecha, una vuelta en el aire. Se detiene con las manos abiertas. «Uno de los tres»."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-prisionero-doble-gana",
-   "descripcion": "Señaláis el vaso del centro. Ahí está la bolita. Fortunato la mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge los vasos antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy»."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-prisionero-doble-pierde",
-   "descripcion": "Señaláis el vaso de la derecha. Vacío. La bolita aparece en el de la izquierda, que juraríais que ni había tocado. Fortunato besa su moneda y la devuelve al forro. «Pues sí que me obedecen». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-prisionero-mangas",
-   "descripcion": "Con la moneda ya a buen recaudo, el enano cruza los vasos con una gracia endiablada. No miráis la bolita: miráis sus muñecas, el borde de las mangas, el hueco entre los dedos. Él habla sin parar, se queja del frío, os pregunta por la familia. Quiere que apartéis la vista un solo instante."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-prisionero-pillado",
-   "descripcion": "Le atrapáis la muñeca a medio camino de vuestro zurrón. De la manga caen la bolita y un mendrugo que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con otra moneda y se escabulle hacia el sendero del sur."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-prisionero-burlados",
-   "descripcion": "Veis cada vaso, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su zurrón y falta comida. Al menos la moneda del rescate sigue en su sitio."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-prisionero-tapado",
-   "descripcion": "Os apartáis del barril. Dentro, la voz pasa de las súplicas a las ofertas y de las ofertas a los insultos, y vuelve a las súplicas. La tapa sigue bien clavada y el prisionero no va a irse a ninguna parte. Volvéis sobre vuestros pasos."
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-ir-al-muelle-de-atras-a-bajar-el-cofre-que-cuelga-de-la-grua",
-   "descripcion": "Ir al muelle de atrás a bajar el cofre que cuelga de la grúa."
-  },
-  {
-   "id": "el-aliento-helado-1-gancho-cofre-grua-9d008901",
-   "descripcion": "Detrás del almacén, la grúa cruje sobre el agua azul. De su brazo cuelga un cofre envuelto en redes, izado donde nadie pueda alcanzarlo sin trabajo."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-cofre-grua-soga",
-   "descripcion": "Llegáis al muelle de atrás. El cofre se balancea en su red escarchada, y entre las mallas brilla una moneda suelta. Los de hueso lo izaron para que ningún dedo largo llegara a él. La soga baja de la grúa hasta las tablas, junto al rollo de cuerda, tiesa de hielo. Debajo del cofre no hay madera: solo la corriente."
-  },
-  {
-   "id": "el-aliento-helado-1-pregunta-como-lo-bajais",
-   "descripcion": "¿Cómo lo bajáis?"
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-soltar-la-soga-poco-a-poco-sujetandola-entre-todos",
-   "descripcion": "Soltar la soga poco a poco, sujetándola entre todos."
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-cortar-la-soga-de-un-tajo-y-pescar-el-cofre",
-   "descripcion": "Cortar la soga de un tajo y pescar el cofre."
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-dejar-el-cofre-colgado-de-momento",
-   "descripcion": "Dejar el cofre colgado de momento."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-cofre-grua-tiento",
-   "descripcion": "Desatáis el nudo y la soga cobra vida. La grúa gira un poco, el cofre pesa mucho más de lo que parecía y el hielo hace que la cuerda resbale entre los guantes. Alguien tiene que ir guiando el brazo mientras los demás ceden, palmo a palmo, sin un solo tirón."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-cofre-grua-suave",
-   "descripcion": "El cofre se posa en las tablas sin un ruido. Rasgáis la red, cazáis la moneda antes de que ruede entre las rendijas y hacéis saltar el cierre, medio comido por la sal. Quien lo colgó allí arriba confiaba demasiado en su grúa."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-cofre-grua-tiron",
-   "descripcion": "La cuerda se escapa de golpe y arranca piel por donde pasa. El cofre se estrella contra el borde del muelle, rebota y por poco acaba en el agua: lo agarráis por un asa. La moneda de la red no tiene tanta suerte y se hunde en la corriente, girando."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-cofre-grua-tajo",
-   "descripcion": "Un tajo y la soga restalla. El cofre cae como una piedra, levanta una columna de espuma y se queda flotando a medias, enredado en su red, golpeando los pilotes. Alguien se tumba sobre las tablas, mete medio cuerpo en el agua helada y lo saca a pulso. La moneda ya no está entre las mallas."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-cofre-grua-colgado",
-   "descripcion": "Miráis la soga helada, el cofre y el agua de debajo, y preferís pensarlo mejor. La grúa sigue crujiendo y la red se mece despacio con el viento. Nadie más va a venir a bajarlo por vosotros. Volvéis sobre vuestros pasos."
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-ir-al-patio-de-tierra-a-ver-quien-llama-a-la-puerta-trasera",
-   "descripcion": "Ir al patio de tierra a ver quién llama a la puerta trasera."
-  },
-  {
-   "id": "el-aliento-helado-1-gancho-marena-7d7a2bdb",
-   "descripcion": "En el patio de tierra de detrás de la casa, alguien llama con los nudillos a la puerta trasera y pregunta en voz baja si la bestia ya ha muerto."
-  },
-  {
-   "id": "el-aliento-helado-1-gancho-marena-043d49f5",
-   "descripcion": "Abajo, en el patio de tierra, una figura cargada con una mochila enorme llama con los nudillos a la puerta trasera de la casa y espera respuesta."
-  },
-  {
-   "id": "el-aliento-helado-1-pregunta-que-tratais-con-ella",
-   "descripcion": "¿Qué tratáis con ella?"
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-contarle-lo-del-gorro-de-tormund-y-el-circulo-quemado-a-cambio-de-una-moneda",
-   "descripcion": "Contarle lo del gorro de Tormund y el círculo quemado, a cambio de una moneda."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-marena-noticia",
-   "descripcion": "Le habláis del gorro con el pez bordado, de la nieve derretida en un círculo negro y de los talones arrastrados. Marena no pregunta nada más: aprieta los labios y mira al cielo. De la bolsa del pasaje saca una moneda. «Me habéis ahorrado esperar a un hombre que no vuelve». Se carga la mochila y baja por la pasarela curva."
-  },
-  {
-   "id": "el-aliento-helado-1-gancho-tobias-9c991f85",
-   "descripcion": "En la despensa de la casa, detrás de su puerta cerrada, algo remueve los sacos y se le escapa un sollozo que intenta tragarse."
-  },
-  {
-   "id": "el-aliento-helado-1-gancho-dibujo-78222883",
-   "descripcion": "En la habitación de Tormund, la cabecera de la cama de la manta azul está llena de arañazos demasiado ordenados para ser casuales."
+   "id": "el-aliento-helado-1-opcion-el-chiste-no-le-ha-hecho-ninguna-gracia",
+   "descripcion": "El chiste no le ha hecho ninguna gracia."
   }
  ]
 }

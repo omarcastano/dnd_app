@@ -6,7 +6,7 @@
 
 **Objetivo:** Llegar en la barca de Tormund al cabo del faro, tomar el muelle de la Hermandad en el barco partido, subir el acantilado hasta la casa del faro, rescatar a Tormund de la Parca y apagar la llama azul que guía a la dragona hasta la costa.
 
-**Cómo es el mapa:** Cabo del faro visto desde arriba. Al este, el mar azul con rocas y un barco grande partido en dos: la popa al norte (timón y escotilla con escalera a la bodega) y la proa al sur, acabada en punta; entre las dos mitades flotan tablas rotas. Al sur, junto a la entrada, la roca grande y redondeada: parece no tener nada y desde ella no se sube. La barca no puede acercarse al acantilado, así que el único camino es: el mástil caído que sale de la proa hacia el noroeste, su cruce con el palo largo que viene de la popa, la roca alargada en mitad del canal, el borde del acantilado (muescas), la cornisa de musgo pegada a la pared este de la casa (ciega: solo se oye lo de dentro) hacia el sur, la esquina sureste y el camino de piedra clara hacia el oeste hasta la escalera de madera recta del suroeste. Al norte de la cornisa, entre las peñas, un paso de tierra clara que no lleva a ninguna parte. La escalera de madera sube a un rellano de tablas; unos peldaños bajan a la estancia de tablas (barriles, cajas, sacos y lona azul), con la puerta de la cocina al este. Cocina: hogar redondo de piedra en la esquina noroeste y mesa redonda; al norte, por un hueco, un almacén pequeño (dos barriles, un tablón, un banco, una alfombra parda y una piedra grande). Desde el rellano, la escalera de piedra sube abrazada a la torre redonda y reaparece arriba a la izquierda (las últimas escaleras), que desembocan en lo alto del faro: sala redonda con muro de piedra, suelo de ladrillo, cuatro camas, cajas y barriles, y en el centro la gran rueda de hierro con la llama azul. Además hay otra roca grande al norte, pegada a la popa, donde está encadenado un corsario con su cofre, y al este de la torre una tarima de madera con un torno del que cuelga encadenado un arcón de farero. En el camino del sur hay unos tablones caídos, y en el rincón de abajo de la cocina, unos sacos. Estos sitios solo cuentan en eventos opcionales.
+**Cómo es el mapa:** Cabo del faro visto desde arriba. Al este, el mar azul con rocas y un barco grande partido en dos: la popa al norte (timón y escotilla con escalera a la bodega) y la proa al sur, acabada en punta; entre las dos mitades flotan tablas rotas. Al sur, junto a la entrada, la roca grande y redondeada: parece no tener nada y desde ella no se sube. La barca no puede acercarse al acantilado, así que el único camino es: el mástil caído que sale de la proa hacia el noroeste, su cruce con el palo largo que viene de la popa, la roca alargada en mitad del canal, el borde del acantilado (muescas), la cornisa de musgo pegada a la pared este de la casa (ciega: solo se oye lo de dentro) hacia el sur, la esquina sureste y el camino de piedra clara hacia el oeste hasta la escalera de madera recta del suroeste. Al norte de la cornisa, entre las peñas, un paso de tierra clara que no lleva a ninguna parte. La escalera de madera sube a un rellano de tablas; unos peldaños bajan a la estancia de tablas (barriles, cajas, sacos y lona azul), con la puerta de la cocina al este. Cocina: hogar redondo de piedra en la esquina noroeste y mesa redonda; al norte, por un hueco, un almacén pequeño (dos barriles, un tablón, un banco, una alfombra parda y una piedra grande). Desde el rellano, la escalera de piedra sube abrazada a la torre redonda y reaparece arriba a la izquierda (las últimas escaleras), que desembocan en lo alto del faro: sala redonda con muro de piedra, suelo de ladrillo, cuatro camas, cajas y barriles, y en el centro la gran rueda de hierro con la llama azul. Además hay otra roca grande al norte, pegada a la popa, donde un corsario sentado sobre su cofre reta a gritos a quien pase, y al este de la torre una tarima de madera con un torno del que cuelga encadenado un arcón de farero. Por el camino del sur huye un zorro con tres bolsas, y en el rincón de abajo de la cocina hay un cocinero metido en un saco. Estos sitios solo cuentan en eventos opcionales.
 
 **Escena inicial:** `llegada` · **Escenas:** 50 · **Combates:** 4 escenas de combate (cada camino pasa por 4)
 
@@ -35,9 +35,9 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 - **La Parca** (enemigo): Guardiana de la llama azul que el Hechicero dejó en el faro. *Cómo interpretarlo:* Voz seca y hueca, lenta y solemne; no se aparta de la llama si no la obligan. *Qué sabe:* Que su señor necesita la luz para traer a la dragona hasta la costa.
 - **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No se le ve: al apagarse la llama solo se oye su carcajada seca y hueca. *Qué sabe:* Desde que se apaga el faro, sabe quiénes son los héroes.
 - **Velgrima** (víctima): Dragona blanca de los glaciares, encadenada con hielo azul a la voluntad del Hechicero. *Cómo interpretarlo:* Solo se oye su rugido lejano cuando se apaga la llama (y se la ve a lo lejos desde lo alto del faro). *Qué sabe:* El grabado de la rueda muestra a una figura con máscara de calavera que la sujeta con una cadena al cuello.
-- **Barbanegra** (PNJ): Corsario dueño del barco partido. Se negó a cargar aceite para la Hermandad, y el gato lo encadenó a la roca grande del norte junto a su cofre hasta que le enseñara a abrirlo. *Cómo interpretarlo:* Medio helado, pero bravucón: se ríe y canturrea para no dormirse. Paga sus deudas de mala gana, pero las paga. *Qué sabe:* Hace tres noches vio un círculo negro en lo alto del faro, y desde entonces oye toser a un viejo allí arriba. Sabe abrir su cofre.
-- **Rufo** (PNJ): Zorro contrabandista que subió a vender queso a la casa, se llevó tres bolsas del hermano de la armadura negra y, al huir, quedó atrapado bajo unos tablones del camino, donde el engendro no alcanzaba. *Cómo interpretarlo:* Susurra, sonríe de lado e intenta vender algo hasta con la pata atrapada. Cumple lo pactado, con mucho dolor. *Qué sabe:* Que el de la armadura negra marca sus bolsas con carteles y pone trampas en las falsas.
-- **Ramiro** (PNJ): Cocinero del barco partido, al que la Hermandad se llevó a la casa del faro para guisar. Los hermanos lo ataron y amordazaron detrás de los sacos porque su guiso picaba demasiado. *Cómo interpretarlo:* Gruñón y orgulloso. Primero grita que salgan de su cocina; cuando entiende quién ha caído, cambia de tono. *Qué sabe:* Dónde esconde Grom sus monedas: bajo la piedra del hogar, debajo de las brasas.
+- **Barbanegra** (PNJ): Corsario dueño del barco partido. La Hermandad lo echó a la roca grande del norte para cargar el aceite en su barco; no se mueve de allí sin su venganza. *Cómo interpretarlo:* Vozarrón, teatral, orgulloso de su lengua. Respeta a quien le contesta con gracia. *Qué sabe:* Hace tres noches vio un círculo negro en lo alto del faro, y desde entonces oye toser a un viejo.
+- **Rufo** (PNJ): Zorro contrabandista que subió a vender queso a la casa y, aprovechando el jaleo, huye con tres bolsas del hermano de la armadura negra. *Cómo interpretarlo:* Susurra deprisa, mira por encima del hombro y regatea hasta corriendo. *Qué sabe:* El de la armadura negra marca sus bolsas con carteles y pone trampas en las falsas.
+- **Ramiro** (PNJ): Cocinero del barco partido, traído a guisar para los hermanos. Al empezar la pelea se metió en un saco de harina y no se fía de nadie. *Cómo interpretarlo:* Muy deprisa, con el cucharón en alto. Adora los trabalenguas. *Qué sabe:* Grom escondía sus ahorros en el saco de la harina.
 
 ## Diagrama
 
@@ -1239,141 +1239,137 @@ Llegan desde: `mastil`
 |---|---|---|---|
 | `roca` | 2 | oculto | Encajado en una hendidura, en la punta de la roca grande del sur |
 | `bodega` | 3 | oculto | Bajo una lona, tras el último tonel de la bodega de la popa |
-| `corsario` | 2 | a la vista | El cofre encadenado junto al corsario, en la roca grande del norte |
+| `corsario` | 2 | a la vista | El cofre sobre el que se sienta el capitán, en la roca grande del norte |
 | `torno` | 3 | a la vista | El arcón de farero encadenado al torno de la tarima, a la derecha de la torre |
 
 ## Eventos opcionales
 
 Cuelgan de las escenas que indican como una opción más y al acabar devuelven al grupo a esa escena.
 
-### 💪 `corsario` — El corsario encadenado
+### 🗯️ `corsario` — El duelo del capitán
 
-Aparece en: `pecio-combate`, `bodega-tras`, `mastil`, `roca` · Condición: si `muelle` · Opción: «Vamos en la barca hasta la roca grande del norte, junto a la mitad del timón, a ver quién pide auxilio» · Posición: x 72 %, y 5 % · Empieza en `arrimar`
+Aparece en: `pecio-combate`, `bodega-tras`, `mastil`, `roca` · Condición: si `muelle` · Opción: «Vamos en la barca hasta la roca grande del norte a ver quién grita» · Posición: x 72 %, y 5 % · Empieza en `arrimar`
 
-**Gancho (se lee antes de la opción):** Desde la roca grande del norte, junto a la mitad del timón, llega una voz ronca que pide auxilio y un golpeteo de cadena contra la piedra.
+**Gancho (se lee antes de la opción):** Desde la roca grande del norte, junto a la mitad del timón, un vozarrón insulta a las olas con muchísima imaginación y reta a cualquiera a contestarle.
 
-- Desde `roca`: El viento os trae desde el norte, más allá de las dos mitades del barco, una voz ronca que pide auxilio y un ruido de cadenas.
-#### `corsario.arrimar` — El corsario encadenado (PNJ: barbanegra-el-corsario)
-> Volvéis a la barca y la arrimáis a la roca de donde sale la voz. Un hombre de barba negra larguísima, azul de frío, tiene el tobillo y las asas de un cofre presos en la misma cadena, clavada a la piedra. «Ese barco partido era mío. Me negué a cargarles el aceite, y el gato me dejó aquí, con la marea subiendo, hasta que le enseñe a abrir mi cofre. Arrancad la argolla y hablamos de él.»
+- Desde `roca`: El viento os trae desde el norte, más allá de las dos mitades del barco, un vozarrón que insulta a las olas con muchísima imaginación.
+#### `corsario.arrimar` — El capitán sin barco (PNJ: barbanegra-el-corsario)
+> Arrimáis la barca a la roca. Un hombre de barba negra larguísima está sentado a horcajadas sobre un cofre, lanzando pullas a gritos contra las dos mitades del barco. «Era mío. Los del hueso me echaron a mi propia roca para meter su aceite. Mi tripulación se ganaba el pan con la lengua. ¿Queréis lo que guardo? Dejadme mudo».
 
-**Para el máster:** Barbanegra no ataca. Arrancar la argolla: tirada d20 de fuerza, 12 o más.
+**Para el máster:** Duelo de pullas: el máster lanza tres, como un viejo marino; un jugador contesta cada una. Sin tiradas: si dos de las tres respuestas hacen reír a la mesa, gana. Ideas: «Peleas como una red vieja, llena de agujeros», «He visto remos con más cabeza que tú», «Hueles a bodega cerrada». Nada de groserías.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Tiramos todos de la cadena para arrancar la argolla de la roca | `tiron` | siempre |  |
-| Le prometemos volver y nos apartamos de la roca | `apartarse` | siempre |  |
+| Uno de nosotros acepta el duelo de pullas | `duelo` | siempre | Un jugador contra el máster, tres pullas. |
+| Le dejamos gritando y volvemos a la barca | `apartarse` | siempre |  |
 
-#### `corsario.apartarse` — Con la marea en los talones
-> Le prometéis volver y empujáis la roca con el remo. El corsario mira el agua, mira su cadena y se arrebuja en lo que le queda de camisa. «Aquí estaré, qué remedio. Pero no tardéis, que la marea no tiene palabra.» Volvéis por donde habéis venido.
+#### `corsario.apartarse` — Otro día
+> Empujáis la roca con el remo. El capitán se pone de pie sobre el cofre y os despide con un catálogo entero de ofensas marineras, muy bien ordenadas. «¡Huid, huid, lengua de trapo! Aquí estaré cuando se os ocurra algo que contestar». Volvéis por donde habéis venido.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-#### `corsario.tiron` — A la de tres
-> Os repartís la cadena entre todos y apoyáis los pies en la piedra mojada. El corsario cuenta hasta tres a su manera, empezando por el dos. La argolla, roja de óxido, gime y se mueve apenas un dedo mientras una ola os cubre hasta las rodillas.
+#### `corsario.duelo` — Tres pullas
+> El capitán se remanga, se planta con las piernas abiertas sobre la roca mojada y se aclara la garganta. Mira a vuestro campeón de arriba abajo, buscando por dónde empezar. Las olas parecen callarse para escuchar. La primera pulla sale disparada como una piedra, y detrás ya vienen las otras dos.
 
-**Para el máster:** El que tira en cabeza hace una tirada d20.
+**Para el máster:** Lanzad las tres pullas. Gana quien consiga dos respuestas que hagan reír a la mesa.
 
-**Pregunta:** ¿Qué habéis sacado en la tirada?
+**Pregunta:** ¿Quién ha ganado el duelo?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Sacamos 12 o más | `libre` | siempre |  |
-| Sacamos 11 o menos | `atascada` | siempre |  |
+| Le hemos dejado sin palabras | `libre` | siempre |  |
+| Nos ha dejado sin palabras | `derrota` | siempre |  |
 
-#### `corsario.atascada` — La argolla aguanta
-> La cadena se os escurre entre los dedos y quien iba delante cae de espaldas contra la roca. El agua ya moja las botas del corsario. «Queda hacer palanca con un remo», gruñe, tiritando. «Os vais a dejar las manos, pero esa argolla saldrá.»
+#### `corsario.derrota` — Remojón de cortesía
+> El capitán remata con una pulla tan redonda que vuestro campeón se queda con la boca abierta. Para celebrarlo, le planta una bota en el pecho y lo manda al agua helada. Luego se sienta otra vez sobre su cofre, muy satisfecho. «Con algo de comer en el estómago, quizá me sienta generoso».
 
-**Para el máster:** Quien tiraba en cabeza pierde 1 de vida.
+**Para el máster:** Quien hizo el duelo pierde 1 de vida.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Hacemos palanca con un remo, aunque la roca nos destroce las manos | `palanca` | siempre | Uno de ellos pierde 2 de vida y la argolla salta. |
-| Nos rendimos y lo dejamos encadenado | `rendirse` | siempre |  |
-
-#### `corsario.palanca` — A fuerza de remo
-> Encajáis el remo en la argolla y empujáis con todo el cuerpo. La madera cruje, la piedra os abre los nudillos y una ola casi os arranca de la roca. Al tercer empujón, cuando ya no sentís los dedos, el hierro podrido se parte en dos.
-
-**Para el máster:** Quien hace palanca pierde 2 de vida.
-
-**Sigue →** `libre`
-
-#### `corsario.rendirse` — Hasta aquí
-> Soltáis la cadena y miráis al suelo. El corsario no suplica: se sube como puede a lo alto de su cofre, para ganarle un palmo a la marea, y os da la espalda. «Peores noches he pasado. Largo de mi roca.» Volvéis por donde habéis venido.
-
-↩ **Vuelve** a la escena de la que salieron.
+| Le damos algo de comer o de beber a cambio del cofre | `libre` | siempre | Gastan 1 comida o 1 bebida. Solo si la tienen. |
+| Le dejamos con su victoria y nos vamos | `adios` | siempre |  |
 
 #### `corsario.libre` — El cofre del capitán (abre el cofre `corsario`)
-> La argolla salta y el corsario se frota el tobillo. Aprieta a la vez dos herrajes del cofre y la tapa cede. «El gato no habría dado con eso en cien años. Os lo habéis ganado. Aún me falta algo: la botella de ron que perdí entre las tablas rotas. Sin ella no entro en calor, y la pago en oro.»
+> El capitán mastica el silencio un buen rato y luego suelta una carcajada que espanta a las gaviotas. Se levanta del cofre, aprieta a la vez dos herrajes y la tapa cede. «Trato es trato. Y aún me falta algo: la botella de ron que perdí entre las tablas rotas. El que me la traiga cobra en plata».
 
 **Para el máster:** Cofre (nivel 2): abridlo ahora en la pestaña Cofres («Gris mediano»).
 
-**Pregunta:** ¿Le buscáis la botella?
+**Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Buscamos su botella de ron entre las tablas rotas que flotan entre las dos mitades del barco | `buscar` | siempre | Tirada d20: con 11 o más la encuentran. Si no, quien busca cae al agua y pierde 1 de vida. |
-| Lo llevamos hasta su barco y seguimos a lo nuestro | `adios` | siempre |  |
+| Buscamos su botella entre las tablas que flotan entre las dos mitades del barco | `buscar` | siempre | Tirada d20: 11 o más la encuentran. Si no, quien busca pierde 1 de vida. |
+| Nos despedimos y volvemos a lo nuestro | `adios` | siempre |  |
 
 #### `corsario.buscar` — Entre las tablas
-> Con el corsario encogido en la popa de vuestra barca, remáis hasta el hueco entre las dos mitades del barco. Las tablas rotas suben y bajan, chocan unas con otras y esconden cuerdas, astillas y espuma. Uno de vosotros se tumba en la punta de la barca y mete los brazos en el agua helada, tanteando por debajo de la madera.
+> Remáis hasta el hueco entre las dos mitades del barco. Las tablas rotas suben y bajan, chocan unas con otras y esconden cuerdas, astillas y espuma. Uno de vosotros se tumba en la punta de la barca y mete los brazos en el agua helada, tanteando por debajo de la madera.
 
 **Para el máster:** Quien busca tira un d20.
 
-**Pregunta:** ¿Qué habéis sacado en la tirada?
+**Pregunta:** ¿Qué dice el dado?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
 | Sacamos 11 o más | `ron` | siempre |  |
 | Sacamos 10 o menos | `chapuzon` | siempre |  |
 
-#### `corsario.ron` — Oro pirata (+2 monedas)
-> Los dedos tropiezan con una cuerda y, al final, una botella lacrada. El corsario la abraza como a un hijo y saca de la faja dos monedas. «Me quedo en mi barco: ya no hay gato que me eche. Y oíd: hace tres noches vi un círculo negro en lo alto del faro, y desde entonces allí arriba tose un viejo.» Volvéis por donde habéis venido.
+#### `corsario.ron` — Plata de capitán (+2 monedas)
+> Los dedos tropiezan con una cuerda y, al final, una botella lacrada. El capitán la abraza como a un hijo y saca de la faja dos monedas. Luego baja la voz. «Y oíd: hace tres noches vi un círculo negro en lo alto del faro, y desde entonces allí arriba tose un viejo». Volvéis por donde habéis venido.
 
-**Para el máster:** Ganan 2 monedas (se reparten al que menos tiene). El viejo es Tormund.
+**Para el máster:** Ganan 2 monedas (al que menos tiene). El viejo es Tormund.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
 #### `corsario.chapuzon` — Al agua
-> La tabla en la que os apoyáis se da la vuelta y quien buscaba acaba en el agua helada. De la botella, ni rastro. El corsario os ayuda a subir a la barca y se ríe hasta toser. «¡El mar se la queda! Dejadme en mi barco, que algo habrá allí para entrar en calor.» Después volvéis por donde habéis venido.
+> La tabla en la que os apoyáis se da la vuelta y quien buscaba acaba en el agua helada. De la botella, ni rastro. A lo lejos, el capitán os grita que hasta para ahogaros sois torpes. Subís al compañero a la barca, tiritando, y volvéis por donde habéis venido.
 
 **Para el máster:** Quien buscaba pierde 1 de vida. No hay monedas.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-#### `corsario.adios` — De vuelta a bordo
-> Cargáis al corsario en la barca y lo dejáis en la mitad del timón, la que fue suya. Se envuelve en una vela rota, acaricia la madera y os saluda con la mano. «Si veis a la de la guadaña, no le deis recuerdos.» Luego volvéis por donde habéis venido.
+#### `corsario.adios` — Hasta la vista
+> Soltáis la barca de la roca y remáis de vuelta por donde habéis venido. A vuestra espalda, el capitán se pone en pie sobre la piedra y os grita que sois los peores marineros que ha visto en su vida, y que ojalá volváis vivos para contárselo.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-### 🤝 `zorro` — Las tres bolsas del zorro
+### 🤝 `zorro` — Las tres bolsas del ladrón
 
-Aparece en: `engendro`, `guarida` · Condición: siempre · Opción: «Vamos a los tablones caídos del camino del sur, a ver quién nos hace señas» · Posición: x 36 %, y 96 % · Empieza en `atrapado`
+Aparece en: `engendro`, `guarida` · Condición: siempre · Opción: «Vamos al camino del sur a ver quién corre con tanta prisa» · Posición: x 36 %, y 96 % · Empieza en `pillado`
 
-**Gancho (se lee antes de la opción):** Junto al camino de piedra, de debajo de unos tablones caídos, sale un «psst» muy bajito y una pata peluda que os hace señas.
+**Gancho (se lee antes de la opción):** Por el camino de piedra del sur suenan pasos cortos y apresurados, el tintineo de algo pesado y una voz que se manda callar a sí misma.
 
-#### `zorro.atrapado` — Psst, forasteros (PNJ: rufo-el-zorro)
-> Os agacháis junto a los tablones. Debajo, encajado en una grieta donde el hocico del engendro no llegaba, un zorro de gabardina abierta tiene una pata atrapada. «Subí a venderles queso a los hermanos. Bajaba con tres bolsas que no eran mías cuando la bestia me cortó el paso. Sacadme de aquí y vamos a medias.»
+#### `zorro.pillado` — Pillado con las manos llenas (PNJ: rufo-el-zorro)
+> Dobláis hacia el ruido y os dais de bruces con un zorro de gabardina abierta que venía corriendo con tres bolsas apretadas contra el pecho. Frena en seco. «¡Bajad la voz! Se las acabo de quitar al de la armadura negra. Si no gritáis ni me delatáis, vamos a medias. Pero abrirla os toca a vosotros».
 
-**Para el máster:** Rufo no ataca.
+**Para el máster:** Rufo no ataca. Si intentan quitarle todo, huye con las bolsas.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Apartamos los tablones y sacamos al zorro | `bolsas` | siempre |  |
-| Lo dejamos bajo los tablones por ahora | `pasar` | siempre |  |
+| Aceptamos ir a medias | `bolsas` | siempre |  |
+| Le agarramos de la gabardina para quedarnos con todo | `tiron` | siempre |  |
+| No queremos líos con él, por ahora | `pasar` | siempre |  |
 
-#### `zorro.pasar` — Sin trato
-> Dejáis los tablones como están. El zorro encoge la pata, ofendido, y se arrebuja en la gabardina. «Vosotros os lo perdéis. Yo de aquí no me muevo, como podéis comprobar. Si cambiáis de idea, la oferta sigue en pie.» Dais media vuelta y volvéis a lo vuestro.
+#### `zorro.tiron` — La gabardina vacía
+> Cerráis el puño sobre la gabardina y tiráis. Os quedáis con la gabardina. El zorro, en mangas de camisa, salta entre las rocas con sus tres bolsas y os dedica una reverencia desde lo alto. En un bolsillo olvidado encontráis un trozo de queso duro, que algo es algo.
+
+**Para el máster:** Ganan 1 comida. No hay monedas.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `zorro.pasar` — Cada uno a lo suyo
+> Levantáis las manos y le dejáis paso. El zorro os mira con desconfianza, retrocede hasta unos tablones caídos y se acurruca detrás, abrazado a sus bolsas. «Aquí me quedo hasta que se calme la cosa. La oferta sigue en pie». Volvéis a lo vuestro.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
 #### `zorro.bolsas` — Tres bolsas y tres carteles
-> Entre todos levantáis la madera y Rufo sale cojeando. Pone en el suelo tres bolsas con carteles. «Así las marca el de la armadura negra: dos llevan trampa, y solo un cartel dice la verdad. Yo no me atrevo.» La roja dice: «La plata está aquí». La parda: «La plata no está aquí». La negra: «La plata no está en la roja».
+> El zorro se agacha detrás de los tablones y alinea las tres bolsas, cada una con su cartel. «Así las marca el de la armadura negra: dos llevan trampa, y solo un cartel dice la verdad. Por eso no las he abierto». La roja dice: «La plata está aquí». La parda: «La plata no está aquí». La negra: «La plata no está en la roja».
 
 **Para el máster:** Respuesta (no la digáis): la parda. Es la única con la que solo un cartel dice la verdad (el de la negra). Las otras dos tienen trampa.
 
@@ -1387,128 +1383,111 @@ Aparece en: `engendro`, `guarida` · Condición: siempre · Opción: «Vamos a l
 | No tocamos ninguna bolsa y seguimos nuestro camino | `negarse` | siempre |  |
 
 #### `zorro.trampa` — Polvo de hueso
-> Al deshacer el nudo salta un muelle y una nube de polvo de hueso os quema la mano y los ojos. Dentro no hay más que guijarros. Rufo mira las otras dos bolsas, decide que no quiere saber nada de ellas, las tira entre las rocas y se marcha cojeando sin despedirse.
+> Al deshacer el nudo salta un muelle y una nube de polvo de hueso os quema la mano y los ojos. Dentro no hay más que guijarros. El zorro mira las otras dos bolsas, decide que no quiere saber nada de ellas, las tira entre las rocas y se escabulle sin despedirse.
 
 **Para el máster:** Quien abrió la bolsa pierde 2 de vida. No ganan nada.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
 #### `zorro.plata` — A medias (+3 monedas)
-> El nudo cede sin ningún chasquido y sobre la piedra caen seis monedas. Rufo las cuenta dos veces, suspira como si le arrancaran un diente y os empuja la mitad. «Lo pactado. Y las otras bolsas, que las abra su dueño.» Se aleja cojeando entre las rocas, a esperar que amanezca.
+> El nudo cede sin ningún chasquido y sobre la piedra caen seis monedas. El zorro las cuenta dos veces, suspira como si le arrancaran un diente y os empuja la mitad. «Lo pactado. Y las otras bolsas, que las abra su dueño». Desaparece entre las rocas, silbando muy bajito.
 
 **Para el máster:** Ganan 3 monedas (se reparten al que menos tiene).
 
 ↩ **Vuelve** a la escena de la que salieron.
 
 #### `zorro.negarse` — Cada uno por su lado
-> Decidís que ya hay bastantes trampas en este cabo y apartáis las manos. Rufo recoge sus tres bolsas, las sopesa una por una y se las guarda en la gabardina con cara de pena. «Gracias por la pata, al menos.» Se aleja cojeando entre las rocas.
+> Decidís que ya hay bastantes trampas en este cabo y apartáis las manos. El zorro recoge sus tres bolsas, las sopesa una por una y se las guarda en la gabardina con cara de pena. «Gracias por no gritar, al menos». Se aleja entre las rocas sin hacer ruido.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-### 🧑‍🍳 `cocinero` — El cocinero atado
+### 👅 `cocinero` — El trabalenguas del cocinero
 
-Aparece en: `cocina-combate`, `hogar`, `almacen`, `buscar-barriles`, `buscar-alfombra`, `buscar-piedra` · Condición: siempre · Opción: «Vamos a los sacos del rincón de abajo de la cocina, a ver quién gime» · Posición: x 35 %, y 80 % · Empieza en `atado`
+Aparece en: `cocina-combate`, `hogar`, `almacen`, `buscar-barriles`, `buscar-alfombra`, `buscar-piedra` · Condición: siempre · Opción: «Vamos al saco que estornuda en el rincón de la cocina» · Posición: x 35 %, y 80 % · Empieza en `saco`
 
-**Gancho (se lee antes de la opción):** Detrás de los sacos del rincón de abajo de la cocina, algo se retuerce y gime a través de una mordaza.
+**Gancho (se lee antes de la opción):** En el rincón de abajo de la cocina, uno de los sacos estornuda, tiembla y suelta en voz baja una retahíla de palabras muy difíciles.
 
-- Desde `almacen`: Desde la cocina, por el hueco del cuartito, os llega un gemido ahogado y un golpeteo de talones contra el suelo, abajo, entre los sacos.
-- Desde `buscar-barriles`: Desde la cocina, por el hueco del cuartito, os llega un gemido ahogado y un golpeteo de talones contra el suelo, abajo, entre los sacos.
-- Desde `buscar-alfombra`: Desde la cocina, por el hueco del cuartito, os llega un gemido ahogado y un golpeteo de talones contra el suelo, abajo, entre los sacos.
-- Desde `buscar-piedra`: Desde la cocina, por el hueco del cuartito, os llega un gemido ahogado y un golpeteo de talones contra el suelo, abajo, entre los sacos.
-#### `cocinero.atado` — El cocinero atado (PNJ: ramiro-el-cocinero)
-> Apartáis los sacos y aparece un cocinero de gorro alto, atado de pies y manos. En cuanto le quitáis la mordaza os echa a gritos de su cocina, hasta que entiende que los hermanos no van a volver. «Me trajeron del barco partido a guisarles, y hoy me ataron porque picaba demasiado. Soltadme y os cuento dónde guarda Grom sus monedas.»
+- Desde `almacen`: Desde la cocina, por el hueco del cuartito, os llega un estornudo, un golpe de cucharón y una retahíla de palabras muy difíciles.
+- Desde `buscar-barriles`: Desde la cocina, por el hueco del cuartito, os llega un estornudo, un golpe de cucharón y una retahíla de palabras muy difíciles.
+- Desde `buscar-alfombra`: Desde la cocina, por el hueco del cuartito, os llega un estornudo, un golpe de cucharón y una retahíla de palabras muy difíciles.
+- Desde `buscar-piedra`: Desde la cocina, por el hueco del cuartito, os llega un estornudo, un golpe de cucharón y una retahíla de palabras muy difíciles.
+#### `cocinero.saco` — El saco que tiembla (PNJ: ramiro-el-cocinero)
+> Destapáis el saco grande y asoma un gorro alto seguido de un cucharón que os apunta a la nariz. Un cocinero cubierto de harina os mira con terror. «¡Sois de los del hueso! ¿No? Demostradlo. Esos brutos no saben decir esto tres veces seguidas sin morderse la lengua». Y lo suelta de corrido: «Pepe Pecas pica papas con un pico, con un pico pica papas Pepe Pecas».
 
-**Para el máster:** Ramiro no ataca. Era el cocinero del barco del corsario.
+**Para el máster:** Trabalenguas en la mesa: «Pepe Pecas pica papas con un pico, con un pico pica papas Pepe Pecas» Un jugador lo dice tres veces seguidas y deprisa; el máster decide si se ha trabado. No hay tirada.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Le cortamos las cuerdas y escuchamos lo que sabe | `secreto` | siempre |  |
-| Le dejamos atado mientras lo pensamos | `luego` | siempre |  |
+| Uno de nosotros repite el trabalenguas tres veces | `turno` | siempre |  |
+| Le decimos que su capitán, el de la roca del norte, nos ha dado su cofre | `noticia` | si `corsario.libre` |  |
+| Volvemos a taparlo con el saco, por ahora | `luego` | siempre |  |
 
-#### `cocinero.luego` — Sin prisa
-> Le volvéis a dejar entre los sacos, eso sí, sin la mordaza. Ramiro os llama desagradecidos, cabezas de nabo y cosas peores de cocina. «¡Ni una moneda veréis si no cortáis estas cuerdas! Aquí os espero, qué remedio.» Volvéis a lo que estabais haciendo.
+#### `cocinero.luego` — De vuelta al saco
+> Le bajáis el saco sobre el gorro con mucha delicadeza. Desde dentro, el cocinero declara que no piensa salir hasta que alguien le demuestre con la lengua que es persona decente, y que mientras tanto agradecería menos corrientes de aire. Volvéis a lo que estabais haciendo.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-#### `cocinero.secreto` — Bajo las brasas
-> Ramiro se frota las muñecas, cojea hasta el hogar redondo y señala el centro. «Ahí, bajo la piedra plana, debajo de las brasas. Grom decía que ningún ladrón mete la mano en el fuego. Yo tampoco: estas manos son mi oficio. Si las queréis, que alguien aguante el calor y levante la piedra.»
+#### `cocinero.turno` — Tres veces seguidas
+> El cocinero se cruza de brazos, con el cucharón bajo el sobaco, y marca el ritmo con el pie. Uno de vosotros toma aire. Los demás aprietan los labios. Basta una sílaba fuera de sitio para que el cucharón entre en combate.
 
-**Para el máster:** Sacar las monedas: tirada d20, 12 o más. Hay dos intentos como mucho.
+**Para el máster:** Escuchad el trabalenguas tres veces.
+
+**Pregunta:** ¿Ha salido limpio?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Lo ha dicho sin trabarse | `bien` | siempre |  |
+| Se ha trabado | `mal` | siempre |  |
+
+#### `cocinero.mal` — Cucharonazo
+> A la segunda vuelta las papas se convierten en otra cosa y el cucharón cae sin piedad. El cocinero os mira muy ofendido, con el arma en alto. «Esa boca es de bruto. Que pruebe otro, y despacio no vale».
+
+**Para el máster:** Quien se trabó pierde 1 de vida. Queda un último intento, con otro jugador.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Le contamos que hemos soltado a su capitán en la roca del norte | `noticia` | si `corsario.libre` | Ramiro les regala provisiones: 1 comida. |
-| Uno de nosotros mete la mano entre las brasas y levanta la piedra del hogar | `brasas` | siempre | Tirada d20: con 12 o más sacan las monedas; si no, pierde 1 de vida. |
-| Dejamos las monedas donde están | `dejar` | siempre |  |
+| Lo intenta otro de nosotros | `turno2` | siempre |  |
+| Nos rendimos y le dejamos en paz | `adios` | siempre |  |
 
-#### `cocinero.noticia` — Noticias del capitán
-> Ramiro se queda mudo. Se suena la nariz con el gorro, rebusca en la despensa y os planta en los brazos un hatillo con pan y pescado seco. «Si el capitán respira, esto es lo menos que os debo. Pero las monedas de Grom siguen bajo las brasas, y mi mano ahí no entra.»
+#### `cocinero.turno2` — La última oportunidad
+> El segundo valiente se frota la mandíbula, mueve la lengua en círculos y mira el cucharón de reojo. El cocinero vuelve a marcar el ritmo con el pie, esta vez más deprisa, porque le ha cogido el gusto.
 
-**Para el máster:** Ganan 1 comida.
+**Para el máster:** Último intento.
 
-**Pregunta:** ¿Qué hacéis?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Uno de nosotros mete la mano entre las brasas y levanta la piedra del hogar | `brasas` | siempre | Tirada d20: con 12 o más sacan las monedas; si no, pierde 1 de vida. |
-| Dejamos las monedas donde están | `dejar` | siempre |  |
-
-#### `cocinero.brasas` — La mano en el fuego
-> Quien se atreve se remanga y se arrodilla junto al hogar. Las brasas laten en rojo y la piedra plana apenas asoma entre ellas. Hay que apartar la ceniza, encontrar el borde con los dedos y tirar sin soltar, mientras el calor muerde.
-
-**Para el máster:** Quien mete la mano tira un d20.
-
-**Pregunta:** ¿Qué habéis sacado en la tirada?
+**Pregunta:** ¿Ha salido limpio?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Sacamos 12 o más | `monedas` | siempre |  |
-| Sacamos 11 o menos | `quemadura` | siempre |  |
+| Lo ha dicho sin trabarse | `bien` | siempre |  |
+| También se ha trabado | `negado` | siempre |  |
 
-#### `cocinero.quemadura` — Quema demasiado
-> La piedra pesa más de lo que parece. A medio levantar, una brasa salta a la muñeca y la mano sale disparada del fuego, roja y humeante. La piedra vuelve a caer en su sitio. Ramiro chasquea la lengua y ofrece un trapo mojado.
+#### `cocinero.bien` — Persona decente (+2 monedas)
+> El cocinero baja el cucharón, emocionado. «Con esa lengua no se puede ser mala gente». Mete el brazo hasta el hombro en el saco de la harina y saca un cacharrito de barro. «Los ahorros de Grom. Se creía que nadie miraría ahí. A mí me deben tres guisos».
 
-**Para el máster:** Quien metió la mano pierde 1 de vida. Queda un último intento, con otro héroe.
-
-**Pregunta:** ¿Probáis otra vez?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Otro de nosotros lo intenta con las brasas | `brasas2` | siempre |  |
-| Dejamos las monedas donde están | `dejar` | siempre |  |
-
-#### `cocinero.brasas2` — El último intento
-> El segundo valiente se envuelve la muñeca en el trapo mojado, respira hondo y hunde la mano en la ceniza. El trapo empieza a echar humo casi al instante. Los demás contienen el aliento mientras sus dedos buscan el borde de la piedra.
-
-**Para el máster:** Quien mete la mano tira un d20.
-
-**Pregunta:** ¿Qué habéis sacado en la tirada?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Sacamos 12 o más | `monedas` | siempre |  |
-| Sacamos 11 o menos | `abrasados` | siempre |  |
-
-#### `cocinero.monedas` — La bolsa de Grom (+2 monedas)
-> La piedra se levanta de un tirón y debajo aparece un cacharro de barro con dos monedas, tan calientes que hay que pasarlas de mano en mano. Ramiro asiente, satisfecho: Grom ya no las echará de menos. Luego se pone a salvar lo que queda del guiso.
-
-**Para el máster:** Ganan 2 monedas (se reparten al que menos tiene).
+**Para el máster:** Ganan 2 monedas (al que menos tiene).
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-#### `cocinero.abrasados` — El fuego gana
-> El trapo se prende y la mano sale del hogar entre gritos y manotazos. La piedra cae torcida y se hunde en las brasas, imposible ya de agarrar. Ramiro reparte grasa para las quemaduras y declara que el tesoro de Grom se quedará cocinando para siempre.
+#### `cocinero.negado` — Ni una miga
+> El cocinero niega con la cabeza, muy triste, se mete de nuevo en su saco y se lo ata por dentro. Desde ahí os informa de que lo que guarda no es para gente que no sabe hablar, y de que la harina está muy calentita.
 
-**Para el máster:** Quien metió la mano pierde 1 de vida. No hay monedas.
+**Para el máster:** No hay monedas.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-#### `cocinero.dejar` — Con las manos a salvo
-> Miráis las brasas, os miráis las manos y decidís que las vais a necesitar arriba. Ramiro se encoge de hombros, atiza el fuego y se sienta en el banco a descansar las piernas. «Ahí se quedan. Grom ya no vendrá a por ellas.»
+#### `cocinero.noticia` — Gente del capitán (+2 monedas)
+> El cocinero se queda mudo, se suena la nariz con el gorro y suelta el cucharón. «Si el capitán os ha dado su cofre, sois de casa». Mete el brazo en el saco de la harina y saca un cacharrito de barro. «Los ahorros de Grom. Decidle al viejo que sigo vivo».
+
+**Para el máster:** Ganan 2 monedas (al que menos tiene).
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `cocinero.adios` — Con la boca a salvo
+> Levantáis las manos: ya habéis tenido bastante cucharón. El cocinero asiente con dignidad, se sacude la harina y se mete otra vez en su saco. «Practicad», os aconseja antes de desaparecer del todo.
 
 ↩ **Vuelve** a la escena de la que salieron.
 

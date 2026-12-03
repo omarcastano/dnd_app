@@ -1,184 +1,168 @@
 {
  "mapas": [
   {
-   "id": "el-aliento-helado-2-opcion-ir-en-la-barca-hasta-la-roca-grande-del-norte-junto-a-la-mitad-del-timon-a-ver-quien-pide",
-   "descripcion": "Ir en la barca hasta la roca grande del norte, junto a la mitad del timón, a ver quién pide auxilio."
+   "id": "el-aliento-helado-2-opcion-ir-en-la-barca-hasta-la-roca-grande-del-norte-a-ver-quien-grita",
+   "descripcion": "Ir en la barca hasta la roca grande del norte a ver quién grita."
   },
   {
-   "id": "el-aliento-helado-2-gancho-corsario-c3de7a50",
-   "descripcion": "Desde la roca grande del norte, junto a la mitad del timón, llega una voz ronca que pide auxilio y un golpeteo de cadena contra la piedra."
+   "id": "el-aliento-helado-2-gancho-corsario-757092ee",
+   "descripcion": "Desde la roca grande del norte, junto a la mitad del timón, un vozarrón insulta a las olas con muchísima imaginación y reta a cualquiera a contestarle."
   },
   {
-   "id": "el-aliento-helado-2-gancho-corsario-5964bc89",
-   "descripcion": "El viento os trae desde el norte, más allá de las dos mitades del barco, una voz ronca que pide auxilio y un ruido de cadenas."
+   "id": "el-aliento-helado-2-gancho-corsario-8ded66ea",
+   "descripcion": "El viento os trae desde el norte, más allá de las dos mitades del barco, un vozarrón que insulta a las olas con muchísima imaginación."
   },
   {
-   "id": "el-aliento-helado-2-opcion-tirar-todos-de-la-cadena-para-arrancar-la-argolla-de-la-roca",
-   "descripcion": "Tirar todos de la cadena para arrancar la argolla de la roca."
+   "id": "el-aliento-helado-2-opcion-aceptar-el-duelo-de-pullas",
+   "descripcion": "Aceptar el duelo de pullas."
   },
   {
-   "id": "el-aliento-helado-2-opcion-prometerle-volver-y-apartaros-de-la-roca",
-   "descripcion": "Prometerle volver y apartaros de la roca."
+   "id": "el-aliento-helado-2-opcion-dejarlo-gritando-y-volver-a-la-barca",
+   "descripcion": "Dejarlo gritando y volver a la barca."
   },
   {
-   "id": "el-aliento-helado-2-escena-corsario-tiron",
-   "descripcion": "Os repartís la cadena entre todos y apoyáis los pies en la piedra mojada. El corsario cuenta hasta tres a su manera, empezando por el dos. La argolla, roja de óxido, gime y se mueve apenas un dedo mientras una ola os cubre hasta las rodillas."
+   "id": "el-aliento-helado-2-escena-corsario-duelo",
+   "descripcion": "El capitán se remanga, se planta con las piernas abiertas sobre la roca mojada y se aclara la garganta. Mira a vuestro campeón de arriba abajo, buscando por dónde empezar. Las olas parecen callarse para escuchar. La primera pulla sale disparada como una piedra, y detrás ya vienen las otras dos."
   },
   {
-   "id": "el-aliento-helado-2-escena-corsario-atascada",
-   "descripcion": "La cadena se os escurre entre los dedos y quien iba delante cae de espaldas contra la roca. El agua ya moja las botas del corsario. «Queda hacer palanca con un remo», gruñe, tiritando. «Os vais a dejar las manos, pero esa argolla saldrá.»"
+   "id": "el-aliento-helado-2-pregunta-quien-ha-ganado-el-duelo",
+   "descripcion": "¿Quién ha ganado el duelo?"
   },
   {
-   "id": "el-aliento-helado-2-opcion-hacer-palanca-con-un-remo-aunque-la-roca-os-destroce-las-manos",
-   "descripcion": "Hacer palanca con un remo, aunque la roca os destroce las manos."
+   "id": "el-aliento-helado-2-opcion-le-habeis-dejado-sin-palabras",
+   "descripcion": "Le habéis dejado sin palabras."
   },
   {
-   "id": "el-aliento-helado-2-opcion-rendiros-y-dejarlo-encadenado",
-   "descripcion": "Rendiros y dejarlo encadenado."
+   "id": "el-aliento-helado-2-opcion-os-ha-dejado-sin-palabras",
+   "descripcion": "Os ha dejado sin palabras."
   },
   {
-   "id": "el-aliento-helado-2-escena-corsario-palanca",
-   "descripcion": "Encajáis el remo en la argolla y empujáis con todo el cuerpo. La madera cruje, la piedra os abre los nudillos y una ola casi os arranca de la roca. Al tercer empujón, cuando ya no sentís los dedos, el hierro podrido se parte en dos."
+   "id": "el-aliento-helado-2-escena-corsario-derrota",
+   "descripcion": "El capitán remata con una pulla tan redonda que vuestro campeón se queda con la boca abierta. Para celebrarlo, le planta una bota en el pecho y lo manda al agua helada. Luego se sienta otra vez sobre su cofre, muy satisfecho. «Con algo de comer en el estómago, quizá me sienta generoso»."
   },
   {
-   "id": "el-aliento-helado-2-escena-corsario-rendirse",
-   "descripcion": "Soltáis la cadena y miráis al suelo. El corsario no suplica: se sube como puede a lo alto de su cofre, para ganarle un palmo a la marea, y os da la espalda. «Peores noches he pasado. Largo de mi roca.» Volvéis por donde habéis venido."
+   "id": "el-aliento-helado-2-opcion-darle-algo-de-comer-o-de-beber-a-cambio-del-cofre",
+   "descripcion": "Darle algo de comer o de beber a cambio del cofre."
   },
   {
-   "id": "el-aliento-helado-2-escena-corsario-libre",
-   "descripcion": "La argolla salta y el corsario se frota el tobillo. Aprieta a la vez dos herrajes del cofre y la tapa cede. «El gato no habría dado con eso en cien años. Os lo habéis ganado. Aún me falta algo: la botella de ron que perdí entre las tablas rotas. Sin ella no entro en calor, y la pago en oro.»"
+   "id": "el-aliento-helado-2-opcion-dejarlo-con-su-victoria-y-marcharos",
+   "descripcion": "Dejarlo con su victoria y marcharos."
   },
   {
-   "id": "el-aliento-helado-2-pregunta-le-buscais-la-botella",
-   "descripcion": "¿Le buscáis la botella?"
+   "id": "el-aliento-helado-2-opcion-buscar-su-botella-entre-las-tablas-que-flotan-entre-las-dos-mitades-del-barco",
+   "descripcion": "Buscar su botella entre las tablas que flotan entre las dos mitades del barco."
   },
   {
-   "id": "el-aliento-helado-2-opcion-llevarlo-hasta-su-barco-y-seguir-a-lo-vuestro",
-   "descripcion": "Llevarlo hasta su barco y seguir a lo vuestro."
+   "id": "el-aliento-helado-2-opcion-despediros-y-volver-a-lo-vuestro",
+   "descripcion": "Despediros y volver a lo vuestro."
   },
   {
-   "id": "el-aliento-helado-2-opcion-ir-a-los-tablones-caidos-del-camino-del-sur-a-ver-quien-os-hace-senas",
-   "descripcion": "Ir a los tablones caídos del camino del sur, a ver quién os hace señas."
+   "id": "el-aliento-helado-2-pregunta-que-dice-el-dado",
+   "descripcion": "¿Qué dice el dado?"
   },
   {
-   "id": "el-aliento-helado-2-gancho-zorro-22b37d3f",
-   "descripcion": "Junto al camino de piedra, de debajo de unos tablones caídos, sale un «psst» muy bajito y una pata peluda que os hace señas."
+   "id": "el-aliento-helado-2-opcion-ir-al-camino-del-sur-a-ver-quien-corre-con-tanta-prisa",
+   "descripcion": "Ir al camino del sur a ver quién corre con tanta prisa."
   },
   {
-   "id": "el-aliento-helado-2-escena-zorro-atrapado",
-   "descripcion": "Os agacháis junto a los tablones. Debajo, encajado en una grieta donde el hocico del engendro no llegaba, un zorro de gabardina abierta tiene una pata atrapada. «Subí a venderles queso a los hermanos. Bajaba con tres bolsas que no eran mías cuando la bestia me cortó el paso. Sacadme de aquí y vamos a medias.»"
+   "id": "el-aliento-helado-2-gancho-zorro-2936c923",
+   "descripcion": "Por el camino de piedra del sur suenan pasos cortos y apresurados, el tintineo de algo pesado y una voz que se manda callar a sí misma."
   },
   {
-   "id": "el-aliento-helado-2-opcion-apartar-los-tablones-y-sacar-al-zorro",
-   "descripcion": "Apartar los tablones y sacar al zorro."
+   "id": "el-aliento-helado-2-escena-zorro-pillado",
+   "descripcion": "Dobláis hacia el ruido y os dais de bruces con un zorro de gabardina abierta que venía corriendo con tres bolsas apretadas contra el pecho. Frena en seco. «¡Bajad la voz! Se las acabo de quitar al de la armadura negra. Si no gritáis ni me delatáis, vamos a medias. Pero abrirla os toca a vosotros»."
   },
   {
-   "id": "el-aliento-helado-2-opcion-dejarlo-bajo-los-tablones-por-ahora",
-   "descripcion": "Dejarlo bajo los tablones por ahora."
+   "id": "el-aliento-helado-2-opcion-aceptar-ir-a-medias",
+   "descripcion": "Aceptar ir a medias."
   },
   {
-   "id": "el-aliento-helado-2-opcion-no-tocar-ninguna-bolsa-y-seguir-vuestro-camino",
-   "descripcion": "No tocar ninguna bolsa y seguir vuestro camino."
+   "id": "el-aliento-helado-2-opcion-agarrarlo-de-la-gabardina-para-quedaros-con-todo",
+   "descripcion": "Agarrarlo de la gabardina para quedaros con todo."
   },
   {
-   "id": "el-aliento-helado-2-escena-zorro-trampa",
-   "descripcion": "Al deshacer el nudo salta un muelle y una nube de polvo de hueso os quema la mano y los ojos. Dentro no hay más que guijarros. Rufo mira las otras dos bolsas, decide que no quiere saber nada de ellas, las tira entre las rocas y se marcha cojeando sin despedirse."
+   "id": "el-aliento-helado-2-opcion-no-meteros-en-lios-con-el-por-ahora",
+   "descripcion": "No meteros en líos con él, por ahora."
   },
   {
-   "id": "el-aliento-helado-2-escena-zorro-negarse",
-   "descripcion": "Decidís que ya hay bastantes trampas en este cabo y apartáis las manos. Rufo recoge sus tres bolsas, las sopesa una por una y se las guarda en la gabardina con cara de pena. «Gracias por la pata, al menos.» Se aleja cojeando entre las rocas."
+   "id": "el-aliento-helado-2-escena-zorro-tiron",
+   "descripcion": "Cerráis el puño sobre la gabardina y tiráis. Os quedáis con la gabardina. El zorro, en mangas de camisa, salta entre las rocas con sus tres bolsas y os dedica una reverencia desde lo alto. En un bolsillo olvidado encontráis un trozo de queso duro, que algo es algo."
   },
   {
-   "id": "el-aliento-helado-2-opcion-ir-a-los-sacos-del-rincon-de-abajo-de-la-cocina-a-ver-quien-gime",
-   "descripcion": "Ir a los sacos del rincón de abajo de la cocina, a ver quién gime."
+   "id": "el-aliento-helado-2-opcion-ir-al-saco-que-estornuda-en-el-rincon-de-la-cocina",
+   "descripcion": "Ir al saco que estornuda en el rincón de la cocina."
   },
   {
-   "id": "el-aliento-helado-2-gancho-cocinero-0fa99338",
-   "descripcion": "Detrás de los sacos del rincón de abajo de la cocina, algo se retuerce y gime a través de una mordaza."
+   "id": "el-aliento-helado-2-gancho-cocinero-e1d0d130",
+   "descripcion": "En el rincón de abajo de la cocina, uno de los sacos estornuda, tiembla y suelta en voz baja una retahíla de palabras muy difíciles."
   },
   {
-   "id": "el-aliento-helado-2-gancho-cocinero-6e813fcf",
-   "descripcion": "Desde la cocina, por el hueco del cuartito, os llega un gemido ahogado y un golpeteo de talones contra el suelo, abajo, entre los sacos."
+   "id": "el-aliento-helado-2-gancho-cocinero-b0b37ebf",
+   "descripcion": "Desde la cocina, por el hueco del cuartito, os llega un estornudo, un golpe de cucharón y una retahíla de palabras muy difíciles."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-atado",
-   "descripcion": "Apartáis los sacos y aparece un cocinero de gorro alto, atado de pies y manos. En cuanto le quitáis la mordaza os echa a gritos de su cocina, hasta que entiende que los hermanos no van a volver. «Me trajeron del barco partido a guisarles, y hoy me ataron porque picaba demasiado. Soltadme y os cuento dónde guarda Grom sus monedas.»"
+   "id": "el-aliento-helado-2-escena-cocinero-saco",
+   "descripcion": "Destapáis el saco grande y asoma un gorro alto seguido de un cucharón que os apunta a la nariz. Un cocinero cubierto de harina os mira con terror. «¡Sois de los del hueso! ¿No? Demostradlo. Esos brutos no saben decir esto tres veces seguidas sin morderse la lengua». Y lo suelta de corrido: «Pepe Pecas pica papas con un pico, con un pico pica papas Pepe Pecas»."
   },
   {
-   "id": "el-aliento-helado-2-opcion-cortarle-las-cuerdas-y-escuchar-lo-que-sabe",
-   "descripcion": "Cortarle las cuerdas y escuchar lo que sabe."
+   "id": "el-aliento-helado-2-opcion-repetir-el-trabalenguas-tres-veces-seguidas",
+   "descripcion": "Repetir el trabalenguas tres veces seguidas."
   },
   {
-   "id": "el-aliento-helado-2-opcion-dejarle-atado-mientras-lo-pensais",
-   "descripcion": "Dejarle atado mientras lo pensáis."
+   "id": "el-aliento-helado-2-opcion-decirle-que-su-capitan-os-ha-dado-su-cofre",
+   "descripcion": "Decirle que su capitán os ha dado su cofre."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-luego",
-   "descripcion": "Le volvéis a dejar entre los sacos, eso sí, sin la mordaza. Ramiro os llama desagradecidos, cabezas de nabo y cosas peores de cocina. «¡Ni una moneda veréis si no cortáis estas cuerdas! Aquí os espero, qué remedio.» Volvéis a lo que estabais haciendo."
+   "id": "el-aliento-helado-2-opcion-volver-a-taparlo-con-el-saco-por-ahora",
+   "descripcion": "Volver a taparlo con el saco, por ahora."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-secreto",
-   "descripcion": "Ramiro se frota las muñecas, cojea hasta el hogar redondo y señala el centro. «Ahí, bajo la piedra plana, debajo de las brasas. Grom decía que ningún ladrón mete la mano en el fuego. Yo tampoco: estas manos son mi oficio. Si las queréis, que alguien aguante el calor y levante la piedra.»"
+   "id": "el-aliento-helado-2-escena-cocinero-turno",
+   "descripcion": "El cocinero se cruza de brazos, con el cucharón bajo el sobaco, y marca el ritmo con el pie. Uno de vosotros toma aire. Los demás aprietan los labios. Basta una sílaba fuera de sitio para que el cucharón entre en combate."
   },
   {
-   "id": "el-aliento-helado-2-opcion-contarle-que-habeis-soltado-a-su-capitan-en-la-roca-del-norte",
-   "descripcion": "Contarle que habéis soltado a su capitán en la roca del norte."
+   "id": "el-aliento-helado-2-pregunta-ha-salido-limpio",
+   "descripcion": "¿Ha salido limpio?"
   },
   {
-   "id": "el-aliento-helado-2-opcion-que-uno-de-vosotros-meta-la-mano-entre-las-brasas-y-levante-la-piedra-del-hogar",
-   "descripcion": "Que uno de vosotros meta la mano entre las brasas y levante la piedra del hogar."
+   "id": "el-aliento-helado-2-opcion-lo-habeis-dicho-sin-trabaros",
+   "descripcion": "Lo habéis dicho sin trabaros."
   },
   {
-   "id": "el-aliento-helado-2-opcion-dejar-las-monedas-donde-estan",
-   "descripcion": "Dejar las monedas donde están."
+   "id": "el-aliento-helado-2-opcion-os-habeis-trabado",
+   "descripcion": "Os habéis trabado."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-noticia",
-   "descripcion": "Ramiro se queda mudo. Se suena la nariz con el gorro, rebusca en la despensa y os planta en los brazos un hatillo con pan y pescado seco. «Si el capitán respira, esto es lo menos que os debo. Pero las monedas de Grom siguen bajo las brasas, y mi mano ahí no entra.»"
+   "id": "el-aliento-helado-2-escena-cocinero-mal",
+   "descripcion": "A la segunda vuelta las papas se convierten en otra cosa y el cucharón cae sin piedad. El cocinero os mira muy ofendido, con el arma en alto. «Esa boca es de bruto. Que pruebe otro, y despacio no vale»."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-brasas",
-   "descripcion": "Quien se atreve se remanga y se arrodilla junto al hogar. Las brasas laten en rojo y la piedra plana apenas asoma entre ellas. Hay que apartar la ceniza, encontrar el borde con los dedos y tirar sin soltar, mientras el calor muerde."
+   "id": "el-aliento-helado-2-opcion-que-lo-intente-otro-de-vosotros",
+   "descripcion": "Que lo intente otro de vosotros."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-quemadura",
-   "descripcion": "La piedra pesa más de lo que parece. A medio levantar, una brasa salta a la muñeca y la mano sale disparada del fuego, roja y humeante. La piedra vuelve a caer en su sitio. Ramiro chasquea la lengua y ofrece un trapo mojado."
+   "id": "el-aliento-helado-2-opcion-rendiros-y-dejarlo-en-paz",
+   "descripcion": "Rendiros y dejarlo en paz."
   },
   {
-   "id": "el-aliento-helado-2-opcion-que-otro-de-vosotros-lo-intente-con-las-brasas",
-   "descripcion": "Que otro de vosotros lo intente con las brasas."
+   "id": "el-aliento-helado-2-escena-cocinero-turno2",
+   "descripcion": "El segundo valiente se frota la mandíbula, mueve la lengua en círculos y mira el cucharón de reojo. El cocinero vuelve a marcar el ritmo con el pie, esta vez más deprisa, porque le ha cogido el gusto."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-brasas2",
-   "descripcion": "El segundo valiente se envuelve la muñeca en el trapo mojado, respira hondo y hunde la mano en la ceniza. El trapo empieza a echar humo casi al instante. Los demás contienen el aliento mientras sus dedos buscan el borde de la piedra."
+   "id": "el-aliento-helado-2-opcion-tambien-os-habeis-trabado",
+   "descripcion": "También os habéis trabado."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-monedas",
-   "descripcion": "La piedra se levanta de un tirón y debajo aparece un cacharro de barro con dos monedas, tan calientes que hay que pasarlas de mano en mano. Ramiro asiente, satisfecho: Grom ya no las echará de menos. Luego se pone a salvar lo que queda del guiso."
+   "id": "el-aliento-helado-2-escena-cocinero-bien",
+   "descripcion": "El cocinero baja el cucharón, emocionado. «Con esa lengua no se puede ser mala gente». Mete el brazo hasta el hombro en el saco de la harina y saca un cacharrito de barro. «Los ahorros de Grom. Se creía que nadie miraría ahí. A mí me deben tres guisos»."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-abrasados",
-   "descripcion": "El trapo se prende y la mano sale del hogar entre gritos y manotazos. La piedra cae torcida y se hunde en las brasas, imposible ya de agarrar. Ramiro reparte grasa para las quemaduras y declara que el tesoro de Grom se quedará cocinando para siempre."
+   "id": "el-aliento-helado-2-escena-cocinero-negado",
+   "descripcion": "El cocinero niega con la cabeza, muy triste, se mete de nuevo en su saco y se lo ata por dentro. Desde ahí os informa de que lo que guarda no es para gente que no sabe hablar, y de que la harina está muy calentita."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-dejar",
-   "descripcion": "Miráis las brasas, os miráis las manos y decidís que las vais a necesitar arriba. Ramiro se encoge de hombros, atiza el fuego y se sienta en el banco a descansar las piernas. «Ahí se quedan. Grom ya no vendrá a por ellas.»"
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-ir-por-la-escalera-de-piedra-hasta-la-tarima-de-la-derecha-de-la-torre-a-por-el-arcon-enca",
-   "descripcion": "Ir por la escalera de piedra hasta la tarima de la derecha de la torre, a por el arcón encadenado al torno."
-  },
-  {
-   "id": "el-aliento-helado-2-gancho-torno-18b17871",
-   "descripcion": "Junto a la torre, a la derecha de la escalera de piedra, cruje una tarima con un torno viejo, y encadenado a él asoma un arcón lleno de hachazos."
-  },
-  {
-   "id": "el-aliento-helado-2-gancho-torno-ef585515",
-   "descripcion": "Tormund señala la tarima que hay a la derecha de la torre: «Mi arcón de farero sigue encadenado al torno. Esos brutos no han sabido abrirlo»."
-  },
-  {
-   "id": "el-aliento-helado-2-gancho-plata-d57a70fd",
-   "descripcion": "Entre las cajas del muro, arriba a la derecha, brilla algo cubierto de escarcha negra, y Tormund aparta la mirada en cuanto lo ve."
+   "id": "el-aliento-helado-2-escena-cocinero-adios",
+   "descripcion": "Levantáis las manos: ya habéis tenido bastante cucharón. El cocinero asiente con dignidad, se sacude la harina y se mete otra vez en su saco. «Practicad», os aconseja antes de desaparecer del todo."
   }
  ]
 }
