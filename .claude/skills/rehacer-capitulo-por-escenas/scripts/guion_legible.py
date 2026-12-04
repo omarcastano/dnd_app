@@ -162,11 +162,11 @@ def generar(campana, n):
             w(f"| `{c.get('id')}` | {c.get('nivel')} | {'a la vista' if c.get('visible') else 'oculto'} | {c.get('texto', '')} |")
         w("\n## Eventos opcionales\n")
         w("Cuelgan de las escenas que indican como una opción más y al acabar devuelven al grupo a esa escena.\n")
+        if e.get("eventos_recordados"):
+            w("**Lugares recordados:** una vez visto, cada evento sin terminar sigue disponible desde cualquier escena de decisión, con su texto de `vuelta`.\n")
         for k, v in e["eventos"].items():
             w(f"### {v.get('emoji', '')} `{k}` — {v.get('titulo', '')}\n")
-            w(f"Aparece en: {', '.join(f'`{x}`' for x in v['en'])} · Condición: {cond(v)} · Opción: «{v['opcion']}» · Posición: x {v.get('x')} %, y {v.get('y')} % · Empieza en `{v['inicio']}`\n")
-            w(f"**Gancho (se lee antes de la opción):** {v.get('gancho', '')}\n")
-            for x, g in v.get("gancho_en", {}).items(): w(f"- Desde `{x}`: {g['gancho']}")
+            w(f"Aparece en: {', '.join(f'`{x}`' for x in v['en'])} · Condición: {cond(v)} · Opción: «{v['opcion']}» (se lee: «{v.get('lectura', '')}») · Posición: x {v.get('x')} %, y {v.get('y')} % · Empieza en `{v['inicio']}`\n")
             for sid, s in v["escenas"].items():
                 datos = []
                 if s.get("monedas"): datos.append(f"{s['monedas']:+d} monedas")

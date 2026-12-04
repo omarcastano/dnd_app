@@ -76,7 +76,7 @@
           "opcion": "Rodeamos agachados entre las lápidas de la izquierda",
           "lectura": "Rodear agachados entre las lápidas de la izquierda.",
           "va_a": "batalla-lapidas",
-          "nota": "Quien falle una tirada tropieza y empieza tumbado; el resto actúa primero.",
+          "nota": "Cada héroe tira d20; con 8 o menos tropieza y empieza tumbado; el resto actúa primero.",
           "audio": "narraciones/el-aliento-helado-5-opcion-rodear-agachados-entre-las-lapidas-de-la-izquierda.mp3"
         },
         {

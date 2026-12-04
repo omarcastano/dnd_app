@@ -81,7 +81,7 @@ Llegan desde: — (inicio)
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
 | 1 | Subimos de frente por el camino de piedra, hacia la estatua | Subir de frente por el camino de piedra, hacia la estatua. | `batalla-frente` | siempre | Combate normal. |
-| 2 | Rodeamos agachados entre las lápidas de la izquierda | Rodear agachados entre las lápidas de la izquierda. | `batalla-lapidas` | siempre | Quien falle una tirada tropieza y empieza tumbado; el resto actúa primero. |
+| 2 | Rodeamos agachados entre las lápidas de la izquierda | Rodear agachados entre las lápidas de la izquierda. | `batalla-lapidas` | siempre | Cada héroe tira d20; con 8 o menos tropieza y empieza tumbado; el resto actúa primero. |
 | 3 | Alzamos al cielo la escama blanca de Velgrima | Alzar al cielo la escama blanca de Velgrima. | `batalla-escama` | siempre | SOLO si la consiguieron en el capítulo IV. Los héroes actúan primero. |
 
 ### `batalla-frente` — De frente

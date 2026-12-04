@@ -227,11 +227,11 @@ La interfaz (una carta por escena que entra deslizando, el mapa arriba y el text
     - `make check-css`.
     - `make probar`. Si cambian solo capturas de Mapas por el texto nuevo, míralas y copia **solo esas** de `pruebas/actuales/` a `pruebas/referencias/`. No uses `ACTUALIZAR=1` a ciegas, porque pisaría fallos ajenos.
     - `make probar-enigmas`. El Lights Out del capítulo II a veces falla al azar en «tocar al azar»: repítelo antes de dar nada por roto.
-12. **Revisión con un subagente de contexto nuevo (obligatoria, tras terminar todo lo anterior).** Quien escribió el capítulo no ve sus propios saltos. Lanza un subagente (`general-purpose`) que **solo revise y reporte, sin editar**. Pásale:
+12. **Revisión de la lógica (tras terminar todo lo anterior).** Hazla tú, directamente. **Solo si el usuario ordena explícitamente un subagente**, lanza uno (`general-purpose`) con contexto nuevo que **solo revise y reporte, sin editar**; si no, no lo lances y di al entregar que la revisión fue propia. Material (para ti o para el subagente):
     - las rutas del guion, de su vista legible y de `guiones/LEEME.md`;
     - la orden de generar la rejilla con `mapa_rejilla.py` y mirar con Read todos los recortes y `escenas.png`.
 
-    Que compruebe, **recorriendo la red camino a camino**:
+    Comprobar, **recorriendo la red camino a camino**:
     - **Posición.** La narración deja al grupo donde dicen su `lugar` y su x/y, y no describe lo que desde ahí no se ve, ni se oye, ni se huele.
     - **Procedencia.** La narración encaja viniendo desde **cada** opción (incluidas las comunes) que lleva a la escena.
     - **Opciones.** Cada opción visible es físicamente posible desde allí.
@@ -240,7 +240,7 @@ La interfaz (una carta por escena que entra deslizando, el mapa arriba y el text
     - **Palabras.** Ninguna grosería ni doble sentido en ningún país hispanohablante (p. ej. «verga», «bicho», «paja») y ninguna palabra rebuscada que no se entienda al oírla.
     - **Enigma.** Encaja con la historia: es un objeto real de la escena, se resuelve por un motivo claro, y la recompensa y el precio del fallo salen del propio relato.
 
-    Le pides un informe por gravedad con escena, cita exacta, motivo y propuesta. Corrige lo que encuentre y repite los pasos 5, 8, 8b y 9. Si el informe trae muchos fallos, lanza otra revisión.
+    Anota los fallos por gravedad con escena, cita exacta, motivo y propuesta. Corrígelos y repite los pasos 5, 8, 8b y 9.
 
     Error real que motivó esta regla: desde la roca del sur se podía «ir al mástil», y la escena del mástil narraba que ya veían la ventana de la casa y olían la cocina. Desde el mástil, en medio del canal, eso aún no se percibe.
 13. **Entregar** en español:
@@ -267,5 +267,5 @@ La interfaz (una carta por escena que entra deslizando, el mapa arriba y el text
 - No se entendía por qué hacía falta fuego, ni qué hacía allí el trovador.
 - Se decía «volver al pueblo» en vez de «volver a la taberna».
 - Se usó «verga» (pieza del barco), que en Latinoamérica es una grosería y rompió la epicidad, además de «bicho», «paja» y «estibador». («Coger» sí se puede usar: al usuario no le molesta.) Revisa el vocabulario de cada texto.
-- La narración de una escena daba por hecho dónde estaba el grupo según UN origen y no según todos (mástil que «ya ve la casa» llegando desde la roca). Al escribir cada narración, mira de nuevo el recorte del mapa y repasa cada `va_a` que llega a ella; y siempre pasa la revisión del subagente (paso 12).
+- La narración de una escena daba por hecho dónde estaba el grupo según UN origen y no según todos (mástil que «ya ve la casa» llegando desde la roca). Al escribir cada narración, mira de nuevo el recorte del mapa y repasa cada `va_a` que llega a ella; y siempre pasa la revisión de la lógica (paso 12).
 - Al ampliar el mapa (clic), el plano dibujaba su propia vista (ruta fija del capítulo) y no el estado actual: no salían los destinos de las opciones ni los estados. Ahora carta, mapa pequeño y plano usan `vistaAventura()`; compruébalo con `ZOOM` en `recorrer.py`.

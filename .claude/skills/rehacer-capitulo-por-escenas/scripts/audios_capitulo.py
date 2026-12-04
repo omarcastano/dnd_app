@@ -18,7 +18,7 @@ Genera narracion/pendiente-<campaña>-<n>.json con los audios que hay que (re)ge
   - el texto cambió respecto a la versión de git --desde (por defecto HEAD).
 Después: make audio-borrador ARGS="narracion/pendiente-<campaña>-<n>.json --salida public/mapas/narraciones"
 """
-import argparse, hashlib, json, re, subprocess, sys, unicodedata
+import argparse, json, re, subprocess, sys, unicodedata
 from pathlib import Path
 
 ap = argparse.ArgumentParser()
@@ -53,8 +53,7 @@ def items(cap):
     for ev, v in cap.get("eventos", {}).items():
         t = v.get("lectura") or v["opcion"]
         yield v, "lectura" if v.get("lectura") else "opcion", "audio", f"narraciones/{pref}-opcion-{slug(t)}.mp3", True
-        for g in [v, *v.get("gancho_en", {}).values()]:
-            if g.get("gancho"): yield g, "gancho", "audio_gancho", f"narraciones/{pref}-gancho-{ev}-{hashlib.sha1(g['gancho'].encode()).hexdigest()[:8]}.mp3", True
+        if v.get("vuelta"): yield v["vuelta"], "lectura", "audio", f"narraciones/{pref}-opcion-{slug(v['vuelta']['lectura'])}.mp3", True
         for sid, s in v["escenas"].items():
             if s.get("narracion"): yield s, "narracion", "audio", f"narraciones/{pref}-escena-{ev}-{sid}.mp3", False
             if s.get("despues"): yield s, "despues", "audio_despues", f"narraciones/{pref}-escena-{ev}-{sid}-despues.mp3", False

@@ -36,7 +36,7 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 - **Los guardianes de proa** (Soldado Cañonero o Paquidermo Acorazado): Detrás de la pared de hielo, uno en cada escalera. *Cómo interpretarlo:* El soldado gruñe órdenes; el paquidermo barrita. *Qué sabe:* Nada que cuente.
 - **Durgan Martillo de Fe** (PNJ): Enano paladín de la Forja Sagrada que se coló en la nave para recuperar las ofrendas saqueadas de su templo. Vigila escondido entre los barriles de popa. *Cómo interpretarlo:* Casi todo con gestos; cuando habla, es un hilo de voz solemne. *Qué sabe:* Ha oído cantar a una mujer junto a las ballestas.
 - **Lady Elanor** (PNJ): Noble élfica de la casa que vela el sueño de Velgrima. Subió a escondidas para calmar a la dragona con su canto y se oculta bajo una lona junto a la ballesta alta de la izquierda. *Cómo interpretarlo:* Altiva y delicada; le ofende el regateo y la conmueve un verso sincero. *Qué sabe:* La nana calma a la dragona, pero le faltan dos versos.
-- **El Encapuchado** (PNJ): Un desconocido que sisaba la paga del Hechicero: escondió un hatillo en el tubo de popa y, al pillarle, lo colgaron bajo el hueso largo de la proa. *Cómo interpretarlo:* Voz baja y amable, nunca enseña la cara. Tiene una mano casi libre y una daga. *Qué sabe:* Dónde guarda el resto de su sisa. No dice su nombre.
+- **El Encapuchado** (PNJ): Un desconocido que robaba parte de la paga del Hechicero: escondió un hatillo en el tubo de popa y, al pillarle, lo colgaron bajo el hueso largo de la proa. *Cómo interpretarlo:* Voz baja y amable, nunca enseña la cara. Tiene una mano casi libre y una daga. *Qué sabe:* Dónde guarda el resto de lo que robó. No dice su nombre.
 
 ## Diagrama
 
@@ -79,409 +79,409 @@ flowchart TD
   cofre_proa["El cofre de la calavera"]
   sacos_proa["La despensa del Hechicero"]
   fin((" De vuelta a casa "))
-  llegada -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  llegada -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  llegada -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  llegada -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  llegada -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  llegada -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  llegada -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  llegada -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  llegada -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  llegada -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  llegada -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  llegada -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  llegada -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  llegada -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  llegada -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  llegada -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  llegada -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  llegada -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  borda -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  borda -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  borda -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  borda -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  borda -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  borda -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  borda -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  borda -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  borda -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  borda -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  borda -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  borda -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  borda -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  borda -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  borda -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  borda -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  borda -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  borda -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  cofre_popa -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  cofre_popa -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  cofre_popa -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  cofre_popa -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  cofre_popa -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  cofre_popa -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  cofre_popa -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  cofre_popa -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  cofre_popa -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  cofre_popa -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  cofre_popa -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  cofre_popa -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  cofre_popa -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  cofre_popa -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  cofre_popa -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  cofre_popa -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  cofre_popa -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  cofre_popa -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  sacos_popa -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  sacos_popa -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  sacos_popa -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  sacos_popa -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  sacos_popa -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  sacos_popa -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  sacos_popa -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  sacos_popa -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  sacos_popa -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  sacos_popa -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  sacos_popa -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  sacos_popa -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  sacos_popa -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  sacos_popa -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  sacos_popa -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  sacos_popa -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  sacos_popa -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  sacos_popa -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  caja -->|"Sacamos los clavos uno a uno"| caja_cuidado
-  caja -->|"La reventamos de un golpe [salvo arriba]"| caja_golpe
-  caja -->|"La reventamos de un golpe [si arriba]"| caja_golpe_tarde
-  caja_golpe_tarde -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  caja_golpe_tarde -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  caja_golpe_tarde -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  caja_golpe_tarde -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  caja_golpe_tarde -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  caja_golpe_tarde -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  caja_golpe_tarde -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  caja_golpe_tarde -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  caja_golpe_tarde -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  caja_golpe_tarde -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  caja_golpe_tarde -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  caja_golpe_tarde -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  caja_golpe_tarde -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  caja_golpe_tarde -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  caja_golpe_tarde -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  caja_golpe_tarde -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  caja_golpe_tarde -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  caja_golpe_tarde -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  caja_cuidado -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  caja_cuidado -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  caja_cuidado -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  caja_cuidado -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  caja_cuidado -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  caja_cuidado -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  caja_cuidado -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  caja_cuidado -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  caja_cuidado -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  caja_cuidado -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  caja_cuidado -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  caja_cuidado -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  caja_cuidado -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  caja_cuidado -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  caja_cuidado -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  caja_cuidado -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  caja_cuidado -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  caja_cuidado -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  caja_golpe -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  caja_golpe -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  caja_golpe -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  caja_golpe -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  caja_golpe -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  caja_golpe -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  caja_golpe -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  caja_golpe -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  caja_golpe -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  caja_golpe -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  caja_golpe -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  caja_golpe -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  caja_golpe -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  caja_golpe -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  caja_golpe -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  caja_golpe -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  caja_golpe -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  caja_golpe -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  esc_izq -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  esc_izq -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  esc_izq -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  esc_izq -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  esc_izq -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  esc_izq -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  esc_izq -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  esc_izq -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  esc_izq -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  esc_izq -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  esc_izq -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  esc_izq -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  esc_izq -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  esc_izq -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  esc_izq -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  esc_izq -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  esc_izq -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  esc_izq -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  esc_izq_avisados -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  esc_izq_avisados -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  esc_izq_avisados -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  esc_izq_avisados -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  esc_izq_avisados -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  esc_izq_avisados -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  esc_izq_avisados -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  esc_izq_avisados -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  esc_izq_avisados -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  esc_izq_avisados -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  esc_izq_avisados -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  esc_izq_avisados -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  esc_izq_avisados -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  esc_izq_avisados -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  esc_izq_avisados -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  esc_izq_avisados -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  esc_izq_avisados -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  esc_izq_avisados -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  esc_der -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  esc_der -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  esc_der -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  esc_der -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  esc_der -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  esc_der -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  esc_der -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  esc_der -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  esc_der -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  esc_der -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  esc_der -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  esc_der -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  esc_der -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  esc_der -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  esc_der -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  esc_der -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  esc_der -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  esc_der -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  esc_der_avisados -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  esc_der_avisados -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  esc_der_avisados -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  esc_der_avisados -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  esc_der_avisados -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  esc_der_avisados -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  esc_der_avisados -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  esc_der_avisados -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  esc_der_avisados -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  esc_der_avisados -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  esc_der_avisados -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  esc_der_avisados -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  esc_der_avisados -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  esc_der_avisados -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  esc_der_avisados -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  esc_der_avisados -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  esc_der_avisados -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  esc_der_avisados -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  golem -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  golem -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  golem -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  golem -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  golem -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  golem -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  golem -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  golem -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  golem -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  golem -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  golem -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  golem -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  golem -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  golem -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  golem -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  golem -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  golem -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  golem -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  golem_ballesta -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  golem_ballesta -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  golem_ballesta -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  golem_ballesta -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  golem_ballesta -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  golem_ballesta -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  golem_ballesta -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  golem_ballesta -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  golem_ballesta -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  golem_ballesta -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  golem_ballesta -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  golem_ballesta -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  golem_ballesta -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  golem_ballesta -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  golem_ballesta -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  golem_ballesta -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  golem_ballesta -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  golem_ballesta -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  cofre_izq -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  cofre_izq -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  cofre_izq -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  cofre_izq -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  cofre_izq -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  cofre_izq -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  cofre_izq -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  cofre_izq -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  cofre_izq -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  cofre_izq -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  cofre_izq -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  cofre_izq -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  cofre_izq -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  cofre_izq -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  cofre_izq -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  cofre_izq -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  cofre_izq -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  cofre_izq -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  cofre_der -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  cofre_der -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  cofre_der -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  cofre_der -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  cofre_der -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  cofre_der -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  cofre_der -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  cofre_der -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  cofre_der -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  cofre_der -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  cofre_der -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  cofre_der -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  cofre_der -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  cofre_der -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  cofre_der -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  cofre_der -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  cofre_der -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  cofre_der -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  pajaro -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  pajaro -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  pajaro -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  pajaro -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  pajaro -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  pajaro -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  pajaro -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  pajaro -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  pajaro -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  pajaro -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  pajaro -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  pajaro -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  pajaro -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  pajaro -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  pajaro -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  pajaro -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  pajaro -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  pajaro -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  pajaro_ballesta -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  pajaro_ballesta -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  pajaro_ballesta -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  pajaro_ballesta -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  pajaro_ballesta -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  pajaro_ballesta -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  pajaro_ballesta -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  pajaro_ballesta -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  pajaro_ballesta -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  pajaro_ballesta -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  pajaro_ballesta -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  pajaro_ballesta -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  pajaro_ballesta -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  pajaro_ballesta -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  pajaro_ballesta -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  pajaro_ballesta -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  pajaro_ballesta -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  pajaro_ballesta -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
+  llegada -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  llegada -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  llegada -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  llegada -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  llegada -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  llegada -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  llegada -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  llegada -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  llegada -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  llegada -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  llegada -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  llegada -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  llegada -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  llegada -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  llegada -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  llegada -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  llegada -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  llegada -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  borda -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  borda -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  borda -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  borda -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  borda -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  borda -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  borda -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  borda -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  borda -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  borda -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  borda -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  borda -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  borda -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  borda -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  borda -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  borda -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  borda -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  borda -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  cofre_popa -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  cofre_popa -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  cofre_popa -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  cofre_popa -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  cofre_popa -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  cofre_popa -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  cofre_popa -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  cofre_popa -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  cofre_popa -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  cofre_popa -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  cofre_popa -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  cofre_popa -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  cofre_popa -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  cofre_popa -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  cofre_popa -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  cofre_popa -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  cofre_popa -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  cofre_popa -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  sacos_popa -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  sacos_popa -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  sacos_popa -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  sacos_popa -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  sacos_popa -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  sacos_popa -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  sacos_popa -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  sacos_popa -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  sacos_popa -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  sacos_popa -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  sacos_popa -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  sacos_popa -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  sacos_popa -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  sacos_popa -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  sacos_popa -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  sacos_popa -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  sacos_popa -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  sacos_popa -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  caja -->|"Sacamos los clavos uno a uno, despacio y"| caja_cuidado
+  caja -->|"Reventamos las tablas de un golpe, aunqu [salvo arriba]"| caja_golpe
+  caja -->|"Reventamos las tablas de un golpe, sin h [si arriba]"| caja_golpe_tarde
+  caja_golpe_tarde -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  caja_golpe_tarde -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  caja_golpe_tarde -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  caja_golpe_tarde -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  caja_golpe_tarde -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  caja_golpe_tarde -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  caja_golpe_tarde -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  caja_golpe_tarde -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  caja_golpe_tarde -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  caja_golpe_tarde -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  caja_golpe_tarde -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  caja_golpe_tarde -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  caja_golpe_tarde -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  caja_golpe_tarde -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  caja_golpe_tarde -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  caja_golpe_tarde -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  caja_golpe_tarde -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  caja_golpe_tarde -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  caja_cuidado -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  caja_cuidado -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  caja_cuidado -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  caja_cuidado -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  caja_cuidado -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  caja_cuidado -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  caja_cuidado -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  caja_cuidado -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  caja_cuidado -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  caja_cuidado -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  caja_cuidado -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  caja_cuidado -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  caja_cuidado -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  caja_cuidado -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  caja_cuidado -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  caja_cuidado -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  caja_cuidado -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  caja_cuidado -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  caja_golpe -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  caja_golpe -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  caja_golpe -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  caja_golpe -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  caja_golpe -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  caja_golpe -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  caja_golpe -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  caja_golpe -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  caja_golpe -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  caja_golpe -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  caja_golpe -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  caja_golpe -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  caja_golpe -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  caja_golpe -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  caja_golpe -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  caja_golpe -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  caja_golpe -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  caja_golpe -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  esc_izq -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  esc_izq -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  esc_izq -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  esc_izq -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  esc_izq -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  esc_izq -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  esc_izq -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  esc_izq -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  esc_izq -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  esc_izq -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  esc_izq -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  esc_izq -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  esc_izq -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  esc_izq -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  esc_izq -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  esc_izq -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  esc_izq -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  esc_izq -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  esc_izq_avisados -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  esc_izq_avisados -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  esc_izq_avisados -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  esc_izq_avisados -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  esc_izq_avisados -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  esc_izq_avisados -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  esc_izq_avisados -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  esc_izq_avisados -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  esc_izq_avisados -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  esc_izq_avisados -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  esc_izq_avisados -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  esc_izq_avisados -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  esc_izq_avisados -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  esc_izq_avisados -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  esc_izq_avisados -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  esc_izq_avisados -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  esc_izq_avisados -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  esc_izq_avisados -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  esc_der -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  esc_der -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  esc_der -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  esc_der -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  esc_der -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  esc_der -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  esc_der -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  esc_der -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  esc_der -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  esc_der -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  esc_der -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  esc_der -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  esc_der -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  esc_der -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  esc_der -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  esc_der -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  esc_der -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  esc_der -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  esc_der_avisados -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  esc_der_avisados -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  esc_der_avisados -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  esc_der_avisados -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  esc_der_avisados -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  esc_der_avisados -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  esc_der_avisados -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  esc_der_avisados -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  esc_der_avisados -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  esc_der_avisados -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  esc_der_avisados -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  esc_der_avisados -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  esc_der_avisados -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  esc_der_avisados -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  esc_der_avisados -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  esc_der_avisados -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  esc_der_avisados -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  esc_der_avisados -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  golem -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  golem -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  golem -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  golem -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  golem -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  golem -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  golem -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  golem -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  golem -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  golem -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  golem -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  golem -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  golem -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  golem -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  golem -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  golem -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  golem -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  golem -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  golem_ballesta -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  golem_ballesta -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  golem_ballesta -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  golem_ballesta -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  golem_ballesta -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  golem_ballesta -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  golem_ballesta -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  golem_ballesta -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  golem_ballesta -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  golem_ballesta -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  golem_ballesta -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  golem_ballesta -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  golem_ballesta -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  golem_ballesta -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  golem_ballesta -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  golem_ballesta -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  golem_ballesta -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  golem_ballesta -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  cofre_izq -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  cofre_izq -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  cofre_izq -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  cofre_izq -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  cofre_izq -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  cofre_izq -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  cofre_izq -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  cofre_izq -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  cofre_izq -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  cofre_izq -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  cofre_izq -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  cofre_izq -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  cofre_izq -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  cofre_izq -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  cofre_izq -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  cofre_izq -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  cofre_izq -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  cofre_izq -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  cofre_der -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  cofre_der -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  cofre_der -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  cofre_der -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  cofre_der -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  cofre_der -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  cofre_der -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  cofre_der -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  cofre_der -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  cofre_der -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  cofre_der -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  cofre_der -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  cofre_der -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  cofre_der -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  cofre_der -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  cofre_der -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  cofre_der -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  cofre_der -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  pajaro -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  pajaro -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  pajaro -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  pajaro -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  pajaro -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  pajaro -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  pajaro -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  pajaro -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  pajaro -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  pajaro -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  pajaro -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  pajaro -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  pajaro -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  pajaro -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  pajaro -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  pajaro -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  pajaro -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  pajaro -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  pajaro_ballesta -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  pajaro_ballesta -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  pajaro_ballesta -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  pajaro_ballesta -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  pajaro_ballesta -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  pajaro_ballesta -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  pajaro_ballesta -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  pajaro_ballesta -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  pajaro_ballesta -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  pajaro_ballesta -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  pajaro_ballesta -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  pajaro_ballesta -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  pajaro_ballesta -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  pajaro_ballesta -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  pajaro_ballesta -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  pajaro_ballesta -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  pajaro_ballesta -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  pajaro_ballesta -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
   canon -->|"Sí: ¡fuego!"| canon_bien
   canon -->|"No: el cañón ha reventado"| canon_revienta
   canon_bien -->|"Subimos a la proa por la escalera izquie"| sube_izq
   canon_bien -->|"Subimos a la proa por la escalera derech"| sube_der
   canon_revienta -->|"Subimos a la proa por la escalera izquie"| sube_izq_avisados
   canon_revienta -->|"Subimos a la proa por la escalera derech"| sube_der_avisados
-  sube_izq -->|"Cargamos contra el Hechicero"| brujo_frente
-  sube_izq -->|"Golpeamos antes la cadena"| brujo_cadena
-  sube_izq_avisados -->|"Cargamos contra el Hechicero"| brujo_frente
-  sube_izq_avisados -->|"Golpeamos antes la cadena"| brujo_cadena
-  sube_der -->|"Cargamos contra el Hechicero"| brujo_frente
-  sube_der -->|"Golpeamos antes la cadena"| brujo_cadena
-  sube_der_avisados -->|"Cargamos contra el Hechicero"| brujo_frente
-  sube_der_avisados -->|"Golpeamos antes la cadena"| brujo_cadena
-  brujo_frente -->|"Hacemos palanca con el báculo caído"| cadena_baculo
-  brujo_frente -->|"Agarramos la cadena con las manos y tira"| cadena_manos
-  brujo_cadena -->|"Hacemos palanca con el báculo caído"| cadena_baculo
-  brujo_cadena -->|"Agarramos la cadena con las manos y tira"| cadena_manos
+  sube_izq -->|"Cargamos contra el Hechicero para tumbar"| brujo_frente
+  sube_izq -->|"Golpeamos primero la cadena helada para "| brujo_cadena
+  sube_izq_avisados -->|"Cargamos contra el Hechicero para tumbar"| brujo_frente
+  sube_izq_avisados -->|"Golpeamos primero la cadena helada para "| brujo_cadena
+  sube_der -->|"Cargamos contra el Hechicero para tumbar"| brujo_frente
+  sube_der -->|"Golpeamos primero la cadena helada para "| brujo_cadena
+  sube_der_avisados -->|"Cargamos contra el Hechicero para tumbar"| brujo_frente
+  sube_der_avisados -->|"Golpeamos primero la cadena helada para "| brujo_cadena
+  brujo_frente -->|"Metemos el báculo caído entre dos eslabo"| cadena_baculo
+  brujo_frente -->|"Agarramos la cadena con las manos desnud"| cadena_manos
+  brujo_cadena -->|"Metemos el báculo caído entre dos eslabo"| cadena_baculo
+  brujo_cadena -->|"Agarramos la cadena con las manos desnud"| cadena_manos
   cadena_baculo -.-> huida
   cadena_manos -.-> huida
-  huida -->|"Le disparamos con todo lo que tenemos"| disparo
-  huida -->|"Miramos dentro del portal antes de que s"| mirada
-  disparo -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  disparo -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  disparo -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  disparo -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  disparo -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  disparo -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  disparo -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  disparo -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  disparo -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  disparo -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  disparo -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  disparo -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  disparo -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  disparo -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  disparo -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  disparo -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  disparo -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  disparo -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  mirada -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  mirada -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  mirada -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  mirada -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  mirada -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  mirada -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  mirada -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  mirada -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  mirada -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  mirada -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  mirada -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  mirada -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  mirada -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  mirada -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  mirada -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  mirada -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  mirada -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  mirada -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  cofre_proa -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  cofre_proa -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  cofre_proa -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  cofre_proa -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  cofre_proa -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  cofre_proa -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  cofre_proa -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  cofre_proa -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  cofre_proa -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  cofre_proa -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  cofre_proa -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  cofre_proa -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  cofre_proa -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  cofre_proa -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  cofre_proa -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  cofre_proa -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  cofre_proa -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  cofre_proa -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
-  sacos_proa -->|"Nos asomamos a la borda sin hacer ruido [salvo borda o arriba]"| borda
-  sacos_proa -->|"Abrimos el cofre escondido entre los bar [salvo cofre-popa]"| cofre_popa
-  sacos_proa -->|"Registramos los sacos de la popa [salvo sacos-popa]"| sacos_popa
-  sacos_proa -->|"Vamos a la gran caja de la esquina de po [salvo caja]"| caja
-  sacos_proa -->|"Subimos por la escalera izquierda de pop [salvo arriba o ruido]"| esc_izq
-  sacos_proa -->|"Subimos por la escalera izquierda de pop [si ruido; salvo arriba]"| esc_izq_avisados
-  sacos_proa -->|"Subimos por la escalera derecha de popa [salvo arriba o ruido]"| esc_der
-  sacos_proa -->|"Subimos por la escalera derecha de popa [si ruido; salvo arriba]"| esc_der_avisados
-  sacos_proa -->|"Cruzamos el pasillo hacia la proa [si arriba; salvo pasillo-libre]"| golem
-  sacos_proa -->|"Giramos una ballesta baja y disparamos a [si arriba; salvo pasillo-libre]"| golem_ballesta
-  sacos_proa -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-izq]"| cofre_izq
-  sacos_proa -->|"Vamos al cofre entre las ballestas de la [si pasillo-libre; salvo cofre-der]"| cofre_der
-  sacos_proa -->|"Avanzamos hacia lo alto del pasillo [si pasillo-libre; salvo pajaro-caido]"| pajaro
-  sacos_proa -->|"Apuntamos al cielo con una ballesta alta [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
-  sacos_proa -->|"Vamos ante el tubo negro que hay frente  [si pajaro-caido; salvo canon]"| canon
-  sacos_proa -->|"Abrimos el cofre que hay junto a la cala [si libre; salvo cofre-proa]"| cofre_proa
-  sacos_proa -->|"Registramos los bultos bajo la calavera [si libre; salvo sacos-proa]"| sacos_proa
-  sacos_proa -->|"Dejamos que la nave baje y volvemos a la [si libre]"| fin
+  huida -->|"Le disparamos flechas, dagas y conjuros "| disparo
+  huida -->|"Corremos hasta el borde del portal para "| mirada
+  disparo -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  disparo -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  disparo -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  disparo -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  disparo -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  disparo -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  disparo -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  disparo -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  disparo -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  disparo -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  disparo -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  disparo -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  disparo -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  disparo -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  disparo -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  disparo -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  disparo -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  disparo -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  mirada -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  mirada -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  mirada -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  mirada -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  mirada -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  mirada -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  mirada -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  mirada -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  mirada -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  mirada -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  mirada -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  mirada -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  mirada -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  mirada -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  mirada -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  mirada -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  mirada -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  mirada -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  cofre_proa -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  cofre_proa -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  cofre_proa -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  cofre_proa -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  cofre_proa -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  cofre_proa -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  cofre_proa -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  cofre_proa -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  cofre_proa -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  cofre_proa -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  cofre_proa -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  cofre_proa -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  cofre_proa -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  cofre_proa -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  cofre_proa -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  cofre_proa -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  cofre_proa -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  cofre_proa -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
+  sacos_proa -->|"Nos asomamos a la borda izquierda de pop [salvo borda o arriba]"| borda
+  sacos_proa -->|"Miramos de cerca el barril tumbado y ala [salvo cofre-popa]"| cofre_popa
+  sacos_proa -->|"Vamos a registrar los sacos amontonados  [salvo sacos-popa]"| sacos_popa
+  sacos_proa -->|"Vamos a abrir la caja de tablas cruzadas [salvo caja]"| caja
+  sacos_proa -->|"Subimos por la escalera izquierda del tu [salvo arriba o ruido]"| esc_izq
+  sacos_proa -->|"Subimos por la escalera izquierda del tu [si ruido; salvo arriba]"| esc_izq_avisados
+  sacos_proa -->|"Subimos por la escalera derecha del tubo [salvo arriba o ruido]"| esc_der
+  sacos_proa -->|"Subimos por la escalera derecha del tubo [si ruido; salvo arriba]"| esc_der_avisados
+  sacos_proa -->|"Avanzamos todos juntos a pie hasta el mo [si arriba; salvo pasillo-libre]"| golem
+  sacos_proa -->|"Disparamos antes al montón con la balles [si arriba; salvo pasillo-libre]"| golem_ballesta
+  sacos_proa -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-izq]"| cofre_izq
+  sacos_proa -->|"Vamos al cofre atado entre las dos balle [si pasillo-libre; salvo cofre-der]"| cofre_der
+  sacos_proa -->|"Avanzamos todos juntos por el pasillo, b [si pasillo-libre; salvo pajaro-caido]"| pajaro
+  sacos_proa -->|"Cazamos la sombra con la ballesta alta d [si pasillo-libre; salvo pajaro-caido]"| pajaro_ballesta
+  sacos_proa -->|"Vamos al tubo negro del armazón de mader [si pajaro-caido; salvo canon]"| canon
+  sacos_proa -->|"Abrimos el cofre negro que asoma a la de [si libre; salvo cofre-proa]"| cofre_proa
+  sacos_proa -->|"Registramos los tres bultos de cuero que [si libre; salvo sacos-proa]"| sacos_proa
+  sacos_proa -->|"Dejamos de registrar la nave y esperamos [si libre]"| fin
   class esc_izq combate
   class esc_izq_avisados combate
   class esc_der combate
@@ -509,52 +509,52 @@ flowchart TD
 
 | Opción | Va a | Condición | Nota para el máster |
 |---|---|---|---|
-| Nos asomamos a la borda sin hacer ruido | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| Abrimos el cofre escondido entre los barriles de popa | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| Registramos los sacos de la popa | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| Vamos a la gran caja de la esquina de popa | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| Subimos por la escalera izquierda de popa | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| Subimos por la escalera izquierda de popa | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| Subimos por la escalera derecha de popa | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| Subimos por la escalera derecha de popa | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| Cruzamos el pasillo hacia la proa | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| Giramos una ballesta baja y disparamos a las piedras | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| Vamos al cofre entre las ballestas de la izquierda | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| Vamos al cofre entre las ballestas de la derecha | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| Avanzamos hacia lo alto del pasillo | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| Apuntamos al cielo con una ballesta alta | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| Vamos ante el tubo negro que hay frente a la proa | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| Abrimos el cofre que hay junto a la calavera | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| Registramos los bultos bajo la calavera | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| Dejamos que la nave baje y volvemos a la taberna | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| Nos asomamos a la borda izquierda de popa para ver quién guía la nave | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| Vamos a registrar los sacos amontonados entre los barriles de popa | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| Subimos por la escalera izquierda del tubo negro, hacia el siseo | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| Subimos por la escalera izquierda del tubo negro, hacia el siseo | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| Vamos al cofre atado entre las dos ballestas del costado izquierdo | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ### `escaleras-limpias` — 
 
 | Opción | Va a | Condición | Nota para el máster |
 |---|---|---|---|
-| Subimos a la proa por la escalera izquierda | `sube-izq` | siempre | Combate. El guardián está aturdido. |
-| Subimos a la proa por la escalera derecha | `sube-der` | siempre | Combate. El guardián está aturdido. |
+| Subimos a la proa por la escalera izquierda, hacia la tos ronca | `sube-izq` | siempre | Combate. El guardián está aturdido. |
+| Subimos a la proa por la escalera derecha, hacia el estornudo de trompa | `sube-der` | siempre | Combate. El guardián está aturdido. |
 
 ### `escaleras-avisados` — 
 
 | Opción | Va a | Condición | Nota para el máster |
 |---|---|---|---|
-| Subimos a la proa por la escalera izquierda | `sube-izq-avisados` | siempre | Combate. El guardián los espera. |
-| Subimos a la proa por la escalera derecha | `sube-der-avisados` | siempre | Combate. El guardián los espera. |
+| Subimos a la proa por la escalera izquierda, hacia el chirrido de hierro | `sube-izq-avisados` | siempre | Combate. El guardián los espera. |
+| Subimos a la proa por la escalera derecha, hacia el barrito | `sube-der-avisados` | siempre | Combate. El guardián los espera. |
 
 ### `ante-el-brujo` — 
 
 | Opción | Va a | Condición | Nota para el máster |
 |---|---|---|---|
-| Cargamos contra el Hechicero | `brujo-frente` | siempre | Combate antefinal normal. |
-| Golpeamos antes la cadena | `brujo-cadena` | siempre | Combate antefinal: los héroes actúan primero. Quien golpee puede perder 1 de vida por el hielo. |
+| Cargamos contra el Hechicero para tumbarlo antes de que llene el orbe | `brujo-frente` | siempre | Combate antefinal normal. |
+| Golpeamos primero la cadena helada para cortarle el conjuro, aunque queme a quien la golpee | `brujo-cadena` | siempre | Los héroes actúan primero; quien golpee pierde 2 de vida. |
 
 ### `soltar` — 
 
 | Opción | Va a | Condición | Nota para el máster |
 |---|---|---|---|
-| Hacemos palanca con el báculo caído | `cadena-baculo` | siempre | Sin coste. |
-| Agarramos la cadena con las manos y tiramos | `cadena-manos` | siempre | Cada héroe que tire pierde 1 de vida. La dragona les deja una escama. |
+| Metemos el báculo caído entre dos eslabones y hacemos palanca | `cadena-baculo` | siempre | Sin coste. |
+| Agarramos la cadena con las manos desnudas y tiramos, aunque el hielo queme | `cadena-manos` | siempre | Cada héroe que tire pierde 1 de vida. La dragona les deja una escama. |
 
 ## Escenas
 
@@ -565,7 +565,7 @@ flowchart TD
 Llegan desde: — (inicio)
 
 **Narración** (leer en voz alta):
-> Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. A los lados baten dos alas enormes de hueso y piel gris; abajo solo hay cielo del color del atardecer. Delante, dos escaleras suben a la cubierta, una a cada lado de un grueso tubo de hierro negro. A vuestro alrededor hay barriles, sacos y una gran caja de tablas cruzadas. Nadie os ha visto. Todavía.
+> Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. Habéis venido a soltar a Velgrima, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un siseo lento; en lo alto de la derecha destella algo como cristal. A vuestro alrededor hay sacos, una caja de tablas cruzadas en la esquina derecha y un barril tumbado, largo, con dos bandas de hierro, distinto a los demás. Nadie os ha visto. Todavía.
 
 **Para el máster:** Objetivo: llegar a la proa y liberar a Velgrima. Se sube por la escalera izquierda o por la derecha (una de las dos, con combate). En la popa hay cosas que registrar antes. Mientras no hagan ruido, el guardián de la escalera no los espera.
 
@@ -573,24 +573,24 @@ Llegan desde: — (inicio)
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -601,7 +601,7 @@ Llegan desde: — (inicio)
 Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-der`, `cofre-izq`, `cofre-popa`, `cofre-proa`, `disparo`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `mirada`, `pajaro-ballesta`, `pajaro`, `sacos-popa`, `sacos-proa`
 
 **Narración** (leer en voz alta):
-> Os arrastráis hasta la barandilla de hueso y miráis hacia delante. Por encima de la proa asoma un ala pálida, tan grande que tapa medio cielo: es Velgrima, la dragona blanca. Una cadena de hielo azul baja de su cuello hasta el largo hueso que sale de la proa, y la nave entera va colgada de su vuelo. Allá arriba, en la proa, bajo una gran calavera de hueso, una figura de túnica larga alza un báculo con una luz roja. Lleva una máscara de calavera con cuernos y os da la espalda. El trozo de hielo del faro os quema a través de la manta.
+> Os arrastráis hasta la barandilla de hueso y miráis hacia delante. Por encima de la proa asoma un ala pálida, tan grande que tapa medio cielo: es Velgrima, la dragona blanca. Una cadena de hielo azul baja de su cuello hasta el largo hueso que sale de la proa, y la nave entera va colgada de su vuelo. Allá arriba, en la proa, bajo una gran calavera de hueso, una figura de túnica larga alza un báculo con una luz roja. Lleva una máscara de calavera con cuernos y os da la espalda. El trozo de hielo del faro os quema a través de la manta. Para llegar hasta él habrá que subir y cruzar la nave entera.
 
 **Para el máster:** Es el Hechicero Demoníaco, el amo de la Hermandad. No los ha visto, y hasta la proa no hay forma de alcanzarle.
 
@@ -609,24 +609,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -637,7 +637,7 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-der`, `cofre-izq`, `cofre-popa`, `cofre-proa`, `disparo`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `mirada`, `pajaro-ballesta`, `pajaro`, `sacos-popa`, `sacos-proa`
 
 **Narración** (leer en voz alta):
-> Entre los barriles de la popa hay uno tumbado, alargado, con dos bandas de hierro. Al tocarlo suena a hueco y pesado a la vez: no es un barril, es un cofre disfrazado. Uno de vosotros encuentra el pestillo bajo una de las bandas y la tapa se levanta con un quejido que se pierde en el viento. Alguien de la tripulación guardaba aquí lo que no quería compartir.
+> Os agacháis junto al barril tumbado de las dos bandas de hierro. Al tocarlo suena a hueco y pesado a la vez: no es un barril, es un cofre disfrazado. Uno de vosotros encuentra el pestillo bajo una de las bandas y la tapa se levanta con un quejido que se pierde en el viento. Alguien de la tripulación guardaba aquí lo que no quería compartir.
 
 **Para el máster:** Cofre oculto: abridlo ahora en la pestaña Cofres, el 4 («Gris extra grande»).
 
@@ -645,24 +645,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -681,24 +681,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -709,15 +709,15 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-der`, `cofre-izq`, `cofre-popa`, `cofre-proa`, `disparo`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `mirada`, `pajaro-ballesta`, `pajaro`, `sacos-popa`, `sacos-proa`
 
 **Narración** (leer en voz alta):
-> La gran caja de la esquina está clavada a conciencia, con dos tablas en cruz sobre la tapa. Por una grieta asoma el aro de un barril pequeño, y cuando la nave se inclina se oye dentro un tintineo inconfundible: monedas. Podéis sacar los clavos uno a uno, con paciencia y los dedos helados, o reventar las tablas de un buen golpe y acabar enseguida.
+> La gran caja de la esquina está clavada a conciencia, con dos tablas en cruz sobre la tapa. Por una grieta asoma el aro de un barril pequeño, y cuando la nave se inclina se oye dentro un tintineo inconfundible: monedas. Podéis sacar los clavos uno a uno, con paciencia y los dedos helados, o reventar las tablas de un buen golpe: mucho más rápido y mucho más ruidoso.
 
 **Pregunta:** ¿Cómo abrís la caja?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Sacamos los clavos uno a uno | Sacar los clavos uno a uno. | `caja-cuidado` | siempre | Sin ruido. Quien lo haga tira el dado: si falla, se hiere con una astilla y pierde 1 de vida. Ganan 2 monedas. |
-| 2 | La reventamos de un golpe | Reventar la caja de un golpe. | `caja-golpe` | salvo `arriba` | Ganan 2 monedas, pero el estruendo alerta: el guardián de la escalera los espera. |
-| 3 | La reventamos de un golpe | Reventar la caja de un golpe. | `caja-golpe-tarde` | si `arriba` | Ganan 2 monedas. |
+| 1 | Sacamos los clavos uno a uno, despacio y sin ruido | Sacar los clavos uno a uno, despacio y sin ruido. | `caja-cuidado` | siempre | Sin ruido y sin perder monedas. Quien lo haga tira d20: con 8 o menos pierde 2 de vida. Ganan 2 monedas. |
+| 2 | Reventamos las tablas de un golpe, aunque se oiga | Reventar las tablas de un golpe, aunque se oiga. | `caja-golpe` | salvo `arriba` | Nadie se hiere y ganan 2 monedas, pero el estruendo alerta: el guardián de la escalera los espera. |
+| 3 | Reventamos las tablas de un golpe, sin herirnos, aunque se escapen monedas | Reventar las tablas de un golpe, sin heriros, aunque se escapen monedas. | `caja-golpe-tarde` | si `arriba` | Nadie se hiere, pero solo recogen 1 moneda. |
 
 ### `caja-golpe-tarde` — Tablas rotas
 
@@ -726,32 +726,32 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 Llegan desde: `caja`
 
 **Narración** (leer en voz alta):
-> El golpe parte las tablas en dos y el barril pequeño rueda por la cubierta, soltando monedas con la calavera con cuernos. Las recogéis a manotazos antes de que se escapen por la borda.
+> El golpe parte las tablas en dos y el barril pequeño estalla contra la cubierta, soltando monedas con la calavera con cuernos. La nave se inclina y casi todas se escapan por la borda. Solo atrapáis una de un manotazo.
 
-**Para el máster:** El grupo gana 2 monedas.
+**Para el máster:** El grupo gana 1 moneda; las demás se van por la borda.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -764,30 +764,30 @@ Llegan desde: `caja`
 **Narración** (leer en voz alta):
 > Clavo a clavo, la tapa cede sin una sola queja. Dentro de la caja va un barril pequeño, y dentro del barril, monedas con la calavera con cuernos grabada, tan frías que se pegan a los dedos. Las envolvéis en un trapo para que no tintineen. No se os escapa ni una.
 
-**Para el máster:** El grupo gana 2 monedas. Quien sacó los clavos tira el dado: si falla, pierde 1 de vida por una astilla.
+**Para el máster:** El grupo gana 2 monedas. Quien sacó los clavos tira d20: con 8 o menos pierde 2 de vida por una astilla.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -806,24 +806,24 @@ Llegan desde: `caja`
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -839,30 +839,30 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 **Combate:** Lamia Dorada. Sorpresa: los héroes actúan primero. *Despliegue:* La Lamia en lo alto de la escalera izquierda; los héroes en los peldaños y en la popa.
 
 **Tras el combate:**
-> La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco.
+> La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -878,30 +878,30 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 **Combate:** Lamia Dorada. Os esperaba: la Lamia actúa primero. *Despliegue:* La Lamia en lo alto de la escalera izquierda; los héroes abajo, en los peldaños.
 
 **Tras el combate:**
-> La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco.
+> La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -917,30 +917,30 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 **Combate:** Dama de Cristal. Sorpresa: los héroes actúan primero. *Despliegue:* La Dama brota en lo alto de la escalera derecha; los héroes en los peldaños y en la popa.
 
 **Tras el combate:**
-> La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco.
+> La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -956,30 +956,30 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 **Combate:** Dama de Cristal. Os esperaba: la Dama actúa primero. *Despliegue:* La Dama en lo alto de la escalera derecha; los héroes abajo, en los peldaños.
 
 **Tras el combate:**
-> La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco.
+> La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -992,7 +992,7 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 **Narración** (leer en voz alta):
 > Pisáis el largo pasillo de tablas separadas. Por las rendijas sube un aire negro de la bodega. A mitad de camino, lo que parecía un montón de piedras se pone en pie: un coloso de roca con runas azules en el pecho, el mismo azul que la cadena de la dragona. Llena el pasillo de lado a lado y da el primer paso hacia vosotros.
 
-**Combate:** Golem de Piedra. Combate normal. Quien quiera rodearlo puede pasar por los costados, junto a las ballestas. *Despliegue:* El Golem en la parte baja del pasillo; los héroes entre el tubo negro y las escaleras.
+**Combate:** Golem de Piedra. Combate normal: nadie pierde turno. Los héroes eligen dónde colocarse para rodearlo, también por los costados. *Despliegue:* El Golem en la parte baja del pasillo; los héroes a su alrededor, donde elijan.
 
 **Tras el combate:**
 > El coloso de roca se desarma bloque a bloque y las tablas del pasillo gimen bajo el peso. Las runas azules de su pecho se apagan. Ahora podéis moveros por el centro de la nave: a izquierda y derecha, entre las ballestas, asoman dos cofres bien amarrados. Y sobre el extremo alto del pasillo cruza una sombra: algo con plumas rojas da vueltas en el cielo, cada vez más bajo.
@@ -1001,24 +1001,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1031,7 +1031,7 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 **Narración** (leer en voz alta):
 > Corréis agachados hasta la ballesta baja de la izquierda y la giráis hacia dentro. La manivela chirría. En mitad del pasillo, el montón de piedras levanta la cabeza: es un coloso de roca con runas azules. El arpón sale antes de que termine de ponerse en pie y le astilla un hombro. Sin un solo grito, se vuelve y viene a por vosotros.
 
-**Combate:** Golem de Piedra. Los héroes actúan primero. Quien disparó pierde su primer movimiento, junto a la ballesta. *Despliegue:* El Golem en la parte baja del pasillo; un héroe en la ballesta baja izquierda y el resto detrás de él.
+**Combate:** Golem de Piedra. Los héroes actúan primero. Quien disparó pierde su primer turno, soltándose de la ballesta. *Despliegue:* El Golem en la parte baja del pasillo; un héroe en la ballesta baja izquierda y el resto detrás de él.
 
 **Tras el combate:**
 > El coloso de roca se desarma bloque a bloque y las tablas del pasillo gimen bajo el peso. Las runas azules de su pecho se apagan. Ahora podéis moveros por el centro de la nave: a izquierda y derecha, entre las ballestas, asoman dos cofres bien amarrados. Y sobre el extremo alto del pasillo cruza una sombra: algo con plumas rojas da vueltas en el cielo, cada vez más bajo.
@@ -1040,24 +1040,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1076,24 +1076,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1112,24 +1112,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1142,7 +1142,7 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 **Narración** (leer en voz alta):
 > Avanzáis hacia la parte alta del pasillo. La sombra se deja caer de golpe y las tablas saltan bajo su peso: un pájaro enorme y rechoncho, con brazos y piernas casi de hombre, plumas rojas y un pico capaz de partir un remo. Abre las alas, os corta el paso y suelta un graznido que os deja los oídos zumbando.
 
-**Combate:** Pajarón Coloso. Cae en picado: el Pajarón actúa primero. *Despliegue:* El Pajarón aterriza en la parte alta del pasillo; los héroes vienen desde abajo.
+**Combate:** Pajarón Coloso. Cae en picado: el Pajarón actúa primero, pero aterriza en medio del grupo y todos empiezan a su lado. *Despliegue:* El Pajarón en la parte alta del pasillo, con los héroes a su alrededor.
 
 **Tras el combate:**
 > El enorme pájaro da un último graznido, resbala por las tablas y cae por un costado en una nube de plumas rojas. El extremo alto del pasillo es vuestro. Delante hay otro grueso tubo de hierro negro sobre un armazón de madera, y detrás de él dos escaleras suben a la proa, una a cada lado. Las dos están tapadas por una pared de hielo azul.
@@ -1151,24 +1151,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1181,7 +1181,7 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 **Narración** (leer en voz alta):
 > Os apostáis en la ballesta alta de la derecha, la giráis hacia el cielo y esperáis sin respirar. La sombra baja en círculos, buscando presa: un pájaro enorme y rechoncho de plumas rojas. Cuando abre las alas para caer, disparáis. El arpón le arranca un puñado de plumas y se estrella contra las tablas, aturdido y furioso.
 
-**Combate:** Pajarón Coloso. Los héroes actúan primero. Quien disparó pierde su primer movimiento, junto a la ballesta. *Despliegue:* El Pajarón caído en la parte alta del pasillo; un héroe en la ballesta alta derecha.
+**Combate:** Pajarón Coloso. Los héroes actúan primero. Quien disparó pierde su primer turno, soltándose de la ballesta. *Despliegue:* El Pajarón caído en la parte alta del pasillo; un héroe en la ballesta alta derecha.
 
 **Tras el combate:**
 > El enorme pájaro da un último graznido, resbala por las tablas y cae por un costado en una nube de plumas rojas. El extremo alto del pasillo es vuestro. Delante hay otro grueso tubo de hierro negro sobre un armazón de madera, y detrás de él dos escaleras suben a la proa, una a cada lado. Las dos están tapadas por una pared de hielo azul.
@@ -1190,24 +1190,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1238,14 +1238,14 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 Llegan desde: `canon`
 
 **Narración** (leer en voz alta):
-> Metéis los saquitos uno tras otro en el cañón, acercáis la llama y os tapáis los oídos. El cañón ruge, la nave entera da un salto y la pared de hielo azul estalla en mil pedazos. Entre el humo, en lo alto de las escaleras, se oyen toses y tropezones. Quienquiera que guarde la proa no sabe ni dónde está.
+> Metéis los saquitos uno tras otro en el cañón, acercáis la llama y os tapáis los oídos. El cañón ruge, la nave entera da un salto y la pared de hielo azul estalla en mil pedazos. Entre el humo oís tropezones: en lo alto de la escalera izquierda, una tos ronca dentro de un casco; en lo alto de la derecha, un estornudo como una trompeta. Quienquiera que guarde la proa no sabe ni dónde está.
 
 **Pregunta:** ¿Por qué escalera subís?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos a la proa por la escalera izquierda | Subir a la proa por la escalera izquierda. | `sube-izq` | siempre | Combate. El guardián está aturdido. |
-| 2 ᶜ | Subimos a la proa por la escalera derecha | Subir a la proa por la escalera derecha. | `sube-der` | siempre | Combate. El guardián está aturdido. |
+| 1 ᶜ | Subimos a la proa por la escalera izquierda, hacia la tos ronca | Subir a la proa por la escalera izquierda, hacia la tos ronca. | `sube-izq` | siempre | Combate. El guardián está aturdido. |
+| 2 ᶜ | Subimos a la proa por la escalera derecha, hacia el estornudo de trompa | Subir a la proa por la escalera derecha, hacia el estornudo de trompa. | `sube-der` | siempre | Combate. El guardián está aturdido. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1256,7 +1256,7 @@ Llegan desde: `canon`
 Llegan desde: `canon`
 
 **Narración** (leer en voz alta):
-> La mecha prende y el cañón se queja con un ruido que no debería hacer. La carga revienta dentro y os lanza contra las tablas entre fuego y esquirlas de hierro. Cuando el humo se despeja, la pared de hielo está hecha pedazos: habéis pasado, pero a un precio. Arriba, alguien os ha oído y afila las armas.
+> La mecha prende y el cañón se queja con un ruido que no debería hacer. La carga revienta dentro y os lanza contra las tablas entre fuego y esquirlas de hierro. Cuando el humo se despeja, la pared de hielo está hecha pedazos: habéis pasado, pero a un precio. Arriba os han oído: a lo alto de la escalera izquierda chirría una armadura de hierro; en la derecha suena un barrito.
 
 **Para el máster:** Precio del fallo: tú decides cuánta vida pierde cada héroe por la explosión.
 
@@ -1264,8 +1264,8 @@ Llegan desde: `canon`
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos a la proa por la escalera izquierda | Subir a la proa por la escalera izquierda. | `sube-izq-avisados` | siempre | Combate. El guardián los espera. |
-| 2 ᶜ | Subimos a la proa por la escalera derecha | Subir a la proa por la escalera derecha. | `sube-der-avisados` | siempre | Combate. El guardián los espera. |
+| 1 ᶜ | Subimos a la proa por la escalera izquierda, hacia el chirrido de hierro | Subir a la proa por la escalera izquierda, hacia el chirrido de hierro. | `sube-izq-avisados` | siempre | Combate. El guardián los espera. |
+| 2 ᶜ | Subimos a la proa por la escalera derecha, hacia el barrito | Subir a la proa por la escalera derecha, hacia el barrito. | `sube-der-avisados` | siempre | Combate. El guardián los espera. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1281,14 +1281,14 @@ Llegan desde: `canon-bien`
 **Combate:** Soldado Cañonero. Está aturdido por el cañonazo: los héroes actúan primero. *Despliegue:* El Soldado en lo alto de la escalera izquierda; los héroes junto al cañón grande.
 
 **Tras el combate:**
-> El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Todavía os da la espalda.
+> El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda.
 
 **Pregunta:** ¿Cómo vais a por el Hechicero?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Cargamos contra el Hechicero | Cargar contra el Hechicero. | `brujo-frente` | siempre | Combate antefinal normal. |
-| 2 ᶜ | Golpeamos antes la cadena | Golpear antes la cadena. | `brujo-cadena` | siempre | Combate antefinal: los héroes actúan primero. Quien golpee puede perder 1 de vida por el hielo. |
+| 1 ᶜ | Cargamos contra el Hechicero para tumbarlo antes de que llene el orbe | Cargar contra el Hechicero para tumbarlo antes de que llene el orbe. | `brujo-frente` | siempre | Combate antefinal normal. |
+| 2 ᶜ | Golpeamos primero la cadena helada para cortarle el conjuro, aunque queme a quien la golpee | Golpear primero la cadena helada para cortarle el conjuro, aunque queme a quien la golpee. | `brujo-cadena` | siempre | Los héroes actúan primero; quien golpee pierde 2 de vida. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1304,14 +1304,14 @@ Llegan desde: `canon-revienta`
 **Combate:** Soldado Cañonero. Os esperaba: el Soldado actúa primero. *Despliegue:* El Soldado en lo alto de la escalera izquierda; los héroes junto al cañón grande.
 
 **Tras el combate:**
-> El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Todavía os da la espalda.
+> El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda.
 
 **Pregunta:** ¿Cómo vais a por el Hechicero?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Cargamos contra el Hechicero | Cargar contra el Hechicero. | `brujo-frente` | siempre | Combate antefinal normal. |
-| 2 ᶜ | Golpeamos antes la cadena | Golpear antes la cadena. | `brujo-cadena` | siempre | Combate antefinal: los héroes actúan primero. Quien golpee puede perder 1 de vida por el hielo. |
+| 1 ᶜ | Cargamos contra el Hechicero para tumbarlo antes de que llene el orbe | Cargar contra el Hechicero para tumbarlo antes de que llene el orbe. | `brujo-frente` | siempre | Combate antefinal normal. |
+| 2 ᶜ | Golpeamos primero la cadena helada para cortarle el conjuro, aunque queme a quien la golpee | Golpear primero la cadena helada para cortarle el conjuro, aunque queme a quien la golpee. | `brujo-cadena` | siempre | Los héroes actúan primero; quien golpee pierde 2 de vida. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1327,14 +1327,14 @@ Llegan desde: `canon-bien`
 **Combate:** Paquidermo Acorazado. Está aturdido por el cañonazo: los héroes actúan primero. *Despliegue:* El Paquidermo en lo alto de la escalera derecha; los héroes junto al cañón grande.
 
 **Tras el combate:**
-> El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Todavía os da la espalda.
+> El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda.
 
 **Pregunta:** ¿Cómo vais a por el Hechicero?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Cargamos contra el Hechicero | Cargar contra el Hechicero. | `brujo-frente` | siempre | Combate antefinal normal. |
-| 2 ᶜ | Golpeamos antes la cadena | Golpear antes la cadena. | `brujo-cadena` | siempre | Combate antefinal: los héroes actúan primero. Quien golpee puede perder 1 de vida por el hielo. |
+| 1 ᶜ | Cargamos contra el Hechicero para tumbarlo antes de que llene el orbe | Cargar contra el Hechicero para tumbarlo antes de que llene el orbe. | `brujo-frente` | siempre | Combate antefinal normal. |
+| 2 ᶜ | Golpeamos primero la cadena helada para cortarle el conjuro, aunque queme a quien la golpee | Golpear primero la cadena helada para cortarle el conjuro, aunque queme a quien la golpee. | `brujo-cadena` | siempre | Los héroes actúan primero; quien golpee pierde 2 de vida. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1350,14 +1350,14 @@ Llegan desde: `canon-revienta`
 **Combate:** Paquidermo Acorazado. Os esperaba: el Paquidermo actúa primero. *Despliegue:* El Paquidermo en lo alto de la escalera derecha; los héroes junto al cañón grande.
 
 **Tras el combate:**
-> El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Todavía os da la espalda.
+> El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda.
 
 **Pregunta:** ¿Cómo vais a por el Hechicero?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Cargamos contra el Hechicero | Cargar contra el Hechicero. | `brujo-frente` | siempre | Combate antefinal normal. |
-| 2 ᶜ | Golpeamos antes la cadena | Golpear antes la cadena. | `brujo-cadena` | siempre | Combate antefinal: los héroes actúan primero. Quien golpee puede perder 1 de vida por el hielo. |
+| 1 ᶜ | Cargamos contra el Hechicero para tumbarlo antes de que llene el orbe | Cargar contra el Hechicero para tumbarlo antes de que llene el orbe. | `brujo-frente` | siempre | Combate antefinal normal. |
+| 2 ᶜ | Golpeamos primero la cadena helada para cortarle el conjuro, aunque queme a quien la golpee | Golpear primero la cadena helada para cortarle el conjuro, aunque queme a quien la golpee. | `brujo-cadena` | siempre | Los héroes actúan primero; quien golpee pierde 2 de vida. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1375,14 +1375,14 @@ Llegan desde: `sube-der-avisados`, `sube-der`, `sube-izq-avisados`, `sube-izq`
 **Combate:** Hechicero Demoníaco. Combate normal. *Despliegue:* El Hechicero bajo la calavera de proa, con la cadena a su lado; los héroes llegan por las escaleras.
 
 **Tras el combate:**
-> El Hechicero cae de rodillas y una grieta le cruza la máscara de calavera. El báculo rueda hasta vuestros pies, pero el orbe ya no está en él: ha salido despedido más allá de la proa y flota, lleno y azul, junto a la punta del hueso largo, muy lejos de vuestro alcance. La cadena de la dragona cruje, floja por primera vez. Ya no la sostiene ningún hechizo, solo su propio hielo. Velgrima tuerce el cuello y os mira con un ojo enorme, esperando.
+> El Hechicero cae de rodillas y una grieta le cruza la máscara de calavera. El báculo rueda hasta vuestros pies, pero el orbe ya no está en él: ha salido despedido más allá de la proa y flota, lleno y azul, junto a la punta del hueso largo, muy lejos de vuestro alcance. La cadena de la dragona cruje, floja por primera vez. Ya no la sostiene ningún hechizo, solo su propio hielo. Velgrima tuerce el cuello y os mira con un ojo enorme, esperando. El hielo humea de frío, y agarrarlo tiene que doler. A vuestros pies, el báculo es largo y recio. La dragona acerca el hocico, como si buscara vuestro calor.
 
 **Pregunta:** ¿Cómo soltáis a Velgrima?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Hacemos palanca con el báculo caído | Hacer palanca con el báculo caído. | `cadena-baculo` | siempre | Sin coste. |
-| 2 ᶜ | Agarramos la cadena con las manos y tiramos | Agarrar la cadena con las manos y tirar. | `cadena-manos` | siempre | Cada héroe que tire pierde 1 de vida. La dragona les deja una escama. |
+| 1 ᶜ | Metemos el báculo caído entre dos eslabones y hacemos palanca | Meter el báculo caído entre dos eslabones y hacer palanca. | `cadena-baculo` | siempre | Sin coste. |
+| 2 ᶜ | Agarramos la cadena con las manos desnudas y tiramos, aunque el hielo queme | Agarrar la cadena con las manos desnudas y tirar, aunque el hielo queme. | `cadena-manos` | siempre | Cada héroe que tire pierde 1 de vida. La dragona les deja una escama. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1397,17 +1397,17 @@ Llegan desde: `sube-der-avisados`, `sube-der`, `sube-izq-avisados`, `sube-izq`
 
 **Para el máster:** Combate ANTEFINAL: primer duelo con el jefe de la campaña (nivel 6). Al llegar a 0 de vida no muere: escapará por un portal. Se le remata en el capítulo V.
 
-**Combate:** Hechicero Demoníaco. Le habéis roto la concentración: los héroes actúan primero. Quien dio el primer golpe tira el dado: si falla, el hielo de la cadena le quita 1 de vida. *Despliegue:* El Hechicero bajo la calavera de proa, con la cadena a su lado; los héroes llegan por las escaleras.
+**Combate:** Hechicero Demoníaco. Le habéis roto la concentración: los héroes actúan primero. Quien dio el golpe pierde 2 de vida por el hielo. *Despliegue:* El Hechicero bajo la calavera de proa, con la cadena a su lado; los héroes llegan por las escaleras.
 
 **Tras el combate:**
-> El Hechicero cae de rodillas y una grieta le cruza la máscara de calavera. El báculo rueda hasta vuestros pies, pero el orbe ya no está en él: ha salido despedido más allá de la proa y flota, lleno y azul, junto a la punta del hueso largo, muy lejos de vuestro alcance. La cadena de la dragona cruje, floja por primera vez. Ya no la sostiene ningún hechizo, solo su propio hielo. Velgrima tuerce el cuello y os mira con un ojo enorme, esperando.
+> El Hechicero cae de rodillas y una grieta le cruza la máscara de calavera. El báculo rueda hasta vuestros pies, pero el orbe ya no está en él: ha salido despedido más allá de la proa y flota, lleno y azul, junto a la punta del hueso largo, muy lejos de vuestro alcance. La cadena de la dragona cruje, floja por primera vez. Ya no la sostiene ningún hechizo, solo su propio hielo. Velgrima tuerce el cuello y os mira con un ojo enorme, esperando. El hielo humea de frío, y agarrarlo tiene que doler. A vuestros pies, el báculo es largo y recio. La dragona acerca el hocico, como si buscara vuestro calor.
 
 **Pregunta:** ¿Cómo soltáis a Velgrima?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Hacemos palanca con el báculo caído | Hacer palanca con el báculo caído. | `cadena-baculo` | siempre | Sin coste. |
-| 2 ᶜ | Agarramos la cadena con las manos y tiramos | Agarrar la cadena con las manos y tirar. | `cadena-manos` | siempre | Cada héroe que tire pierde 1 de vida. La dragona les deja una escama. |
+| 1 ᶜ | Metemos el báculo caído entre dos eslabones y hacemos palanca | Meter el báculo caído entre dos eslabones y hacer palanca. | `cadena-baculo` | siempre | Sin coste. |
+| 2 ᶜ | Agarramos la cadena con las manos desnudas y tiramos, aunque el hielo queme | Agarrar la cadena con las manos desnudas y tirar, aunque el hielo queme. | `cadena-manos` | siempre | Cada héroe que tire pierde 1 de vida. La dragona les deja una escama. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1418,7 +1418,7 @@ Llegan desde: `sube-der-avisados`, `sube-der`, `sube-izq-avisados`, `sube-izq`
 Llegan desde: `brujo-cadena`, `brujo-frente`
 
 **Narración** (leer en voz alta):
-> Metéis el báculo caído entre dos eslabones de hielo y hacéis palanca todos a una. La madera cruje, la cadena cruje más. Con un estallido, el eslabón salta y el báculo se parte en dos. La cadena entera se desmorona en una lluvia de escarcha azul, desde la proa hasta el cuello de la dragona. Velgrima está libre.
+> Metéis el báculo caído entre dos eslabones de hielo y hacéis palanca todos a una. La madera cruje, la cadena cruje más. Con un estallido, el eslabón salta y el báculo se parte en dos. La cadena entera se desmorona en una lluvia de escarcha azul, desde la proa hasta el cuello de la dragona. Velgrima está libre. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua.
 
 **Sigue sin elegir →** `huida`
 
@@ -1429,7 +1429,7 @@ Llegan desde: `brujo-cadena`, `brujo-frente`
 Llegan desde: `brujo-cadena`, `brujo-frente`
 
 **Narración** (leer en voz alta):
-> Agarráis la cadena con las manos y tiráis todos a la vez. El hielo azul muerde la piel y sube por los brazos, pero no soltáis. Vuestro calor abre una grieta, y la grieta corre hasta el cuello de la dragona. La cadena revienta. Velgrima ruge, libre, y deja caer sobre vosotros una escama blanca, tibia como un pan recién hecho.
+> Agarráis la cadena con las manos y tiráis todos a la vez. El hielo azul muerde la piel y sube por los brazos, pero no soltáis. Vuestro calor abre una grieta, y la grieta corre hasta el cuello de la dragona. La cadena revienta. Velgrima ruge, libre, y deja caer sobre vosotros una escama blanca, tibia como un pan recién hecho. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua.
 
 **Para el máster:** Cada héroe que tire pierde 1 de vida por la quemadura del hielo. El grupo guarda la escama blanca de Velgrima (apuntadlo: sirve en la batalla final del capítulo V).
 
@@ -1450,8 +1450,8 @@ Llegan desde: `cadena-baculo` (sigue), `cadena-manos` (sigue)
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Le disparamos con todo lo que tenemos | Dispararle con todo lo que se tenga. | `disparo` | siempre | No le detienen, pero le arrancan algo que da la pista del siguiente lugar. |
-| 2 | Miramos dentro del portal antes de que se cierre | Mirar dentro del portal antes de que se cierre. | `mirada` | siempre | Ven adónde lleva. |
+| 1 | Le disparamos flechas, dagas y conjuros antes de que cruce el portal | Dispararle flechas, dagas y conjuros antes de que cruce el portal. | `disparo` | siempre | No le detienen, pero le arrancan algo que da la pista del siguiente lugar. |
+| 2 | Corremos hasta el borde del portal para ver a qué lugar lleva | Correr hasta el borde del portal para ver a qué lugar lleva. | `mirada` | siempre | Ven adónde lleva. |
 
 ### `disparo` — El ala de piedra
 
@@ -1460,30 +1460,30 @@ Llegan desde: `cadena-baculo` (sigue), `cadena-manos` (sigue)
 Llegan desde: `huida`
 
 **Narración** (leer en voz alta):
-> Flechas, dagas, conjuros: todo vuela tras él. Casi nada llega. Un último proyectil cruza el portal justo cuando se cierra y arranca algo del otro lado, que cae rebotando en las tablas. Es una pluma de piedra blanca, tallada con mucho cuidado, del tamaño de un brazo: el trozo de un ala. En toda la costa solo hay una estatua con alas así, la que vigila la plaza del viejo cementerio de la colina.
+> Flechas, dagas, conjuros: todo vuela tras él. Casi nada llega. Un último proyectil cruza el portal justo cuando se cierra y arranca algo del otro lado, que cae rebotando en las tablas. Es una pluma de piedra blanca, tallada con mucho cuidado, del tamaño de un brazo: el trozo de un ala. En toda la costa solo hay una estatua con alas así, la que vigila la plaza del viejo cementerio de la colina. La nave empieza a perder altura: lo que no saquéis antes de que toque tierra se quedará a bordo. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1494,30 +1494,30 @@ Llegan desde: `huida`
 Llegan desde: `huida`
 
 **Narración** (leer en voz alta):
-> Os asomáis al borde mismo del portal mientras se encoge. Al otro lado veis hierba entre lápidas torcidas, dos caminos de piedra que se cruzan y, en el centro, una plaza redonda con una gran estatua de alas abiertas. A sus pies camina el Hechicero con el orbe en la mano. Antes de cerrarse, el portal os escupe a la cara un aliento caliente que huele a azufre. Es el viejo cementerio de la colina.
+> Os asomáis al borde mismo del portal mientras se encoge. Al otro lado veis hierba entre lápidas torcidas, dos caminos de piedra que se cruzan y, en el centro, una plaza redonda con una gran estatua de alas abiertas. A sus pies camina el Hechicero con el orbe en la mano. Antes de cerrarse, el portal os escupe a la cara un aliento caliente que huele a azufre. Es el viejo cementerio de la colina. La nave empieza a perder altura: lo que no saquéis antes de que toque tierra se quedará a bordo. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1536,24 +1536,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1564,7 +1564,7 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-der`, `cofre-izq`, `cofre-popa`, `cofre-proa`, `disparo`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `mirada`, `pajaro-ballesta`, `pajaro`, `sacos-popa`, `sacos-proa`
 
 **Narración** (leer en voz alta):
-> Bajo el morro de la calavera hay tres bultos de cuero. El Hechicero tenía mejor gusto que sus vigías: pan especiado, miel en un tarro y fruta envuelta en nieve. Después de una tarde así, os parece el banquete de un rey. Lleváis lo que cabe.
+> Bajo el morro de la calavera hay tres bultos de cuero. El amo de la nave comía como un rey: pan especiado, miel en un tarro y fruta envuelta en nieve. Después de una tarde así, se os hace la boca agua. Lleváis lo que cabe.
 
 **Para el máster:** El grupo gana 1 comida.
 
@@ -1572,24 +1572,24 @@ Llegan desde: `borda`, `caja-cuidado`, `caja-golpe-tarde`, `caja-golpe`, `cofre-
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Nos asomamos a la borda sin hacer ruido | Asomarse a la borda sin hacer ruido. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
-| 2 ᶜ | Abrimos el cofre escondido entre los barriles de popa | Abrir el cofre escondido entre los barriles de popa. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
-| 3 ᶜ | Registramos los sacos de la popa | Registrar los sacos de la popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
-| 4 ᶜ | Vamos a la gran caja de la esquina de popa | Ir a la gran caja de la esquina de popa. | `caja` | salvo `caja` | Ganan 2 monedas; según cómo la abran, una astilla (1 de vida) o ruido. |
-| 5 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 6 ᶜ | Subimos por la escalera izquierda de popa | Subir por la escalera izquierda de popa. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 7 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 8 ᶜ | Subimos por la escalera derecha de popa | Subir por la escalera derecha de popa. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
-| 9 ᶜ | Cruzamos el pasillo hacia la proa | Cruzar el pasillo hacia la proa. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal. |
-| 10 ᶜ | Giramos una ballesta baja y disparamos a las piedras | Girar una ballesta baja y disparar a las piedras. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 11 ᶜ | Vamos al cofre entre las ballestas de la izquierda | Ir al cofre entre las ballestas de la izquierda. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
-| 12 ᶜ | Vamos al cofre entre las ballestas de la derecha | Ir al cofre entre las ballestas de la derecha. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
-| 13 ᶜ | Avanzamos hacia lo alto del pasillo | Avanzar hacia lo alto del pasillo. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero. |
-| 14 ᶜ | Apuntamos al cielo con una ballesta alta | Apuntar al cielo con una ballesta alta. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer movimiento. |
-| 15 ᶜ | Vamos ante el tubo negro que hay frente a la proa | Ir ante el tubo negro que hay frente a la proa. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
-| 16 ᶜ | Abrimos el cofre que hay junto a la calavera | Abrir el cofre que hay junto a la calavera. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
-| 17 ᶜ | Registramos los bultos bajo la calavera | Registrar los bultos bajo la calavera. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
-| 18 ᶜ | Dejamos que la nave baje y volvemos a la taberna | Dejar que la nave baje y volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
+| 1 ᶜ | Nos asomamos a la borda izquierda de popa para ver quién guía la nave | Asomarse a la borda izquierda de popa para ver quién guía la nave. | `borda` | salvo `borda` o `arriba` | Información: ven a la dragona, la cadena y al Hechicero. |
+| 2 ᶜ | Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro | Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro. | `cofre-popa` | salvo `cofre-popa` | Cofre oculto, nivel 4. |
+| 3 ᶜ | Vamos a registrar los sacos amontonados entre los barriles de popa | Registrar los sacos amontonados entre los barriles de popa. | `sacos-popa` | salvo `sacos-popa` | El grupo gana 1 comida. |
+| 4 ᶜ | Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa | Abrir la caja de tablas cruzadas de la esquina derecha de popa. | `caja` | salvo `caja` | Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas. |
+| 5 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 6 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 7 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 8 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 9 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
+| 10 ᶜ | Disparamos antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver | Disparar antes al montón con la ballesta baja de la izquierda, aunque quien dispare tarde en volver. | `golem-ballesta` | si `arriba`; salvo `pasillo-libre` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 11 ᶜ | Vamos al cofre atado entre las dos ballestas del costado izquierdo | Ir al cofre atado entre las dos ballestas del costado izquierdo. | `cofre-izq` | si `pasillo-libre`; salvo `cofre-izq` | Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida. |
+| 12 ᶜ | Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento | Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento. | `cofre-der` | si `pasillo-libre`; salvo `cofre-der` | Cofre a la vista, nivel 5. El viento puede quitar 1 de vida. |
+| 13 ᶜ | Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas | Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas. | `pajaro` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. El Pajarón actúa primero, pero cae en medio: todos empiezan a su lado y nadie pierde turno. |
+| 14 ᶜ | Cazamos la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver | Cazar la sombra con la ballesta alta de la derecha, aunque quien dispare tarde en volver. | `pajaro-ballesta` | si `pasillo-libre`; salvo `pajaro-caido` | Combate. Los héroes actúan primero; quien dispare pierde su primer turno. |
+| 15 ᶜ | Vamos al tubo negro del armazón de madera, delante de las escaleras heladas | Ir al tubo negro del armazón de madera, delante de las escaleras heladas. | `canon` | si `pajaro-caido`; salvo `canon` | El enigma. |
+| 16 ᶜ | Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa | Abrir el cofre negro que asoma a la derecha de la gran calavera de proa. | `cofre-proa` | si `libre`; salvo `cofre-proa` | Cofre oculto, nivel 5. |
+| 17 ᶜ | Registramos los tres bultos de cuero que hay bajo la gran calavera de proa | Registrar los tres bultos de cuero que hay bajo la gran calavera de proa. | `sacos-proa` | si `libre`; salvo `sacos-proa` | El grupo gana 1 comida. |
+| 18 ᶜ | Dejamos de registrar la nave y esperamos a que baje para volver a la taberna | Dejar de registrar la nave y esperar a que baje para volver a la taberna. | `fin` | si `libre` | Fin del capítulo. Lo que no hayan sacado de la nave se pierde con ella. |
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
@@ -1621,12 +1621,10 @@ Cuelgan de las escenas que indican como una opción más y al acabar devuelven a
 
 ### 🤫 `paladin` — El vigía mudo
 
-Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caja-golpe`, `caja-golpe-tarde`, `esc-izq`, `esc-izq-avisados`, `esc-der`, `esc-der-avisados` · Condición: salvo `libre` · Opción: «Vamos sin ruido a los barriles de la esquina izquierda de popa» · Posición: x 41.8 %, y 87.5 % · Empieza en `sombra`
-
-**Gancho (se lee antes de la opción):** En la esquina izquierda de la popa, entre los barriles, asoma un instante el brillo de un casco y una mano ancha que os pide silencio.
+Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caja-golpe`, `caja-golpe-tarde`, `esc-izq`, `esc-izq-avisados`, `esc-der`, `esc-der-avisados` · Condición: salvo `libre` · Opción: «Alguien os pide silencio entre los barriles de la izquierda de popa: vamos sin ruido a ver quién es» (se lee: «Alguien os pide silencio entre los barriles de la izquierda de popa: ir sin ruido a ver quién es.») · Posición: x 41.8 %, y 87.5 % · Empieza en `sombra`
 
 #### `paladin.sombra` — El vigía de los barriles (PNJ: durgan-martillo-de-fe)
-> Rodeáis los barriles agachados y una maza os corta el paso. Detrás hay un enano de armadura brillante, envuelta en trapos para que no suene. Se lleva un dedo a los labios y señala las escaleras: arriba hay oídos. Luego os señala a vosotros, encoge los hombros y espera. Quiere saber a qué habéis venido, sin una sola palabra.
+> Rodeáis los barriles agachados y una maza os corta el paso. Detrás hay un enano de armadura brillante, envuelta en trapos para que no suene. Se lleva un dedo a los labios y señala hacia la proa: en esta nave hay oídos. Luego os señala a vosotros, encoge los hombros y espera. Quiere saber a qué habéis venido, sin una sola palabra.
 
 **Para el máster:** Mímica en la mesa: un jugador explica sin hablar «hemos venido a soltar a la dragona» y los demás no pueden ayudar. El máster (que es el enano) tiene que adivinarlo. Un minuto.
 
@@ -1634,7 +1632,7 @@ Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caj
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Uno de nosotros se lo explica con gestos | `mimica` | siempre | Un jugador hace mímica; el máster adivina. |
+| Uno de nosotros le explica con gestos a qué hemos venido | `mimica` | siempre | Un jugador hace mímica; el máster adivina. |
 | Le hacemos señas de que ahora no y seguimos | `luego` | siempre |  |
 
 #### `paladin.luego` — Sin ruido
@@ -1655,7 +1653,7 @@ Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caj
 | No ha entendido nada | `confuso` | siempre |  |
 
 #### `paladin.confuso` — Otra cosa muy distinta
-> El enano abre mucho los ojos. Está claro que ha entendido que venís a robar gallinas. Levanta la maza un palmo y os mira con enorme decepción. Aun así, os concede otra oportunidad con un gesto seco, para otro mimo.
+> El enano abre mucho los ojos. Está claro que ha entendido que venís a robar gallinas. Levanta la maza un palmo y os mira con enorme decepción. Aun así, os concede otra oportunidad con un gesto seco: que lo intente otro.
 
 **Para el máster:** Queda un último intento con otro jugador.
 
@@ -1679,7 +1677,7 @@ Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caj
 | Tampoco lo ha entendido | `adios` | siempre |  |
 
 #### `paladin.jura` — Entendido (+4 monedas)
-> Al enano se le ilumina la cara. Se golpea el pecho en silencio, se acerca y habla apenas con aliento. Se coló para recuperar las ofrendas de su templo. «Quien viene a eso no debe ir con la bolsa vacía». Os entrega cuatro monedas. «Una voz de mujer canta junto a las ballestas». Y mira vuestras mochilas, hambriento.
+> Al enano se le ilumina la cara. Se golpea el pecho en silencio, se acerca y habla apenas con aliento. Se coló para recuperar las ofrendas de su templo. «Quien viene a eso no debe ir con la bolsa vacía». Os entrega cuatro monedas. «Una voz de mujer canta junto a las ballestas». «Si alguno va herido, la Forja también cura». Y mira vuestras mochilas, hambriento.
 
 **Para el máster:** Ganan 4 monedas. Si comparten 1 comida, otras 4. Si piden que imponga las manos, un héroe recupera 3 de vida.
 
@@ -1689,7 +1687,7 @@ Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caj
 |---|---|---|---|
 | Compartimos con él una comida | `comida` | siempre | Gastan 1 comida. Ganan otras 4 monedas. |
 | Le pedimos que imponga las manos a un herido | `manos` | siempre | Un héroe recupera 3 de vida. |
-| Le deseamos suerte y seguimos a lo nuestro | `adios` | siempre |  |
+| Le deseamos suerte y seguimos a lo nuestro | `despedida` | siempre |  |
 
 #### `paladin.tarde` — Más vale tarde (+2 monedas)
 > Por fin el enano da una palmada muda. Se acerca y habla apenas con aliento: se coló para recuperar las ofrendas de su templo. «Para gente que lo intenta tanto, algo habrá». Os pone dos monedas en la mano y vuelve a su guardia entre los barriles.
@@ -1717,14 +1715,15 @@ Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caj
 
 ↩ **Vuelve** a la escena de la que salieron.
 
+#### `paladin.despedida` — Buena caza
+> El enano se golpea el pecho una vez, sin hacer ruido, y os desea suerte con una inclinación muy seria. Luego vuelve a fundirse entre los barriles, con la maza al hombro, a vigilar la popa.
+
+↩ **Vuelve** a la escena de la que salieron.
+
 ### 💀 `oro` — El oro del tubo
 
-Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caja-golpe`, `caja-golpe-tarde`, `esc-izq`, `esc-izq-avisados`, `esc-der`, `esc-der-avisados`, `golem`, `golem-ballesta` · Condición: siempre · Opción: «Miramos dentro del tubo negro de popa, donde algo tintinea» · Posición: x 50 %, y 71 % · Empieza en `boca`
+Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caja-golpe`, `caja-golpe-tarde`, `esc-izq`, `esc-izq-avisados`, `esc-der`, `esc-der-avisados`, `golem`, `golem-ballesta` · Condición: siempre · Opción: «Algo tintinea dentro del tubo de hierro de popa: miramos qué hay» (se lee: «Algo tintinea dentro del tubo de hierro de popa: mirar qué hay.») · Posición: x 50 %, y 71 % · Empieza en `boca`
 
-**Gancho (se lee antes de la opción):** En la boca del grueso tubo de hierro, entre las dos escaleras de popa, asoma la punta de un paño negro, y cada vaivén de la nave arranca un tintineo.
-
-- Desde `golem`: A vuestra espalda, en el grueso tubo de hierro de popa, asoma la punta de un paño negro, y cada vaivén de la nave arranca un tintineo.
-- Desde `golem-ballesta`: A vuestra espalda, en el grueso tubo de hierro de popa, asoma la punta de un paño negro, y cada vaivén de la nave arranca un tintineo.
 #### `oro.boca` — Algo que tintinea
 > Os arrimáis a la boca del tubo y tiráis un poco del paño. Alguien escondió ahí un hatillo a toda prisa. Dentro brilla un montón de monedas: casi todas llevan la calavera con cuernos y una escarcha que no se derrite, la paga helada del amo de la nave. Entre ellas hay unas pocas monedas corrientes, de las que usa la gente de la costa. El montón entero parece susurrar.
 
@@ -1759,20 +1758,19 @@ Aparece en: `llegada`, `borda`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caj
 
 ### 🎶 `dama` — La nana de la elfa
 
-Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición: si `pajaro-caido`; salvo `libre` · Opción: «Levantamos la lona que canta junto a la ballesta alta de la izquierda» · Posición: x 41.8 %, y 43.5 % · Empieza en `lona`
-
-**Gancho (se lee antes de la opción):** Junto a la ballesta alta de la izquierda hay una lona que se mueve contra el viento, y debajo alguien canta una nana que siempre se corta en el mismo sitio.
+Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición: si `pajaro-caido`; salvo `libre` · Opción: «Alguien canta bajo una lona, junto a la ballesta alta de la izquierda: la levantamos para ver quién es» (se lee: «Alguien canta bajo una lona, junto a la ballesta alta de la izquierda: levantarla para ver quién es.») · Posición: x 41.8 %, y 43.5 % · Empieza en `lona`
 
 #### `dama.lona` — La nana a medias (PNJ: lady-elanor)
 > Levantáis una punta de la lona y una daga fina os recibe. La empuña una elfa de vestido regio, escondida al pie de la ballesta. Su casa vela desde siempre el sueño de la dragona. Está componiendo la nana que la calmará, pero el frío le roba las palabras: «Escarcha en el ala, la noche se cierra…». Le faltan dos versos que rimen.
 
-**Para el máster:** Un jugador inventa dos versos que sigan «Escarcha en el ala, la noche se cierra» y rimen entre sí. El máster, que es la elfa, decide si le gustan. Sin tirada.
+**Para el máster:** Un jugador inventa dos versos que sigan «Escarcha en el ala, la noche se cierra» y rimen entre sí; el máster, que es la elfa, decide si le gustan. Sin tirada. A quien le cueste rimar: con las rimas prestadas solo completa dos versos que acaben en «tierra» y «guerra», pero el premio es de 3 monedas.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
 | Uno de nosotros completa la nana con dos versos | `versos` | siempre | Un jugador inventa dos versos que rimen. |
+| Le pedimos que nos preste las rimas, aunque así pague menos | `prestadas` | siempre | Premio: 3 monedas. |
 | Le preguntamos qué paga antes de ayudar | `ofendida` | siempre |  |
 | Dejamos caer la lona, por ahora | `luego` | siempre |  |
 
@@ -1782,15 +1780,16 @@ Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición:
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
 #### `dama.ofendida` — Desaire
-> La elfa levanta la barbilla. «Se está jugando la vida de la última dragona blanca y preguntáis por el precio». Guarda la daga, se cubre hasta la nariz con la capa y deja de miraros. Lo dice todo sin decir nada más.
+> La elfa levanta la barbilla. «Mi casa tiene plata, un broche que espanta el miedo y una luz que deshace maldiciones. «Se está jugando la vida de la última dragona blanca y preguntáis por el precio». Guarda la daga, se cubre hasta la nariz con la capa y deja de miraros. Lo dice todo sin decir nada más.
 
-**Para el máster:** No hay trato.
+**Para el máster:** Ya saben los premios. Solo hay trato si se disculpan y completan la nana.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
 | Nos disculpamos y le ofrecemos los dos versos | `versos` | siempre |  |
+| Nos disculpamos y le pedimos que nos preste las rimas | `prestadas` | siempre | Premio: 3 monedas. |
 | La dejamos con su orgullo | `orgullo` | siempre |  |
 
 #### `dama.versos` — Dos versos
@@ -1805,28 +1804,28 @@ Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición:
 | A la elfa le han gustado | `gratitud` | siempre |  |
 | A la elfa le han dolido los oídos | `ripio` | siempre |  |
 
-#### `dama.ripio` — Qué ripio
-> La elfa abre un ojo. «He oído rimar mejor a los percebes». Aun así, los tararea, cambia tres palabras y frunce el ceño. La necesidad aprieta: os pide que lo intente otro, con más corazón.
+#### `dama.ripio` — Qué verso tan malo
+> La elfa abre un ojo. «He oído rimar mejor a los percebes». Aun así, los tararea, cambia tres palabras y frunce el ceño. La necesidad aprieta: os ofrece prestaros las rimas si lo intenta otro, con más corazón.
 
-**Para el máster:** Queda un último intento con otro jugador.
+**Para el máster:** Queda un último intento con otro jugador, ya con las rimas prestadas.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Lo intenta otro de nosotros | `versos2` | siempre |  |
+| Lo intenta otro de nosotros con las rimas que ella presta | `prestadas` | siempre |  |
 | La dejamos con sus palabras | `orgullo` | siempre |  |
 
-#### `dama.versos2` — Con más corazón
-> El segundo poeta mira a la dragona, que vuela encadenada delante de la nave, y se le quita de golpe la risa. Baja la voz, se arrodilla junto a la lona y empieza a hablar despacio, como quien le canta a un niño.
+#### `dama.prestadas` — Las rimas prestadas
+> La elfa saca de la manga un jirón de seda con dos palabras bordadas: «tierra» y «guerra». «Son los finales que no consigo vestir. Poned delante lo que falta, con el mismo cariño con que se le canta a un niño». La dragona vuela encadenada delante de la nave, esperando.
 
-**Para el máster:** Escuchad los segundos versos.
+**Para el máster:** Un jugador completa dos versos que acaben en «tierra» y «guerra». El máster decide si le gustan. Un solo intento.
 
 **Pregunta:** ¿Qué le parece?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Estos sí le han gustado | `poco` | siempre |  |
+| Estos sí le han gustado | `poco` | siempre | 3 monedas. |
 | Tampoco le convencen | `orgullo` | siempre |  |
 
 #### `dama.poco` — Algo es algo (+3 monedas)
@@ -1877,23 +1876,21 @@ Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición:
 
 ### 💪 `ala` — El nido del Pajarón
 
-Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición: si `pajaro-caido` · Opción: «Vamos a por lo que brilla en el nido del ala derecha» · Posición: x 67 %, y 48 % · Empieza en `borde`
-
-**Gancho (se lee antes de la opción):** En la gran articulación del ala derecha se ve un nido de trapos y plumas rojas, el del pájaro que tumbasteis, y dentro algo brilla a cada sacudida.
+Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición: si `pajaro-caido` · Opción: «Algo brilla en un nido, en el ala derecha: vamos a por ello» (se lee: «Algo brilla en un nido, en el ala derecha: ir a por ello.») · Posición: x 67 %, y 48 % · Empieza en `borde`
 
 #### `ala.borde` — Lo que brilla en el nido
 > Llegáis a la borda derecha y os asomáis. En la articulación del ala, donde se juntan los huesos, el Pajarón había trenzado su nido con jirones de tela y cuerda. En el centro hay un saquillo de cuero enganchado por la correa, lleno a reventar de cosas que suenan a metal. Podéis gatear por el hueso con una cuerda a la cintura, o intentar pescarlo desde aquí con el arpón de una ballesta atado a un cabo.
 
-**Para el máster:** El saquillo guarda 6 monedas. Gateando: d20, 9 o más; si fallan, quien va pierde 2 de vida. Arpón: d20, 14 o más; si fallan, el saquillo cae al vacío.
+**Para el máster:** El saquillo guarda 6 monedas. Gatear solo: d20, 9 o más; si falla, pierde 2 de vida. Gatear dos: 5 o más; si fallan, pierden 2 cada uno. Arpón solo: 14 o más. Arpón con otro sujetando el cabo: 10 o más; si falla, el que sujeta pierde 1. En todo fallo se pierde el saquillo.
 
 **Pregunta:** ¿Cómo lo cogéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Gateamos por el hueso y sacamos 9 o más | `gatea` | siempre | Primero deciden cómo; después tira el d20. 6 monedas. |
-| Gateamos por el hueso y sacamos 8 o menos | `resbala` | siempre | Quien va pierde 2 de vida. El saquillo cae. |
-| Disparamos el arpón y sacamos 14 o más | `pesca` | siempre | 6 monedas. |
-| Disparamos el arpón y sacamos 13 o menos | `falla` | siempre | El saquillo cae. Nadie se hace daño. |
+| Uno de nosotros gatea por el hueso del ala, atado con una cuerda | `gateo` | siempre | d20: 9 o más. Si falla, pierde 2 de vida. |
+| Gatean dos: uno va a por el saquillo y otro lo sigue por el hueso para sujetarlo | `gateo-ayuda` | siempre | d20: 5 o más. Si fallan, 2 de vida cada uno. |
+| Intentamos pescar el saquillo desde la cubierta con un arpón atado a un cabo | `arpon` | siempre | d20: 14 o más. Si falla, el saquillo se pierde; nadie se hace daño. |
+| Disparamos el arpón mientras otro sujeta el cabo a pulso para guiarlo | `arpon-ayuda` | siempre | d20: 10 o más. Si falla, quien sujeta pierde 1 de vida. |
 | Nos quedamos en cubierta y lo dejamos para luego | `luego` | siempre |  |
 
 #### `ala.luego` — Ahí sigue
@@ -1927,18 +1924,72 @@ Aparece en: `pajaro`, `pajaro-ballesta`, `cofre-izq`, `cofre-der` · Condición:
 
 ↩ **Vuelve** a la escena de la que salieron.
 
+#### `ala.gateo` — La cuerda a la cintura
+> El más atrevido se ata la cuerda a la cintura, pasa una pierna por la borda y pisa el hueso. Los demás agarran el otro cabo. El nido está a pocos pasos, pero el ala no deja de moverse.
+
+**Para el máster:** Tira un d20 quien gatea: necesita 9 o más.
+
+**Pregunta:** ¿Qué ha salido en el dado?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 9 o más | `gatea` | siempre | 6 monedas. |
+| Sacamos 8 o menos | `resbala` | siempre | Quien va pierde 2 de vida. El saquillo cae. |
+
+#### `ala.arpon` — El arpón y el cabo
+> Atáis el cabo a un arpón, lo cargáis en la ballesta y apuntáis a la correa del saquillo, que no para de dar bandazos. Solo hay tiempo para un disparo.
+
+**Para el máster:** Tira un d20 quien dispara: necesita 14 o más.
+
+**Pregunta:** ¿Qué ha salido en el dado?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 14 o más | `pesca` | siempre | 6 monedas. |
+| Sacamos 13 o menos | `falla` | siempre | El saquillo cae. Nadie se hace daño. |
+
+#### `ala.gateo-ayuda` — Dos sobre el hueso
+> Os atáis los dos a la misma cuerda. El primero va hacia el nido y el segundo lo sigue a un brazo de distancia, agarrándolo del cinturón. Así es más fácil llegar, pero el hueso cruje bajo el peso de ambos.
+
+**Para el máster:** Tira un d20 quien va delante: necesita 5 o más.
+
+**Pregunta:** ¿Qué ha salido en el dado?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 5 o más | `gatea` | siempre | 6 monedas. |
+| Sacamos 4 o menos | `caen` | siempre | Pierden 2 de vida cada uno. |
+
+#### `ala.caen` — Los dos colgando
+> El ala pega un tirón y el hueso se sacude bajo el peso. Los dos pierden pie a la vez y quedan colgando de la cuerda, golpeándose contra la borda mientras los demás tiran con todo. El nido, deshecho por la sacudida, se va con el saquillo entre las nubes.
+
+**Para el máster:** Los dos pierden 2 de vida. Sin monedas.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `ala.arpon-ayuda` — Cuatro manos
+> Atáis el cabo a un arpón y lo cargáis en la ballesta. Otro se enrolla la cuerda en los puños para guiarla y corregir el vuelo en el último instante. Si el tiro sale torcido, el cabo se le llevará la piel.
+
+**Para el máster:** Tira un d20 quien dispara: necesita 10 o más.
+
+**Pregunta:** ¿Qué ha salido en el dado?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 10 o más | `pesca` | siempre | 6 monedas. |
+| Sacamos 9 o menos | `quema` | siempre | El saquillo cae; quien sujeta pierde 1 de vida. |
+
+#### `ala.quema` — El cabo quema
+> El arpón sale desviado, y quien sujetaba intenta corregirlo de un tirón. La cuerda le corre entre los puños como un hierro al rojo. El saquillo, rozado, rueda fuera del nido y se hunde entre las nubes, tintineando cada vez más lejos.
+
+**Para el máster:** Quien sujetaba el cabo pierde 1 de vida. Sin monedas.
+
+↩ **Vuelve** a la escena de la que salieron.
+
 ### 🪢 `atado` — El hombre atado
 
-Aparece en: `disparo`, `mirada`, `cofre-proa`, `sacos-proa`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caja-golpe-tarde`, `cofre-izq`, `cofre-der` · Condición: si `libre` · Opción: «Vamos hacia la voz que pide ayuda bajo el hueso largo de proa» · Posición: x 50 %, y 8.5 % · Empieza en `voz`
+Aparece en: `disparo`, `mirada`, `cofre-proa`, `sacos-proa`, `sacos-popa`, `cofre-popa`, `caja-cuidado`, `caja-golpe-tarde`, `cofre-izq`, `cofre-der` · Condición: si `libre` · Opción: «Alguien pide ayuda desde la punta de la proa: vamos a ver quién es» (se lee: «Alguien pide ayuda desde la punta de la proa: ir a ver quién es.») · Posición: x 50 %, y 8.5 % · Empieza en `voz`
 
-**Gancho (se lee antes de la opción):** Desde la punta de la proa, bajo el hueso largo por donde corría la cadena, llega una voz muy tranquila que pide que alguien le corte las cuerdas.
-
-- Desde `sacos-popa`: Allá en la proa, bajo el hueso largo, se agita un bulto atado que antes tapaba la cadena, y el viento os trae una voz que pide ayuda.
-- Desde `cofre-popa`: Allá en la proa, bajo el hueso largo, se agita un bulto atado que antes tapaba la cadena, y el viento os trae una voz que pide ayuda.
-- Desde `caja-cuidado`: Allá en la proa, bajo el hueso largo, se agita un bulto atado que antes tapaba la cadena, y el viento os trae una voz que pide ayuda.
-- Desde `caja-golpe-tarde`: Allá en la proa, bajo el hueso largo, se agita un bulto atado que antes tapaba la cadena, y el viento os trae una voz que pide ayuda.
-- Desde `cofre-izq`: Allá en la proa, bajo el hueso largo, se agita un bulto atado que antes tapaba la cadena, y el viento os trae una voz que pide ayuda.
-- Desde `cofre-der`: Allá en la proa, bajo el hueso largo, se agita un bulto atado que antes tapaba la cadena, y el viento os trae una voz que pide ayuda.
 #### `atado.voz` — Atado a la proa (PNJ: el-encapuchado)
 > Os acercáis a la punta de la proa. Bajo el hueso largo, donde antes lo tapaba la cadena, un hombre encapuchado cuelga atado de pies y manos, con el vacío a su espalda. La nave baja hacia los pinos y las ramas pronto le pasarán rozando. «Soltadme», pide con mucha calma. «El amo me colgó antes de zarpar por quedarme con parte de su paga. Aún guardo algo, y lo reparto con quien me ayude».
 
@@ -1948,9 +1999,8 @@ Aparece en: `disparo`, `mirada`, `cofre-proa`, `sacos-proa`, `sacos-popa`, `cofr
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Cortamos sus ataduras antes de que lleguen los pinos | `traicion` | siempre |  |
-| Le miramos bien antes de tocar un nudo y sacamos 11 o más | `mano` | siempre | Tira un d20 quien le mira. |
-| Le miramos bien antes de tocar un nudo y sacamos 10 o menos | `engano` | siempre | Tira un d20 quien le mira. |
+| Cortamos sus ataduras ya, antes de que lleguen los pinos, y estamos atentos a sus manos | `suelta` | siempre | d20: 11 o más lo atrapan y ganan 5 monedas; si no, les roba 4. |
+| Antes de tocar un nudo, uno de nosotros le examina bien las manos y las cuerdas | `examen` | siempre | d20: 11 o más descubre la trampa. |
 | Le pedimos una prueba de esa paga | `prueba` | siempre |  |
 | Le decimos que hemos dado con su escondite del tubo de popa | `escondite` | si `oro-tubo` |  |
 | Le dejamos atado y lo pensamos | `luego` | siempre |  |
@@ -1969,7 +2019,7 @@ Aparece en: `disparo`, `mirada`, `cofre-proa`, `sacos-proa`, `sacos-popa`, `cofr
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Cortamos sus ataduras | `traicion` | siempre |  |
+| Cortamos sus ataduras | `suelta` | siempre | d20: 11 o más ganan 5 monedas; si no, les roba 4. |
 | Le pedimos una prueba de esa paga | `prueba` | siempre |  |
 | Le dejamos atado y nos apartamos | `abandono` | siempre |  |
 
@@ -2007,8 +2057,7 @@ Aparece en: `disparo`, `mirada`, `cofre-proa`, `sacos-proa`, `sacos-popa`, `cofr
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
 | Le damos de comer sin soltarle | `comida` | siempre | Gastan 1 comida. Ganan 8 monedas. |
-| Le registramos nosotros y sacamos 14 o más | `registro` | siempre | Ganan 3 monedas. |
-| Le registramos nosotros y sacamos 13 o menos | `corte` | siempre | Quien registra pierde 2 de vida. |
+| Le registramos la túnica nosotros mismos, sin soltarle | `cacheo` | siempre | d20: 14 o más halla monedas; si falla, quien registra pierde 2 de vida. |
 | Le dejamos atado y nos apartamos | `abandono` | siempre |  |
 
 #### `atado.comida` — La bolsa del forro (+8 monedas)
@@ -2041,6 +2090,49 @@ Aparece en: `disparo`, `mirada`, `cofre-proa`, `sacos-proa`, `sacos-popa`, `cofr
 > Al oír hablar del paño negro, la capucha se queda muy quieta. «Así que ya habéis visto lo mío. Entonces sabéis que no miento». Suelta una daga que escondía en la manga y la deja caer al vacío. «Lo que no cupo en el tubo va en el forro, bajo el brazo izquierdo». Hay ocho monedas corrientes. Las cogéis, cortáis las cuerdas y él salta a la primera copa de pino.
 
 **Para el máster:** Ganan 8 monedas.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `atado.examen` — Ojos en las cuerdas
+> Uno de vosotros se agacha a una distancia prudente y recorre con la mirada las cuerdas, nudo por nudo, y las mangas de la túnica. El encapuchado espera, muy quieto.
+
+**Para el máster:** Tira un d20 quien mira: necesita 11 o más. No digáis qué hay en juego.
+
+**Pregunta:** ¿Qué ha salido en el dado?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 11 o más | `mano` | siempre | Ve la cuerda cortada y la daga. |
+| Sacamos 10 o menos | `engano` | siempre | No nota nada raro. |
+
+#### `atado.cacheo` — Manos en la túnica
+> Os acercáis lo justo para meter la mano entre los pliegues de la túnica, sin aflojar un solo nudo. Él no protesta. Solo gira despacio la capucha para seguir cada uno de vuestros dedos.
+
+**Para el máster:** Tira un d20 quien registra: necesita 14 o más.
+
+**Pregunta:** ¿Qué ha salido en el dado?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 14 o más | `registro` | siempre | Ganan 3 monedas. |
+| Sacamos 13 o menos | `corte` | siempre | Quien registra pierde 2 de vida. |
+
+#### `atado.suelta` — La última cuerda
+> Agarráis la última cuerda y acercáis el filo. Las copas de los pinos ya rozan el casco. En cuanto se parta, el encapuchado tendrá las manos libres y vosotros solo un instante para ver qué hace con ellas.
+
+**Para el máster:** Tira un d20 quien corta: necesita 11 o más.
+
+**Pregunta:** ¿Qué ha salido en el dado?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Sacamos 11 o más | `agarrado` | siempre | Ganan 5 monedas. |
+| Sacamos 10 o menos | `traicion` | siempre | El grupo pierde 4 monedas. |
+
+#### `atado.agarrado` — Por la capa (+5 monedas)
+> La cuerda salta y la mano del encapuchado vuela hacia vuestro cinto, pero la veis venir. Le agarráis la capa cuando ya se lanza hacia los pinos. La tela se desgarra, él cae entre las ramas con una maldición y en el puño os queda un bolsillo entero con cinco monedas.
+
+**Para el máster:** Ganan 5 monedas.
 
 ↩ **Vuelve** a la escena de la que salieron.
 

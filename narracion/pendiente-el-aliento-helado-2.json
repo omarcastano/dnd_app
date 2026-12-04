@@ -1,168 +1,164 @@
 {
  "mapas": [
   {
-   "id": "el-aliento-helado-2-opcion-ir-en-la-barca-hasta-la-roca-grande-del-norte-a-ver-quien-grita",
-   "descripcion": "Ir en la barca hasta la roca grande del norte a ver quién grita."
+   "id": "el-aliento-helado-2-escena-llegada",
+   "descripcion": "Al alba remáis en la barca de Tormund, con el farol de proa ardiendo rojo entre la niebla helada. El amuleto de hueso del sátiro late en la bolsa. Por fin la niebla se abre: a la izquierda, un acantilado de roca gris y, arriba, la torre del faro, con una llama azul. A la derecha, un barco grande partido en dos. En su mitad más cercana, la proa, flota una luz anaranjada y una silueta otea la niebla; la otra mitad, la del timón, queda arriba, al fondo a la derecha. Esta barca y su farol rojo son los que usaba el trovador: quien espera allí bien puede tomaros por él. A vuestra izquierda asoma una roca grande y pelada, desde la que mirar sin que os vean. Entre ella y el barco, el agua está sembrada de tablas y rocas: la barca no llega a la pared."
   },
   {
-   "id": "el-aliento-helado-2-gancho-corsario-757092ee",
-   "descripcion": "Desde la roca grande del norte, junto a la mitad del timón, un vozarrón insulta a las olas con muchísima imaginación y reta a cualquiera a contestarle."
+   "id": "el-aliento-helado-2-escena-roca",
+   "descripcion": "Arrimáis la barca a la roca grande y saltáis encima. A primera vista no es más que piedra mojada, redonda y pelada, con las olas rompiendo alrededor. Un canal os separa de la pared del cabo, que aquí cae lisa, sin un solo agarre. Pero con cada ola algo metálico golpea en la punta. Os acercáis: allí, en una hendidura que no se ve desde el agua, alguien ha encajado un cofre pequeño, cubierto de sal y sujeto con una cadena oxidada. Cuando tiráis de la cadena, una ola grande barre la punta y trata de arrancaros de la roca."
   },
   {
-   "id": "el-aliento-helado-2-gancho-corsario-8ded66ea",
-   "descripcion": "El viento os trae desde el norte, más allá de las dos mitades del barco, un vozarrón que insulta a las olas con muchísima imaginación."
+   "id": "el-aliento-helado-2-escena-proa-engano",
+   "descripcion": "Remáis despacio hacia la luz. Al acercaros la distinguís bien: una calavera envuelta en llamas que flota sobre la proa como un farol, con un fuego que la niebla no consigue apagar. En la cubierta inclinada os espera un gato enorme, de pie como un hombre, con un hacha en cada mano y una armadura de cuero. Solo ve vuestro farol rojo entre la bruma. «¡Llegas tarde, músico!», maúlla. «Los hermanos llevan toda la noche esperando el aceite, y la de la guadaña está de un humor de perros.» Todavía no os ha visto la cara."
   },
   {
-   "id": "el-aliento-helado-2-opcion-aceptar-el-duelo-de-pullas",
-   "descripcion": "Aceptar el duelo de pullas."
+   "id": "el-aliento-helado-2-escena-bodega",
+   "descripcion": "Bajáis la escalera de la escotilla pisando solo los bordes. La bodega huele a salitre y está llena de toneles con un hueso pintado, el mismo aceite del almacén de Tormund. En una viga hay una nota de letra torpe: «Al subir la carga a la casa del faro, tres golpes en la puerta de la cocina y decid: el hueso no duerme. Si no, Grom, el calvo, abre a mazazos». Tras el último tonel, bajo una lona tiesa de sal, hay un cofre pequeño atrapado bajo un barril que se tambalea. A lo lejos maúlla el gato, impaciente."
   },
   {
-   "id": "el-aliento-helado-2-opcion-dejarlo-gritando-y-volver-a-la-barca",
-   "descripcion": "Dejarlo gritando y volver a la barca."
+   "id": "el-aliento-helado-2-escena-pecio-combate-despues",
+   "descripcion": "El gato cae sobre la cubierta con un último bufido y la calavera se estrella contra el agua, que hierve y se la traga. En el centro de la proa nace el mástil caído, con una cuerda nueva colgada de poleas: por ahí pasaban los toneles. El mástil se tiende sobre el agua y se cruza con un palo largo y fino que viene de la popa y baja hasta cerca de una roca alargada, junto a la orilla. La barca no puede pasar entre tantas rocas y la pared está cortada: ese puente de palos es el único camino al faro. En la otra mitad del barco, la del timón, se ve una escotilla abierta: por ahí se baja a la bodega."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-bodega-tras",
+   "descripcion": "Vais con la barca hasta la mitad del timón y bajáis por la escotilla. La bodega huele a salitre y está llena de toneles con un hueso pintado, el mismo aceite del almacén de Tormund. En una viga hay una nota de letra torpe: «Al subir la carga a la casa del faro, tres golpes en la puerta de la cocina y decid: el hueso no duerme. Si no, Grom, el calvo, abre a mazazos». Tras el último tonel, bajo una lona tiesa de sal, hay un cofre pequeño atrapado bajo un barril que se tambalea. Ya sabéis cómo entrar en la casa."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-roca-media",
+   "descripcion": "Os descolgáis del final del palo y caéis sobre la roca alargada, resbaladiza como el lomo de un pez. De un lado, la pared del acantilado, a un buen salto, con sus muescas talladas. Del otro, entre las tablas rotas que flotan, algo oscuro sube y baja con las olas: un bulto atado con cuerda, que se habrá caído de alguna carga."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-fardo",
+   "descripcion": "Os tumbáis en la roca y alargáis un trozo de tabla hasta enganchar la cuerda. El bulto pesa y se resiste, pero al final lo arrastráis hasta vuestros pies. Dentro, envueltos en tela encerada y todavía secos, hay tiras de carne ahumada y una hogaza dura. La Hermandad echará en falta la cena."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-cornisa",
+   "descripcion": "Saltáis a la pared, claváis los dedos en las muescas y trepáis, una mano tras otra, mientras la espuma os muerde los talones. Arriba salís a una cornisa estrecha cubierta de musgo, entre el borde del abismo y la pared de piedra de la casa del faro. La pared no tiene puerta ni ventana. Hacia el sur, a través de ella, os llegan voces apagadas y olor a guiso. Hacia el norte, entre las peñas, sale un paso de tierra clara donde alguien ha dejado pisadas recientes."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-cofre-norte",
+   "descripcion": "Dais la espalda a la casa y seguís las pisadas hacia el norte por el paso de tierra clara. Mueren entre las peñas, donde alguien tropieza con tres piedras redondas, puestas demasiado juntas para ser casualidad. Debajo asoma la tapa de un cofre pequeño. Al levantarla suena un chasquido y salta un puñado de púas de hueso. Dentro solo hay guijarros y, pegada al fondo con brea, una triste moneda."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-senda-sur",
+   "descripcion": "Seguís la cornisa de musgo hacia el sur, pegados a la pared, con el mar rugiendo allá abajo. La cornisa baja poco a poco hasta la esquina de la casa, donde el musgo se acaba y empieza un camino de piedra clara, entre rocas y tablas sueltas. Al oeste, al final del camino, una escalera de madera sube recta hacia lo alto. Y a sus pies, entre las rocas, algo flaco y gris duerme enroscado: un ser a cuatro patas, con la cabeza lisa y alargada y una cresta de espinas de hueso en el lomo. Sin despertar, vuelve el hocico hacia la bolsa donde lleváis el amuleto de hueso. A su lado, los peldaños de la escalera se ven podridos de salitre."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-escalera-cruje",
+   "descripcion": "Os pegáis a la pared de roca y empezáis a subir la escalera de madera de puntillas, en fila, con el más fuerte cerrando la marcha. Un peldaño, dos, tres. El cuarto está podrido de salitre y cruje como un hueso partido. Abajo, el ser abre unos ojos sin párpados y se despliega de golpe, mucho más largo de lo que parecía, y trepa por las tablas. En la escalera estrecha solo puede llegar hasta el último de la fila, que ya se ha vuelto para recibirlo."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-engendro-despues",
+   "descripcion": "El engendro se retuerce una última vez y queda inmóvil entre las rocas. A su alrededor hay huesos roídos de pescado y de algo más grande, y, algo apartado entre las rocas, medio amuleto de hueso con el cordón roto: su dueño lo perdió por el camino y, sin él, la bestia no lo dejó pasar. La escalera de madera ya está libre, y a su lado se abre la grieta donde dormía la bestia. De arriba baja olor a leña y a guiso; nadie se asoma, porque el mar ha ahogado el ruido de la pelea. La luz azul de la torre late cada vez más deprisa."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-guarida",
+   "descripcion": "Os agacháis junto a la grieta donde dormía el engendro, bajo la escalera. Huele tan mal que os lloran los ojos. Entre los huesos roídos encontráis una bolsa de tela encerada, rasgada por fuera pero aún atada: pan duro, queso y una bota de vino aguado, lo que la bestia robaba a los que subían la carga. Al lado está la otra mitad del amuleto, con un nombre grabado a punta de cuchillo: «Hermano Ulf». Nadie vino a buscarlo."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-plataforma",
+   "descripcion": "Subís la escalera de madera, cruzáis el rellano de arriba y bajáis unos pocos peldaños hasta una estancia de tablas pegada a la roca. Hay barriles, cajas, sacos, una pila de toneles marcados con un hueso y una lona azul. Al este, la casa de piedra tiene la puerta entornada: dentro crepita un fuego, huele a guiso y dos voces hablan con la boca llena. A vuestra espalda, desde el rellano, una escalera de piedra sube abrazada a la torre redonda. Los peldaños de tablas por los que habéis bajado están helados y crujen. Arriba del todo arde la llama azul, y el amuleto late en vuestra bolsa como un corazón asustado."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-cocina-contrasena",
+   "descripcion": "Dais tres golpes en la puerta. «¿Quién va?», gruñe una voz grave. «El hueso no duerme», contestáis. La puerta se abre y asoma un gigante calvo y sin camisa, con un cuenco de guiso en la mano. Os mira de arriba abajo, frunce el ceño y se rasca la cabeza. «¿Y el gato? Bah, pasad, que se enfría el guiso.» Os da la espalda para volver a la mesa redonda, donde un guerrero de armadura negra sigue comiendo sin quitarse el yelmo. Ninguno de los dos tiene el arma en la mano. Es vuestro momento: desenvaináis a su espalda y caéis sobre ellos antes de que lleguen a la mesa."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-cruzar-plataforma",
+   "descripcion": "Cruzáis la estancia agachados, de barril en barril, y subís la escalerilla de tablas que lleva hacia la torre. Una vez arriba, uno de vosotros pisa con todas sus fuerzas y la madera helada cruje como un latigazo. Dentro de la cocina se hace el silencio. La puerta se abre de golpe: sale un gigante calvo y sin camisa con su maza, y tras él, un guerrero de armadura negra con un hacha de doble filo. La escalerilla es tan estrecha que solo uno puede subir a por vosotros."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-torre",
+   "descripcion": "Subís desde la estancia de tablas hasta el rellano y empezáis la escalera de piedra que abraza la torre redonda. Los peldaños están oscuros de aceite derramado y cubiertos de escarcha azul. La escalera se pierde dando la vuelta a la torre, hacia lo alto. De allá arriba os llega un chirrido de hierro, una tos de viejo y una voz seca y hueca: «Más aceite, viejo. Que no se apague». Suena un golpe y el viejo suelta un grito."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-parca-carrera",
+   "descripcion": "Subís los peldaños de dos en dos, sin importaros el ruido. El primero que asoma arriba ve una sala redonda con cuatro camas y, en el centro, una gran rueda de hierro donde arde una llama azul alrededor de un trozo de hielo que palpita. Encadenado a ella está el viejo Tormund. Junto a la escalera os espera una figura de túnica negra raída, con una calavera bajo la capucha y la guadaña levantada. «Mi señor necesita esta luz», dice. «Nadie la apagará.» A su espalda, Tormund os ha visto y recoge en las manos un lazo de su cadena, listo para enredarle las piernas."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-parca-frente",
+   "descripcion": "Subís los últimos peldaños juntos y entráis en la sala redonda con las armas en alto. En el centro, sobre una gran rueda de hierro, arde la llama azul alrededor de un trozo de hielo que palpita. La figura de la túnica negra deja de afilar y se vuelve sin ninguna prisa. La llama azul le ilumina la calavera por dentro de la capucha. Se coloca entre vosotros y el viejo. «Mi señor necesita esta luz», dice. «Nadie la apagará.»"
+  },
+  {
+   "id": "el-aliento-helado-2-escena-llama-apagada",
+   "descripcion": "La última runa se apaga. La llama azul se encoge y muere, y el trozo de hielo cae de la rueda, tan frío que humea. Lo envolvéis en una manta. Sobre la caja, el hielo del mapa se derrite y deja ver un valle, un riachuelo, un cristal azul y un camino que sale por el este. Despegáis el mapa de la Hermandad y os lo guardáis. «El de la máscara de calavera es un hechicero de otro mundo», dice Tormund. «Tiene atada a la dragona con hielo azul y, con esta llama, la traía cada noche a la costa para sacarle el aliento y guardarlo en su báculo. A mí me trajo porque de joven cuidé este faro y sé mover la rueda». El viejo tose, toma aire y pone el dedo sobre el mapa. «Sin faro ya no puede llamarla: tendrá que llevársela atada a su nave de hueso, y la están cargando al este de este valle. Sus órdenes llegan por el cristal que veis aquí, en runas con números: si un número se repite en una hilera, una runa miente». Desde las montañas llega un rugido, y tras él una carcajada seca."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-llama-sangre",
+   "descripcion": "Con la última gota se apaga la última runa. Os escuece la palma, pero la llama muere y el trozo de hielo cae de la rueda. Lo envolvéis en una manta. Sobre la caja, el hielo del mapa se derrite y deja ver un valle, un riachuelo, un cristal azul y un camino que sale por el este. Despegáis el mapa de la Hermandad y os lo guardáis. «El de la máscara de calavera es un hechicero de otro mundo», dice Tormund. «Tiene atada a la dragona con hielo azul y, con esta llama, la traía cada noche a la costa para sacarle el aliento y guardarlo en su báculo. A mí me trajo porque de joven cuidé este faro y sé mover la rueda». El viejo tose, toma aire y pone el dedo sobre el mapa. «Sin faro ya no puede llamarla: tendrá que llevársela atada a su nave de hueso, y la están cargando al este de este valle. Sus órdenes llegan por el cristal que veis aquí, en runas con números: si un número se repite en una hilera, una runa miente». Desde las montañas llega un rugido, y tras él una carcajada seca."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-fin",
+   "descripcion": "Bajáis del faro con Tormund apoyado en vuestros hombros y el trozo de hielo envuelto en su manta. Deshacéis el camino: las escaleras de la torre, la casa, la escalera de madera, el camino del sur, la cornisa de musgo, la roca alargada y el puente de palos, pasando al viejo de mano en mano. La barca os espera donde la dejasteis. Remáis de vuelta sin niebla: el mar está gris y tranquilo, y a vuestra espalda el faro se queda a oscuras por primera vez en muchas noches. Lleváis al viejo a la taberna, donde le dan sopa caliente y a vosotros vino. Mañana seguiréis el mapa de la Hermandad hacia las estribaciones: hay que alcanzar esa nave antes de que se lleve a la dragona."
+  },
+  {
+   "id": "el-aliento-helado-2-opcion-alguien-grita-insultos-desde-la-roca-grande-del-norte-ir-en-la-barca-a-ver-quien-es",
+   "descripcion": "Alguien grita insultos desde la roca grande del norte: ir en la barca a ver quién es."
+  },
+  {
+   "id": "el-aliento-helado-2-escena-corsario-arrimar",
+   "descripcion": "Arrimáis la barca a la roca. Un hombre de barba negra larguísima está sentado a horcajadas sobre un cofre, lanzando burlas a gritos contra las dos mitades del barco. «Era mío. Los del hueso me echaron a mi propia roca para meter su aceite. Mi tripulación se ganaba el pan con la lengua. ¿Queréis lo que guardo? Dejadme mudo»."
   },
   {
    "id": "el-aliento-helado-2-escena-corsario-duelo",
-   "descripcion": "El capitán se remanga, se planta con las piernas abiertas sobre la roca mojada y se aclara la garganta. Mira a vuestro campeón de arriba abajo, buscando por dónde empezar. Las olas parecen callarse para escuchar. La primera pulla sale disparada como una piedra, y detrás ya vienen las otras dos."
-  },
-  {
-   "id": "el-aliento-helado-2-pregunta-quien-ha-ganado-el-duelo",
-   "descripcion": "¿Quién ha ganado el duelo?"
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-le-habeis-dejado-sin-palabras",
-   "descripcion": "Le habéis dejado sin palabras."
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-os-ha-dejado-sin-palabras",
-   "descripcion": "Os ha dejado sin palabras."
+   "descripcion": "El capitán se remanga, se planta con las piernas abiertas sobre la roca mojada y se aclara la garganta. Mira a vuestro campeón de arriba abajo, buscando por dónde empezar. Las olas parecen callarse para escuchar. La primera burla sale disparada como una piedra, y detrás ya vienen las otras dos."
   },
   {
    "id": "el-aliento-helado-2-escena-corsario-derrota",
-   "descripcion": "El capitán remata con una pulla tan redonda que vuestro campeón se queda con la boca abierta. Para celebrarlo, le planta una bota en el pecho y lo manda al agua helada. Luego se sienta otra vez sobre su cofre, muy satisfecho. «Con algo de comer en el estómago, quizá me sienta generoso»."
+   "descripcion": "El capitán remata con una burla tan redonda que vuestro campeón se queda con la boca abierta. Para celebrarlo, le planta una bota en el pecho y lo manda al agua helada. Luego se sienta otra vez sobre su cofre, muy satisfecho. «Con algo de comer en el estómago, quizá me sienta generoso»."
   },
   {
-   "id": "el-aliento-helado-2-opcion-darle-algo-de-comer-o-de-beber-a-cambio-del-cofre",
-   "descripcion": "Darle algo de comer o de beber a cambio del cofre."
+   "id": "el-aliento-helado-2-escena-corsario-libre",
+   "descripcion": "El capitán se rasca la barba un buen rato y luego suelta una carcajada que espanta a las gaviotas. Se levanta del cofre, aprieta a la vez dos herrajes y la tapa cede. «Trato es trato. Y aún me falta algo: la botella de ron que perdí entre las tablas rotas. El que me la traiga cobra en plata»."
   },
   {
-   "id": "el-aliento-helado-2-opcion-dejarlo-con-su-victoria-y-marcharos",
-   "descripcion": "Dejarlo con su victoria y marcharos."
+   "id": "el-aliento-helado-2-escena-corsario-ron",
+   "descripcion": "Los dedos tropiezan con una cuerda y, al final, una botella lacrada. El capitán la abraza como a un hijo y saca de la faja dos monedas. Luego baja la voz. «Y oíd: hace unas noches vi un círculo negro en lo alto del faro, y desde entonces allí arriba tose un viejo». Volvéis por donde habéis venido."
   },
   {
-   "id": "el-aliento-helado-2-opcion-buscar-su-botella-entre-las-tablas-que-flotan-entre-las-dos-mitades-del-barco",
-   "descripcion": "Buscar su botella entre las tablas que flotan entre las dos mitades del barco."
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-despediros-y-volver-a-lo-vuestro",
-   "descripcion": "Despediros y volver a lo vuestro."
-  },
-  {
-   "id": "el-aliento-helado-2-pregunta-que-dice-el-dado",
-   "descripcion": "¿Qué dice el dado?"
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-ir-al-camino-del-sur-a-ver-quien-corre-con-tanta-prisa",
-   "descripcion": "Ir al camino del sur a ver quién corre con tanta prisa."
-  },
-  {
-   "id": "el-aliento-helado-2-gancho-zorro-2936c923",
-   "descripcion": "Por el camino de piedra del sur suenan pasos cortos y apresurados, el tintineo de algo pesado y una voz que se manda callar a sí misma."
+   "id": "el-aliento-helado-2-opcion-alguien-se-esconde-entre-las-rocas-del-sur-retroceder-a-ver-quien-es",
+   "descripcion": "Alguien se esconde entre las rocas del sur: retroceder a ver quién es."
   },
   {
    "id": "el-aliento-helado-2-escena-zorro-pillado",
-   "descripcion": "Dobláis hacia el ruido y os dais de bruces con un zorro de gabardina abierta que venía corriendo con tres bolsas apretadas contra el pecho. Frena en seco. «¡Bajad la voz! Se las acabo de quitar al de la armadura negra. Si no gritáis ni me delatáis, vamos a medias. Pero abrirla os toca a vosotros»."
+   "descripcion": "Dobláis hacia el ruido y os dais de bruces con un zorro de gabardina abierta que aprieta tres bolsas contra el pecho. Da un brinco. «¡Bajad la voz! Se las acabo de quitar al de la armadura negra. Si no gritáis ni me delatáis, vamos a medias. Pero abrirla os toca a vosotros»."
   },
   {
-   "id": "el-aliento-helado-2-opcion-aceptar-ir-a-medias",
-   "descripcion": "Aceptar ir a medias."
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-agarrarlo-de-la-gabardina-para-quedaros-con-todo",
-   "descripcion": "Agarrarlo de la gabardina para quedaros con todo."
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-no-meteros-en-lios-con-el-por-ahora",
-   "descripcion": "No meteros en líos con él, por ahora."
-  },
-  {
-   "id": "el-aliento-helado-2-escena-zorro-tiron",
-   "descripcion": "Cerráis el puño sobre la gabardina y tiráis. Os quedáis con la gabardina. El zorro, en mangas de camisa, salta entre las rocas con sus tres bolsas y os dedica una reverencia desde lo alto. En un bolsillo olvidado encontráis un trozo de queso duro, que algo es algo."
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-ir-al-saco-que-estornuda-en-el-rincon-de-la-cocina",
-   "descripcion": "Ir al saco que estornuda en el rincón de la cocina."
-  },
-  {
-   "id": "el-aliento-helado-2-gancho-cocinero-e1d0d130",
-   "descripcion": "En el rincón de abajo de la cocina, uno de los sacos estornuda, tiembla y suelta en voz baja una retahíla de palabras muy difíciles."
-  },
-  {
-   "id": "el-aliento-helado-2-gancho-cocinero-b0b37ebf",
-   "descripcion": "Desde la cocina, por el hueco del cuartito, os llega un estornudo, un golpe de cucharón y una retahíla de palabras muy difíciles."
+   "id": "el-aliento-helado-2-opcion-un-saco-estornuda-en-la-cocina-ir-a-ver-que-esconde",
+   "descripcion": "Un saco estornuda en la cocina: ir a ver qué esconde."
   },
   {
    "id": "el-aliento-helado-2-escena-cocinero-saco",
-   "descripcion": "Destapáis el saco grande y asoma un gorro alto seguido de un cucharón que os apunta a la nariz. Un cocinero cubierto de harina os mira con terror. «¡Sois de los del hueso! ¿No? Demostradlo. Esos brutos no saben decir esto tres veces seguidas sin morderse la lengua». Y lo suelta de corrido: «Pepe Pecas pica papas con un pico, con un pico pica papas Pepe Pecas»."
+   "descripcion": "Destapáis el saco grande y asoma un gorro alto seguido de un cucharón que os apunta a la nariz. Un cocinero cubierto de harina os mira con terror. «¿Sois de los del hueso? ¡Demostrad que no! Esos brutos no saben decir esto tres veces seguidas sin morderse la lengua». Y lo suelta de corrido: «Pepe Pecas pica papas con un pico, con un pico pica papas Pepe Pecas»."
   },
   {
-   "id": "el-aliento-helado-2-opcion-repetir-el-trabalenguas-tres-veces-seguidas",
-   "descripcion": "Repetir el trabalenguas tres veces seguidas."
+   "id": "el-aliento-helado-2-escena-cocinero-noticia",
+   "descripcion": "El cocinero se queda mudo, se suena la nariz con el gorro y suelta el cucharón. «Si el capitán os ha dado su cofre, sois de casa». Mete el brazo en el saco de la harina y saca un cacharrito de barro. «Los ahorros de Grom. Decidle al capitán que sigo vivo»."
   },
   {
-   "id": "el-aliento-helado-2-opcion-decirle-que-su-capitan-os-ha-dado-su-cofre",
-   "descripcion": "Decirle que su capitán os ha dado su cofre."
+   "id": "el-aliento-helado-2-opcion-hay-un-baul-encadenado-a-un-torno-junto-a-la-torre-ir-a-por-el",
+   "descripcion": "Hay un baúl encadenado a un torno, junto a la torre: ir a por él."
   },
   {
-   "id": "el-aliento-helado-2-opcion-volver-a-taparlo-con-el-saco-por-ahora",
-   "descripcion": "Volver a taparlo con el saco, por ahora."
+   "id": "el-aliento-helado-2-escena-torno-borde",
+   "descripcion": "Desde la escalera de piedra se llega de un salto corto a la tarima donde los fareros izaban la carga. Encadenado al torno hay un baúl forrado de lona embreada, con las esquinas de latón: alguien rajó la lona y no se atrevió a seguir. La manivela del torno está suelta y tiembla: una sola mano no la sujetaría. Las tablas están grises y blandas de sal, y entre ellas silba el viento."
   },
   {
-   "id": "el-aliento-helado-2-escena-cocinero-turno",
-   "descripcion": "El cocinero se cruza de brazos, con el cucharón bajo el sobaco, y marca el ritmo con el pie. Uno de vosotros toma aire. Los demás aprietan los labios. Basta una sílaba fuera de sitio para que el cucharón entre en combate."
+   "id": "el-aliento-helado-2-escena-torno-crujido",
+   "descripcion": "Caéis varios sobre la tarima y la madera podrida no lo aguanta: una tabla se parte y las piernas se os hunden entre astillas. Salís arrastrándoos, arañados y sin aliento, hasta los tablones firmes que rodean el torno. Varias manos agarran la manivela y la dejan clavada. Mientras la sujetéis, el torno no podrá castigar el primer error."
   },
   {
-   "id": "el-aliento-helado-2-pregunta-ha-salido-limpio",
-   "descripcion": "¿Ha salido limpio?"
+   "id": "el-aliento-helado-2-escena-torno-candado",
+   "descripcion": "La cadena del cofre está enrollada en el torno y cerrada con un candado de tres anillas con letras. En una tablilla clavada al torno hay unas letras pintadas con brea: «Mi marca está en el candado de mi almacén y en la llave que lo abre, para que nadie dude de quién son. Escribidla y el cofre es vuestro. Errad, y el torno os cobrará». Las anillas giran duras, heladas."
   },
   {
-   "id": "el-aliento-helado-2-opcion-lo-habeis-dicho-sin-trabaros",
-   "descripcion": "Lo habéis dicho sin trabaros."
+   "id": "el-aliento-helado-2-opcion-una-lata-escarchada-asoma-entre-las-cajas-en-lo-alto-del-faro-mirar-que-guarda",
+   "descripcion": "Una lata escarchada asoma entre las cajas, en lo alto del faro: mirar qué guarda."
   },
   {
-   "id": "el-aliento-helado-2-opcion-os-habeis-trabado",
-   "descripcion": "Os habéis trabado."
-  },
-  {
-   "id": "el-aliento-helado-2-escena-cocinero-mal",
-   "descripcion": "A la segunda vuelta las papas se convierten en otra cosa y el cucharón cae sin piedad. El cocinero os mira muy ofendido, con el arma en alto. «Esa boca es de bruto. Que pruebe otro, y despacio no vale»."
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-que-lo-intente-otro-de-vosotros",
-   "descripcion": "Que lo intente otro de vosotros."
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-rendiros-y-dejarlo-en-paz",
-   "descripcion": "Rendiros y dejarlo en paz."
-  },
-  {
-   "id": "el-aliento-helado-2-escena-cocinero-turno2",
-   "descripcion": "El segundo valiente se frota la mandíbula, mueve la lengua en círculos y mira el cucharón de reojo. El cocinero vuelve a marcar el ritmo con el pie, esta vez más deprisa, porque le ha cogido el gusto."
-  },
-  {
-   "id": "el-aliento-helado-2-opcion-tambien-os-habeis-trabado",
-   "descripcion": "También os habéis trabado."
-  },
-  {
-   "id": "el-aliento-helado-2-escena-cocinero-bien",
-   "descripcion": "El cocinero baja el cucharón, emocionado. «Con esa lengua no se puede ser mala gente». Mete el brazo hasta el hombro en el saco de la harina y saca un cacharrito de barro. «Los ahorros de Grom. Se creía que nadie miraría ahí. A mí me deben tres guisos»."
-  },
-  {
-   "id": "el-aliento-helado-2-escena-cocinero-negado",
-   "descripcion": "El cocinero niega con la cabeza, muy triste, se mete de nuevo en su saco y se lo ata por dentro. Desde ahí os informa de que lo que guarda no es para gente que no sabe hablar, y de que la harina está muy calentita."
-  },
-  {
-   "id": "el-aliento-helado-2-escena-cocinero-adios",
-   "descripcion": "Levantáis las manos: ya habéis tenido bastante cucharón. El cocinero asiente con dignidad, se sacude la harina y se mete otra vez en su saco. «Practicad», os aconseja antes de desaparecer del todo."
+   "id": "el-aliento-helado-2-escena-plata-quietos",
+   "descripcion": "Cerráis la lata y la dejáis entre las cajas. Tormund suelta el aire que llevaba guardado. «Nadie os lo va a reprochar. Ahí va a seguir, por si cambiáis de idea»."
   }
  ]
 }

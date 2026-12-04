@@ -16,7 +16,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=59';
+const V = '?v=76';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -60,6 +60,42 @@ function ajustarRutas(zona, ruta) {
     const trazar = () => { if (im.naturalWidth) svg.outerHTML = rutaSvg(ruta, im.naturalWidth / im.naturalHeight); };
     if (im.complete) trazar(); else im.addEventListener('load', trazar, { once: true });
   });
+}
+
+// Acomoda las letras de destino según el tamaño real del mapa: ninguna debe tapar a otra ni a «Estáis aquí», y en lo
+// posible tampoco los iconos y cofres. Cada letra se queda lo más cerca que pueda de su sitio (solo cambia `translate`) y,
+// si tiene que apartarse, una línea la une con el punto del mapa al que se refiere.
+const GIROS = Array.from({ length: 16 }, (_, i) => (i * Math.PI) / 8);
+function separarLetras(lienzo) {
+  const W = lienzo.clientWidth; const H = lienzo.clientHeight;
+  if (!W || !H) return;
+  const circulo = (el, peso) => ({ x: el.offsetLeft, y: el.offsetTop, r: el.offsetWidth / 2, peso });
+  const fijos = [...[...lienzo.querySelectorAll(':scope > .aventura-aqui')].map((el) => circulo(el, 100)),
+    ...[...lienzo.querySelectorAll(':scope > .plano-punto, :scope > .plano-cofre')].map((el) => circulo(el, 3))];
+  const guias = [];
+  lienzo.querySelectorAll(':scope > .aventura-destino').forEach((el) => {
+    // el sitio real es su `left`/`top` en % de la imagen
+    const r = el.offsetWidth / 2; const base = { x: (parseFloat(el.style.left) / 100) * W, y: (parseFloat(el.style.top) / 100) * H };
+    const dentro = (v, max) => Math.min(Math.max(v, r), max - r);
+    let mejor = null;
+    for (let d = 0; d <= r * 6; d += 4) {
+      for (const a of d ? GIROS : [0]) {
+        const x = dentro(base.x + d * Math.cos(a), W); const y = dentro(base.y + d * Math.sin(a), H);
+        const coste = fijos.reduce((n, o) => n + o.peso * Math.max(0, 1 - Math.hypot(x - o.x, y - o.y) / ((r + o.r) * 0.95)), Math.hypot(x - base.x, y - base.y) / (r * 6));
+        if (!mejor || coste < mejor.coste) mejor = { x, y, coste };
+      }
+    }
+    el.style.translate = `${Math.round(mejor.x - el.offsetLeft)}px ${Math.round(mejor.y - el.offsetTop)}px`;
+    fijos.push({ x: mejor.x, y: mejor.y, r, peso: 100 });
+    if (Math.hypot(mejor.x - base.x, mejor.y - base.y) > r) guias.push(`<line x1="${base.x}" y1="${base.y}" x2="${Math.round(mejor.x)}" y2="${Math.round(mejor.y)}"/><circle cx="${base.x}" cy="${base.y}" r="3"/>`);
+  });
+  lienzo.querySelector(':scope > .aventura-guias')?.remove();
+  if (guias.length) lienzo.insertAdjacentHTML('beforeend', `<svg class="aventura-guias" viewBox="0 0 ${W} ${H}" aria-hidden="true">${guias.join('')}</svg>`);
+}
+// Un mismo observador para el mapa pequeño y el plano ampliado; suelta los mapas que ya no están en la página
+const observadorLetras = new ResizeObserver((cambios) => cambios.forEach((c) => (c.target.isConnected ? separarLetras(c.target) : observadorLetras.unobserve(c.target))));
+function vigilarLetras(zona) {
+  zona.querySelectorAll('.plano-lienzo').forEach((l) => { observadorLetras.observe(l); separarLetras(l); });
 }
 
 // Una marca del plano; `ref` enlaza la marca con su ficha del panel (resaltado mutuo)
@@ -108,31 +144,18 @@ const cofresHtml = (e, abiertos) => (e.cofres ?? []).filter(enEl).map((c) => `<s
 // emoji en el mapa): recordatorio para el máster de qué hay en cada sitio
 const ICONO_PUNTO = { combate: '⚔️', antefinal: '👑', enigma: '🧩', monedas: '🪙', cristal: '💎', 'hongos-morados': '🍄', 'hongos-rojos': '🍄', pala: '⛏️', cuerpo: '⚰️' };
 const iconoPunto = (p) => p.emoji ?? ICONO_PUNTO[p.tipo] ?? '📍';
-const puntosDe = (e, hechos) => [...(e.puntos ?? []), ...Object.entries(e.eventos ?? {}).map(([id, v]) => ({ x: v.x, y: v.y, emoji: v.emoji, tipo: 'evento', texto: v.titulo, hecho: hechos?.has(id) }))];
+const puntosDe = (e, hechos) => [...(e.puntos ?? []), ...Object.entries(e.eventos ?? {}).map(([id, v]) => ({ x: v.x, y: v.y, emoji: v.emoji, tipo: 'evento', texto: v.titulo, resumen: v.resumen, hecho: hechos?.has(id) }))];
 const puntosHtml = (e, hechos) => puntosDe(e, hechos).filter(enEl).map((p) => `<span class="plano-punto punto-${esc(p.tipo)}${p.hecho ? ' punto-hecho' : ''}" style="${pos(p)}" title="${esc(p.texto ?? '')}${p.hecho ? ' · ya hecho' : ''}">${iconoPunto(p)}</span>`).join('');
 const puntosLeyenda = (e, conCofres = true, abiertos, hechos) => {
   const lista = [...puntosDe(e, hechos), ...(conCofres ? e.cofres ?? [] : []).map((c) => ({ ...c, cofre: true, hecho: abiertos?.has(c.id) }))];
-  return lista.length ? `<ul class="puntos-leyenda">${lista.map((p) => `<li${p.hecho ? ' class="leyenda-hecha"' : ''}><span class="punto-mini punto-${esc(p.tipo ?? 'cofre')}${p.cofre ? claseCofre(p, abiertos) : ''}">${p.cofre ? COFRE : iconoPunto(p)}</span> <span>${p.cofre && p.visible !== undefined ? `<b>${p.visible ? '👁️ A la vista' : '⛏️ Oculto'} (nivel ${esc(p.nivel)}):</b> ` : ''}${esc(p.texto ?? 'Cofre oculto')}</span></li>`).join('')}</ul>` : '';
+  return lista.length ? `<ul class="puntos-leyenda">${lista.map((p) => `<li${p.hecho ? ' class="leyenda-hecha"' : ''}><span class="punto-mini punto-${esc(p.tipo ?? 'cofre')}${p.cofre ? claseCofre(p, abiertos) : ''}">${p.cofre ? COFRE : iconoPunto(p)}</span> <span>${p.cofre && p.visible !== undefined ? `<b>${p.visible ? '👁️ A la vista' : '⛏️ Oculto'} (nivel ${esc(p.nivel)}):</b> ` : ''}${p.resumen ? `<b>${esc(p.texto)}</b><small class="leyenda-resumen">${esc(p.resumen)}</small>` : esc(p.texto ?? 'Cofre oculto')}</span></li>`).join('')}</ul>` : '';
 };
 
-// Letras de destino que caen en el mismo sitio del mapa: se abren en fila para que no se tapen entre sí
-// (y suben si ahí mismo está la marca «Estáis aquí»)
-function destinosHtml(e, opciones, actual) {
-  const cerca = (a, b) => Math.abs(a.x - b.x) < 7 && Math.abs(a.y - b.y) < 8;
-  const grupos = [];
-  opciones.forEach(([o, letra]) => {
-    const fijo = enEl(o); // la opción dice dónde va su letra (`x`/`y`): se respeta tal cual
-    const d = fijo ? o : e.escenas[o.va_a];
-    if (!enEl(d)) return;
-    const g = fijo ? null : grupos.find((x) => !enEl(x[0].o) && cerca(x[0].d, d));
-    (g ?? grupos[grupos.push([]) - 1]).push({ o, letra, d });
-  });
-  return grupos.map((g) => {
-    const centro = { x: g.reduce((n, q) => n + q.d.x, 0) / g.length, y: g.reduce((n, q) => n + q.d.y, 0) / g.length };
-    const subir = !enEl(g[0].o) && enEl(actual) && cerca(actual, centro) ? ';margin-top:-34px' : '';
-    return g.map(({ o, letra }, i) => `<span class="aventura-destino" style="${pos(centro)};margin-left:${(i - (g.length - 1) / 2) * 30}px${subir}" data-av-ref="${letra}" title="${letra}: ${esc(o.opcion)}">${letra}</span>`).join('');
-  }).join('');
-}
+// Letra de cada opción en el sitio al que lleva (o donde diga su `x`/`y`); `separarLetras` las aparta si se tapan
+const destinosHtml = (e, opciones) => opciones.map(([o, letra]) => {
+  const d = enEl(o) ? o : e.escenas[o.va_a];
+  return enEl(d) ? `<span class="aventura-destino" style="${pos(d)}" data-av-ref="${letra}" title="${letra}: ${esc(o.opcion)}">${letra}</span>` : '';
+}).join('');
 
 // Texto para leer en voz alta, con su botón de audio
 const lectura = (texto, ruta, etiqueta = 'Leer en voz alta') => (texto ? `<div class="lectura">
@@ -212,8 +235,15 @@ function aplanarEventos(e) {
 const eventosDe = (e, sid, m) => {
   const s = e.escenas[sid];
   if (s.evento || s.enigma || s.sigue || s.fin) return [];
-  return Object.entries(e.eventos ?? {}).filter(([id, v]) => v.en.includes(sid) && !m.has(`hecho:${id}`) && opcionVisible(v, m))
-    .map(([id, v]) => ({ id, ...(v.gancho_en?.[sid] ?? { gancho: v.gancho, audio_gancho: v.audio_gancho }), opcion: v.opcion, lectura: v.lectura, audio: v.audio, emoji: v.emoji, x: v.x, y: v.y, va_a: `${id}.${v.inicio}` }));
+  // Con `eventos_recordados`, un lugar ya visto (se ofreció antes o se entró en él) sigue disponible desde cualquier escena,
+  // con su texto de `vuelta`; van detrás de los nuevos.
+  const visto = (id, v) => Boolean(e.eventos_recordados) && (m.has(`${id}.${v.inicio}`) || v.en.some((x) => x !== sid && m.has(x)));
+  return Object.entries(e.eventos ?? {}).filter(([id, v]) => (v.en.includes(sid) || visto(id, v)) && !m.has(`hecho:${id}`) && opcionVisible(v, m))
+    .map(([id, v]) => {
+      const recordado = visto(id, v);
+      const texto = recordado ? v.vuelta ?? v : v;
+      return { id, recordado, opcion: texto.opcion, lectura: texto.lectura, audio: texto.audio, emoji: v.emoji, x: v.x, y: v.y, va_a: `${id}.${v.inicio}` };
+    }).sort((p, q) => p.recordado - q.recordado);
 };
 // Escenas ya resueltas (una escena de combate cuenta cuando se gana)
 const resueltas = (e, st) => new Set(st.pasos.filter((p, i) => !e.escenas[p.e].combate || i < st.pasos.length - 1 || st.fase === 1).map((p) => p.e));
@@ -527,7 +557,7 @@ export async function initMapas() {
     const actual = e.escenas[st.pasos.at(-1).e];
     const hechas = st.pasos.slice(0, -1).map((p) => e.escenas[p.e]).filter(enEl)
       .map((q) => `<span class="aventura-huella" style="${pos(q)}" title="${esc(q.titulo)}"></span>`).join('');
-    const ops = destinosHtml(e, opciones, actual);
+    const ops = destinosHtml(e, opciones);
     const b = botinMapa(e, st);
     return `${linea}${cofresHtml(e, b.cofres)}${puntosHtml(e, b.hechos)}${hechas}${ops}${enEl(actual) ? `<span class="aventura-aqui" style="${pos(actual)}" title="Estáis aquí: ${esc(actual.titulo)}"><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(actual)]}"></i></span>` : ''}`;
   };
@@ -535,11 +565,11 @@ export async function initMapas() {
   // La pregunta y las opciones que se ven ahora, para leer en voz alta (audio de la pregunta y de cada opción, seguidos)
   const lecturaDecision = (e, s, pregunta, visibles) => {
     const ap = s.audio_pregunta ?? (typeof s.opciones === 'string' ? e.opciones_comunes?.[s.opciones]?.audio_pregunta : null);
-    const rutas = [ap, ...visibles.flatMap(([o]) => [o.audio_gancho, o.audio])].filter(Boolean).map((r) => new URL(r + V, RAIZ).href);
+    const rutas = [ap, ...visibles.map(([o]) => o.audio)].filter(Boolean).map((r) => new URL(r + V, RAIZ).href);
     return `<div class="lectura aventura-lectura-decision">
       <div class="lectura-cabecera"><span><i class="fa-solid fa-signs-post"></i> Leer en voz alta</span>${rutas.length ? MEDALLON(rutas.join('|')) : ''}</div>
       <p class="aventura-pregunta">${esc(pregunta)}</p>
-      <ol class="aventura-lecturas">${visibles.map(([o, letra]) => `<li>${o.gancho ? `<span class="aventura-gancho">${esc(o.gancho)}</span>` : ''}<b>${letra}.</b> ${esc(o.lectura ?? o.opcion)}</li>`).join('')}</ol></div>`;
+      <ol class="aventura-lecturas">${visibles.map(([o, letra]) => `<li${o.id || o.especial ? ' class="aventura-lectura-extra"' : ''}><b>${letra}.</b> ${esc(o.lectura ?? o.opcion)}</li>`).join('')}</ol></div>`;
   };
 
   // Estado que se ve ahora (escena, opciones visibles con su letra, estados activos): lo comparten la carta, el mapa pequeño y el plano ampliado
@@ -551,13 +581,20 @@ export async function initMapas() {
     const antesDelCombate = s.combate && st.fase === 0;
     const { pregunta, lista } = opcionesEscena(e, s);
     const destinos = new Set();
-    const visibles = lista.map((o, i) => [o, i]).filter(([o]) => opcionVisible(o, m) && !(o.comun && destinos.has(o.va_a)) && destinos.add(o.va_a)).map(([o, i], n) => [o, LETRAS[n], i]);
-    const estados = Object.entries(e.estados ?? {}).filter(([k]) => m.has(k));
+    const visibles = lista.map((o, i) => [o, i]).filter(([o]) => opcionVisible(o, m) && !(o.comun && destinos.has(o.va_a)) && destinos.add(o.va_a))
+      .sort(([p], [q]) => Boolean(p.especial) - Boolean(q.especial)).map(([o, i], n) => [o, LETRAS[n], i]);
+    // lo que marca una escena de combate no se anuncia hasta ganarlo
+    const sabidas = antesDelCombate ? marcasDe(e, st.pasos.slice(0, -1)) : m;
+    const estados = Object.entries(e.estados ?? {}).filter(([k]) => sabidas.has(k));
     const extras = antesDelCombate ? [] : eventosDe(e, sid, m).map((o, n) => [o, LETRAS[visibles.length + n], o.id]);
     const enMapa = antesDelCombate || s.sigue || s.fin || s.vuelve ? [] : [...visibles, ...extras];
     return { st, sid, s, antesDelCombate, pregunta, visibles, extras, estados, marcas: marcasAventura(e, st, enMapa) };
   };
   const estadosHtml = (estados) => (estados.length ? `<ul class="aventura-estados">${estados.map(([, v]) => `<li><i class="fa-solid fa-${esc(v.icono ?? 'circle-info')}"></i> ${esc(v.texto)}</li>`).join('')}</ul>` : '');
+
+  const extrasHtml = (lista, icono, titulo) => (lista.length ? `<p class="aventura-extras-titulo"><i class="fa-solid fa-${icono}"></i> ${titulo}</p>
+            <div class="aventura-opciones">${lista.map(([o, letra, i]) => `<button type="button" class="aventura-opcion aventura-extra" ${o.id ? `data-av-evento="${esc(o.id)}"` : `data-av-opcion="${i}"`} data-av-ref="${letra}">
+              <span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>${esc(o.emoji ?? '')} ${esc(o.opcion)}</b>${!o.id && o.nota ? `<small>${esc(o.nota)}</small>` : ''}</span></button>`).join('')}</div>` : '');
 
   const aventuraHtml = (e) => {
     const { st, sid, s, antesDelCombate, pregunta, visibles, extras, estados, marcas } = vistaAventura(e);
@@ -596,11 +633,10 @@ export async function initMapas() {
         : s.sigue
           ? `<button type="button" class="aventura-ganado" data-av-sigue>${e.escenas[s.sigue]?.combate ? '<i class="fa-solid fa-khanda"></i> ¡Al combate!' : '<i class="fa-solid fa-arrow-right"></i> Continuar'}</button>`
           : `${lecturaDecision(e, s, pregunta, [...visibles, ...extras])}
-            <div class="aventura-opciones">${visibles.map(([o, letra, i]) => `<button type="button" class="aventura-opcion" data-av-opcion="${i}" data-av-ref="${letra}">
+            <div class="aventura-opciones">${visibles.filter(([o]) => !o.especial).map(([o, letra, i]) => `<button type="button" class="aventura-opcion" data-av-opcion="${i}" data-av-ref="${letra}">
               <span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>${esc(o.opcion)}</b>${o.nota ? `<small>${esc(o.nota)}</small>` : ''}</span></button>`).join('')}</div>
-            ${extras.length ? `<p class="aventura-extras-titulo"><i class="fa-solid fa-star"></i> Además, si queréis (luego volvéis aquí)</p>
-            <div class="aventura-opciones">${extras.map(([o, letra]) => `<button type="button" class="aventura-opcion aventura-extra" data-av-evento="${esc(o.id)}" data-av-ref="${letra}">
-              <span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>${esc(o.emoji ?? '')} ${esc(o.opcion)}</b></span></button>`).join('')}</div>` : ''}`;
+            ${extrasHtml([...visibles.filter(([o]) => o.especial), ...extras.filter(([o]) => !o.recordado)], 'star', 'Además, si queréis')}
+            ${extrasHtml(extras.filter(([o]) => o.recordado), 'clock-rotate-left', 'Lugares que dejasteis pendientes (podéis volver)')}`;
       cuerpo = `${regreso ? `<p class="aventura-tras"><i class="fa-solid fa-rotate-left"></i> Estáis de vuelta aquí. ¿Qué hacéis ahora?</p>`
         : s.combate ? `<p class="aventura-tras"><i class="fa-solid fa-trophy"></i> Tras el combate</p>${lectura(s.despues, s.audio_despues)}${nota(s.master_despues)}`
         : `${lectura(s.narracion, s.audio)}${pnjHtml(s)}${botinHtml(e, s)}${nota(s.master)}`}
@@ -661,6 +697,7 @@ export async function initMapas() {
     caja.innerHTML = aventuraHtml(e);
     const { sid, s } = vistaAventura(e);
     montarMesa(caja, sid, s);
+    vigilarLetras(caja);
     const carta = caja.querySelector('.aventura-carta');
     if (!sinMovimiento()) carta.classList.add(`aventura-entra-${direccion}`);
     caja.querySelector('.aventura-migas [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
@@ -855,6 +892,7 @@ export async function initMapas() {
         </aside></div>`;
     ajustarRutas(plano, e.plano?.ruta);
     if (!plano.open) plano.showModal();
+    vigilarLetras(plano);
     if (mantenerScroll) { const l = plano.querySelector('.plano-leyenda'); if (l) l.scrollTop = scroll; }
     else plano.querySelector('.plano-capas .actual')?.focus({ preventScroll: true });
     if (ref) resaltar(ref, true);

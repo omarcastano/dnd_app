@@ -1,7 +1,7 @@
 {
   "_acerca": "Guion del capítulo I de «El Aliento Helado» («Los muelles callados»). FUENTE ÚNICA de la historia: la app lo carga (campo `guion` en public/mapas/campanas.json) y lo mezcla con la ficha (mapa, título, plano). Esquema, reglas y flujo de trabajo: guiones/LEEME.md. Vista legible generada (no editar): guiones/el-aliento-helado-1.md (make guiones).",
   "objetivo": "Descubrir qué le pasó a Tormund, seguir sus pistas de la casa al almacén, quitarle al trovador contrabandista el fuego y la barca, y salir por mar, entre la niebla, hacia el faro.",
-  "geografia": "Entrada por el sendero de playa del sur, entre la laguna helada (oeste) y el agua (este); un mástil viejo tirado en la arena. A la izquierda del sendero, arbustos nevados junto a un arcón con cerrojo y un embarcadero pequeño sobre la laguna. En el centro, la playa abierta. Al noroeste, el almacén sobre una lengua de arena unida a la playa: su puerta principal está en la pared sur, la que mira a la playa, sobre un escalón de madera; a la derecha de la puerta, arrimado a la pared, un puesto de pescado con redes azules al que se puede subir para ver el interior. Dentro, cajas, toneles, redes y, junto a la pared sur, una mesa larga con comida (el sushi). Al oeste, un cobertizo abierto con barriles; detrás, al norte, el muelle de la grúa, con la puerta trasera atrancada por dentro, al que se llega rodeando por la orilla oeste. La punta de arena del noroeste tiene matas heladas, un pico tirado y un cofre oculto. La barca está amarrada en la orilla oeste, junto al extremo norte de la pasarela ancha del oeste. Al este, un canal de agua azul con espuma; un puente recto de tablas lo cruza hasta el rellano de madera de la casa de Tormund. La puerta principal de la casa está en su costado oeste; desde el rellano, una pasarela curva sube por fuera hasta el patio de tierra de detrás. Casa: sala con chimenea en la pared norte (encimera con cuencos debajo), mesa redonda de Tormund con papeles al este, puerta trasera en la pared norte, despensa al suroeste y habitación de Tormund al sur, con la cama de manta azul. Detrás de la casa, el peñasco: desde él se ve, por encima del canal, el muelle de la grúa; desde dentro de la casa, no. Junto a los arbustos del sendero está el arcón de Tormund; del brazo de la grúa, sobre el agua, cuelga un cofre en una red.",
+  "geografia": "Entrada por el sendero de playa del sur, entre la laguna helada (oeste) y el agua (este); un mástil viejo tirado en la arena. A la izquierda del sendero, arbustos nevados junto a un baúl con cerrojo y un embarcadero pequeño sobre la laguna. En el centro, la playa abierta. Al noroeste, el almacén sobre una lengua de arena unida a la playa: su puerta principal está en la pared sur, la que mira a la playa, sobre un escalón de madera; a la derecha de la puerta, arrimado a la pared, un puesto de pescado con redes azules al que se puede subir para ver el interior. Dentro, cajas, toneles, redes y, junto a la pared sur, una mesa larga con comida (el sushi). Al oeste, un cobertizo abierto con barriles; detrás, al norte, el muelle de la grúa, con la puerta trasera atrancada por dentro, al que se llega rodeando por la orilla oeste. La punta de arena del noroeste tiene matas heladas, un pico tirado y un cofre oculto. La barca está amarrada en la orilla oeste, junto al extremo norte de la pasarela ancha del oeste. Al este, un canal de agua azul con espuma; un puente recto de tablas lo cruza hasta el rellano de madera de la casa de Tormund. La puerta principal de la casa está en su costado oeste; desde el rellano, una pasarela curva sube por fuera hasta el patio de tierra de detrás. Casa: sala con chimenea en la pared norte (encimera con cuencos debajo), mesa redonda de Tormund con papeles al este, puerta trasera en la pared norte, despensa al suroeste y habitación de Tormund al sur, con la cama de manta azul. Detrás de la casa, la roca alta: desde ella se ve, por encima del canal, el muelle de la grúa; desde dentro de la casa, no. Junto al sendero está el baúl de Tormund; del brazo de la grúa, sobre el agua, cuelga un cofre en una red.",
   "personajes": [
     {
       "nombre": "Tormund",
@@ -27,9 +27,9 @@
     {
       "nombre": "El trovador",
       "rol": "enemigo",
-      "quien": "Sátiro flautista de la Hermandad del Hueso, contrabandista del aceite del faro",
+      "quien": "Sátiro músico de la Hermandad del Hueso, contrabandista del aceite del faro",
       "como_interpretarlo": "Canturrea todo lo que dice, burlón y presumido; se cree ya dueño de la cala",
-      "que_sabe": "Desde que Tormund desapareció usa su barca: cada noche, al caer la niebla, carga el aceite del almacén, enciende el farol de proa con las brasas del diablillo (el único fuego que la niebla helada no apaga) y lo lleva al faro para el señor de la calavera."
+      "que_sabe": "Desde que Tormund desapareció usa su barca: cada noche, al caer la niebla, carga el aceite del almacén, enciende el farol de proa con las brasas del diablillo (el único fuego que la niebla helada no apaga) y lo lleva al faro para el señor de la calavera. Canta también que en el faro el viejo pescador empuja la rueda de la llama."
     },
     {
       "nombre": "El diablillo",
@@ -112,7 +112,7 @@
       "lugar": "Sendero de la playa",
       "x": 56,
       "y": 92,
-      "narracion": "Dejáis atrás el pueblo y bajáis por el sendero de arena que serpentea entre las rocas, con la nieve hasta las rodillas. Al caer la tarde se abre ante vosotros la cala de Tormund. A la derecha, al otro lado de un canal de agua azul que rompe en espuma, se alza su casa de piedra; un puente de tablas la une con la playa y la puerta abierta golpea con el viento. Arriba a la izquierda, sobre una lengua de arena, el gran almacén de madera, con su grúa cubierta de carámbanos asomando por detrás. Entre las rendijas de sus tablas parpadea una lucecita roja, aunque Tormund lleva tres días sin volver. Más a la izquierda, al final de la pasarela ancha del oeste, se mece una barca de remos: la única de la cala, y el faro del cabo solo se alcanza por mar. Mar adentro, un muro de niebla blanca y espesa se traga el horizonte. Y a vuestra izquierda, junto a un arcón cubierto de nieve, una maraña de arbustos cruje sin que sople el viento. Nadie responde a vuestras llamadas.",
+      "narracion": "Dejáis atrás el pueblo y bajáis por el sendero de arena que serpentea entre las rocas, con la nieve hasta las rodillas. Al caer la tarde se abre ante vosotros la cala de Tormund. A la derecha, al otro lado de un canal de agua azul que rompe en espuma, se alza su casa de piedra; un puente de tablas la une con la playa y la puerta abierta golpea con el viento. Arriba a la izquierda, sobre una lengua de arena, el gran almacén de madera, con su grúa cubierta de colmillos de hielo asomando por detrás. Entre las rendijas de sus tablas parpadea una lucecita roja, aunque Tormund lleva tres días sin volver. Más a la izquierda, al final de la pasarela ancha del oeste, se mece una barca de remos: la única de la cala, y el faro del cabo solo se alcanza por mar. Mar adentro, un muro de niebla blanca y espesa se traga el horizonte. Y a vuestra izquierda, junto a un baúl cubierto de nieve, una maraña de arbustos cruje sin que sople el viento. Nadie responde a vuestras llamadas.",
       "audio": "narraciones/el-aliento-helado-1-escena-llegada.mp3",
       "master": "Nadie responde. Los lobos acechan escondidos en los arbustos: saldrán en cuanto el grupo pise la playa por segunda vez o haga ruido.",
       "pregunta": "¿Por dónde empezáis?",
@@ -163,9 +163,9 @@
       "lugar": "Puente de tablas hacia la casa",
       "x": 59,
       "y": 59,
-      "narracion": "Cruzáis la playa hacia la derecha y pisáis el puente de tablas que salva el canal. La madera gime bajo vuestras botas y la espuma blanca rompe contra los pilotes. Ya veis, al otro lado, la puerta abierta de la casa golpeando contra el muro, cuando un aullido os eriza la nuca. No viene de la casa: viene de atrás. Sobre la arena que acabáis de dejar, unas siluetas flacas con el lomo erizado de hielo os cierran el paso. Nadie entra en esa casa con una manada mordiéndole los talones.",
+      "narracion": "Cruzáis la playa hacia la derecha y pisáis el puente de tablas que salva el canal. La madera gime bajo vuestras botas y la espuma blanca rompe contra los postes. Ya veis, al otro lado, la puerta abierta de la casa golpeando contra el muro, cuando un aullido os eriza la nuca. No viene de la casa: viene de atrás. Sobre la arena que acabáis de dejar, unas siluetas flacas con el lomo erizado de hielo os cierran el paso. Nadie entra en esa casa con una manada mordiéndole los talones.",
       "audio": "narraciones/el-aliento-helado-1-escena-puente-casa.mp3",
-      "master": "Pelean sobre el puente, con el agua helada del canal debajo: solo caben dos héroes de frente, y quien falle una tirada al recibir un golpe cae al agua y pierde 1 de vida.",
+      "master": "Pelean sobre el puente, con el agua helada del canal debajo: solo caben dos héroes de frente, y quien reciba un golpe tira d20 y con 8 o menos cae al agua y pierde 1 de vida.",
       "sigue": "lobos"
     },
     "almacen-cerrado": {
@@ -222,7 +222,7 @@
       "marca": [
         "ruido"
       ],
-      "narracion": "Uno sujeta la cadena y otro descarga el pomo de la espada sobre el candado, una vez, otra, otra más. Saltan chispas, pero el hierro ni se mella. El estruendo rueda por toda la cala como un trueno. Dentro, la risita se convierte en carcajada. Y desde abajo, desde la arena, os responde otra cosa: un gruñido largo. A pocos pasos de la puerta os esperan unos ojos amarillos y unos lomos erizados de hielo.",
+      "narracion": "Uno sujeta la cadena y otro descarga el pomo de un arma sobre el candado, una vez, otra, otra más. Saltan chispas, pero el hierro ni se mella. El estruendo rueda por toda la cala como un trueno. Dentro, la risita se convierte en carcajada. Y desde abajo, desde la arena, os responde otra cosa: un gruñido largo. A pocos pasos de la puerta os esperan unos ojos amarillos y unos lomos erizados de hielo.",
       "audio": "narraciones/el-aliento-helado-1-escena-candado-golpes.mp3",
       "master": "Los lobos atacan junto a la puerta: los héroes pelean con la pared del almacén a la espalda. En el almacén ya saben que hay visitas: más adelante no habrá sorpresa.",
       "sigue": "lobos"
@@ -232,7 +232,7 @@
       "lugar": "Puesto de pescado junto al almacén",
       "x": 40,
       "y": 54,
-      "narracion": "Trepáis con cuidado al puesto de pescado, entre las redes azules, y asomáis la cara por las rendijas anchas que quedan bajo el alero. Dentro hay toneles nuevos, marcados con un hueso pintado, que no son de Tormund. Al fondo, una figurilla roja del tamaño de un gato sopla un brasero, y sobre las cajas, algo grande, verde y húmedo acaricia una ballesta. Justo debajo de vosotros, en una mesa larga pegada a la pared, hay un plato de comida que no sabéis reconocer. Ninguno os ha visto. En la pared del fondo hay una puerta trasera, atrancada con un tablón: da al muelle de la grúa, al otro lado del almacén. Por ahí entran y salen.",
+      "narracion": "Trepáis con cuidado al puesto de pescado, entre las redes azules, y asomáis la cara por las rendijas anchas que quedan bajo el alero. Dentro hay toneles nuevos, marcados con un hueso pintado, que no son de Tormund. Al fondo, una figurilla verde del tamaño de un gato, iluminada de rojo, sopla un brasero, y sobre las cajas, algo grande, verde y húmedo acaricia una ballesta. Justo debajo de vosotros, en una mesa larga pegada a la pared, hay un plato de comida que no sabéis reconocer. Ninguno os ha visto. En la pared del fondo hay una puerta trasera, atrancada con un tablón: da al muelle de la grúa, al otro lado del almacén. Por ahí entran y salen.",
       "audio": "narraciones/el-aliento-helado-1-escena-espiar.mp3",
       "master": "Ya saben qué hay dentro (diablillo y rana con ballesta) y que hay una puerta trasera al muelle de la grúa, atrancada por dentro.",
       "pregunta": "Ya sabéis quién hay dentro. ¿Qué hacéis?",
@@ -268,7 +268,7 @@
       "lugar": "Muelle de la grúa, detrás del almacén",
       "x": 38,
       "y": 14,
-      "narracion": "Rodeáis el almacén por la orilla oeste de la lengua de arena, pasando bajo el cobertizo de los barriles. Allí abajo, amarrada en la orilla, se mece la barca de Tormund, con un farol apagado en la proa. Subís al muelle de tablas de la parte de atrás, donde la grúa se alza cubierta de carámbanos entre rollos de cuerda. La puerta trasera está atrancada por dentro: empujáis y el tablón ni se mueve, y al otro lado oís la risita aguda, que sigue a lo suyo. Al volver por la orilla, unas sombras flacas os esperan sobre la arena, junto a la pasarela. Los lobos han seguido vuestro rastro.",
+      "narracion": "Rodeáis el almacén por la orilla oeste de la lengua de arena, pasando bajo el cobertizo de los barriles. Allí abajo, amarrada en la orilla, se mece la barca de Tormund, con un farol apagado en la proa. Subís al muelle de tablas de la parte de atrás, donde la grúa se alza cubierta de colmillos de hielo entre rollos de cuerda. La puerta trasera está atrancada por dentro: empujáis y el tablón ni se mueve, y al otro lado oís la risita aguda, que sigue a lo suyo. Al volver por la orilla, unas sombras flacas os esperan sobre la arena, junto a la pasarela: son lobos, y han olido vuestro rastro.",
       "master": "La puerta trasera está atrancada por dentro: sin la llave no entran. Al volver, los lobos les cortan el paso en la orilla oeste, junto a la pasarela: pelean con el agua a un lado. La barca solo la han visto de lejos: después pueden ir a examinarla.",
       "sigue": "lobos",
       "audio": "narraciones/el-aliento-helado-1-escena-rodear-almacen.mp3"
@@ -307,7 +307,7 @@
           ]
         },
         {
-          "opcion": "Intentamos encender el farol con nuestra yesca",
+          "opcion": "Intentamos encender el farol con nuestra piedra de chispa",
           "lectura": "Intentar encender el farol con vuestra yesca.",
           "audio": "narraciones/el-aliento-helado-1-opcion-intentar-encender-el-farol-con-vuestra-yesca.mp3",
           "va_a": "romper-hielo",
@@ -327,27 +327,27 @@
       "lugar": "Pasarela larga",
       "x": 14,
       "y": 58,
-      "narracion": "Sacáis yesca y pedernal y os agacháis junto al farol de proa. Saltan chispas, prende una llamita... y la niebla que sube del agua la apaga como un soplo. Otra vez. Y otra. Este frío no es natural: se come el fuego. Cuando levantáis la vista, ya es tarde: al otro extremo de la pasarela, unas siluetas flacas con espinas de hielo en el lomo os cierran la vuelta a la playa.",
+      "narracion": "Sacáis la piedra de chispa y os agacháis junto al farol de proa. Saltan chispas, prende una llamita... y la niebla que sube del agua la apaga como un soplo. Otra vez. Y otra. Este frío no es natural: se come el fuego. Cuando levantáis la vista, ya es tarde: al otro extremo de la pasarela, unas siluetas flacas con espinas de hielo en el lomo os cierran la vuelta a la playa.",
       "audio": "narraciones/el-aliento-helado-1-escena-romper-hielo.mp3",
       "master": "Pelean en la pasarela estrecha: como mucho dos héroes de frente, y los lobos llegan de uno en uno.",
       "sigue": "lobos"
     },
     "lobos": {
       "titulo": "Los lobos espinosos",
-      "lugar": "Playa nevada",
+      "lugar": "La cala",
       "x": 48,
       "y": 66,
-      "narracion": "Son flacos, con las costillas marcadas bajo un pelaje blanco, y del lomo les brotan espinas de hielo que tintinean al moverse. No cazan por hambre: huyen de algo que los ha echado de las montañas, y vosotros estáis en su camino. Gruñen, se separan y empiezan a rodearos, buscando al que se quede atrás. Desenvainad: la escarcha no os dejará buen apoyo.",
+      "narracion": "Son flacos, con las costillas marcadas bajo un pelaje pardo cubierto de escarcha, y del lomo les brotan espinas de hielo que tintinean al moverse. No cazan por hambre: huyen de algo que los ha echado de las montañas, y vosotros estáis en su camino. Gruñen, se separan y empiezan a rodearos, buscando al que se quede atrás. Desenvainad: la escarcha no os dejará buen apoyo.",
       "audio": "narraciones/el-aliento-helado-1-escena-lobos.mp3",
       "combate": {
         "enemigos": [
           "Lobo Espinoso",
           "Lobo Espinoso"
         ],
-        "nota": "Intentan rodear al héroe más alejado del grupo; la arena está helada y resbala.",
-        "despliegue": "Un lobo a cada lado del grupo, allí donde los sorprendieron."
+        "nota": "Intentan rodear al héroe más alejado del grupo; todo está cubierto de hielo y resbala.",
+        "despliegue": "Los lobos delante de los héroes, por el lado por el que llegaron; en el puente o la pasarela, uno detrás de otro."
       },
-      "despues": "El último lobo cae sobre la nieve y la cala vuelve a quedarse en silencio. Al mirarlos de cerca veis que tienen las patas en carne viva, como si hubieran corrido días enteros sin parar. Algo los echó de las montañas. Sus huellas vienen de la maraña de arbustos junto al arcón: allí debían de esconderse. Hacia el otro lado, más allá del cobertizo del almacén, asoma una punta de arena con matas heladas, y entre ellas brilla el hierro de un pico de cavar. Ahora solo se oyen el viento, el mar contra los pilotes y la puerta de la casa de Tormund, que sigue golpeando, abierta.",
+      "despues": "El último lobo se desploma y la cala vuelve a quedarse en silencio. Al mirarlos de cerca veis que tienen las patas en carne viva, como si hubieran corrido días enteros sin parar. Algo los echó de las montañas. Sus huellas vuelven a la maraña de arbustos: allí tenían la guarida, y ahora nadie la vigila. Hacia el otro lado, más allá del cobertizo del almacén, asoma una punta de arena con matas heladas, y entre ellas brilla el hierro de un pico de cavar. Ahora solo se oyen el viento, el mar contra los postes y la puerta de la casa de Tormund, que sigue golpeando, abierta.",
       "audio_despues": "narraciones/el-aliento-helado-1-escena-lobos-despues.mp3",
       "pregunta": "Con la playa despejada, ¿adónde vais?",
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-con-la-playa-despejada-adonde-vais.mp3",
@@ -357,7 +357,9 @@
           "lectura": "Cruzar el puente hacia la casa de Tormund.",
           "audio": "narraciones/el-aliento-helado-1-opcion-cruzar-el-puente-hacia-la-casa-de-tormund.mp3",
           "va_a": "casa",
-          "nota": "La puerta abierta, la chimenea apagada… y algo en el dormitorio."
+          "nota": "La puerta abierta, la chimenea apagada… y algo en el dormitorio.",
+          "x": 61,
+          "y": 60
         },
         {
           "opcion": "Subimos a ver el almacén",
@@ -378,9 +380,9 @@
           ]
         },
         {
-          "opcion": "Seguimos las huellas de los lobos hasta su escondite en los arbustos",
-          "lectura": "Seguir las huellas de los lobos hasta su escondite en los arbustos.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-seguir-las-huellas-de-los-lobos-hasta-su-escondite-en-los-arbustos.mp3",
+          "opcion": "Registramos la guarida de los lobos, dentro de los arbustos",
+          "lectura": "Registrar la guarida de los lobos, dentro de los arbustos.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-la-guarida-de-los-lobos-dentro-de-los-arbustos.mp3",
           "va_a": "rastro",
           "nota": "Encuentran una pista de quién se llevó a Tormund.",
           "salvo": [
@@ -388,14 +390,16 @@
           ]
         },
         {
-          "opcion": "Vamos a la punta de arena de detrás del almacén, donde hay un pico tirado",
-          "lectura": "Ir a la punta de arena de detrás del almacén, donde hay un pico tirado.",
+          "opcion": "Se ve un pico que brilla en la punta de arena, detrás del almacén: vamos a verlo",
+          "lectura": "Se ve un pico que brilla en la punta de arena, detrás del almacén: ir a verlo.",
           "va_a": "pico",
-          "nota": "Hay un pico tirado en la arena.",
+          "nota": "Junto al pico hay algo enterrado.",
           "salvo": [
             "pico"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-a-la-punta-de-arena-de-detras-del-almacen-donde-hay-un-pico-tirado.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-se-ve-un-pico-que-brilla-en-la-punta-de-arena-detras-del-almacen-ir-a-verlo.mp3",
+          "emoji": "⛏️",
+          "especial": true
         }
       ]
     },
@@ -418,7 +422,9 @@
           "lectura": "Ir a buscar la llave a casa de Tormund.",
           "audio": "narraciones/el-aliento-helado-1-opcion-ir-a-buscar-la-llave-a-casa-de-tormund.mp3",
           "va_a": "casa",
-          "nota": "El pez es su sello: la llave estará en su casa."
+          "nota": "El pez es su sello: la llave estará en su casa.",
+          "x": 61,
+          "y": 60
         },
         {
           "opcion": "Vamos a ver la barca",
@@ -430,9 +436,9 @@
           ]
         },
         {
-          "opcion": "Seguimos las huellas de los lobos hasta su escondite en los arbustos",
-          "lectura": "Seguir las huellas de los lobos hasta su escondite en los arbustos.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-seguir-las-huellas-de-los-lobos-hasta-su-escondite-en-los-arbustos.mp3",
+          "opcion": "Registramos la guarida de los lobos, dentro de los arbustos",
+          "lectura": "Registrar la guarida de los lobos, dentro de los arbustos.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-la-guarida-de-los-lobos-dentro-de-los-arbustos.mp3",
           "va_a": "rastro",
           "nota": "Encuentran una pista de quién se llevó a Tormund.",
           "salvo": [
@@ -440,14 +446,32 @@
           ]
         },
         {
-          "opcion": "Vamos a la punta de arena de detrás del almacén, donde hay un pico tirado",
-          "lectura": "Ir a la punta de arena de detrás del almacén, donde hay un pico tirado.",
+          "opcion": "Se ve un pico que brilla en la punta de arena, detrás del almacén: vamos a verlo",
+          "lectura": "Se ve un pico que brilla en la punta de arena, detrás del almacén: ir a verlo.",
           "va_a": "pico",
-          "nota": "Hay un pico tirado en la arena.",
+          "nota": "Junto al pico hay algo enterrado.",
           "salvo": [
             "pico"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-a-la-punta-de-arena-de-detras-del-almacen-donde-hay-un-pico-tirado.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-se-ve-un-pico-que-brilla-en-la-punta-de-arena-detras-del-almacen-ir-a-verlo.mp3",
+          "emoji": "⛏️",
+          "especial": true
+        },
+        {
+          "opcion": "Volvemos a la punta de arena a cavar junto al pico",
+          "lectura": "Volver a la punta de arena a cavar junto al pico.",
+          "va_a": "cofre-oculto",
+          "nota": "Quedó sin cavar: encuentran el cofre oculto.",
+          "si": [
+            "pico"
+          ],
+          "salvo": [
+            "cofre-oculto",
+            "llave"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-volver-a-la-punta-de-arena-a-cavar-junto-al-pico.mp3",
+          "emoji": "⛏️",
+          "especial": true
         }
       ]
     },
@@ -470,7 +494,9 @@
           "lectura": "Ir a la casa de Tormund a buscar respuestas.",
           "audio": "narraciones/el-aliento-helado-1-opcion-ir-a-la-casa-de-tormund-a-buscar-respuestas.mp3",
           "va_a": "casa",
-          "nota": "Quizá allí haya respuestas."
+          "nota": "Quizá allí haya respuestas.",
+          "x": 61,
+          "y": 60
         },
         {
           "opcion": "Seguimos las huellas hasta el almacén",
@@ -482,9 +508,9 @@
           ]
         },
         {
-          "opcion": "Seguimos las huellas de los lobos hasta su escondite en los arbustos",
-          "lectura": "Seguir las huellas de los lobos hasta su escondite en los arbustos.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-seguir-las-huellas-de-los-lobos-hasta-su-escondite-en-los-arbustos.mp3",
+          "opcion": "Registramos la guarida de los lobos, dentro de los arbustos",
+          "lectura": "Registrar la guarida de los lobos, dentro de los arbustos.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-la-guarida-de-los-lobos-dentro-de-los-arbustos.mp3",
           "va_a": "rastro",
           "nota": "Encuentran una pista de quién se llevó a Tormund.",
           "salvo": [
@@ -492,14 +518,32 @@
           ]
         },
         {
-          "opcion": "Vamos a la punta de arena de detrás del almacén, donde hay un pico tirado",
-          "lectura": "Ir a la punta de arena de detrás del almacén, donde hay un pico tirado.",
+          "opcion": "Se ve un pico que brilla en la punta de arena, detrás del almacén: vamos a verlo",
+          "lectura": "Se ve un pico que brilla en la punta de arena, detrás del almacén: ir a verlo.",
           "va_a": "pico",
-          "nota": "Hay un pico tirado en la arena.",
+          "nota": "Junto al pico hay algo enterrado.",
           "salvo": [
             "pico"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-a-la-punta-de-arena-de-detras-del-almacen-donde-hay-un-pico-tirado.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-se-ve-un-pico-que-brilla-en-la-punta-de-arena-detras-del-almacen-ir-a-verlo.mp3",
+          "emoji": "⛏️",
+          "especial": true
+        },
+        {
+          "opcion": "Volvemos a la punta de arena a cavar junto al pico",
+          "lectura": "Volver a la punta de arena a cavar junto al pico.",
+          "va_a": "cofre-oculto",
+          "nota": "Quedó sin cavar: encuentran el cofre oculto.",
+          "si": [
+            "pico"
+          ],
+          "salvo": [
+            "cofre-oculto",
+            "llave"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-volver-a-la-punta-de-arena-a-cavar-junto-al-pico.mp3",
+          "emoji": "⛏️",
+          "especial": true
         }
       ]
     },
@@ -511,7 +555,7 @@
       "marca": [
         "rastro"
       ],
-      "narracion": "Seguís las huellas de los lobos hasta la maraña de arbustos. Allí dentro tenían su guarida: nieve aplastada, huesos de pescado y, enganchado en una rama, un gorro de lana rígido de escarcha. Es de Tormund; lleva bordado un pececito. A un paso, la nieve está derretida en un gran círculo negro que apesta a azufre, y dentro quedan las marcas de unas botas puntiagudas y el rastro de unos talones arrastrados. Fuera del círculo no hay ninguna otra huella. Quien se llevó al pescador no se fue andando.",
+      "narracion": "Sin la manada, apartáis las ramas y os metéis hasta el fondo de la maraña. Aquí tenían la guarida: nieve aplastada, huesos de pescado y, enganchado en una rama, un gorro de lana rígido de escarcha. Es de Tormund; lleva bordado un pececito. A un paso, la nieve está derretida en un gran círculo negro que apesta a azufre, y dentro quedan las marcas de unas botas puntiagudas y el rastro de unos talones arrastrados. Fuera del círculo no hay ninguna otra huella. Quien se llevó al pescador no se fue andando.",
       "audio": "narraciones/el-aliento-helado-1-escena-rastro.mp3",
       "master": "Primera pista del Hechicero Demoníaco: abrió aquí un portal y se llevó a Tormund por él. El chubasquero quemado del almacén lo confirmará.",
       "pregunta": "Tormund no se fue por su pie. ¿Adónde vais ahora?",
@@ -525,7 +569,9 @@
           "nota": "Quizá dejó algo dicho en casa.",
           "salvo": [
             "llave"
-          ]
+          ],
+          "x": 61,
+          "y": 60
         },
         {
           "opcion": "Subimos a ver el almacén",
@@ -548,15 +594,33 @@
           ]
         },
         {
-          "opcion": "Vamos a la punta de arena de detrás del almacén, donde hay un pico tirado",
-          "lectura": "Ir a la punta de arena de detrás del almacén, donde hay un pico tirado.",
+          "opcion": "Se ve un pico que brilla en la punta de arena, detrás del almacén: vamos a verlo",
+          "lectura": "Se ve un pico que brilla en la punta de arena, detrás del almacén: ir a verlo.",
           "va_a": "pico",
-          "nota": "Hay un pico tirado en la arena.",
+          "nota": "Junto al pico hay algo enterrado.",
           "salvo": [
             "pico",
             "llave"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-a-la-punta-de-arena-de-detras-del-almacen-donde-hay-un-pico-tirado.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-se-ve-un-pico-que-brilla-en-la-punta-de-arena-detras-del-almacen-ir-a-verlo.mp3",
+          "emoji": "⛏️",
+          "especial": true
+        },
+        {
+          "opcion": "Volvemos a la punta de arena a cavar junto al pico",
+          "lectura": "Volver a la punta de arena a cavar junto al pico.",
+          "va_a": "cofre-oculto",
+          "nota": "Quedó sin cavar: encuentran el cofre oculto.",
+          "si": [
+            "pico"
+          ],
+          "salvo": [
+            "cofre-oculto",
+            "llave"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-volver-a-la-punta-de-arena-a-cavar-junto-al-pico.mp3",
+          "emoji": "⛏️",
+          "especial": true
         },
         {
           "comunes": "con-la-llave",
@@ -580,7 +644,7 @@
         "nota": "Ataca desde las vigas; el primer héroe que entre al dormitorio queda en su alcance.",
         "despliegue": "Tarántula en las vigas del dormitorio, al sur de la casa; los héroes entran desde la sala."
       },
-      "despues": "La tarántula cae entre sus propios hilos y la casa queda en silencio. En la tela, envuelto como una presa más, cuelga el cinturón de Tormund con un llavero vacío: le falta la llave. Recobráis el aliento en la habitación del viejo, junto a la cama de la manta azul. Al otro lado de la puerta, en la sala, la mesa redonda sigue con el taburete volcado y un montón de papeles encima, como si alguien se hubiera levantado a toda prisa.",
+      "despues": "La tarántula cae entre sus propios hilos y la casa queda en silencio. De un clavo junto a la cama, envuelto en telaraña, descolgáis el cinturón de Tormund. En el llavero falta la llave grande, marcada con un pez como su sello: la de su almacén. Recobráis el aliento en la habitación del viejo, junto a la cama de la manta azul. Al otro lado de la puerta, en la sala, la mesa redonda sigue con el taburete volcado y un montón de papeles encima, como si alguien se hubiera levantado a toda prisa.",
       "audio_despues": "narraciones/el-aliento-helado-1-paso-3.mp3",
       "pregunta": "La tarántula ha caído. ¿Qué hacéis?",
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-la-tarantula-ha-caido-que-haceis.mp3",
@@ -609,7 +673,7 @@
       "lugar": "Mesa redonda del salón",
       "x": 95.5,
       "y": 39.5,
-      "narracion": "Os sentáis a la mesa redonda con el cuaderno abierto entre todos. La última página está llena de letras sin sentido, escritas con prisa y apretando tanto que la pluma rasgó el papel. En la tapa hay un dial de madera con dos anillos de letras. Tormund no os lo puso fácil, pero os dejó una ayuda: la palabra que más le obsesionaba en sus últimos días.",
+      "narracion": "Os sentáis a la mesa redonda con el cuaderno abierto entre todos. La última página está llena de letras sin sentido, escritas con prisa y apretando tanto que la pluma rasgó el papel. En la tapa hay un dial de madera con dos anillos de letras. Tormund no os lo puso fácil, pero os dejó una ayuda: la palabra que más le obsesionaba en sus últimos días: el faro.",
       "audio": "narraciones/el-aliento-helado-1-escena-cuaderno.mp3",
       "master": "Abrid el enigma: el equipo tiene 3 intentos. Volved a esta carta cuando lo resuelvan o se queden sin intentos. Si fallan, no hay atajo: la llave solo la encuentran haciendo una ofrenda de sangre al cuaderno.",
       "enigma": {
@@ -617,7 +681,7 @@
         "titulo": "El cuaderno de Tormund",
         "contexto": "Tenéis delante la última página del cuaderno de Tormund. El pescador cambió cada letra por otra que está el mismo número de puestos más adelante en el alfabeto, siempre el mismo salto. El dial de la tapa no lee por vosotros: solo os dice qué letra real hay bajo cada letra escrita para un salto dado. Deducid el salto con la palabra que sabéis que aparece, repartíos las palabras y traducidlas a mano.",
         "recompensa": "Leéis la nota: los de hueso guardan aceite para el faro en el almacén, y la llave está en la chimenea. La sacáis de entre la ceniza sin hacer ruido. Entre las hojas aparece además una moneda helada con una calavera de pequeños cuernos grabada.",
-        "fallo": "No entendéis la nota. Pero en el reverso de la tapa, junto al dial, hay grabada una inscripción casi borrada: «Lo que la cabeza no abre, la sangre lo abre». Solo queda una ofrenda de sangre.",
+        "fallo": "No entendéis la nota. Pero en el reverso de la tapa, junto al dial, hay rayada una inscripción bajo una costra de escarcha azul: «Lo que la cabeza no abre, la sangre lo abre». Solo queda una ofrenda de sangre.",
         "mensaje": "LOS DE HUESO GUARDAN ACEITE PARA EL FARO EN MI ALMACEN Y LA LLAVE DUERME EN LA CHIMENEA",
         "desplazamiento": 7,
         "pista_clave": "Tormund solo hablaba de una cosa en sus últimos días: del FARO. Esa palabra está escrita en la página. Encontradla entre las palabras cifradas de su tamaño y sabréis cuántos puestos corrió cada letra.",
@@ -635,7 +699,9 @@
           "nota": "La sacan sin hacer ruido.",
           "salvo": [
             "registro-en-vano"
-          ]
+          ],
+          "x": 89.5,
+          "y": 36
         },
         {
           "opcion": "Sí: sabemos dónde escondió la llave",
@@ -645,14 +711,16 @@
           "nota": "La sacan de la chimenea; el ruido del registro ya se oyó.",
           "si": [
             "registro-en-vano"
-          ]
+          ],
+          "x": 89.5,
+          "y": 36
         },
         {
-          "opcion": "No: solo queda una ofrenda de sangre",
-          "lectura": "No: solo queda una ofrenda de sangre.",
+          "opcion": "No: se acabaron los intentos y solo queda la ofrenda de sangre",
+          "lectura": "No: se acabaron los intentos y solo queda la ofrenda de sangre.",
           "va_a": "ofrenda-sangre",
-          "nota": "El cuaderno pide sangre: cada héroe pierde la vida que decida el máster, y la página se abre.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-no-solo-queda-una-ofrenda-de-sangre.mp3"
+          "nota": "El cuaderno pide sangre: cada héroe pierde 2 de vida (nadie baja de 1) y la página se abre.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-no-se-acabaron-los-intentos-y-solo-queda-la-ofrenda-de-sangre.mp3"
         }
       ]
     },
@@ -664,7 +732,7 @@
       "marca": [
         "llave"
       ],
-      "narracion": "Leéis la nota de Tormund: «Los de hueso guardan aceite para el faro en mi almacén. Escondí la llave en la chimenea; que no la encuentren». Os acercáis a la chimenea apagada, metéis la mano entre la ceniza fría y tocáis hierro: una llave grande con un pez grabado, el sello de Tormund: la del candado de su almacén. Al cerrar el cuaderno se desliza de entre sus hojas una moneda helada, tan fría que quema, con una calavera de pequeños cuernos grabada. La sacáis sin hacer el menor ruido; fuera solo se oye el mar. Por la puerta de atrás de la casa, al otro lado del patio de tierra, veis un peñasco que se asoma al canal: desde arriba se tiene que ver la espalda del almacén.",
+      "narracion": "Leéis la nota de Tormund: «Los de hueso guardan aceite para el faro en mi almacén. La llave duerme en la chimenea; que no la encuentren». Os acercáis a la chimenea apagada, metéis la mano entre la ceniza fría y tocáis hierro: una llave grande con un pez grabado, el sello de Tormund: la del candado de su almacén. Al cerrar el cuaderno se desliza de entre sus hojas una moneda helada, tan fría que quema, con una calavera de pequeños cuernos grabada. La sacáis sin hacer el menor ruido; fuera solo se oye el mar. Por la puerta de atrás de la casa, al otro lado del patio de tierra, veis una roca alta que se asoma al canal: desde arriba se tiene que ver la espalda del almacén.",
       "master": "Tienen la llave del almacén y una moneda helada con una calavera con cuernos grabada (el sello del Hechicero). La sacan sin ruido. Si no tienen la marca de ruido, en el almacén todavía pueden sorprenderlos; si ya golpearon el candado, los esperan.",
       "opciones": "con-la-llave",
       "audio": "narraciones/el-aliento-helado-1-escena-llave-silencio.mp3"
@@ -677,7 +745,7 @@
       "marca": [
         "ruido"
       ],
-      "narracion": "Dejáis el cuaderno sobre la mesa redonda y os lanzáis a por la casa. Volcáis los cajones de la encimera, rajáis el colchón de la cama de la manta azul, levantáis las tablas sueltas del suelo y vaciáis la leñera. Nada. Ni rastro de la llave. El estrépito ha resonado por toda la cala, y al asomaros a la ventana veis que la lucecita roja del almacén se ha apagado. Jadeando entre el destrozo, volvéis la vista al cuaderno, que sigue abierto sobre la mesa. Tormund escondió la llave y solo lo dijo en esa página. No queda otra: hay que descifrarla.",
+      "narracion": "Dejáis el cuaderno sobre la mesa redonda y os lanzáis a por la casa. Volcáis los cajones de la encimera, rajáis el colchón de la cama de la manta azul y levantáis las tablas sueltas del suelo. Nada. Ni rastro de la llave. El estrépito ha resonado por toda la cala, y al asomaros a la ventana veis que la lucecita roja del almacén se ha apagado. Jadeando entre el destrozo, volvéis la vista al cuaderno, que sigue abierto sobre la mesa. Tormund escondió la llave y solo lo dijo en esa página. No queda otra: hay que descifrarla.",
       "audio": "narraciones/el-aliento-helado-1-escena-registro-en-vano.mp3",
       "master": "Registrar la casa no da la llave: Tormund la escondió en la chimenea, el único sitio que no tocan. El ruido ya está hecho (en el almacén los esperarán). Ahora tienen que resolver el enigma.",
       "sigue": "cuaderno"
@@ -690,7 +758,7 @@
       "marca": [
         "llave"
       ],
-      "narracion": "Leéis la nota: los de hueso guardan aceite para el faro en el almacén, y la llave duerme en la chimenea. La chimenea: el único rincón de la casa que no habíais tocado. Metéis la mano entre la ceniza fría y tocáis hierro: una llave grande con un pez grabado: la del candado del almacén de Tormund. Entre las hojas del cuaderno aparece además una moneda helada con una calavera de pequeños cuernos grabada. Por la puerta de atrás de la casa, al otro lado del patio de tierra, veis un peñasco que se asoma al canal: desde arriba se tiene que ver la espalda del almacén.",
+      "narracion": "Leéis la nota: los de hueso guardan aceite para el faro en el almacén, y la llave duerme en la chimenea. La chimenea: el único rincón de la casa que no habíais tocado. Metéis la mano entre la ceniza fría y tocáis hierro: una llave grande con un pez grabado: la del candado del almacén de Tormund. Entre las hojas del cuaderno aparece además una moneda helada con una calavera de pequeños cuernos grabada. Por la puerta de atrás de la casa, al otro lado del patio de tierra, veis una roca alta que se asoma al canal: desde arriba se tiene que ver la espalda del almacén.",
       "audio": "narraciones/el-aliento-helado-1-escena-llave-tras-destrozo.mp3",
       "master": "Tienen la llave y la moneda helada con la calavera con cuernos (el sello del Hechicero), pero el registro hizo ruido: en el almacén ya los esperan.",
       "opciones": "con-la-llave"
@@ -700,9 +768,9 @@
       "lugar": "Mesa redonda del salón",
       "x": 95.5,
       "y": 39.5,
-      "narracion": "Los intentos se agotan y la página sigue siendo un galimatías. Alguien cierra el cuaderno con rabia y entonces lo veis: en el reverso de la tapa, junto al dial, hay una inscripción grabada a punta de cuchillo, tan vieja que casi no se lee. «Lo que la cabeza no abre, la sangre lo abre». Este cuaderno es más antiguo que Tormund, y el viejo lo sabía. No queda otro camino: hay que hacer una ofrenda de sangre. Sacáis un cuchillo, lo pasáis por la palma y dejáis caer las gotas sobre la página.",
+      "narracion": "Los intentos se agotan y la página sigue siendo un revoltijo de letras. Alguien cierra el cuaderno con rabia y entonces lo veis: en el reverso de la tapa, junto al dial, hay una inscripción rayada con prisa bajo una costra de escarcha azul. «Lo que la cabeza no abre, la sangre lo abre». Tormund no se fiaba ni de su propia clave: dejó otra forma de abrir la página, para quien estuviera dispuesto a pagarla. No queda otro camino: hay que hacer una ofrenda de sangre. Sacáis un cuchillo, lo pasáis por la palma y dejáis caer las gotas sobre la página.",
       "audio": "narraciones/el-aliento-helado-1-escena-ofrenda-sangre.mp3",
-      "master": "Ofrenda de sangre: el máster decide cuánta vida pierde cada héroe que sangra sobre el cuaderno (o quién se ofrece). Sin la ofrenda la página no se abre.",
+      "master": "Ofrenda de sangre: cada héroe pierde 2 de vida (nadie baja de 1). Sin la ofrenda la página no se abre.",
       "sigue": "pagina-de-sangre"
     },
     "pagina-de-sangre": {
@@ -713,7 +781,7 @@
       "marca": [
         "llave"
       ],
-      "narracion": "La sangre no se escurre: se hunde en el papel como en arena seca. Las letras tiemblan, se arrastran por la página y se ordenan solas, hasta que podéis leer la nota de Tormund: los de hueso guardan aceite para el faro en el almacén, y la llave duerme en la chimenea. Metéis la mano entre la ceniza fría y tocáis hierro: una llave grande con un pez grabado: la del candado del almacén de Tormund. Entre las hojas aparece además una moneda helada con una calavera de pequeños cuernos grabada. Os escuece la palma, pero la tenéis. Por la puerta de atrás de la casa, al otro lado del patio de tierra, veis un peñasco que se asoma al canal: desde arriba se tiene que ver la espalda del almacén.",
+      "narracion": "La sangre no se escurre: se hunde en el papel como en arena seca. La escarcha azul se deshace, las letras tiemblan, se arrastran por la página y se ordenan solas, hasta que podéis leer la nota de Tormund: los de hueso guardan aceite para el faro en el almacén, y la llave duerme en la chimenea. Corréis a la chimenea apagada, metéis la mano entre la ceniza fría y tocáis hierro: una llave grande con un pez grabado: la del candado del almacén de Tormund. Entre las hojas aparece además una moneda helada con una calavera de pequeños cuernos grabada. Os escuece la palma, pero la tenéis. Por la puerta de atrás de la casa, al otro lado del patio de tierra, veis una roca alta que se asoma al canal: desde arriba se tiene que ver la espalda del almacén.",
       "audio": "narraciones/el-aliento-helado-1-escena-pagina-de-sangre.mp3",
       "master": "Tienen la llave y la moneda helada con la calavera con cuernos (el sello del Hechicero), pagadas con sangre. Si antes registraron la casa a golpes, en el almacén ya los esperan.",
       "opciones": "con-la-llave"
@@ -726,7 +794,7 @@
       "marca": [
         "visto-barca"
       ],
-      "narracion": "Cruzáis la playa y la pasarela ancha del oeste hasta su extremo, donde la barca de Tormund está amarrada contra la orilla de la lengua de arena. No tiene candado ni cadena: la llave no sirve aquí. Tiene los remos dentro, huele a aceite y las cuerdas del amarre son nuevas. En la nieve hay huellas de pezuña, no de bota, que van y vienen entre la barca y el almacén: alguien la está usando. En la proa cuelga un farol de hierro, apagado y negro de hollín rojizo, y mar adentro la niebla es tan espesa que no se ve la punta de un remo. Al volveros, veis un hilo de humo rojizo que sale del tejado del almacén sin que el viento lo tuerza. Ahí dentro arde un fuego que esta niebla no apaga.",
+      "narracion": "Cruzáis la playa y la pasarela ancha del oeste hasta su extremo, donde la barca de Tormund está amarrada contra la orilla de la lengua de arena. No tiene candado ni cadena: la llave no sirve aquí. Tiene los remos dentro, huele a aceite y las cuerdas del amarre son nuevas. En la nieve hay huellas de pezuña, no de bota, que van y vienen entre la barca y el almacén: alguien la está usando. En la proa cuelga un farol de hierro, apagado y negro de hollín rojizo, y mar adentro la niebla es tan espesa que no se ve la punta de un remo. Al volveros, veis un hilo de humo rojizo que sale del tejado del almacén sin que el viento lo tuerza. La niebla lo envuelve y no consigue deshacerlo: lo que arde ahí dentro puede con ella.",
       "master": "La barca es la única forma de llegar al faro y necesita luz en el farol de proa; la niebla helada apaga el fuego normal: solo sirve el fuego de diablo del brasero del almacén. Las huellas son del trovador (un sátiro), que usa la barca para llevar el aceite al faro.",
       "pregunta": "En el almacén hay fuego, y es justo lo que le falta al farol de la barca. ¿Qué hacéis?",
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-en-el-almacen-hay-fuego-y-es-justo-lo-que-le-falta-al-farol-de-la-barca-que-haceis.mp3",
@@ -751,18 +819,20 @@
           "nota": "Los esperan: no hay sorpresa."
         },
         {
-          "opcion": "Volvemos a la casa a por brasas de la chimenea",
-          "lectura": "Volver a la casa a por brasas de la chimenea.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-volver-a-la-casa-a-por-brasas-de-la-chimenea.mp3",
+          "opcion": "Volvemos a la casa a por brasas y probamos a encender el farol con ellas",
+          "lectura": "Volver a la casa a por brasas y probar a encender el farol con ellas.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-volver-a-la-casa-a-por-brasas-y-probar-a-encender-el-farol-con-ellas.mp3",
           "va_a": "brasas-fallidas",
           "nota": "El fuego normal no aguanta esta niebla.",
           "salvo": [
             "intento-brasas"
-          ]
+          ],
+          "x": 77,
+          "y": 33
         },
         {
-          "opcion": "Vamos por la orilla a la puerta trasera",
-          "lectura": "Ir por la orilla hasta la puerta trasera.",
+          "opcion": "Rodeamos por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar",
+          "lectura": "Rodear por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar.",
           "va_a": "almacen-grua",
           "nota": "Atacan por sorpresa.",
           "si": [
@@ -771,18 +841,18 @@
           "salvo": [
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-por-la-orilla-hasta-la-puerta-trasera.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-rodear-por-la-orilla-hasta-la-puerta-trasera-del-almacen-que-quedo-sin-atrancar.mp3"
         },
         {
-          "opcion": "Vamos por la orilla a la puerta trasera",
-          "lectura": "Ir por la orilla hasta la puerta trasera.",
+          "opcion": "Rodeamos por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar",
+          "lectura": "Rodear por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar.",
           "va_a": "almacen-grua-esperados",
-          "nota": "Los esperan: no hay sorpresa.",
+          "nota": "Los esperan: no hay sorpresa, pero pueden volcar el brasero y dejar sin turno al diablillo.",
           "si": [
             "trasera-abierta",
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-por-la-orilla-hasta-la-puerta-trasera.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-rodear-por-la-orilla-hasta-la-puerta-trasera-del-almacen-que-quedo-sin-atrancar.mp3"
         },
         {
           "comunes": "con-la-llave"
@@ -799,9 +869,9 @@
         "chimenea",
         "ruido"
       ],
-      "narracion": "Os reunís ante la chimenea de Tormund y la encendéis con lo poco que queda en la leñera. El calor os devuelve los dedos y el ánimo. Pero el humo sube recto por la chimenea de piedra, y cualquiera que mire desde el almacén sabrá que estáis aquí.",
+      "narracion": "Os reunís ante la chimenea de Tormund y la encendéis con lo poco que queda en la leñera. En las brasas calentáis la sopa helada de los cuencos de la encimera y la repartís: el calor os devuelve los dedos y el ánimo. Pero el humo sube recto por la chimenea de piedra, y cualquiera que mire desde el almacén sabrá que estáis aquí.",
       "audio": "narraciones/el-aliento-helado-1-paso-3-op-3.mp3",
-      "master": "Cada héroe recupera 1 de vida. El humo los delata: en el almacén no habrá sorpresa.",
+      "master": "Cada héroe recupera 1 de vida (la sopa caliente de Tormund). El humo los delata: en el almacén no habrá sorpresa.",
       "pregunta": "Con el calor en el cuerpo, ¿qué hacéis?",
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-con-el-calor-en-el-cuerpo-que-haceis.mp3",
       "opciones": [
@@ -825,19 +895,19 @@
           "nota": "Los esperan: no hay sorpresa."
         },
         {
-          "opcion": "Subimos al peñasco de detrás de la casa a vigilar la trasera del almacén",
-          "lectura": "Subir al peñasco de detrás de la casa a vigilar la trasera del almacén.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-subir-al-penasco-de-detras-de-la-casa-a-vigilar-la-trasera-del-almacen.mp3",
+          "opcion": "Subimos a la roca alta de detrás de la casa a vigilar la trasera del almacén",
+          "lectura": "Subir a la roca alta de detrás de la casa a vigilar la trasera del almacén.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-subir-a-la-roca-alta-de-detras-de-la-casa-a-vigilar-la-trasera-del-almacen.mp3",
           "va_a": "vigilar",
           "salvo": [
             "trasera-abierta"
           ],
-          "nota": "Salen por la puerta trasera de la casa: desde el peñasco se ve el muelle de detrás del almacén."
+          "nota": "Salen por la puerta trasera de la casa: desde la roca alta se ve el muelle de detrás del almacén."
         },
         {
-          "opcion": "Llevamos brasas de casa de Tormund para encender el farol de la barca",
-          "lectura": "Llevar brasas de casa de Tormund para encender el farol de la barca.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-brasas-de-casa-de-tormund-para-encender-el-farol-de-la-barca.mp3",
+          "opcion": "Probamos a encender el farol de la barca con brasas de la chimenea de Tormund",
+          "lectura": "Probar a encender el farol de la barca con brasas de la chimenea de Tormund.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-probar-a-encender-el-farol-de-la-barca-con-brasas-de-la-chimenea-de-tormund.mp3",
           "va_a": "brasas-fallidas",
           "nota": "El fuego normal no aguanta esta niebla.",
           "si": [
@@ -845,11 +915,13 @@
           ],
           "salvo": [
             "intento-brasas"
-          ]
+          ],
+          "x": 77,
+          "y": 33
         },
         {
-          "opcion": "Vamos por la orilla a la puerta trasera",
-          "lectura": "Ir por la orilla hasta la puerta trasera.",
+          "opcion": "Rodeamos por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar",
+          "lectura": "Rodear por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar.",
           "va_a": "almacen-grua",
           "nota": "Atacan por sorpresa.",
           "si": [
@@ -858,18 +930,18 @@
           "salvo": [
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-por-la-orilla-hasta-la-puerta-trasera.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-rodear-por-la-orilla-hasta-la-puerta-trasera-del-almacen-que-quedo-sin-atrancar.mp3"
         },
         {
-          "opcion": "Vamos por la orilla a la puerta trasera",
-          "lectura": "Ir por la orilla hasta la puerta trasera.",
+          "opcion": "Rodeamos por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar",
+          "lectura": "Rodear por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar.",
           "va_a": "almacen-grua-esperados",
-          "nota": "Los esperan: no hay sorpresa.",
+          "nota": "Los esperan: no hay sorpresa, pero pueden volcar el brasero y dejar sin turno al diablillo.",
           "si": [
             "trasera-abierta",
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-por-la-orilla-hasta-la-puerta-trasera.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-rodear-por-la-orilla-hasta-la-puerta-trasera-del-almacen-que-quedo-sin-atrancar.mp3"
         },
         {
           "comunes": "con-la-llave"
@@ -879,14 +951,14 @@
     "brasas-fallidas": {
       "titulo": "Brasas que se apagan",
       "lugar": "Pasarela larga",
-      "x": 14,
-      "y": 58,
+      "x": 8,
+      "y": 40,
       "marca": [
         "intento-brasas",
         "chimenea",
         "ruido"
       ],
-      "narracion": "Hacéis un buen fuego en la chimenea de Tormund y llenáis de brasas un caldero de hierro. Salís con él envuelto en mantas, cruzáis el puente y corréis por la playa hasta la barca. Pero en cuanto acercáis las brasas al farol de proa, la niebla que sube del agua las envuelve y se apagan, una tras otra, hasta quedar en ceniza gris y fría. Esta niebla no es natural: se come el fuego. Entonces os fijáis en el almacén: de su tejado sube un hilo de humo rojo que ni el viento tuerce ni la niebla apaga. Ese es el fuego que necesitáis.",
+      "narracion": "En la chimenea de Tormund aviváis el fuego hasta que el humo sube espeso sobre la cala: desde el almacén tienen que verlo. Llenáis un caldero de hierro con las mejores brasas. Salís con él envuelto en mantas, cruzáis el puente y corréis por la playa hasta la barca. Pero en cuanto acercáis las brasas al farol de proa, la niebla que sube del agua las envuelve y se apagan, una tras otra, hasta quedar en ceniza gris y fría. Esta niebla no es natural: se come el fuego. Al otro lado, del tejado del almacén sube un hilo de humo rojo que ni el viento tuerce ni la niebla apaga. Ese es el fuego que necesitáis.",
       "master": "El fuego normal no sirve: solo el brasero del diablillo aguanta esta niebla. Si no habían encendido antes la chimenea, recuperan 1 de vida cada uno. El humo los ha delatado.",
       "pregunta": "Solo el fuego del almacén aguanta este frío. ¿Qué hacéis?",
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-solo-el-fuego-del-almacen-aguanta-este-frio-que-haceis.mp3",
@@ -911,18 +983,18 @@
           "nota": "Los esperan: no hay sorpresa."
         },
         {
-          "opcion": "Subimos al peñasco de detrás de la casa a vigilar la trasera del almacén",
-          "lectura": "Subir al peñasco de detrás de la casa a vigilar la trasera del almacén.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-subir-al-penasco-de-detras-de-la-casa-a-vigilar-la-trasera-del-almacen.mp3",
+          "opcion": "Subimos a la roca alta de detrás de la casa a vigilar la trasera del almacén",
+          "lectura": "Subir a la roca alta de detrás de la casa a vigilar la trasera del almacén.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-subir-a-la-roca-alta-de-detras-de-la-casa-a-vigilar-la-trasera-del-almacen.mp3",
           "va_a": "vigilar",
           "salvo": [
             "trasera-abierta"
           ],
-          "nota": "Salen por la puerta trasera de la casa: desde el peñasco se ve el muelle de detrás del almacén."
+          "nota": "Salen por la puerta trasera de la casa: desde la roca alta se ve el muelle de detrás del almacén."
         },
         {
-          "opcion": "Vamos por la orilla a la puerta trasera",
-          "lectura": "Ir por la orilla hasta la puerta trasera.",
+          "opcion": "Rodeamos por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar",
+          "lectura": "Rodear por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar.",
           "va_a": "almacen-grua",
           "nota": "Atacan por sorpresa.",
           "si": [
@@ -931,18 +1003,18 @@
           "salvo": [
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-por-la-orilla-hasta-la-puerta-trasera.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-rodear-por-la-orilla-hasta-la-puerta-trasera-del-almacen-que-quedo-sin-atrancar.mp3"
         },
         {
-          "opcion": "Vamos por la orilla a la puerta trasera",
-          "lectura": "Ir por la orilla hasta la puerta trasera.",
+          "opcion": "Rodeamos por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar",
+          "lectura": "Rodear por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar.",
           "va_a": "almacen-grua-esperados",
-          "nota": "Los esperan: no hay sorpresa.",
+          "nota": "Los esperan: no hay sorpresa, pero pueden volcar el brasero y dejar sin turno al diablillo.",
           "si": [
             "trasera-abierta",
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-por-la-orilla-hasta-la-puerta-trasera.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-rodear-por-la-orilla-hasta-la-puerta-trasera-del-almacen-que-quedo-sin-atrancar.mp3"
         },
         {
           "comunes": "con-la-llave"
@@ -951,14 +1023,14 @@
       "audio": "narraciones/el-aliento-helado-1-escena-brasas-fallidas.mp3"
     },
     "vigilar": {
-      "titulo": "Ojos desde el peñasco",
+      "titulo": "Ojos desde la roca alta",
       "lugar": "Peñasco detrás de la casa",
       "x": 66,
       "y": 16.5,
       "marca": [
         "trasera-abierta"
       ],
-      "narracion": "Vais a la parte de atrás de la casa de Tormund, cruzáis el patio de tierra y trepáis al peñasco que cuelga sobre el canal. Desde allí arriba se ve toda la cala: el canal azul, la playa y, por detrás del almacén, el muelle de la grúa. Os tumbáis en la nieve y esperáis. Pasa un buen rato. Entonces se abre una puerta en la trasera del almacén y sale al muelle una figurilla roja del tamaño de un gato, con un brasero humeante entre las manos. Sacude las cenizas al agua, mira a un lado y a otro, se ríe sola y vuelve a meterse dentro… sin atrancar la puerta. Ahora sabéis por dónde colaros.",
+      "narracion": "Vais a la parte de atrás de la casa de Tormund, cruzáis el patio de tierra y trepáis a la roca alta que cuelga sobre el canal. Desde allí arriba se ve toda la cala: el canal azul, la playa y, por detrás del almacén, el muelle de la grúa. Os tumbáis en la nieve y esperáis. Pasa un buen rato. Entonces se abre una puerta en la trasera del almacén y sale al muelle una figurilla verde del tamaño de un gato, con un brasero humeante entre las manos. Sacude las cenizas al agua, mira a un lado y a otro, se ríe sola y vuelve a meterse dentro… sin atrancar la puerta. Esa puerta ha quedado abierta para quien llegue por la orilla.",
       "audio": "narraciones/el-aliento-helado-1-escena-vigilar.mp3",
       "master": "La puerta trasera del muelle de la grúa ha quedado sin atrancar: pueden rodear por la orilla oeste y entrar por ahí.",
       "pregunta": "La puerta trasera ha quedado sin atrancar. ¿Qué hacéis?",
@@ -984,8 +1056,8 @@
           "nota": "Los esperan: no hay sorpresa."
         },
         {
-          "opcion": "Vamos por la orilla a la puerta trasera",
-          "lectura": "Ir por la orilla hasta la puerta trasera.",
+          "opcion": "Rodeamos por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar",
+          "lectura": "Rodear por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar.",
           "va_a": "almacen-grua",
           "nota": "Atacan por sorpresa.",
           "si": [
@@ -994,18 +1066,18 @@
           "salvo": [
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-por-la-orilla-hasta-la-puerta-trasera.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-rodear-por-la-orilla-hasta-la-puerta-trasera-del-almacen-que-quedo-sin-atrancar.mp3"
         },
         {
-          "opcion": "Vamos por la orilla a la puerta trasera",
-          "lectura": "Ir por la orilla hasta la puerta trasera.",
+          "opcion": "Rodeamos por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar",
+          "lectura": "Rodear por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar.",
           "va_a": "almacen-grua-esperados",
-          "nota": "Los esperan: no hay sorpresa.",
+          "nota": "Los esperan: no hay sorpresa, pero pueden volcar el brasero y dejar sin turno al diablillo.",
           "si": [
             "trasera-abierta",
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-por-la-orilla-hasta-la-puerta-trasera.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-rodear-por-la-orilla-hasta-la-puerta-trasera-del-almacen-que-quedo-sin-atrancar.mp3"
         },
         {
           "comunes": "con-la-llave"
@@ -1020,17 +1092,17 @@
       "marca": [
         "visto-almacen"
       ],
-      "narracion": "Subís el escalón de la puerta principal del almacén. La llave de Tormund gira en el candado del pez, que cede con un chasquido sordo. Empujáis la puerta un palmo y os asomáis. Las cajas del viejo están reventadas y sus redes, apartadas en un rincón para dejar sitio a una hilera de toneles nuevos marcados con un hueso pintado. Al fondo, junto a la puerta trasera, una figurilla roja del tamaño de un gato sopla un brasero mientras mordisquea una raspa de pescado: un diablillo flaco y hambriento. Sobre las cajas del centro, una rana enorme y verde dormita abrazada a una ballesta. Ninguno mira hacia la puerta.",
+      "narracion": "Subís el escalón de la puerta principal del almacén. La llave de Tormund gira en el candado del pez, que cede con un chasquido sordo. Empujáis la puerta un palmo y os asomáis. Las cajas del viejo están reventadas y sus redes, apartadas en un rincón para dejar sitio a una hilera de toneles nuevos marcados con un hueso pintado. Al fondo, junto a la puerta trasera, una figurilla verde del tamaño de un gato sopla un brasero mientras mordisquea una raspa de pescado: un diablillo flaco y hambriento. Sobre las cajas del centro, una rana enorme y verde dormita abrazada a una ballesta. Ninguno mira hacia la puerta.",
       "audio": "narraciones/el-aliento-helado-1-escena-almacen-puerta.mp3",
-      "master": "Nadie los ha oído: todavía pueden elegir cómo entrar. El diablillo guarda el fuego del brasero para el trovador y está muerto de hambre; la rana vigila los toneles. Solo pueden entrar por detrás si vieron desde el acantilado que la puerta trasera quedó sin atrancar.",
+      "master": "Nadie los ha oído: todavía pueden elegir cómo entrar. El diablillo guarda el fuego del brasero para el trovador y está muerto de hambre; la rana vigila los toneles. Solo pueden entrar por detrás si vieron desde la roca alta que la puerta trasera quedó sin atrancar.",
       "pregunta": "Todavía no os han visto. ¿Cómo entráis?",
       "opciones": [
         {
-          "opcion": "Entramos de frente por la puerta",
-          "lectura": "Entrar de frente por la puerta.",
+          "opcion": "Abrimos de una patada y entramos de golpe por la puerta principal",
+          "lectura": "Abrir de una patada y entrar de golpe por la puerta principal.",
           "va_a": "almacen-frente",
-          "nota": "La rana dispara primero.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-entrar-de-frente-por-la-puerta.mp3"
+          "nota": "La patada alerta a la rana: dispara primero.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-abrir-de-una-patada-y-entrar-de-golpe-por-la-puerta-principal.mp3"
         },
         {
           "opcion": "Cerramos sin ruido y rodeamos hasta la puerta trasera, que quedó sin atrancar",
@@ -1046,11 +1118,11 @@
           "audio": "narraciones/el-aliento-helado-1-opcion-cerrar-sin-ruido-y-rodear-hasta-la-puerta-trasera-que-quedo-sin-atrancar.mp3"
         },
         {
-          "opcion": "Nos dejamos ver y le ofrecemos comida al diablillo hambriento",
-          "lectura": "Dejarse ver y ofrecerle comida al diablillo hambriento.",
+          "opcion": "Nos dejamos ver y le ofrecemos una ración de comida al diablillo hambriento",
+          "lectura": "Dejaros ver y ofrecer una ración de comida al diablillo hambriento.",
           "va_a": "almacen-comida",
-          "nota": "El diablillo tiene hambre: habla con la boca llena… hasta que la rana despierta.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-dejarse-ver-y-ofrecerle-comida-al-diablillo-hambriento.mp3"
+          "nota": "Gastan 1 comida. El diablillo habla con la boca llena… hasta que la rana despierta.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-dejaros-ver-y-ofrecer-una-racion-de-comida-al-diablillo-hambriento.mp3"
         }
       ],
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-todavia-no-os-han-visto-como-entrais.mp3"
@@ -1060,9 +1132,9 @@
       "lugar": "Puerta del almacén",
       "x": 30,
       "y": 48,
-      "narracion": "Decidís entrar de frente, sin rodeos. Abrís la puerta de una patada y avanzáis entre las cajas reventadas con las armas por delante. El olor a pescado podrido y a brasa os llega antes que la luz. En cuanto el primero de vosotros asoma por encima de las cajas, oís el chasquido seco de una ballesta tensándose: la rana enorme está despierta y os apunta. Junto al brasero, el diablillo suelta una risita aguda y agarra las brasas con las manos desnudas. Ya no hay sorpresa posible: el almacén entero despierta a vuestro alrededor.",
+      "narracion": "Decidís entrar de frente, sin rodeos. Abrís la puerta de una patada y avanzáis entre las cajas reventadas con las armas por delante. El olor a pescado podrido y a brasa os llega antes que la luz. El golpe retumba y, en cuanto asoma el primero de vosotros, la rana enorme ya dispara desde lo alto de las cajas. Junto al brasero, el diablillo suelta una risita aguda y agarra su brasero con las manos desnudas. Ya no hay marcha atrás: el almacén entero se os echa encima.",
       "audio": "narraciones/el-aliento-helado-1-escena-almacen-frente.mp3",
-      "master": "La rana dispara primero desde las redes.",
+      "master": "La patada alerta a la rana: dispara primero desde las cajas.",
       "sigue": "almacen-combate"
     },
     "almacen-grua": {
@@ -1070,9 +1142,9 @@
       "lugar": "Muelle de la grúa",
       "x": 38,
       "y": 14,
-      "narracion": "Cruzáis la arena y rodeáis el almacén por la orilla oeste, pegados a la madera del cobertizo de los barriles, mientras el agua helada os lame las botas. Subís al muelle de atrás, donde el esqueleto de la grúa se alza cubierto de carámbanos. Cada tabla cruje bajo el hielo y contenéis el aliento a cada paso. La puerta trasera sigue sin atrancar. La empujáis un dedo y veis, a un palmo, la espalda del diablillo soplando su brasero y, más allá, la rana dormitando sobre las cajas. Ninguno se ha girado. Es ahora o nunca.",
+      "narracion": "Cruzáis la arena y rodeáis el almacén por la orilla oeste, pegados a la madera del cobertizo de los barriles, mientras el agua helada os lame las botas. Subís al muelle de atrás, donde el esqueleto de la grúa se alza cubierto de colmillos de hielo. Las tablas heladas resbalan y contenéis el aliento a cada paso. La puerta trasera sigue sin atrancar. La empujáis un dedo y veis, a un palmo, la espalda del diablillo soplando su brasero y, más allá, la rana dormitando sobre las cajas. Ninguno se ha girado. Es ahora o nunca.",
       "audio": "narraciones/el-aliento-helado-1-escena-almacen-grua.mp3",
-      "master": "Atacan primero, pero las tablas heladas crujen: quien falle una tirada empieza el combate tumbado.",
+      "master": "Atacan primero, pero las tablas heladas resbalan: cada héroe tira d20 y con 8 o menos empieza el combate tumbado.",
       "sigue": "almacen-combate"
     },
     "almacen-grua-esperados": {
@@ -1082,7 +1154,7 @@
       "y": 14,
       "narracion": "Rodeáis el almacén por la orilla oeste y subís al muelle de atrás, junto a la grúa. La puerta trasera está entornada. Os asomáis despacio… y una cabeza verde y enorme os sonríe desde lo alto de las cajas, con la ballesta ya tensada. A su lado, el diablillo aplaude dando saltitos: llevan un buen rato esperándoos.",
       "audio": "narraciones/el-aliento-helado-1-escena-almacen-grua-esperados.mp3",
-      "master": "Sin sorpresa: la rana dispara primero al que asome por la puerta trasera, y entrar les cuesta el primer movimiento.",
+      "master": "Sin sorpresa: la rana dispara primero al que asome. Entrando por detrás, el brasero queda a mano: si alguien lo vuelca, el diablillo pierde su primer turno.",
       "sigue": "almacen-combate"
     },
     "almacen-comida": {
@@ -1093,32 +1165,32 @@
       "marca": [
         "sabe-niebla"
       ],
-      "narracion": "Bajáis un poco las armas y le tendéis pan al diablillo. Os mira con desconfianza, pero el hambre puede más: corre hasta vosotros y lo devora a dentelladas, soltando migas y chispas. Con la boca llena os cuenta que él solo cuida el fuego, que el músico de las pezuñas viene cada noche al caer la niebla, desde que el viejo no está: carga el aceite en la barca del viejo, enciende el farol con sus brasas y cruza la niebla hasta el faro, cantando canciones sobre un señor con cara de calavera. Abrís la boca para preguntar más, pero un croar furioso os corta: desde lo alto de las cajas, la rana, harta de tanta charla, os apunta con su ballesta.",
+      "narracion": "Bajáis un poco las armas y le tendéis pan al diablillo. Os mira con desconfianza, pero el hambre puede más: corre hasta vosotros y lo devora a dentelladas, soltando migas y chispas. Con la boca llena os cuenta que él solo cuida el fuego, que el músico de las pezuñas viene cada noche al caer la niebla, desde que el viejo no está: carga el aceite en la barca del viejo, enciende el farol con sus brasas y cruza la niebla hasta el faro, cantando canciones sobre un señor con cara de calavera. Abrís la boca para preguntar más, pero un croar furioso os corta: desde lo alto de las cajas, la rana, harta de tanta charla, levanta su ballesta.",
       "audio": "narraciones/el-aliento-helado-1-paso-4-op-3.mp3",
       "master": "Gastan 1 comida. Ya saben que el músico de las pezuñas (el sátiro trovador) vendrá al caer la niebla a por el aceite, y que usa la barca de Tormund y el fuego del diablillo para llevarlo al faro.",
       "pregunta": "La rana os apunta desde lo alto de las cajas. ¿Qué hacéis?",
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-la-rana-os-apunta-desde-lo-alto-de-las-cajas-que-haceis.mp3",
       "opciones": [
         {
-          "opcion": "Nos lanzamos a por la rana",
-          "lectura": "Lanzaros a por la rana.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-lanzaros-a-por-la-rana.mp3",
+          "opcion": "Cargamos contra la rana a pecho descubierto",
+          "lectura": "Cargar contra la rana a pecho descubierto.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-cargar-contra-la-rana-a-pecho-descubierto.mp3",
           "va_a": "almacen-combate",
           "nota": "La rana dispara primero al que corra delante."
         },
         {
-          "opcion": "Nos cubrimos tras las cajas",
-          "lectura": "Cubriros tras las cajas.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-cubriros-tras-las-cajas.mp3",
+          "opcion": "Nos cubrimos tras las cajas y esperamos a que gaste el disparo",
+          "lectura": "Cubriros tras las cajas y esperar a que gaste el disparo.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-cubriros-tras-las-cajas-y-esperar-a-que-gaste-el-disparo.mp3",
           "va_a": "almacen-combate",
           "nota": "Nadie recibe el primer disparo, pero pierden su primer movimiento."
         },
         {
-          "opcion": "Le damos más comida al diablillo para que no pelee",
-          "lectura": "Darle más comida al diablillo para que no pelee.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-darle-mas-comida-al-diablillo-para-que-no-pelee.mp3",
+          "opcion": "Le damos otra ración al diablillo para tenerlo entretenido mientras peleamos con la rana",
+          "lectura": "Dar otra ración al diablillo para tenerlo entretenido mientras peleáis con la rana.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-dar-otra-racion-al-diablillo-para-tenerlo-entretenido-mientras-peleais-con-la-rana.mp3",
           "va_a": "almacen-combate",
-          "nota": "Gastan otra comida: el diablillo se esconde muerto de risa y no actúa en su primer turno. La rana dispara igual."
+          "nota": "Gastan otra comida: el diablillo se pone a comer y no actúa en su primer turno. La rana dispara igual."
         }
       ]
     },
@@ -1143,16 +1215,16 @@
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-teneis-el-fuego-y-sabeis-que-el-trovador-viene-que-haceis.mp3",
       "opciones": [
         {
-          "opcion": "Llevamos el brasero a la barca ahora mismo para encender su farol",
-          "lectura": "Llevar el brasero a la barca ahora mismo para encender su farol.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-el-brasero-a-la-barca-ahora-mismo-para-encender-su-farol.mp3",
+          "opcion": "Llevamos ya el brasero a la barca, aunque el trovador pueda encontrarnos allí",
+          "lectura": "Llevar ya el brasero a la barca, aunque el trovador pueda encontraros allí.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-ya-el-brasero-a-la-barca-aunque-el-trovador-pueda-encontraros-alli.mp3",
           "va_a": "barca-deshielo",
           "nota": "Mientras encienden el farol, la niebla se espesa y el trovador los encuentra en su barca."
         },
         {
-          "opcion": "Nos escondemos aquí y esperamos al trovador",
-          "lectura": "Esconderos aquí y esperar al trovador.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-esconderos-aqui-y-esperar-al-trovador.mp3",
+          "opcion": "Nos escondemos entre las cajas para tenderle una emboscada al trovador",
+          "lectura": "Esconderos entre las cajas para tender una emboscada al trovador.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-esconderos-entre-las-cajas-para-tender-una-emboscada-al-trovador.mp3",
           "va_a": "emboscada",
           "nota": "Le tienden una emboscada: atacan primero."
         },
@@ -1183,23 +1255,23 @@
       "lugar": "Dentro del almacén",
       "x": 40,
       "y": 28,
-      "narracion": "Revolvéis el almacén a toda prisa. Los toneles nuevos están llenos de un aceite espeso que huele a pescado y a algo más, dulce y frío; todos llevan el mismo hueso pintado. Entre las redes de Tormund encontráis pan duro y pescado seco que el diablillo no llegó a comerse, y, colgado de un clavo, el chubasquero de hule del viejo, con el hombro quemado en un cerco negro que apesta a azufre. Fuera, la niebla empieza a subir del mar.",
+      "narracion": "Revolvéis el almacén a toda prisa. Los toneles nuevos están llenos de un aceite espeso que huele a pescado y a algo más, dulce y frío; todos llevan el mismo hueso pintado. Bajo las redes de Tormund, donde el diablillo no supo buscar, encontráis pan duro y pescado seco, y, colgado de un clavo, el chubasquero del viejo, con el hombro quemado en un cerco negro que apesta a azufre. Fuera, la niebla empieza a subir del mar.",
       "audio": "narraciones/el-aliento-helado-1-escena-almacen-registro.mp3",
       "master": "Ganan 1 comida. El aceite es para la llama azul del faro (capítulo II). La quemadura es de magia: alguien se llevó a Tormund.",
       "pregunta": "La niebla sube. ¿Qué hacéis?",
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-la-niebla-sube-que-haceis.mp3",
       "opciones": [
         {
-          "opcion": "Llevamos el brasero a la barca para encender su farol",
-          "lectura": "Llevar el brasero a la barca para encender su farol.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-el-brasero-a-la-barca-para-encender-su-farol.mp3",
+          "opcion": "Llevamos ya el brasero a la barca, aunque el trovador pueda encontrarnos allí",
+          "lectura": "Llevar ya el brasero a la barca, aunque el trovador pueda encontraros allí.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-ya-el-brasero-a-la-barca-aunque-el-trovador-pueda-encontraros-alli.mp3",
           "va_a": "barca-deshielo",
           "nota": "El trovador los encuentra en la pasarela."
         },
         {
-          "opcion": "Nos escondemos aquí y esperamos al trovador",
-          "lectura": "Esconderos aquí y esperar al trovador.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-esconderos-aqui-y-esperar-al-trovador.mp3",
+          "opcion": "Nos escondemos entre las cajas para tenderle una emboscada al trovador",
+          "lectura": "Esconderos entre las cajas para tender una emboscada al trovador.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-esconderos-entre-las-cajas-para-tender-una-emboscada-al-trovador.mp3",
           "va_a": "emboscada",
           "nota": "Le tienden una emboscada: atacan primero."
         },
@@ -1223,7 +1295,7 @@
       "marca": [
         "barca-suelta"
       ],
-      "narracion": "Cargáis el brasero del diablillo hasta la barca y metéis unas brasas en el farol de proa. Prende una llama roja, quieta, que la niebla no consigue apagar. Entonces la niebla se espesa de golpe, y por la pasarela ancha llegan unas notas de flauta. Un sátiro avanza sobre las tablas con un lobo espinoso a su lado, como un perro. Lleva al cuello un amuleto de hueso. Se detiene al veros en su barca y sonríe con dientes afilados: canta que cada noche cruza la niebla con ese aceite para el señor de la calavera, que él le prometió una corona de escarcha, y que esa barca y ese fuego son suyos.",
+      "narracion": "Cargáis el brasero del diablillo hasta la barca y metéis unas brasas en el farol de proa. Prende una llama roja, quieta, que la niebla no consigue apagar. Entonces la niebla se espesa de golpe, y por la pasarela ancha llegan unas notas de laúd. Un sátiro avanza sobre las tablas con un lobo espinoso a su lado, como un perro. Lleva al cuello un amuleto de hueso. Se detiene al veros en su barca y sonríe con dientes afilados: canta que cada noche cruza la niebla con ese aceite para el señor de la calavera, que allá arriba, en el faro, el viejo pescador ya empuja la rueda de la llama, que su señor le prometió una corona de escarcha, y que esa barca y ese fuego son suyos.",
       "audio": "narraciones/el-aliento-helado-1-escena-barca-deshielo.mp3",
       "combate": {
         "enemigos": [
@@ -1261,6 +1333,15 @@
           "salvo": [
             "aceite"
           ]
+        },
+        {
+          "opcion": "Registramos el almacén antes de irnos",
+          "lectura": "Registrar el almacén antes de iros.",
+          "va_a": "almacen-registro-despues",
+          "salvo": [
+            "almacen-registro"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-el-almacen-antes-de-iros.mp3"
         }
       ],
       "audio_despues": "narraciones/el-aliento-helado-1-escena-barca-deshielo-despues.mp3"
@@ -1270,7 +1351,7 @@
       "lugar": "Dentro del almacén",
       "x": 33,
       "y": 40,
-      "narracion": "Tapáis el brasero con un caldero volcado para que su resplandor no os delate, os escondéis entre las cajas y los toneles y esperáis con las armas en la mano. La niebla entra por las rendijas como leche derramada. Entonces llegan unas notas de flauta, cada vez más cerca, y unos cascos sobre el escalón de la entrada. Un sátiro con un amuleto de hueso al cuello asoma por la puerta principal, con un lobo espinoso pegado a las piernas, canturreando sobre un señor con cara de calavera que le prometió una corona de escarcha. No mira a los lados: viene a por su aceite, para cargarlo en la barca del viejo como cada noche.",
+      "narracion": "Tapáis el brasero con un caldero volcado para que su resplandor no os delate, os escondéis entre las cajas y los toneles y esperáis con las armas en la mano. La niebla entra por las rendijas como leche derramada. Entonces llegan unas notas de laúd, cada vez más cerca, y unos cascos sobre el escalón de la entrada. Un sátiro con un amuleto de hueso al cuello asoma por la puerta principal, con un lobo espinoso pegado a las piernas, canturreando sobre un señor con cara de calavera que le prometió una corona de escarcha, y sobre un viejo pescador que allá en el faro empuja una rueda sin descanso. No mira a los lados: viene a por su aceite, para cargarlo en la barca del viejo como cada noche.",
       "audio": "narraciones/el-aliento-helado-1-escena-emboscada.mp3",
       "combate": {
         "enemigos": [
@@ -1280,7 +1361,7 @@
         "nota": "Su música azuza al lobo; callar al sátiro primero corta sus efectos.",
         "despliegue": "Sátiro y lobo en la puerta principal, en la pared sur del almacén; los héroes, escondidos entre las cajas, atacan primero."
       },
-      "despues": "El sátiro cae sobre sus propios toneles y la flauta rueda por el suelo. El lobo huye aullando hacia la playa. Al cuello del trovador cuelga un amuleto de hueso tallado con la forma de un faro y una llama azul; está helado y late débilmente, como un corazón. Os lo guardáis. Bajo el caldero, el brasero del diablillo sigue ardiendo, esperando.",
+      "despues": "El sátiro cae sobre sus propios toneles y el laúd rueda por el suelo. El lobo huye aullando hacia la playa. Al cuello del trovador cuelga un amuleto de hueso tallado con la forma de un faro y una llama azul; está helado y late débilmente, como un corazón. Os lo guardáis. Bajo el caldero, el brasero del diablillo sigue ardiendo, esperando.",
       "pregunta": "El trovador ha caído. ¿Qué hacéis?",
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-el-trovador-ha-caido-que-haceis.mp3",
       "opciones": [
@@ -1294,10 +1375,12 @@
           "opcion": "Registramos al sátiro",
           "lectura": "Registrar al sátiro.",
           "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro.mp3",
-          "va_a": "zurron",
+          "va_a": "zurron-almacen",
           "salvo": [
             "zurron"
-          ]
+          ],
+          "x": 31,
+          "y": 48
         },
         {
           "opcion": "Echamos al mar el aceite del almacén para que no llegue al faro",
@@ -1318,6 +1401,15 @@
           ],
           "nota": "Es el sushi que nadie sabe qué hace.",
           "audio": "narraciones/el-aliento-helado-1-opcion-acercarse-a-mirar-esa-comida-tan-rara-de-la-mesa.mp3"
+        },
+        {
+          "opcion": "Registramos el almacén antes de irnos",
+          "lectura": "Registrar el almacén antes de iros.",
+          "va_a": "almacen-registro-despues",
+          "salvo": [
+            "almacen-registro"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-el-almacen-antes-de-iros.mp3"
         }
       ],
       "audio_despues": "narraciones/el-aliento-helado-1-escena-emboscada-despues.mp3"
@@ -1345,9 +1437,24 @@
           "opcion": "Registramos al sátiro antes de irnos",
           "lectura": "Registrar al sátiro antes de iros.",
           "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro-antes-de-iros.mp3",
-          "va_a": "zurron",
+          "va_a": "zurron-almacen",
           "salvo": [
             "zurron"
+          ],
+          "x": 31,
+          "y": 48,
+          "si": [
+            "emboscada"
+          ]
+        },
+        {
+          "opcion": "Registramos al sátiro antes de irnos",
+          "lectura": "Registrar al sátiro antes de iros.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro-antes-de-iros.mp3",
+          "va_a": "zurron",
+          "salvo": [
+            "zurron",
+            "emboscada"
           ]
         },
         {
@@ -1359,15 +1466,24 @@
           "salvo": [
             "aceite"
           ]
+        },
+        {
+          "opcion": "Registramos el almacén antes de irnos",
+          "lectura": "Registrar el almacén antes de iros.",
+          "va_a": "almacen-registro-despues",
+          "salvo": [
+            "almacen-registro"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-el-almacen-antes-de-iros.mp3"
         }
       ]
     },
     "zurron": {
-      "titulo": "El zurrón del trovador",
-      "lugar": "Junto al sátiro caído",
+      "titulo": "La bolsa del trovador",
+      "lugar": "Pasarela ancha, junto al sátiro caído",
       "x": 14,
       "y": 56,
-      "narracion": "En el zurrón del sátiro hay queso de cabra, una flauta de repuesto y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso, y de una dragona blanca que canta cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.",
+      "narracion": "En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso, y de una dragona blanca que canta cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.",
       "audio": "narraciones/el-aliento-helado-1-escena-zurron.mp3",
       "master": "Ganan 1 comida. Pista para el capítulo II: el mástil del barco grande es el camino al acantilado. Primera mención de la nave de hueso y del Hechicero.",
       "pregunta": "¿Qué hacéis ahora?",
@@ -1400,6 +1516,15 @@
           "salvo": [
             "aceite"
           ]
+        },
+        {
+          "opcion": "Registramos el almacén antes de irnos",
+          "lectura": "Registrar el almacén antes de iros.",
+          "va_a": "almacen-registro-despues",
+          "salvo": [
+            "almacen-registro"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-el-almacen-antes-de-iros.mp3"
         }
       ]
     },
@@ -1438,10 +1563,34 @@
           "opcion": "Registramos al sátiro",
           "lectura": "Registrar al sátiro.",
           "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro.mp3",
-          "va_a": "zurron",
+          "va_a": "zurron-almacen",
           "salvo": [
             "zurron"
+          ],
+          "si": [
+            "emboscada"
+          ],
+          "x": 31,
+          "y": 48
+        },
+        {
+          "opcion": "Registramos al sátiro",
+          "lectura": "Registrar al sátiro.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro.mp3",
+          "va_a": "zurron",
+          "salvo": [
+            "zurron",
+            "emboscada"
           ]
+        },
+        {
+          "opcion": "Registramos el almacén antes de irnos",
+          "lectura": "Registrar el almacén antes de iros.",
+          "va_a": "almacen-registro-despues",
+          "salvo": [
+            "almacen-registro"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-el-almacen-antes-de-iros.mp3"
         }
       ],
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-la-corriente-se-lleva-el-aceite-que-haceis-ahora.mp3"
@@ -1451,7 +1600,7 @@
       "lugar": "Orilla de la cala",
       "x": 6,
       "y": 38,
-      "narracion": "Antes de iros, aseguráis la barca de Tormund con doble nudo, con el farol de proa ardiendo rojo entre la niebla, y os quedáis un momento mirando al norte. Sobre el acantilado del cabo, una luz azulada parpadea entre la niebla, donde debería arder fuego amarillo. El amuleto del sátiro tiembla en la bolsa cada vez que la luz late. Tormund fue hacia allí. Volvéis a la taberna a calentaros los huesos y comprar lo necesario, porque mañana remaréis hacia el faro.",
+      "narracion": "Antes de iros, aseguráis la barca de Tormund con doble nudo, con el farol de proa ardiendo rojo entre la niebla, y os quedáis un momento mirando al norte. Sobre el acantilado del cabo, una luz azulada parpadea entre la niebla, donde debería arder fuego amarillo. El amuleto del sátiro tiembla en la bolsa cada vez que la luz late. Allí, como cantaba el trovador, tienen a Tormund. Volvéis a la taberna a calentaros los huesos y comprar lo necesario, porque mañana remaréis hacia el faro.",
       "audio": "narraciones/el-aliento-helado-1-escena-fin.mp3",
       "fin": true
     },
@@ -1463,16 +1612,16 @@
       "marca": [
         "visto-almacen"
       ],
-      "narracion": "Subís el escalón de la puerta principal del almacén. La llave de Tormund gira en el candado del pez, que cede con un chasquido. Dentro no se oye nada. Empujáis la puerta un palmo: el brasero del fondo está tapado con una tapa de hierro y apenas deja escapar un hilo de luz roja sobre los toneles marcados con un hueso. Entonces, desde lo alto de las cajas, una voz chillona canturrea: «¡Ya están aquí, ya están aquí!». Una rana enorme y verde os apunta a la rendija con la ballesta tensada, y a su lado un diablillo flaco da saltitos mientras roe una raspa pelada y mira vuestras bolsas con cara de hambre. Os han oído llegar y llevan un buen rato esperándoos.",
+      "narracion": "Subís el escalón de la puerta principal del almacén. La llave de Tormund gira en el candado del pez, que cede con un chasquido. Dentro no se oye nada. Empujáis la puerta un palmo: el brasero del fondo está tapado con una tapa de hierro y apenas deja escapar un hilo de luz roja sobre los toneles marcados con un hueso. Entonces una voz chillona canturrea: «¡Ya están aquí, ya están aquí!». Desde lo alto de las cajas, una rana enorme y verde os apunta a la rendija con la ballesta tensada, y a su lado el que canturrea, un diablillo flaco, da saltitos mientras roe una raspa pelada y mira vuestras bolsas con cara de hambre. Sabían que veníais y llevan un buen rato esperándoos.",
       "master": "El ruido de antes (golpes, registro o humo de la chimenea) los delató: no hay sorpresa. La rana ya apunta a la puerta. El diablillo sigue muerto de hambre: la comida aún puede distraerlo.",
       "pregunta": "La rana os apunta desde las cajas. ¿Qué hacéis?",
       "opciones": [
         {
-          "opcion": "Entramos de frente por la puerta",
-          "lectura": "Entrar de frente por la puerta.",
+          "opcion": "Entramos de golpe por la puerta principal, aunque la rana ya nos apunte",
+          "lectura": "Entrar de golpe por la puerta principal, aunque la rana ya os apunte.",
           "va_a": "almacen-frente",
           "nota": "La rana dispara primero.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-entrar-de-frente-por-la-puerta.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-entrar-de-golpe-por-la-puerta-principal-aunque-la-rana-ya-os-apunte.mp3"
         },
         {
           "opcion": "Cerramos y rodeamos hasta la puerta trasera, que quedó sin atrancar",
@@ -1481,15 +1630,15 @@
           "si": [
             "trasera-abierta"
           ],
-          "nota": "Los esperan también por detrás: no hay sorpresa.",
+          "nota": "Los esperan: no hay sorpresa, pero pueden volcar el brasero y dejar sin turno al diablillo.",
           "audio": "narraciones/el-aliento-helado-1-opcion-cerrar-y-rodear-hasta-la-puerta-trasera-que-quedo-sin-atrancar.mp3"
         },
         {
-          "opcion": "Le enseñamos comida al diablillo hambriento para entretenerlo",
-          "lectura": "Enseñarle comida al diablillo hambriento para entretenerlo.",
+          "opcion": "Le ofrecemos una ración de comida al diablillo para entretenerlo",
+          "lectura": "Ofrecer una ración de comida al diablillo para entretenerlo.",
           "va_a": "almacen-comida",
-          "nota": "El diablillo habla con la boca llena… hasta que la rana pierde la paciencia.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-ensenarle-comida-al-diablillo-hambriento-para-entretenerlo.mp3"
+          "nota": "Gastan 1 comida. El diablillo habla con la boca llena… hasta que la rana pierde la paciencia.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-ofrecer-una-racion-de-comida-al-diablillo-para-entretenerlo.mp3"
         }
       ],
       "audio": "narraciones/el-aliento-helado-1-escena-almacen-puerta-esperados.mp3",
@@ -1508,7 +1657,7 @@
           "opcion": "Cavamos donde la arena está removida",
           "lectura": "Cavar donde la arena está removida.",
           "va_a": "cofre-oculto",
-          "nota": "Encuentran un cofre oculto: ganan 1 moneda.",
+          "nota": "Encuentran un cofre oculto.",
           "audio": "narraciones/el-aliento-helado-1-opcion-cavar-donde-la-arena-esta-removida.mp3"
         },
         {
@@ -1518,7 +1667,9 @@
           "salvo": [
             "llave"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-cruzar-el-puente-hacia-la-casa-de-tormund.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-cruzar-el-puente-hacia-la-casa-de-tormund.mp3",
+          "x": 61,
+          "y": 60
         },
         {
           "opcion": "Subimos a ver el almacén",
@@ -1541,14 +1692,14 @@
           "audio": "narraciones/el-aliento-helado-1-opcion-ir-a-ver-la-barca.mp3"
         },
         {
-          "opcion": "Seguimos las huellas de los lobos hasta su escondite en los arbustos",
-          "lectura": "Seguir las huellas de los lobos hasta su escondite en los arbustos.",
+          "opcion": "Registramos la guarida de los lobos, dentro de los arbustos",
+          "lectura": "Registrar la guarida de los lobos, dentro de los arbustos.",
           "va_a": "rastro",
           "salvo": [
             "rastro",
             "llave"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-seguir-las-huellas-de-los-lobos-hasta-su-escondite-en-los-arbustos.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-la-guarida-de-los-lobos-dentro-de-los-arbustos.mp3"
         },
         {
           "comunes": "con-la-llave",
@@ -1576,7 +1727,9 @@
           "salvo": [
             "llave"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-cruzar-el-puente-hacia-la-casa-de-tormund.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-cruzar-el-puente-hacia-la-casa-de-tormund.mp3",
+          "x": 61,
+          "y": 60
         },
         {
           "opcion": "Subimos a ver el almacén",
@@ -1599,14 +1752,14 @@
           "audio": "narraciones/el-aliento-helado-1-opcion-ir-a-ver-la-barca.mp3"
         },
         {
-          "opcion": "Seguimos las huellas de los lobos hasta su escondite en los arbustos",
-          "lectura": "Seguir las huellas de los lobos hasta su escondite en los arbustos.",
+          "opcion": "Registramos la guarida de los lobos, dentro de los arbustos",
+          "lectura": "Registrar la guarida de los lobos, dentro de los arbustos.",
           "va_a": "rastro",
           "salvo": [
             "rastro",
             "llave"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-seguir-las-huellas-de-los-lobos-hasta-su-escondite-en-los-arbustos.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-la-guarida-de-los-lobos-dentro-de-los-arbustos.mp3"
         },
         {
           "comunes": "con-la-llave",
@@ -1636,22 +1789,22 @@
           "audio": "narraciones/el-aliento-helado-1-opcion-probar-un-bocado-de-sushi.mp3"
         },
         {
-          "opcion": "Llevamos el brasero a la barca ahora mismo para encender su farol",
-          "lectura": "Llevar el brasero a la barca ahora mismo para encender su farol.",
+          "opcion": "Llevamos ya el brasero a la barca, aunque el trovador pueda encontrarnos allí",
+          "lectura": "Llevar ya el brasero a la barca, aunque el trovador pueda encontraros allí.",
           "va_a": "barca-deshielo",
           "salvo": [
             "emboscada"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-el-brasero-a-la-barca-ahora-mismo-para-encender-su-farol.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-ya-el-brasero-a-la-barca-aunque-el-trovador-pueda-encontraros-alli.mp3"
         },
         {
-          "opcion": "Nos escondemos aquí y esperamos al trovador",
-          "lectura": "Esconderos aquí y esperar al trovador.",
+          "opcion": "Nos escondemos entre las cajas para tenderle una emboscada al trovador",
+          "lectura": "Esconderos entre las cajas para tender una emboscada al trovador.",
           "va_a": "emboscada",
           "salvo": [
             "emboscada"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-esconderos-aqui-y-esperar-al-trovador.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-esconderos-entre-las-cajas-para-tender-una-emboscada-al-trovador.mp3"
         },
         {
           "opcion": "Registramos el almacén antes de que llegue el trovador",
@@ -1675,14 +1828,16 @@
         {
           "opcion": "Registramos al sátiro",
           "lectura": "Registrar al sátiro.",
-          "va_a": "zurron",
+          "va_a": "zurron-almacen",
           "si": [
             "emboscada"
           ],
           "salvo": [
             "zurron"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro.mp3",
+          "x": 31,
+          "y": 48
         },
         {
           "opcion": "Echamos al mar el aceite del almacén para que no llegue al faro",
@@ -1711,22 +1866,22 @@
       "pregunta": "Dejando el sushi aparte, ¿qué hacéis?",
       "opciones": [
         {
-          "opcion": "Llevamos el brasero a la barca ahora mismo para encender su farol",
-          "lectura": "Llevar el brasero a la barca ahora mismo para encender su farol.",
+          "opcion": "Llevamos ya el brasero a la barca, aunque el trovador pueda encontrarnos allí",
+          "lectura": "Llevar ya el brasero a la barca, aunque el trovador pueda encontraros allí.",
           "va_a": "barca-deshielo",
           "salvo": [
             "emboscada"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-el-brasero-a-la-barca-ahora-mismo-para-encender-su-farol.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-ya-el-brasero-a-la-barca-aunque-el-trovador-pueda-encontraros-alli.mp3"
         },
         {
-          "opcion": "Nos escondemos aquí y esperamos al trovador",
-          "lectura": "Esconderos aquí y esperar al trovador.",
+          "opcion": "Nos escondemos entre las cajas para tenderle una emboscada al trovador",
+          "lectura": "Esconderos entre las cajas para tender una emboscada al trovador.",
           "va_a": "emboscada",
           "salvo": [
             "emboscada"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-esconderos-aqui-y-esperar-al-trovador.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-esconderos-entre-las-cajas-para-tender-una-emboscada-al-trovador.mp3"
         },
         {
           "opcion": "Registramos el almacén antes de que llegue el trovador",
@@ -1750,14 +1905,16 @@
         {
           "opcion": "Registramos al sátiro",
           "lectura": "Registrar al sátiro.",
-          "va_a": "zurron",
+          "va_a": "zurron-almacen",
           "si": [
             "emboscada"
           ],
           "salvo": [
             "zurron"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro.mp3",
+          "x": 31,
+          "y": 48
         },
         {
           "opcion": "Echamos al mar el aceite del almacén para que no llegue al faro",
@@ -1781,7 +1938,7 @@
       "lugar": "Mesa redonda del salón",
       "x": 95.5,
       "y": 39.5,
-      "narracion": "Cruzáis a la sala, enderezáis el taburete y apartáis los papeles de la mesa redonda. Debajo, húmedo y arrugado, está el cuaderno de Tormund. Las primeras hojas hablan de noches sin estrellas, de una sombra enorme que cruzó la luna rumbo al faro del cabo y de unos encapuchados que le alquilaron el almacén pagando con monedas heladas. La última frase que se entiende dice: «He escondido la llave». Lo que sigue es un galimatías: Tormund lo escribió en clave, por miedo a que alguien lo leyera.",
+      "narracion": "Cruzáis a la sala, enderezáis el taburete y apartáis los papeles de la mesa redonda. Debajo, húmedo y arrugado, está el cuaderno de Tormund. Las primeras hojas hablan de noches sin estrellas, de una sombra enorme que cruzó la luna rumbo al faro del cabo y de unos encapuchados que le alquilaron el almacén pagando con monedas heladas. La última frase que se entiende dice: «He escondido la llave». Lo que sigue es un revoltijo de letras: Tormund lo escribió en clave, por miedo a que alguien lo leyera.",
       "pregunta": "Tenéis el cuaderno en clave. ¿Qué hacéis?",
       "opciones": [
         {
@@ -1854,6 +2011,127 @@
       ],
       "audio": "narraciones/el-aliento-helado-1-escena-habitacion.mp3",
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-con-la-comida-guardada-que-haceis.mp3"
+    },
+    "zurron-almacen": {
+      "titulo": "La bolsa del trovador",
+      "lugar": "Dentro del almacén, junto al sátiro caído",
+      "x": 31,
+      "y": 46,
+      "narracion": "En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso, y de una dragona blanca que canta cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.",
+      "audio": "narraciones/el-aliento-helado-1-escena-zurron.mp3",
+      "master": "Ganan 1 comida. Pista para el capítulo II: el mástil del barco grande es el camino al acantilado. Primera mención de la nave de hueso y del Hechicero.",
+      "pregunta": "¿Qué hacéis ahora?",
+      "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-haceis-ahora.mp3",
+      "opciones": [
+        {
+          "opcion": "Volvemos a la taberna y zarpamos al alba",
+          "lectura": "Volver a la taberna y zarpar al alba.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-volver-a-la-taberna-y-zarpar-al-alba.mp3",
+          "va_a": "fin",
+          "si": [
+            "barca-suelta"
+          ]
+        },
+        {
+          "opcion": "Llevamos el brasero a la barca para encender su farol",
+          "lectura": "Llevar el brasero a la barca para encender su farol.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-el-brasero-a-la-barca-para-encender-su-farol.mp3",
+          "va_a": "barca-libre",
+          "salvo": [
+            "barca-suelta"
+          ]
+        },
+        {
+          "opcion": "Echamos al mar el aceite del almacén para que no llegue al faro",
+          "lectura": "Echar al mar el aceite del almacén para que no llegue al faro.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-echar-al-mar-el-aceite-del-almacen-para-que-no-llegue-al-faro.mp3",
+          "va_a": "aceite",
+          "nota": "Sin ese aceite, la llama azul del faro flaqueará.",
+          "salvo": [
+            "aceite"
+          ]
+        },
+        {
+          "opcion": "Registramos el almacén antes de irnos",
+          "lectura": "Registrar el almacén antes de iros.",
+          "va_a": "almacen-registro-despues",
+          "salvo": [
+            "almacen-registro"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-el-almacen-antes-de-iros.mp3"
+        }
+      ],
+      "marca": [
+        "zurron"
+      ]
+    },
+    "almacen-registro-despues": {
+      "titulo": "Lo que dejó Tormund",
+      "lugar": "Dentro del almacén",
+      "x": 40,
+      "y": 28,
+      "marca": [
+        "almacen-registro"
+      ],
+      "narracion": "Con el trovador fuera de juego, volvéis al almacén y lo revisáis sin prisas. Bajo las redes de Tormund, donde el diablillo no supo buscar, hay pan duro y pescado seco. Y colgado de un clavo encontráis el chubasquero del viejo, con el hombro quemado en un cerco negro que apesta a azufre. Esa quemadura no la hizo ningún fuego de cocina.",
+      "master": "Ganan 1 comida. La quemadura es de magia: alguien se llevó a Tormund.",
+      "pregunta": "¿Qué más hacéis antes de dejar la cala?",
+      "opciones": [
+        {
+          "opcion": "Volvemos a la taberna y zarpamos al alba",
+          "lectura": "Volver a la taberna y zarpar al alba.",
+          "va_a": "fin",
+          "si": [
+            "barca-suelta"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-volver-a-la-taberna-y-zarpar-al-alba.mp3"
+        },
+        {
+          "opcion": "Llevamos el brasero a la barca para encender su farol",
+          "lectura": "Llevar el brasero a la barca para encender su farol.",
+          "va_a": "barca-libre",
+          "salvo": [
+            "barca-suelta"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-el-brasero-a-la-barca-para-encender-su-farol.mp3"
+        },
+        {
+          "opcion": "Registramos al sátiro",
+          "lectura": "Registrar al sátiro.",
+          "va_a": "zurron-almacen",
+          "si": [
+            "emboscada"
+          ],
+          "salvo": [
+            "zurron"
+          ],
+          "x": 31,
+          "y": 48,
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro.mp3"
+        },
+        {
+          "opcion": "Registramos al sátiro",
+          "lectura": "Registrar al sátiro.",
+          "va_a": "zurron",
+          "salvo": [
+            "zurron",
+            "emboscada"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-al-satiro.mp3"
+        },
+        {
+          "opcion": "Echamos al mar el aceite del almacén para que no llegue al faro",
+          "lectura": "Echar al mar el aceite del almacén para que no llegue al faro.",
+          "va_a": "aceite",
+          "salvo": [
+            "aceite"
+          ],
+          "nota": "Sin ese aceite, la llama azul del faro flaqueará.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-echar-al-mar-el-aceite-del-almacen-para-que-no-llegue-al-faro.mp3"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-1-escena-almacen-registro-despues.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-mas-haceis-antes-de-dejar-la-cala.mp3"
     }
   },
   "opciones_comunes": {
@@ -1880,8 +2158,8 @@
           "nota": "Los esperan: no hay sorpresa."
         },
         {
-          "opcion": "Vamos por la orilla a la puerta trasera",
-          "lectura": "Ir por la orilla hasta la puerta trasera.",
+          "opcion": "Rodeamos por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar",
+          "lectura": "Rodear por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar.",
           "va_a": "almacen-grua",
           "nota": "Atacan por sorpresa.",
           "si": [
@@ -1890,18 +2168,18 @@
           "salvo": [
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-por-la-orilla-hasta-la-puerta-trasera.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-rodear-por-la-orilla-hasta-la-puerta-trasera-del-almacen-que-quedo-sin-atrancar.mp3"
         },
         {
-          "opcion": "Vamos por la orilla a la puerta trasera",
-          "lectura": "Ir por la orilla hasta la puerta trasera.",
+          "opcion": "Rodeamos por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar",
+          "lectura": "Rodear por la orilla hasta la puerta trasera del almacén, que quedó sin atrancar.",
           "va_a": "almacen-grua-esperados",
-          "nota": "Los esperan: no hay sorpresa.",
+          "nota": "Los esperan: no hay sorpresa, pero pueden volcar el brasero y dejar sin turno al diablillo.",
           "si": [
             "trasera-abierta",
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-por-la-orilla-hasta-la-puerta-trasera.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-rodear-por-la-orilla-hasta-la-puerta-trasera-del-almacen-que-quedo-sin-atrancar.mp3"
         },
         {
           "opcion": "Vamos a ver la barca",
@@ -1914,9 +2192,9 @@
           ]
         },
         {
-          "opcion": "Llevamos brasas de casa de Tormund para encender el farol de la barca",
-          "lectura": "Llevar brasas de casa de Tormund para encender el farol de la barca.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-llevar-brasas-de-casa-de-tormund-para-encender-el-farol-de-la-barca.mp3",
+          "opcion": "Probamos a encender el farol de la barca con brasas de la chimenea de Tormund",
+          "lectura": "Probar a encender el farol de la barca con brasas de la chimenea de Tormund.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-probar-a-encender-el-farol-de-la-barca-con-brasas-de-la-chimenea-de-tormund.mp3",
           "va_a": "brasas-fallidas",
           "nota": "El fuego normal no aguanta esta niebla.",
           "si": [
@@ -1924,12 +2202,14 @@
           ],
           "salvo": [
             "intento-brasas"
-          ]
+          ],
+          "x": 77,
+          "y": 33
         },
         {
-          "opcion": "Vamos a la chimenea de Tormund a calentarnos y descansar",
-          "lectura": "Ir a la chimenea de Tormund a calentarse y descansar.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-a-la-chimenea-de-tormund-a-calentarse-y-descansar.mp3",
+          "opcion": "Encendemos la chimenea de Tormund para calentarnos, aunque el humo pueda delatarnos",
+          "lectura": "Encender la chimenea de Tormund para calentaros, aunque el humo pueda delataros.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-encender-la-chimenea-de-tormund-para-calentaros-aunque-el-humo-pueda-delataros.mp3",
           "va_a": "chimenea",
           "nota": "+1 de vida cada uno, pero el humo los delata.",
           "salvo": [
@@ -1937,19 +2217,19 @@
           ]
         },
         {
-          "opcion": "Subimos al peñasco de detrás de la casa a vigilar la trasera del almacén",
-          "lectura": "Subir al peñasco de detrás de la casa a vigilar la trasera del almacén.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-subir-al-penasco-de-detras-de-la-casa-a-vigilar-la-trasera-del-almacen.mp3",
+          "opcion": "Subimos a la roca alta de detrás de la casa a vigilar la trasera del almacén",
+          "lectura": "Subir a la roca alta de detrás de la casa a vigilar la trasera del almacén.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-subir-a-la-roca-alta-de-detras-de-la-casa-a-vigilar-la-trasera-del-almacen.mp3",
           "va_a": "vigilar",
           "salvo": [
             "trasera-abierta"
           ],
-          "nota": "Salen por la puerta trasera de la casa: desde el peñasco se ve el muelle de detrás del almacén."
+          "nota": "Salen por la puerta trasera de la casa: desde la roca alta se ve el muelle de detrás del almacén."
         },
         {
-          "opcion": "Seguimos las huellas de los lobos hasta su escondite en los arbustos",
-          "lectura": "Seguir las huellas de los lobos hasta su escondite en los arbustos.",
-          "audio": "narraciones/el-aliento-helado-1-opcion-seguir-las-huellas-de-los-lobos-hasta-su-escondite-en-los-arbustos.mp3",
+          "opcion": "Registramos la guarida de los lobos, dentro de los arbustos",
+          "lectura": "Registrar la guarida de los lobos, dentro de los arbustos.",
+          "audio": "narraciones/el-aliento-helado-1-opcion-registrar-la-guarida-de-los-lobos-dentro-de-los-arbustos.mp3",
           "va_a": "rastro",
           "nota": "Encuentran una pista de quién se llevó a Tormund.",
           "salvo": [
@@ -1957,14 +2237,31 @@
           ]
         },
         {
-          "opcion": "Vamos a la punta de arena de detrás del almacén, donde hay un pico tirado",
-          "lectura": "Ir a la punta de arena de detrás del almacén, donde hay un pico tirado.",
+          "opcion": "Se ve un pico que brilla en la punta de arena, detrás del almacén: vamos a verlo",
+          "lectura": "Se ve un pico que brilla en la punta de arena, detrás del almacén: ir a verlo.",
           "va_a": "pico",
-          "nota": "Hay un pico tirado en la arena.",
+          "nota": "Junto al pico hay algo enterrado.",
           "salvo": [
             "pico"
           ],
-          "audio": "narraciones/el-aliento-helado-1-opcion-ir-a-la-punta-de-arena-de-detras-del-almacen-donde-hay-un-pico-tirado.mp3"
+          "audio": "narraciones/el-aliento-helado-1-opcion-se-ve-un-pico-que-brilla-en-la-punta-de-arena-detras-del-almacen-ir-a-verlo.mp3",
+          "emoji": "⛏️",
+          "especial": true
+        },
+        {
+          "opcion": "Volvemos a la punta de arena a cavar junto al pico",
+          "lectura": "Volver a la punta de arena a cavar junto al pico.",
+          "va_a": "cofre-oculto",
+          "nota": "Quedó sin cavar: encuentran el cofre oculto.",
+          "si": [
+            "pico"
+          ],
+          "salvo": [
+            "cofre-oculto"
+          ],
+          "audio": "narraciones/el-aliento-helado-1-opcion-volver-a-la-punta-de-arena-a-cavar-junto-al-pico.mp3",
+          "emoji": "⛏️",
+          "especial": true
         }
       ],
       "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-con-la-llave-en-la-mano-que-haceis.mp3"
@@ -2083,7 +2380,7 @@
       "y": 69.5,
       "nivel": 2,
       "visible": true,
-      "texto": "El arcón de Tormund, junto a los arbustos: cerrado, con trampa y una frase grabada en la tapa"
+      "texto": "El baúl de Tormund, junto al sendero: cerrado, con trampa y una frase grabada en la tapa"
     },
     {
       "id": "grua",
@@ -2109,33 +2406,37 @@
         "rastro",
         "almacen-tras-lobos"
       ],
-      "opcion": "Vamos al arcón nevado que hay junto a los arbustos, a la izquierda del sendero",
-      "lectura": "Ir al arcón nevado que hay junto a los arbustos, a la izquierda del sendero.",
+      "opcion": "Se ve un baúl en la nieve, junto al sendero: vamos a leer su tapa",
+      "lectura": "Se ve un baúl en la nieve, junto al sendero: ir a leer lo que pone en la tapa.",
       "emoji": "🪤",
-      "titulo": "El arcón del sendero",
+      "titulo": "El baúl del sendero",
       "x": 34,
       "y": 68,
       "inicio": "tapa",
       "escenas": {
         "tapa": {
           "titulo": "La frase de Tormund",
-          "lugar": "Arcón junto a los arbustos",
-          "narracion": "Os arrodilláis junto al arcón. Tiene hachazos en los costados: alguien intentó reventarlo y desistió. En la tapa, bajo un pez como el sello de Tormund, el viejo grabó a cuchillo: «Cuanto más me quitas, más grande soy. Hazme, y seré tu puerta». No hay ojo de llave. Al apoyar la mano, algo chasquea dentro del cerrojo de hierro, como un muelle que espera.",
-          "master": "El arcón es de Tormund y la trampa, su defensa contra ladrones (los hachazos son de los de hueso). Acertijo: la respuesta es «un agujero». Hay que cavar por debajo: la tabla del fondo está suelta. Golpear el cerrojo dispara la trampa.",
+          "lugar": "Baúl junto al sendero",
+          "narracion": "Os arrodilláis junto al baúl. Tiene hachazos en los costados: alguien intentó reventarlo y desistió. En la tapa, bajo un pez como el sello de Tormund, el viejo grabó a cuchillo: «Cuanto más me quitas, más grande soy. Hazme, y seré tu puerta». No hay ojo de llave. Al apoyar la mano, algo chasquea dentro del cerrojo de hierro, como un muelle que espera.",
+          "master": "El baúl es de Tormund y la trampa, su defensa contra ladrones (los hachazos son de los de hueso). Acertijo: la respuesta es «un agujero». No la digáis: la mesa tiene que decirla antes de saber qué hacer (un solo intento). Golpear el cerrojo dispara la trampa.",
           "pregunta": "¿Cómo intentáis abrirlo?",
           "opciones": [
             {
-              "opcion": "Cavamos en la arena para meternos por debajo del arcón",
-              "lectura": "Cavar en la arena para meterse por debajo del arcón.",
-              "va_a": "hueco",
-              "audio": "narraciones/el-aliento-helado-1-opcion-cavar-en-la-arena-para-meterse-por-debajo-del-arcon.mp3"
+              "opcion": "Pensamos la frase de la tapa y decimos nuestra respuesta en voz alta",
+              "lectura": "Pensar la frase de la tapa y decir la respuesta en voz alta.",
+              "va_a": "respuesta",
+              "nota": "Un solo intento.",
+              "salvo": [
+                "arcon.errada"
+              ],
+              "audio": "narraciones/el-aliento-helado-1-opcion-pensar-la-frase-de-la-tapa-y-decir-la-respuesta-en-voz-alta.mp3"
             },
             {
               "opcion": "Quitamos toda la nieve y la escarcha que lo cubren",
-              "lectura": "Quitar toda la nieve y la escarcha que cubren el arcón.",
+              "lectura": "Quitar toda la nieve y la escarcha que cubren el baúl.",
               "va_a": "limpio",
               "nota": "No abre nada y se pierde tiempo con las manos heladas.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-quitar-toda-la-nieve-y-la-escarcha-que-cubren-el-arcon.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-quitar-toda-la-nieve-y-la-escarcha-que-cubren-el-baul.mp3"
             },
             {
               "opcion": "Rompemos el cerrojo a golpes",
@@ -2144,36 +2445,86 @@
               "audio": "narraciones/el-aliento-helado-1-opcion-romper-el-cerrojo-a-golpes.mp3"
             },
             {
-              "opcion": "Dejamos el arcón como está y volvemos a lo nuestro",
-              "lectura": "Dejar el arcón como está y volver a lo vuestro.",
+              "opcion": "Dejamos el baúl como está y volvemos a lo nuestro",
+              "lectura": "Dejar el baúl como está y volver a lo vuestro.",
               "va_a": "dejarlo",
-              "audio": "narraciones/el-aliento-helado-1-opcion-dejar-el-arcon-como-esta-y-volver-a-lo-vuestro.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-dejar-el-baul-como-esta-y-volver-a-lo-vuestro.mp3"
             }
           ],
           "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-como-intentais-abrirlo.mp3",
           "audio": "narraciones/el-aliento-helado-1-escena-arcon-tapa.mp3"
         },
+        "respuesta": {
+          "titulo": "¿Qué pide la tapa?",
+          "lugar": "Baúl junto al sendero",
+          "narracion": "Leéis la frase otra vez, despacio, mientras el viento os silba en las orejas: «Cuanto más me quitas, más grande soy. Hazme, y seré tu puerta». El viejo no puso ojo de llave: la llave es entender qué os pide que hagáis. Tenéis una sola respuesta antes de que el frío os nuble la cabeza.",
+          "master": "Respuesta (no la digáis): un agujero (vale «un hoyo»). Un solo intento.",
+          "pregunta": "Decid en voz alta vuestra respuesta. ¿Habéis acertado?",
+          "opciones": [
+            {
+              "opcion": "Hemos acertado la respuesta",
+              "lectura": "Hemos acertado la respuesta.",
+              "va_a": "hueco",
+              "audio": "narraciones/el-aliento-helado-1-opcion-hemos-acertado-la-respuesta.mp3"
+            },
+            {
+              "opcion": "Hemos fallado la respuesta",
+              "lectura": "Hemos fallado la respuesta.",
+              "va_a": "errada",
+              "audio": "narraciones/el-aliento-helado-1-opcion-hemos-fallado-la-respuesta.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-1-escena-arcon-respuesta.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-decid-en-voz-alta-vuestra-respuesta-habeis-acertado.mp3"
+        },
+        "errada": {
+          "titulo": "No era eso",
+          "lugar": "Baúl junto al sendero",
+          "narracion": "Esperáis un chasquido, un crujido, lo que sea. El baúl no se inmuta: la respuesta no era esa, y con los dientes castañeteando ya no se os ocurre otra. Quedan la fuerza de los brazos o la retirada.",
+          "master": "Sin daño, pero ya no pueden volver a responder.",
+          "pregunta": "¿Qué probáis ahora?",
+          "opciones": [
+            {
+              "opcion": "Metemos las armas bajo la tapa y hacemos palanca entre todos",
+              "lectura": "Meter las armas bajo la tapa y hacer palanca entre todos.",
+              "va_a": "palanca",
+              "audio": "narraciones/el-aliento-helado-1-opcion-meter-las-armas-bajo-la-tapa-y-hacer-palanca-entre-todos.mp3"
+            },
+            {
+              "opcion": "Nos rendimos de momento y volvemos a lo nuestro",
+              "lectura": "Rendirse de momento y volver a lo vuestro.",
+              "va_a": "dejarlo",
+              "audio": "narraciones/el-aliento-helado-1-opcion-rendirse-de-momento-y-volver-a-lo-vuestro.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-1-escena-arcon-errada.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-probais-ahora.mp3"
+        },
         "hueco": {
           "titulo": "La puerta de abajo",
-          "lugar": "Arcón junto a los arbustos",
+          "lugar": "Baúl junto al sendero",
           "cofre": "arcon",
-          "narracion": "Caváis con puñales y dedos hasta meter el brazo bajo el arcón. La arena cede, el hueco se agranda y ahí está: la tabla del fondo, suelta, sujeta solo por la escarcha. La empujáis hacia arriba sin rozar el cerrojo, y el contenido cae a vuestras manos. El viejo pescador sabía guardar lo suyo, pero vosotros habéis sabido leerle.",
+          "narracion": "Eso es: un agujero. Cuanta más arena se quita, más grande es, y esa será la puerta. Caváis con puñales y dedos hasta meter el brazo bajo el baúl y ahí está: la tabla del fondo, suelta, sujeta solo por la escarcha. La empujáis hacia arriba sin rozar el cerrojo, y el contenido cae a vuestras manos. El viejo pescador sabía guardar lo suyo, pero vosotros habéis sabido leerle.",
           "master": "Acertijo resuelto, sin daño. Cofre de nivel 2 («Gris mediano»): abridlo ahora en la pestaña Cofres.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-arcon-hueco.mp3"
         },
         "limpio": {
           "titulo": "Madera limpia",
-          "lugar": "Arcón junto a los arbustos",
-          "narracion": "Frotáis y rascáis hasta dejar la madera limpia. El arcón queda precioso y exactamente igual de cerrado. Los dedos se os quedan tiesos, y quien más ha rascado apenas puede doblarlos. La frase de la tapa se lee ahora con toda claridad: «Cuanto más me quitas, más grande soy». El muelle del cerrojo sigue esperando.",
-          "master": "Quien más rascó pierde 1 de vida por el frío.",
+          "lugar": "Baúl junto al sendero",
+          "narracion": "Frotáis y rascáis hasta dejar la madera limpia. El baúl queda precioso y exactamente igual de cerrado. Los dedos se os quedan tiesos, y quien más ha rascado apenas puede doblarlos. Bajo la escarcha, junto a la frase, aparece algo que no se veía: el viejo grabó también una pala pequeñita. El muelle del cerrojo sigue esperando.",
+          "master": "Quien más rascó pierde 1 de vida por el frío. A cambio, la pala grabada es una pista para el acertijo.",
           "pregunta": "¿Qué probáis ahora?",
           "opciones": [
             {
-              "opcion": "Cavamos en la arena para meternos por debajo del arcón",
-              "lectura": "Cavar en la arena para meterse por debajo del arcón.",
-              "va_a": "hueco",
-              "audio": "narraciones/el-aliento-helado-1-opcion-cavar-en-la-arena-para-meterse-por-debajo-del-arcon.mp3"
+              "opcion": "Pensamos la frase de la tapa y decimos nuestra respuesta en voz alta",
+              "lectura": "Pensar la frase de la tapa y decir la respuesta en voz alta.",
+              "va_a": "respuesta",
+              "nota": "Un solo intento.",
+              "salvo": [
+                "arcon.errada"
+              ],
+              "audio": "narraciones/el-aliento-helado-1-opcion-pensar-la-frase-de-la-tapa-y-decir-la-respuesta-en-voz-alta.mp3"
             },
             {
               "opcion": "Metemos las armas bajo la tapa y hacemos palanca entre todos",
@@ -2193,16 +2544,20 @@
         },
         "muelle": {
           "titulo": "El muelle salta",
-          "lugar": "Arcón junto a los arbustos",
+          "lugar": "Baúl junto al sendero",
           "narracion": "El primer golpe cae sobre el cerrojo y el chasquido de dentro responde. Una lámina de hierro sale disparada de la junta como una cuchilla y corta el guante, y la mano, de quien golpeaba. El cerrojo, en cambio, ni se ha movido. La lámina vuelve a esconderse despacio, lista para el siguiente valiente.",
           "master": "Quien golpeó pierde 1 de vida.",
           "pregunta": "¿Qué probáis ahora?",
           "opciones": [
             {
-              "opcion": "Cavamos en la arena para meternos por debajo del arcón",
-              "lectura": "Cavar en la arena para meterse por debajo del arcón.",
-              "va_a": "hueco",
-              "audio": "narraciones/el-aliento-helado-1-opcion-cavar-en-la-arena-para-meterse-por-debajo-del-arcon.mp3"
+              "opcion": "Pensamos la frase de la tapa y decimos nuestra respuesta en voz alta",
+              "lectura": "Pensar la frase de la tapa y decir la respuesta en voz alta.",
+              "va_a": "respuesta",
+              "nota": "Un solo intento.",
+              "salvo": [
+                "arcon.errada"
+              ],
+              "audio": "narraciones/el-aliento-helado-1-opcion-pensar-la-frase-de-la-tapa-y-decir-la-respuesta-en-voz-alta.mp3"
             },
             {
               "opcion": "Metemos las armas bajo la tapa y hacemos palanca entre todos",
@@ -2222,7 +2577,7 @@
         },
         "palanca": {
           "titulo": "A la fuerza",
-          "lugar": "Arcón junto a los arbustos",
+          "lugar": "Baúl junto al sendero",
           "cofre": "arcon",
           "narracion": "Encajáis las armas bajo la tapa y tiráis todos a la vez, con los pies clavados en la nieve. La madera gime, el muelle salta una y otra vez y la lámina de hierro reparte cortes a quien tiene más cerca. Al fin la tapa revienta con un estallido de astillas y hielo. Está abierto. A lo bruto y con sangre, pero abierto.",
           "master": "Los dos héroes que hacían palanca delante pierden 1 de vida cada uno. Cofre de nivel 2 («Gris mediano»): abridlo ahora en la pestaña Cofres.",
@@ -2230,17 +2585,16 @@
           "audio": "narraciones/el-aliento-helado-1-escena-arcon-palanca.mp3"
         },
         "dejarlo": {
-          "titulo": "El arcón puede esperar",
-          "lugar": "Arcón junto a los arbustos",
-          "narracion": "Os sacudís la nieve de las rodillas y dejáis el arcón donde está, junto a los arbustos, con su cerrojo helado y su frase en la tapa. Pesa demasiado para llevárselo, así que no se va a mover de ahí. Podéis probar suerte más tarde. Volvéis sobre vuestros pasos.",
+          "titulo": "El baúl puede esperar",
+          "lugar": "Baúl junto al sendero",
+          "narracion": "Os sacudís la nieve de las rodillas y dejáis el baúl donde está, junto al sendero, con su cerrojo helado y su frase en la tapa. Pesa demasiado para llevárselo, así que no se va a mover de ahí. Podéis probar suerte más tarde. Volvéis sobre vuestros pasos.",
           "vuelve": true,
           "repetible": true,
           "audio": "narraciones/el-aliento-helado-1-escena-arcon-dejarlo.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-1-opcion-ir-al-arcon-nevado-que-hay-junto-a-los-arbustos-a-la-izquierda-del-sendero.mp3",
-      "gancho": "En la playa, junto a los arbustos, sigue el arcón cerrado. El viento le ha barrido la nieve de la tapa y se adivina algo grabado en la madera.",
-      "audio_gancho": "narraciones/el-aliento-helado-1-gancho-arcon-27d43b45.mp3"
+      "audio": "narraciones/el-aliento-helado-1-opcion-se-ve-un-baul-en-la-nieve-junto-al-sendero-ir-a-leer-lo-que-pone-en-la-tapa.mp3",
+      "resumen": "Baúl con trampa y acertijo: hay que decir la respuesta («un agujero») para saber que se cava por debajo. Da un cofre de nivel 2; forzarlo cuesta vida."
     },
     "prisionero": {
       "en": [
@@ -2250,11 +2604,12 @@
         "emboscada",
         "barca-libre",
         "zurron",
-        "aceite"
+        "aceite",
+        "zurron-almacen",
+        "almacen-registro-despues"
       ],
-      "gancho": "Del cobertizo de los barriles, en el costado oeste del almacén, llegan golpes sordos y una voz ronca que suplica que alguien levante una tapa.",
-      "opcion": "Vamos al cobertizo de los barriles a ver quién pide ayuda",
-      "lectura": "Ir al cobertizo de los barriles a ver quién pide ayuda.",
+      "opcion": "Alguien pide ayuda desde el cobertizo de los barriles: vamos a ver quién es",
+      "lectura": "Alguien pide ayuda desde el cobertizo de los barriles: ir a ver quién es.",
       "emoji": "🎲",
       "titulo": "El trilero prisionero",
       "x": 17,
@@ -2268,7 +2623,7 @@
             "fortunato-el-trilero"
           ],
           "narracion": "Seguís los golpes hasta un barril con la tapa clavada. Por el agujero del tapón asoma un ojo. Dentro está Fortunato, un trilero de camino, que acaba de escupir la mordaza. Esta tarde pidió lumbre en el almacén, retó al diablillo a los tres vasos y le ganó tres veces seguidas. El diablillo no sabe perder: pensaban mandarlo al faro en la barca, como un tonel más. Ofrece una moneda por salir.",
-          "master": "Prisionero del diablillo y la rana. Al sacarlo paga 1 moneda de rescate y propone jugar: cobrar sin más; doble o nada (d20, 11 o más: 2 monedas; 10 o menos: ninguna); o cobrar y pillarle la trampa en una partida de muestra (d20, 12 o más: 1 moneda más; 11 o menos: pierden 1 comida). Las monedas van al que menos tiene.",
+          "master": "Prisionero del diablillo y la rana. Al sacarlo paga 1 moneda de rescate y propone jugar: cobrar sin más; doble o nada (los tres vasos jugados de verdad en la mesa: 2 monedas o ninguna); o cobrar y pillarle la trampa en una partida de muestra (d20, 12 o más: 2 monedas más; 11 o menos: pierden 1 comida). Las monedas van al que menos tiene.",
           "pregunta": "¿Qué hacéis con el barril?",
           "opciones": [
             {
@@ -2301,18 +2656,18 @@
               "audio": "narraciones/el-aliento-helado-1-opcion-coger-la-moneda-del-rescate-y-no-jugar.mp3"
             },
             {
-              "opcion": "Nos jugamos la moneda del rescate a doble o nada",
-              "lectura": "Jugarse la moneda del rescate a doble o nada.",
+              "opcion": "Doble o nada: jugamos a los tres vasos en la mesa; si acertamos, dos monedas; si fallamos, ninguna",
+              "lectura": "Doble o nada: jugar a los tres vasos en la mesa. Si acertáis, dos monedas; si falláis, ninguna.",
               "va_a": "doble",
-              "nota": "Un héroe tira 1d20.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-jugarse-la-moneda-del-rescate-a-doble-o-nada.mp3"
+              "nota": "Se juega de verdad en la mesa.",
+              "audio": "narraciones/el-aliento-helado-1-opcion-doble-o-nada-jugar-a-los-tres-vasos-en-la-mesa-si-acertais-dos-monedas-si-fallais-ninguna.mp3"
             },
             {
-              "opcion": "Cobramos, le dejamos hacer una partida de muestra y vigilamos sus mangas",
-              "lectura": "Cobrar, dejarle hacer una partida de muestra y vigilar sus mangas.",
+              "opcion": "Cobramos y le dejamos jugar de muestra: si le pillamos la trampa paga dos monedas más; si no, puede quitarnos algo",
+              "lectura": "Cobrar y dejarle jugar de muestra. Si le pilláis la trampa, paga dos monedas más; si no, puede quitaros algo.",
               "va_a": "mangas",
               "nota": "La moneda ya es vuestra. Un héroe tira 1d20.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-cobrar-dejarle-hacer-una-partida-de-muestra-y-vigilar-sus-mangas.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-cobrar-y-dejarle-jugar-de-muestra-si-le-pillais-la-trampa-paga-dos-monedas-mas-si-no-puede.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-libre.mp3",
@@ -2331,30 +2686,30 @@
           "titulo": "Doble o nada",
           "lugar": "Cobertizo de los barriles",
           "narracion": "Fortunato enseña la bolita, la tapa y empieza a cruzar los vasos sobre el barril. Al principio los dedos van torpes, azules de frío. Luego entran en calor y ya no hay quien los siga: izquierda, centro, derecha, una vuelta en el aire. Se detiene con las manos abiertas. «Uno de los tres».",
-          "master": "Un héroe tira 1d20: 11 o más acierta.",
-          "pregunta": "¿Qué sale en el dado?",
+          "master": "Jugadlo de verdad: tres vasos y una miga de pan bajo uno. El máster los cruza a la vista unos diez segundos, sin trampas, y la mesa señala uno. Un solo intento. Si no hay vasos a mano: d20, 11 o más acierta.",
+          "pregunta": "¿Habéis señalado el vaso bueno?",
           "opciones": [
             {
-              "opcion": "Sacamos 11 o más",
-              "lectura": "Sacar once o más.",
+              "opcion": "Hemos acertado el vaso",
+              "lectura": "Hemos acertado el vaso.",
               "va_a": "doble-gana",
-              "audio": "narraciones/el-aliento-helado-1-opcion-sacar-once-o-mas.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-hemos-acertado-el-vaso.mp3"
             },
             {
-              "opcion": "Sacamos 10 o menos",
-              "lectura": "Sacar diez o menos.",
+              "opcion": "Hemos fallado el vaso",
+              "lectura": "Hemos fallado el vaso.",
               "va_a": "doble-pierde",
-              "audio": "narraciones/el-aliento-helado-1-opcion-sacar-diez-o-menos.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-hemos-fallado-el-vaso.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-doble.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-sale-en-el-dado.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-habeis-senalado-el-vaso-bueno.mp3"
         },
         "doble-gana": {
           "titulo": "La banca paga",
           "lugar": "Cobertizo de los barriles",
           "monedas": 2,
-          "narracion": "Señaláis el vaso del centro. Ahí está la bolita. Fortunato la mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge los vasos antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy».",
+          "narracion": "Señaláis un vaso y lo levanta él mismo: ahí está la bolita. Fortunato la mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge los vasos antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy».",
           "master": "Ganan 2 monedas (al que menos tiene).",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-doble-gana.mp3"
@@ -2362,7 +2717,7 @@
         "doble-pierde": {
           "titulo": "Vaso vacío",
           "lugar": "Cobertizo de los barriles",
-          "narracion": "Señaláis el vaso de la derecha. Vacío. La bolita aparece en el de la izquierda, que juraríais que ni había tocado. Fortunato besa su moneda y la devuelve al forro. «Pues sí que me obedecen». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur.",
+          "narracion": "Señaláis un vaso. Vacío. La bolita aparece bajo otro, que juraríais que ni había tocado. Fortunato besa su moneda y la devuelve al forro. «Pues sí que me obedecen». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur.",
           "master": "No ganan nada.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-doble-pierde.mp3"
@@ -2393,9 +2748,9 @@
         "pillado": {
           "titulo": "La bolita en la manga",
           "lugar": "Cobertizo de los barriles",
-          "monedas": 2,
-          "narracion": "Le atrapáis la muñeca a medio camino de vuestro zurrón. De la manga caen la bolita y un mendrugo que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con otra moneda y se escabulle hacia el sendero del sur.",
-          "master": "En total ganan 2 monedas (la del rescate y otra), al que menos tiene.",
+          "monedas": 3,
+          "narracion": "Le atrapáis la muñeca a medio camino de vuestra bolsa. De la manga caen la bolita y un trozo de pan que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con dos monedas más y se escabulle hacia el sendero del sur.",
+          "master": "En total ganan 3 monedas (la del rescate y dos más), al que menos tiene.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-pillado.mp3"
         },
@@ -2403,7 +2758,7 @@
           "titulo": "Salvado y desagradecido",
           "lugar": "Cobertizo de los barriles",
           "monedas": 1,
-          "narracion": "Veis cada vaso, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su zurrón y falta comida. Al menos la moneda del rescate sigue en su sitio.",
+          "narracion": "Veis cada vaso, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su bolsa y falta comida. Al menos la moneda del rescate sigue en su sitio.",
           "master": "Ganan 1 moneda y pierden 1 comida (si no tienen, solo ganan la moneda).",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-burlados.mp3"
@@ -2417,8 +2772,8 @@
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-tapado.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-1-opcion-ir-al-cobertizo-de-los-barriles-a-ver-quien-pide-ayuda.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-1-gancho-prisionero-119d4a8a.mp3"
+      "audio": "narraciones/el-aliento-helado-1-opcion-alguien-pide-ayuda-desde-el-cobertizo-de-los-barriles-ir-a-ver-quien-es.mp3",
+      "resumen": "Un trilero encerrado paga 1 moneda por sacarlo y ofrece jugar: doble o nada con tres vasos reales, o pillarle la trampa (hasta 3 monedas, arriesgando 1 comida)."
     },
     "cofre-grua": {
       "en": [
@@ -2428,11 +2783,12 @@
         "emboscada",
         "barca-libre",
         "zurron",
-        "aceite"
+        "aceite",
+        "zurron-almacen",
+        "almacen-registro-despues"
       ],
-      "gancho": "Detrás del almacén, la grúa cruje sobre el agua azul. De su brazo cuelga un cofre envuelto en redes, izado donde nadie pueda alcanzarlo sin trabajo.",
-      "opcion": "Vamos al muelle de atrás a bajar el cofre que cuelga de la grúa",
-      "lectura": "Ir al muelle de atrás a bajar el cofre que cuelga de la grúa.",
+      "opcion": "Un cofre cuelga de la grúa, detrás del almacén: vamos a bajarlo",
+      "lectura": "Un cofre cuelga de la grúa, detrás del almacén: ir a bajarlo.",
       "emoji": "💪",
       "titulo": "El botín colgado",
       "x": 40.5,
@@ -2443,7 +2799,7 @@
           "titulo": "La soga helada",
           "lugar": "Muelle de la grúa",
           "narracion": "Llegáis al muelle de atrás. El cofre se balancea en su red escarchada, y entre las mallas brilla una moneda suelta. Los de hueso lo izaron para que ningún dedo largo llegara a él. La soga baja de la grúa hasta las tablas, junto al rollo de cuerda, tiesa de hielo. Debajo del cofre no hay madera: solo la corriente.",
-          "master": "Soltar la soga con tiento: d20, 11 o más baja entero con la moneda; 10 o menos: quien sujeta pierde 1 de vida y la moneda cae al agua. Cortar la soga: el cofre cae al agua, quien lo pesca pierde 1 de vida y la moneda se pierde.",
+          "master": "Soltar la soga con tiento: d20, 11 o más baja entero con la moneda; 10 o menos: quien sujeta pierde 1 de vida y la moneda cae al agua. Cortar la soga: nadie se hace daño, pero el golpe abre la tapa: se pierde una cosa del cofre y la moneda.",
           "pregunta": "¿Cómo lo bajáis?",
           "opciones": [
             {
@@ -2454,10 +2810,11 @@
               "audio": "narraciones/el-aliento-helado-1-opcion-soltar-la-soga-poco-a-poco-sujetandola-entre-todos.mp3"
             },
             {
-              "opcion": "Cortamos la soga de un tajo y pescamos el cofre",
-              "lectura": "Cortar la soga de un tajo y pescar el cofre.",
+              "opcion": "Cortamos la soga de un tajo: sin forcejear con ella, aunque con el golpe se pierda parte del botín",
+              "lectura": "Cortar la soga de un tajo: sin forcejear con ella, aunque con el golpe se pierda parte del botín.",
               "va_a": "tajo",
-              "audio": "narraciones/el-aliento-helado-1-opcion-cortar-la-soga-de-un-tajo-y-pescar-el-cofre.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-cortar-la-soga-de-un-tajo-sin-forcejear-con-ella-aunque-con-el-golpe-se-pierda-parte-del-b.mp3",
+              "nota": "Nadie se hace daño; se pierde una cosa del cofre y la moneda."
             },
             {
               "opcion": "Dejamos el cofre colgado de momento",
@@ -2512,11 +2869,11 @@
           "audio": "narraciones/el-aliento-helado-1-escena-cofre-grua-tiron.mp3"
         },
         "tajo": {
-          "titulo": "Al agua",
+          "titulo": "Golpe contra el poste",
           "lugar": "Muelle de la grúa",
           "cofre": "grua",
-          "narracion": "Un tajo y la soga restalla. El cofre cae como una piedra, levanta una columna de espuma y se queda flotando a medias, enredado en su red, golpeando los pilotes. Alguien se tumba sobre las tablas, mete medio cuerpo en el agua helada y lo saca a pulso. La moneda ya no está entre las mallas.",
-          "master": "Quien lo pesca pierde 1 de vida. Cofre de nivel 1 («Gris pequeño»): abridlo ahora en la pestaña Cofres.",
+          "narracion": "Un tajo y la soga restalla. El cofre cae como una piedra, revienta contra un poste del muelle y la tapa se entreabre. Antes de que se hunda, lo engancháis por la red desde las tablas y lo izáis sin mojaros. Por la rendija ya se ha ido al agua parte de lo que guardaba, y la moneda de las mallas con ello.",
+          "master": "Nadie pierde vida. Cofre de nivel 1 («Gris pequeño»): abridlo en la pestaña Cofres y quitad una cosa de lo que salga (una moneda, una comida, una bebida o el dado), la que elija el máster.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-cofre-grua-tajo.mp3"
         },
@@ -2529,8 +2886,8 @@
           "audio": "narraciones/el-aliento-helado-1-escena-cofre-grua-colgado.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-1-opcion-ir-al-muelle-de-atras-a-bajar-el-cofre-que-cuelga-de-la-grua.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-1-gancho-cofre-grua-9d008901.mp3"
+      "audio": "narraciones/el-aliento-helado-1-opcion-un-cofre-cuelga-de-la-grua-detras-del-almacen-ir-a-bajarlo.mp3",
+      "resumen": "Cofre colgado de la grúa: bajarlo con tiento (dado; todo y 1 moneda, o 1 de vida) o cortar la soga (sin daño, se pierde parte del botín). Cofre de nivel 1."
     },
     "marena": {
       "en": [
@@ -2540,8 +2897,8 @@
         "chimenea",
         "vigilar"
       ],
-      "opcion": "Vamos al patio de tierra a ver quién llama a la puerta trasera",
-      "lectura": "Ir al patio de tierra a ver quién llama a la puerta trasera.",
+      "opcion": "Alguien llama a la puerta trasera de la casa: vamos a ver quién es",
+      "lectura": "Alguien llama a la puerta trasera de la casa: ir a ver quién es.",
       "emoji": "🤝",
       "titulo": "La viajera sin pasaje",
       "x": 86,
@@ -2555,29 +2912,22 @@
             "marena-la-viajera"
           ],
           "narracion": "En el patio está Marena, la viajera de la taberna. Huye de lo que vio en las montañas y vino por las peñas a pagarle a Tormund un pasaje en su barca. Vio telarañas en la casa y no se atrevió a entrar. Perdió las provisiones por el camino. Le quedan unas monedas, una brújula vieja y mucho sueño.",
-          "master": "Tratos (uno solo): 1 comida por 1 moneda; 1 comida por su brújula (+2 a la iniciativa del próximo combate); montar guardia mientras duerme (d20, 11 o más: 1 moneda; 10 o menos: quien vigila pierde 1 de vida por el frío); si vieron el gorro de Tormund en los arbustos, contarle que no va a volver (1 moneda). Si regatean, se ofende.",
+          "master": "Tres tratos (uno solo). Trueque: 1 comida por su brújula (+2 a la iniciativa del próximo combate). Riesgo: montar guardia mientras duerme (d20, 11 o más: 2 monedas; 10 o menos: quien vigila pierde 1 de vida por el frío). Noticia: si vieron el gorro de Tormund en los arbustos, contarle que no va a volver (1 moneda).",
           "pregunta": "¿Qué tratáis con ella?",
           "opciones": [
             {
-              "opcion": "Le cambiamos una ración de comida por una moneda",
-              "lectura": "Cambiarle una ración de comida por una moneda.",
-              "va_a": "moneda",
-              "nota": "Gastan 1 comida y ganan 1 moneda.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-cambiarle-una-racion-de-comida-por-una-moneda.mp3"
-            },
-            {
-              "opcion": "Le cambiamos una ración de comida por su brújula",
-              "lectura": "Cambiarle una ración de comida por su brújula.",
+              "opcion": "Le cambiamos una ración de comida por su brújula, que según ella señala el peligro",
+              "lectura": "Cambiarle una ración de comida por su brújula, que según ella señala el peligro.",
               "va_a": "brujula",
               "nota": "Gastan 1 comida.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-cambiarle-una-racion-de-comida-por-su-brujula.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-cambiarle-una-racion-de-comida-por-su-brujula-que-segun-ella-senala-el-peligro.mp3"
             },
             {
-              "opcion": "Nos ofrecemos a montar guardia mientras duerme, a cambio de una moneda",
-              "lectura": "Ofrecerse a montar guardia mientras duerme, a cambio de una moneda.",
+              "opcion": "Nos ofrecemos a montar guardia mientras duerme, a cambio de dos monedas",
+              "lectura": "Ofrecerse a montar guardia mientras duerme, a cambio de dos monedas.",
               "va_a": "guardia",
               "nota": "Sin gastar comida. Un héroe tira 1d20.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-ofrecerse-a-montar-guardia-mientras-duerme-a-cambio-de-una-moneda.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-ofrecerse-a-montar-guardia-mientras-duerme-a-cambio-de-dos-monedas.mp3"
             },
             {
               "opcion": "Le contamos lo del gorro de Tormund y el círculo quemado, a cambio de una moneda",
@@ -2590,12 +2940,6 @@
               "audio": "narraciones/el-aliento-helado-1-opcion-contarle-lo-del-gorro-de-tormund-y-el-circulo-quemado-a-cambio-de-una-moneda.mp3"
             },
             {
-              "opcion": "Regateamos fuerte: dos monedas por una sola ración",
-              "lectura": "Regatear fuerte y pedir dos monedas por una sola ración.",
-              "va_a": "regateo",
-              "audio": "narraciones/el-aliento-helado-1-opcion-regatear-fuerte-y-pedir-dos-monedas-por-una-sola-racion.mp3"
-            },
-            {
               "opcion": "No hacemos tratos ahora y la dejamos descansar",
               "lectura": "No hacer tratos ahora y dejarla descansar.",
               "va_a": "luego",
@@ -2604,15 +2948,6 @@
           ],
           "audio": "narraciones/el-aliento-helado-1-escena-marena-mochila.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-tratais-con-ella.mp3"
-        },
-        "moneda": {
-          "titulo": "Pan por plata",
-          "lugar": "Patio de tierra detrás de la casa",
-          "monedas": 1,
-          "narracion": "Marena huele la comida, la sopesa y asiente. Rebusca en un bolsillo de la mochila, saca una moneda y os la pone en la mano. «Precio de camino, ni un grano más». Se come la ración en cuatro bocados, se echa la mochila al hombro y baja por la pasarela curva sin mirar atrás.",
-          "master": "Gastan 1 comida y ganan 1 moneda (al que menos tiene).",
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-marena-moneda.mp3"
         },
         "brujula": {
           "titulo": "La brújula vieja",
@@ -2651,9 +2986,9 @@
         "despierto": {
           "titulo": "Un centinela de fiar",
           "lugar": "Patio de tierra detrás de la casa",
-          "monedas": 1,
-          "narracion": "Cuando Marena abre un ojo, vuestro centinela sigue en pie, con escarcha en las cejas. Ella se estira, comprueba la mochila hebilla por hebilla y, satisfecha, os lanza una moneda. «Hacía tiempo que no dormía sin sobresaltos». Se marcha por la pasarela curva.",
-          "master": "Ganan 1 moneda (al que menos tiene).",
+          "monedas": 2,
+          "narracion": "Cuando Marena abre un ojo, vuestro centinela sigue en pie, con escarcha en las cejas. Ella se estira, comprueba la mochila hebilla por hebilla y, satisfecha, os lanza dos monedas. «Hacía tiempo que no dormía sin sobresaltos». Se marcha por la pasarela curva.",
+          "master": "Ganan 2 monedas (al que menos tiene).",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-marena-despierto.mp3"
         },
@@ -2664,14 +2999,6 @@
           "master": "Quien vigilaba pierde 1 de vida. No hay paga.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-marena-dormido.mp3"
-        },
-        "regateo": {
-          "titulo": "Hasta aquí",
-          "lugar": "Patio de tierra detrás de la casa",
-          "narracion": "Marena os escucha con una ceja levantada, sin interrumpir. Cuando termináis, se calza las botas, se echa la mochila al hombro y se pone en pie. «Con hambre he cruzado montañas. Con ladrones no me siento». Baja por la pasarela curva y os quedáis con vuestra comida y con la cara larga.",
-          "master": "No hay trato: Marena se marcha.",
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-marena-regateo.mp3"
         },
         "luego": {
           "titulo": "Que descanse",
@@ -2691,15 +3018,8 @@
           "audio": "narraciones/el-aliento-helado-1-escena-marena-noticia.mp3"
         }
       },
-      "gancho": "En el patio de tierra de detrás de la casa, alguien llama con los nudillos a la puerta trasera y pregunta en voz baja si la bestia ya ha muerto.",
-      "gancho_en": {
-        "vigilar": {
-          "gancho": "Abajo, en el patio de tierra, una figura cargada con una mochila enorme llama con los nudillos a la puerta trasera de la casa y espera respuesta.",
-          "audio_gancho": "narraciones/el-aliento-helado-1-gancho-marena-043d49f5.mp3"
-        }
-      },
-      "audio": "narraciones/el-aliento-helado-1-opcion-ir-al-patio-de-tierra-a-ver-quien-llama-a-la-puerta-trasera.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-1-gancho-marena-7d7a2bdb.mp3"
+      "audio": "narraciones/el-aliento-helado-1-opcion-alguien-llama-a-la-puerta-trasera-de-la-casa-ir-a-ver-quien-es.mp3",
+      "resumen": "Marena, la viajera, hace un solo trato: comida por su brújula, guardia con dado por 2 monedas, o la noticia del gorro por 1."
     },
     "tobias": {
       "en": [
@@ -2711,8 +3031,8 @@
         "pagina-de-sangre",
         "chimenea"
       ],
-      "opcion": "Nos asomamos a la despensa de la casa, donde alguien solloza",
-      "lectura": "Asomarse a la despensa de la casa, donde alguien solloza.",
+      "opcion": "Alguien solloza en la despensa de la casa: nos asomamos a ver quién es",
+      "lectura": "Alguien solloza en la despensa de la casa: asomarse a ver quién es.",
       "emoji": "🔪",
       "titulo": "El mozo de la despensa",
       "x": 77,
@@ -2725,16 +3045,16 @@
           "pnj": [
             "tobias-el-asustadizo"
           ],
-          "narracion": "Empujáis la puerta de la despensa. Entre los sacos hay un muchacho flaco, con delantal manchado y un cuchillo en cada mano. El carnicero lo mandó esta mañana a comprarle carne salada a Tormund. Huyó de los lobos, se coló en la casa, vio unas patas en las vigas y se encerró aquí. No sabe que la tarántula ha muerto, y os apunta temblando.",
-          "master": "Calmarlo: un jugador cuenta un chiste de verdad; si el máster se ríe, o al menos sonríe, Tobías baja los cuchillos. Entrar a la fuerza: pierde 1 de vida quien entre. Si lo calman, paga 1 moneda por escolta o da su cuchillo (+1 de daño en el primer ataque del próximo combate). Si ya registraron la casa a golpes, siguió callado bajo los sacos.",
+          "narracion": "Empujáis la puerta de la despensa. Entre los sacos hay un muchacho flaco, con delantal manchado y un cuchillo en cada mano. El carnicero lo mandó esta mañana a comprarle carne salada a Tormund. Huyó de los lobos, se coló en la casa, vio unas patas en las vigas y se encerró aquí. No sabe que la tarántula ha muerto, y os apunta temblando. Para no pensar en las patas intenta repetir el recado del carnicero, pero entre hipo e hipo se atasca siempre a la mitad.",
+          "master": "Calmarlo: ayudarle con el recado, un juego de memoria en la mesa (sin tirada). Entrar a la fuerza: pierde 1 de vida quien entre. Si lo calman, paga 1 moneda por escolta o da su cuchillo (+1 de daño en el primer ataque del próximo combate). Si ya registraron la casa a golpes, siguió callado bajo los sacos.",
           "pregunta": "¿Cómo lo tratáis?",
           "opciones": [
             {
-              "opcion": "Le contamos un chiste desde la puerta para que se le pase el susto",
-              "lectura": "Contarle un chiste desde la puerta para que se le pase el susto.",
+              "opcion": "Le ayudamos con el recado del carnicero, a ver si así se le pasa el miedo",
+              "lectura": "Ayudarle con el recado del carnicero, a ver si así se le pasa el miedo.",
               "va_a": "calma",
-              "nota": "Un jugador cuenta un chiste en la mesa; decide el máster.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-contarle-un-chiste-desde-la-puerta-para-que-se-le-pase-el-susto.mp3"
+              "nota": "Juego de memoria: un jugador repite una lista.",
+              "audio": "narraciones/el-aliento-helado-1-opcion-ayudarle-con-el-recado-del-carnicero-a-ver-si-asi-se-le-pasa-el-miedo.mp3"
             },
             {
               "opcion": "Entramos de golpe y le quitamos los cuchillos",
@@ -2753,32 +3073,32 @@
           "audio": "narraciones/el-aliento-helado-1-escena-tobias-sollozo.mp3"
         },
         "calma": {
-          "titulo": "Un chiste en la despensa",
+          "titulo": "El recado del carnicero",
           "lugar": "La despensa",
-          "narracion": "Os sentáis en el suelo, lejos de sus cuchillos, y uno carraspea. Tobías os mira por encima de los sacos, con los ojos llenos de lágrimas y las hojas temblando. Dice que su madre siempre le contaba un chiste cuando había tormenta. Se hace un silencio muy largo. Es vuestro turno, y más vale que sea bueno.",
-          "master": "El jugador cuenta el chiste. Si el máster se ríe o sonríe, sale bien. No hay tirada.",
-          "pregunta": "¿Se ha reído?",
+          "narracion": "Os sentáis en el suelo, lejos de sus cuchillos. Tobías os mira por encima de los sacos y suelta de corrido: «Carne salada, dos cebollas, un saco de sal, tres velas, un hueso para el caldo y un ovillo de cordel». Se tapa la cara. «Ahora decídmelo vosotros, entero y en orden, que yo me pierdo».",
+          "master": "Tapad la pantalla. Un solo jugador repite la lista de memoria y en orden, sin ayuda: carne salada, dos cebollas, saco de sal, tres velas, hueso para el caldo, ovillo de cordel. No volváis a poner el audio.",
+          "pregunta": "¿Lo ha repetido entero y en orden?",
           "opciones": [
             {
-              "opcion": "Sí: se le escapa la risa",
-              "lectura": "El chiste le ha hecho reír.",
+              "opcion": "Sí: lo ha dicho entero y en orden",
+              "lectura": "Sí: lo ha dicho entero y en orden.",
               "va_a": "trato",
-              "audio": "narraciones/el-aliento-helado-1-opcion-el-chiste-le-ha-hecho-reir.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-si-lo-ha-dicho-entero-y-en-orden.mp3"
             },
             {
-              "opcion": "No: se queda mirándonos muy serio",
-              "lectura": "El chiste no le ha hecho ninguna gracia.",
+              "opcion": "No: se ha equivocado",
+              "lectura": "No: se ha equivocado.",
               "va_a": "panico",
-              "audio": "narraciones/el-aliento-helado-1-opcion-el-chiste-no-le-ha-hecho-ninguna-gracia.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-no-se-ha-equivocado.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-1-escena-tobias-calma.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-se-ha-reido.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-lo-ha-repetido-entero-y-en-orden.mp3"
         },
         "panico": {
           "titulo": "Cuchilladas a ciegas",
           "lugar": "La despensa",
-          "narracion": "Tobías no se ríe. Hace un puchero, grita que así no eran los chistes de su madre y reparte tajos al aire con los ojos cerrados; uno encuentra un brazo. Después se encoge otra vez detrás de los sacos, hipando. Entre sollozo y sollozo murmura que lleva sin comer desde que se metió ahí dentro.",
+          "narracion": "Tobías niega con la cabeza. Hace un puchero, grita que así no era el recado, que el carnicero lo va a despellejar, y reparte tajos al aire con los ojos cerrados; uno encuentra un brazo. Después se encoge otra vez detrás de los sacos, hipando. Entre sollozo y sollozo murmura que lleva sin comer desde que se metió ahí dentro.",
           "master": "Quien estaba más cerca pierde 1 de vida. Con 1 comida se calma.",
           "pregunta": "¿Qué hacéis?",
           "opciones": [
@@ -2870,9 +3190,8 @@
           "audio": "narraciones/el-aliento-helado-1-escena-tobias-cerrar.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-1-opcion-asomarse-a-la-despensa-de-la-casa-donde-alguien-solloza.mp3",
-      "gancho": "En la despensa de la casa, detrás de su puerta cerrada, algo remueve los sacos y se le escapa un sollozo que intenta tragarse.",
-      "audio_gancho": "narraciones/el-aliento-helado-1-gancho-tobias-9c991f85.mp3"
+      "audio": "narraciones/el-aliento-helado-1-opcion-alguien-solloza-en-la-despensa-de-la-casa-asomarse-a-ver-quien-es.mp3",
+      "resumen": "Mozo asustado con dos cuchillos: se calma repitiendo de memoria su recado. Da 1 moneda o un cuchillo (+1 de daño); entrar a la fuerza cuesta vida."
     },
     "dibujo": {
       "en": [
@@ -2884,8 +3203,8 @@
         "pagina-de-sangre",
         "chimenea"
       ],
-      "opcion": "Miramos los arañazos que hay en la cabecera de la cama de Tormund",
-      "lectura": "Mirar los arañazos que hay en la cabecera de la cama de Tormund.",
+      "opcion": "La cabecera de la cama de Tormund tiene unos arañazos raros: los miramos de cerca",
+      "lectura": "La cabecera de la cama de Tormund tiene unos arañazos raros: mirarlos de cerca.",
       "emoji": "🧠",
       "titulo": "El secreto del pescador",
       "x": 83.5,
@@ -2932,7 +3251,7 @@
           "lugar": "Pasarela ancha del oeste",
           "x": 12,
           "y": 63,
-          "narracion": "Cruzáis el puente y la playa hasta la pasarela ancha. Os tumbáis y metéis el brazo bajo las tablas, tanteando entre pilotes. Una ola sube de golpe, empapa hasta el hombro a quien buscaba y casi se lo lleva. Aquí el agua no para quieta ni un momento, y debajo no hay más que algas heladas.",
+          "narracion": "Cruzáis el puente y la playa hasta la pasarela ancha. Os tumbáis y metéis el brazo bajo las tablas, tanteando entre postes. Una ola sube de golpe, empapa hasta el hombro a quien buscaba y casi se lo lleva. Aquí el agua no para quieta ni un momento, y debajo no hay más que algas heladas.",
           "master": "Quien buscaba pierde 1 de vida.",
           "pregunta": "¿Seguís buscando?",
           "opciones": [
@@ -2963,7 +3282,7 @@
           "lugar": "Muelle de la grúa",
           "x": 43,
           "y": 13,
-          "narracion": "Rodeáis el almacén por la orilla oeste hasta el muelle de la grúa y uno se descuelga entre las tablas. La corriente golpea los pilotes, la espuma le cala hasta la cintura y la madera helada le araña las manos. Ahí abajo no hay caja, ni pez grabado, ni nada que Tormund quisiera guardar.",
+          "narracion": "Rodeáis el almacén por la orilla oeste hasta el muelle de la grúa y uno se descuelga entre las tablas. La corriente golpea los postes, la espuma le cala hasta la cintura y la madera helada le araña las manos. Ahí abajo no hay caja, ni pez grabado, ni nada que Tormund quisiera guardar.",
           "master": "Quien se descolgó pierde 1 de vida.",
           "pregunta": "¿Seguís buscando?",
           "opciones": [
@@ -2989,7 +3308,7 @@
           "x": 44.5,
           "y": 84,
           "cofre": "laguna",
-          "narracion": "Llegáis al embarcadero pequeño, que se mete unos pasos en la laguna helada y se acaba sin alcanzar la otra orilla. Os tumbáis en la última tabla y limpiáis la escarcha: ahí abajo, atrapada en el hielo, hay una caja con un pez grabado. La rompéis a golpes de pomo, hundís el brazo en el agua helada y tiráis. Junto al hueco queda otra cosa: una moneda negra de escarcha.",
+          "narracion": "Llegáis al embarcadero pequeño, que se mete unos pasos en la laguna helada y se acaba sin alcanzar la otra orilla. Os tumbáis en la última tabla y limpiáis la escarcha: ahí abajo, atrapada en el hielo, hay una caja con un pez grabado. Rompéis el hielo a golpes, hundís el brazo en el agua helada y tiráis. Junto al hueco queda otra cosa: una moneda negra de escarcha.",
           "master": "Quien mete el brazo tira 1d20: con 8 o menos pierde 1 de vida. Cofre de nivel 2 («Gris mediano»): abridlo ahora en la pestaña Cofres. La moneda negra está maldita: quien la arranque tiene 1 menos de vida máxima hasta volver a la taberna (no avisar antes).",
           "pregunta": "¿Qué hacéis con la moneda del hielo?",
           "opciones": [
@@ -3050,9 +3369,8 @@
           "audio": "narraciones/el-aliento-helado-1-escena-dibujo-despues.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-1-opcion-mirar-los-aranazos-que-hay-en-la-cabecera-de-la-cama-de-tormund.mp3",
-      "gancho": "En la habitación de Tormund, la cabecera de la cama de la manta azul está llena de arañazos demasiado ordenados para ser casuales.",
-      "audio_gancho": "narraciones/el-aliento-helado-1-gancho-dibujo-78222883.mp3"
+      "audio": "narraciones/el-aliento-helado-1-opcion-la-cabecera-de-la-cama-de-tormund-tiene-unos-aranazos-raros-mirarlos-de-cerca.mp3",
+      "resumen": "Acertijo grabado en la cama: lleva al embarcadero de la laguna, con un cofre de nivel 2 y una moneda maldita (−1 de vida máxima)."
     }
   }
 }

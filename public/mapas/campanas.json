@@ -9,7 +9,7 @@
         "bestia": "hechicero-demoniaco",
         "descripcion": "Brujo de túnica larga y máscara de calavera que encadenó a la dragona Velgrima con un hechizo de hielo azul y fundó la Hermandad del Hueso. Hiela la costa con la dragona mientras junta su aliento en el orbe de su báculo: con él quiere abrir de par en par la puerta de su mundo. Se le combate primero en su nave de hueso, de donde escapa, y por última vez en el viejo cementerio de la colina."
       },
-      "introduccion": "Este invierno no termina. Los barcos duermen en el hielo y cada noche baja de las montañas un viento que huele a hierro. En la taberna los viejos susurran que Velgrima, la dragona blanca de los glaciares, ha despertado. Pero Marena la Viajera, que acaba de bajar de las montañas, jura otra cosa: sobre el cuello de la dragona vio de pie una figura de túnica larga y máscara de calavera con cuernos, que la guiaba con un báculo de luz roja como un pastor guía a su rebaño. Bartolo, el tabernero, deja sobre la mesa la bolsa de monedas que ha juntado el pueblo y un encargo sencillo: seguid el rastro del frío hasta quien lo manda. La última noticia llegó del viejo Tormund, el pescador de la costa norte, que dio la alarma hace tres días y no ha vuelto. El camino empieza en su casa.",
+      "introduccion": "Este invierno no termina. En el puerto nadie se atreve a zarpar y cada noche baja de las montañas un viento que huele a hierro. En la taberna los viejos susurran que Velgrima, la dragona blanca de los glaciares, ha despertado. Pero Marena la Viajera, que acaba de bajar de las montañas, jura otra cosa: sobre el cuello de la dragona vio de pie una figura de túnica larga y máscara de calavera con cuernos, que la guiaba con un báculo de luz roja como un pastor guía a su rebaño. Bartolo, el tabernero, deja sobre la mesa la bolsa de monedas que ha juntado el pueblo y un encargo sencillo: seguid el rastro del frío hasta quien lo manda. La última noticia llegó del viejo Tormund, el pescador de la costa norte, que dio la alarma hace tres días y no ha vuelto. El camino empieza en su casa.",
       "escenarios": [
         {
           "mapa": "casa-del-pescador",
@@ -408,7 +408,7 @@
           }
         }
       ],
-      "epilogo": "Bajáis de la colina del cementerio y volvéis a la taberna, guiados por el humo de las chimeneas. El mar ya no es una placa de hielo y los barcos vuelven a mecerse en el puerto. Tormund os espera con jarras calientes y Bartolo os entrega la bolsa prometida. Colgáis la máscara de calavera del Hechicero sobre la chimenea, donde ya no asusta a nadie. Esa noche cae una nevada suave, la última del invierno, y desde las cumbres llega un rugido lejano que suena casi a gratitud. Velgrima vuelve a dormir bajo sus glaciares.",
+      "epilogo": "Bajáis de la colina del cementerio y volvéis a la taberna, guiados por el humo de las chimeneas. La niebla helada se ha ido y los barcos vuelven a salir del puerto. Tormund os espera con jarras calientes y Bartolo os entrega la bolsa prometida. Colgáis la máscara de calavera del Hechicero sobre la chimenea, donde ya no asusta a nadie. Esa noche cae una nevada suave, la última del invierno, y desde las cumbres llega un rugido lejano que suena casi a gratitud. Velgrima vuelve a dormir bajo sus glaciares.",
       "audio_introduccion": "narraciones/el-aliento-helado-introduccion.mp3",
       "audio_epilogo": "narraciones/el-aliento-helado-epilogo.mp3"
     },

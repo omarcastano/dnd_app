@@ -51,6 +51,7 @@ Guiones que hay ahora: `el-aliento-helado-1` («Los muelles callados»), que es 
 ```
 { "opcion": "Vamos a ver la barca", "lectura": "Ir a ver la barca.", "audio",
   "va_a": "<id>", "nota": "para el máster", "si": [marcas], "salvo": [marcas],
+  "especial": true,   // opcional: se ve como un hallazgo aparte (en verde, junto a los eventos, tras las demás)
   "x", "y" }   // opcional: dónde va su letra en el mapa (hacia dónde se avanza); si falta, en la escena destino
 ```
 
@@ -123,9 +124,8 @@ De cada capítulo, **2 cofres a la vista** (`visible: true`, seña 👁️ en el
   "<id>": {                              // sin puntos en el id
     "en": ["<escena de la historia>"],   // escenas donde sale como opción extra (con combate: tras ganarlo). Nunca en `sigue`, `fin` o `enigma`
     "si": [], "salvo": [],               // opcional: marcas (de la historia o de otros eventos)
-    "gancho": "Bajo las tablas algo se queja.",   // OBLIGATORIO: se lee en voz alta antes de la opción; presenta qué se nota
-    "gancho_en": { "<escena>": { "gancho": "…" } },   // opcional: otra frase si desde esa escena se percibe distinto
-    "opcion": "Nos acercamos al enano de la chistera", "lectura": "Acercarse al enano de la chistera.",
+    "resumen": "Qué pasa, cómo se gana y qué se arriesga.",  // para el máster: sale bajo el mapa junto al nombre
+    "opcion": "Algo se queja bajo las tablas: vamos a ver qué es",
     "emoji": "🎲", "titulo": "El trilero", "x": 50, "y": 70,   // emoji, nombre y sitio en el mapa
     "inicio": "<id local>",
     "escenas": {
@@ -150,4 +150,6 @@ De cada capítulo, **2 cofres a la vista** (`visible: true`, seña 👁️ en el
 - En `si`/`salvo` de dentro de un evento, una escena suya se cita como `<evento>.<id local>`.
 - Las tiradas se resuelven como dos opciones («Sacamos 11 o más» / «Sacamos 10 o menos»), con la cifra en la narración o en la nota.
 - Terminado un evento (por un `vuelve` sin `repetible`) deja de ofrecerse.
+- `"eventos_recordados": true` (raíz del guion; hoy, cap. III de «El Aliento Helado»): un evento ya visto y sin terminar se sigue ofreciendo desde cualquier escena de decisión, bajo «Lugares que dejasteis pendientes», con su `"vuelta": { "opcion", "lectura", "audio" }`.
+- **La opción de un evento se entiende sola**: una frase corta con lo que se ve u oye y la acción («Se ve un baúl junto al sendero: ir a leer su tapa.»). Sin párrafo de presentación aparte (ya no existe `gancho`).
 - `make validar-guion` revisa además la forma de los eventos y los cofres, y lista las monedas de cada evento (solo suma; no simula).

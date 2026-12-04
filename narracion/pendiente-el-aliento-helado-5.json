@@ -1,12 +1,3 @@
 {
- "mapas": [
-  {
-   "id": "el-aliento-helado-5-escena-llegada",
-   "descripcion": "Subís a la colina al caer la noche y, al cruzar la entrada del sur, la nieve se acaba: aquí la hierba está verde y la tierra quema. El camino de piedra sube entre lápidas torcidas hasta una plaza redonda donde se cruza con otro camino. En el centro, bajo la gran estatua de alas abiertas, el Hechicero Demoníaco, apoyado en un báculo nuevo, alza el orbe lleno de aliento azul, y el aire empieza a rasgarse a su alrededor. A un lado se levanta una criatura de corteza y musgo. Al otro, un coloso de roca. La puerta de su mundo se está abriendo."
-  },
-  {
-   "id": "el-aliento-helado-5-escena-orbe-roto",
-   "descripcion": "Estrelláis el orbe contra el pedestal de la estatua. Estalla en mil esquirlas y el aliento azul sube en un remolino hacia lo alto, donde la dragona blanca lo recibe con las fauces abiertas. El viento deja de oler a hierro. Por primera vez en muchos meses, empieza a caer una lluvia tibia."
-  }
- ]
+ "mapas": []
 }

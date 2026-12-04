@@ -1,132 +1,132 @@
 {
  "mapas": [
   {
-   "id": "el-aliento-helado-4-opcion-ir-sin-ruido-a-los-barriles-de-la-esquina-izquierda-de-popa",
-   "descripcion": "Ir sin ruido a los barriles de la esquina izquierda de popa."
+   "id": "el-aliento-helado-4-escena-llegada",
+   "descripcion": "Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. Habéis venido a soltar a Velgrima, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un siseo lento; en lo alto de la derecha destella algo como cristal. A vuestro alrededor hay sacos, una caja de tablas cruzadas en la esquina derecha y un barril tumbado, largo, con dos bandas de hierro, distinto a los demás. Nadie os ha visto. Todavía."
   },
   {
-   "id": "el-aliento-helado-4-gancho-paladin-0cf1d2a4",
-   "descripcion": "En la esquina izquierda de la popa, entre los barriles, asoma un instante el brillo de un casco y una mano ancha que os pide silencio."
+   "id": "el-aliento-helado-4-escena-borda",
+   "descripcion": "Os arrastráis hasta la barandilla de hueso y miráis hacia delante. Por encima de la proa asoma un ala pálida, tan grande que tapa medio cielo: es Velgrima, la dragona blanca. Una cadena de hielo azul baja de su cuello hasta el largo hueso que sale de la proa, y la nave entera va colgada de su vuelo. Allá arriba, en la proa, bajo una gran calavera de hueso, una figura de túnica larga alza un báculo con una luz roja. Lleva una máscara de calavera con cuernos y os da la espalda. El trozo de hielo del faro os quema a través de la manta. Para llegar hasta él habrá que subir y cruzar la nave entera."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-cofre-popa",
+   "descripcion": "Os agacháis junto al barril tumbado de las dos bandas de hierro. Al tocarlo suena a hueco y pesado a la vez: no es un barril, es un cofre disfrazado. Uno de vosotros encuentra el pestillo bajo una de las bandas y la tapa se levanta con un quejido que se pierde en el viento. Alguien de la tripulación guardaba aquí lo que no quería compartir."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-caja",
+   "descripcion": "La gran caja de la esquina está clavada a conciencia, con dos tablas en cruz sobre la tapa. Por una grieta asoma el aro de un barril pequeño, y cuando la nave se inclina se oye dentro un tintineo inconfundible: monedas. Podéis sacar los clavos uno a uno, con paciencia y los dedos helados, o reventar las tablas de un buen golpe: mucho más rápido y mucho más ruidoso."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-caja-golpe-tarde",
+   "descripcion": "El golpe parte las tablas en dos y el barril pequeño estalla contra la cubierta, soltando monedas con la calavera con cuernos. La nave se inclina y casi todas se escapan por la borda. Solo atrapáis una de un manotazo."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-esc-izq-despues",
+   "descripcion": "La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-esc-izq-avisados-despues",
+   "descripcion": "La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-esc-der-despues",
+   "descripcion": "La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-esc-der-avisados-despues",
+   "descripcion": "La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-canon-bien",
+   "descripcion": "Metéis los saquitos uno tras otro en el cañón, acercáis la llama y os tapáis los oídos. El cañón ruge, la nave entera da un salto y la pared de hielo azul estalla en mil pedazos. Entre el humo oís tropezones: en lo alto de la escalera izquierda, una tos ronca dentro de un casco; en lo alto de la derecha, un estornudo como una trompeta. Quienquiera que guarde la proa no sabe ni dónde está."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-canon-revienta",
+   "descripcion": "La mecha prende y el cañón se queja con un ruido que no debería hacer. La carga revienta dentro y os lanza contra las tablas entre fuego y esquirlas de hierro. Cuando el humo se despeja, la pared de hielo está hecha pedazos: habéis pasado, pero a un precio. Arriba os han oído: a lo alto de la escalera izquierda chirría una armadura de hierro; en la derecha suena un barrito."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-sube-izq-despues",
+   "descripcion": "El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-sube-izq-avisados-despues",
+   "descripcion": "El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-sube-der-despues",
+   "descripcion": "El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-sube-der-avisados-despues",
+   "descripcion": "El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-brujo-frente-despues",
+   "descripcion": "El Hechicero cae de rodillas y una grieta le cruza la máscara de calavera. El báculo rueda hasta vuestros pies, pero el orbe ya no está en él: ha salido despedido más allá de la proa y flota, lleno y azul, junto a la punta del hueso largo, muy lejos de vuestro alcance. La cadena de la dragona cruje, floja por primera vez. Ya no la sostiene ningún hechizo, solo su propio hielo. Velgrima tuerce el cuello y os mira con un ojo enorme, esperando. El hielo humea de frío, y agarrarlo tiene que doler. A vuestros pies, el báculo es largo y recio. La dragona acerca el hocico, como si buscara vuestro calor."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-brujo-cadena-despues",
+   "descripcion": "El Hechicero cae de rodillas y una grieta le cruza la máscara de calavera. El báculo rueda hasta vuestros pies, pero el orbe ya no está en él: ha salido despedido más allá de la proa y flota, lleno y azul, junto a la punta del hueso largo, muy lejos de vuestro alcance. La cadena de la dragona cruje, floja por primera vez. Ya no la sostiene ningún hechizo, solo su propio hielo. Velgrima tuerce el cuello y os mira con un ojo enorme, esperando. El hielo humea de frío, y agarrarlo tiene que doler. A vuestros pies, el báculo es largo y recio. La dragona acerca el hocico, como si buscara vuestro calor."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-cadena-baculo",
+   "descripcion": "Metéis el báculo caído entre dos eslabones de hielo y hacéis palanca todos a una. La madera cruje, la cadena cruje más. Con un estallido, el eslabón salta y el báculo se parte en dos. La cadena entera se desmorona en una lluvia de escarcha azul, desde la proa hasta el cuello de la dragona. Velgrima está libre. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-cadena-manos",
+   "descripcion": "Agarráis la cadena con las manos y tiráis todos a la vez. El hielo azul muerde la piel y sube por los brazos, pero no soltáis. Vuestro calor abre una grieta, y la grieta corre hasta el cuello de la dragona. La cadena revienta. Velgrima ruge, libre, y deja caer sobre vosotros una escama blanca, tibia como un pan recién hecho. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-disparo",
+   "descripcion": "Flechas, dagas, conjuros: todo vuela tras él. Casi nada llega. Un último proyectil cruza el portal justo cuando se cierra y arranca algo del otro lado, que cae rebotando en las tablas. Es una pluma de piedra blanca, tallada con mucho cuidado, del tamaño de un brazo: el trozo de un ala. En toda la costa solo hay una estatua con alas así, la que vigila la plaza del viejo cementerio de la colina. La nave empieza a perder altura: lo que no saquéis antes de que toque tierra se quedará a bordo. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-mirada",
+   "descripcion": "Os asomáis al borde mismo del portal mientras se encoge. Al otro lado veis hierba entre lápidas torcidas, dos caminos de piedra que se cruzan y, en el centro, una plaza redonda con una gran estatua de alas abiertas. A sus pies camina el Hechicero con el orbe en la mano. Antes de cerrarse, el portal os escupe a la cara un aliento caliente que huele a azufre. Es el viejo cementerio de la colina. La nave empieza a perder altura: lo que no saquéis antes de que toque tierra se quedará a bordo. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero."
+  },
+  {
+   "id": "el-aliento-helado-4-escena-sacos-proa",
+   "descripcion": "Bajo el morro de la calavera hay tres bultos de cuero. El amo de la nave comía como un rey: pan especiado, miel en un tarro y fruta envuelta en nieve. Después de una tarde así, se os hace la boca agua. Lleváis lo que cabe."
+  },
+  {
+   "id": "el-aliento-helado-4-opcion-alguien-os-pide-silencio-entre-los-barriles-de-la-izquierda-de-popa-ir-sin-ruido-a-ver-qui",
+   "descripcion": "Alguien os pide silencio entre los barriles de la izquierda de popa: ir sin ruido a ver quién es."
   },
   {
    "id": "el-aliento-helado-4-escena-paladin-sombra",
-   "descripcion": "Rodeáis los barriles agachados y una maza os corta el paso. Detrás hay un enano de armadura brillante, envuelta en trapos para que no suene. Se lleva un dedo a los labios y señala las escaleras: arriba hay oídos. Luego os señala a vosotros, encoge los hombros y espera. Quiere saber a qué habéis venido, sin una sola palabra."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-explicarselo-con-gestos",
-   "descripcion": "Explicárselo con gestos."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-hacerle-senas-de-que-ahora-no-y-seguir",
-   "descripcion": "Hacerle señas de que ahora no y seguir."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-paladin-mimica",
-   "descripcion": "Vuestro compañero se remanga, mira a los lados y empieza a mover los brazos con mucho cuidado de no rozar nada. El enano frunce el ceño, ladea la cabeza y sigue cada gesto como si le fuera la vida en ello. Quizá le vaya."
-  },
-  {
-   "id": "el-aliento-helado-4-pregunta-os-ha-entendido",
-   "descripcion": "¿Os ha entendido?"
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-os-ha-entendido",
-   "descripcion": "Os ha entendido."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-no-ha-entendido-nada",
-   "descripcion": "No ha entendido nada."
+   "descripcion": "Rodeáis los barriles agachados y una maza os corta el paso. Detrás hay un enano de armadura brillante, envuelta en trapos para que no suene. Se lleva un dedo a los labios y señala hacia la proa: en esta nave hay oídos. Luego os señala a vosotros, encoge los hombros y espera. Quiere saber a qué habéis venido, sin una sola palabra."
   },
   {
    "id": "el-aliento-helado-4-escena-paladin-confuso",
-   "descripcion": "El enano abre mucho los ojos. Está claro que ha entendido que venís a robar gallinas. Levanta la maza un palmo y os mira con enorme decepción. Aun así, os concede otra oportunidad con un gesto seco, para otro mimo."
+   "descripcion": "El enano abre mucho los ojos. Está claro que ha entendido que venís a robar gallinas. Levanta la maza un palmo y os mira con enorme decepción. Aun así, os concede otra oportunidad con un gesto seco: que lo intente otro."
   },
   {
-   "id": "el-aliento-helado-4-opcion-que-lo-intente-otro",
-   "descripcion": "Que lo intente otro."
+   "id": "el-aliento-helado-4-escena-paladin-jura",
+   "descripcion": "Al enano se le ilumina la cara. Se golpea el pecho en silencio, se acerca y habla apenas con aliento. Se coló para recuperar las ofrendas de su templo. «Quien viene a eso no debe ir con la bolsa vacía». Os entrega cuatro monedas. «Una voz de mujer canta junto a las ballestas». «Si alguno va herido, la Forja también cura». Y mira vuestras mochilas, hambriento."
   },
   {
-   "id": "el-aliento-helado-4-opcion-apartaros-antes-de-empeorarlo",
-   "descripcion": "Apartaros antes de empeorarlo."
+   "id": "el-aliento-helado-4-opcion-algo-tintinea-dentro-del-tubo-de-hierro-de-popa-mirar-que-hay",
+   "descripcion": "Algo tintinea dentro del tubo de hierro de popa: mirar qué hay."
   },
   {
-   "id": "el-aliento-helado-4-escena-paladin-mimica2",
-   "descripcion": "El segundo respira hondo, cierra los ojos y decide empezar por la dragona. Extiende los brazos como dos alas enormes y casi tira un barril. El enano lo sujeta a tiempo y sigue mirando, muy atento."
+   "id": "el-aliento-helado-4-opcion-alguien-canta-bajo-una-lona-junto-a-la-ballesta-alta-de-la-izquierda-levantarla-para-ver-q",
+   "descripcion": "Alguien canta bajo una lona, junto a la ballesta alta de la izquierda: levantarla para ver quién es."
   },
   {
-   "id": "el-aliento-helado-4-opcion-tampoco-os-ha-entendido",
-   "descripcion": "Tampoco os ha entendido."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-paladin-tarde",
-   "descripcion": "Por fin el enano da una palmada muda. Se acerca y habla apenas con aliento: se coló para recuperar las ofrendas de su templo. «Para gente que lo intenta tanto, algo habrá». Os pone dos monedas en la mano y vuelve a su guardia entre los barriles."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-levantar-la-lona-que-canta-junto-a-la-ballesta-alta-de-la-izquierda",
-   "descripcion": "Levantar la lona que canta junto a la ballesta alta de la izquierda."
-  },
-  {
-   "id": "el-aliento-helado-4-gancho-dama-5c5ce70e",
-   "descripcion": "Junto a la ballesta alta de la izquierda hay una lona que se mueve contra el viento, y debajo alguien canta una nana que siempre se corta en el mismo sitio."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-completar-la-nana-con-dos-versos",
-   "descripcion": "Completar la nana con dos versos."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-preguntarle-que-paga-antes-de-ayudar",
-   "descripcion": "Preguntarle qué paga antes de ayudar."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-dejar-caer-la-lona-por-ahora",
-   "descripcion": "Dejar caer la lona, por ahora."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-disculparos-y-ofrecerle-los-dos-versos",
-   "descripcion": "Disculparos y ofrecerle los dos versos."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-dama-versos",
-   "descripcion": "La elfa cierra los ojos y espera. El viento ruge entre las ballestas y delante de la nave la dragona suelta un lamento largo. Vuestro poeta traga saliva, repite para sí el primer verso y busca por dónde continuar."
-  },
-  {
-   "id": "el-aliento-helado-4-pregunta-que-le-parece",
-   "descripcion": "¿Qué le parece?"
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-a-la-elfa-le-han-gustado",
-   "descripcion": "A la elfa le han gustado."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-a-la-elfa-le-han-dolido-los-oidos",
-   "descripcion": "A la elfa le han dolido los oídos."
+   "id": "el-aliento-helado-4-escena-dama-ofendida",
+   "descripcion": "La elfa levanta la barbilla. «Mi casa tiene plata, un broche que espanta el miedo y una luz que deshace maldiciones. «Se está jugando la vida de la última dragona blanca y preguntáis por el precio». Guarda la daga, se cubre hasta la nariz con la capa y deja de miraros. Lo dice todo sin decir nada más."
   },
   {
    "id": "el-aliento-helado-4-escena-dama-ripio",
-   "descripcion": "La elfa abre un ojo. «He oído rimar mejor a los percebes». Aun así, los tararea, cambia tres palabras y frunce el ceño. La necesidad aprieta: os pide que lo intente otro, con más corazón."
+   "descripcion": "La elfa abre un ojo. «He oído rimar mejor a los percebes». Aun así, los tararea, cambia tres palabras y frunce el ceño. La necesidad aprieta: os ofrece prestaros las rimas si lo intenta otro, con más corazón."
   },
   {
-   "id": "el-aliento-helado-4-opcion-dejarla-con-sus-palabras",
-   "descripcion": "Dejarla con sus palabras."
+   "id": "el-aliento-helado-4-opcion-algo-brilla-en-un-nido-en-el-ala-derecha-ir-a-por-ello",
+   "descripcion": "Algo brilla en un nido, en el ala derecha: ir a por ello."
   },
   {
-   "id": "el-aliento-helado-4-escena-dama-versos2",
-   "descripcion": "El segundo poeta mira a la dragona, que vuela encadenada delante de la nave, y se le quita de golpe la risa. Baja la voz, se arrodilla junto a la lona y empieza a hablar despacio, como quien le canta a un niño."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-estos-si-le-han-gustado",
-   "descripcion": "Estos sí le han gustado."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-tampoco-le-convencen",
-   "descripcion": "Tampoco le convencen."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-dama-poco",
-   "descripcion": "La elfa repite los versos muy bajito y, esta vez, delante de la nave, la dragona responde con un resoplido manso. «Servirá». Os deja en la mano tres monedas de su casa, ni una más, y sigue cantando bajo la lona."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-dama-gratitud",
-   "descripcion": "La elfa canta la nana entera y, delante de la nave, el aleteo de la dragona se vuelve lento y manso. «Habéis puesto lo que me faltaba. Pedid una sola cosa». Os muestra la bolsita de seda, el broche de plata que le cierra la capa y las yemas de sus dedos, que brillan como estrellas."
+   "id": "el-aliento-helado-4-opcion-alguien-pide-ayuda-desde-la-punta-de-la-proa-ir-a-ver-quien-es",
+   "descripcion": "Alguien pide ayuda desde la punta de la proa: ir a ver quién es."
   }
  ]
 }

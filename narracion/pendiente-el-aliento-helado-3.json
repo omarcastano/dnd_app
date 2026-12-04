@@ -1,116 +1,136 @@
 {
  "mapas": [
   {
-   "id": "el-aliento-helado-3-opcion-trepar-al-campamento-de-los-centinelas-de-donde-llegan-los-mazazos",
-   "descripcion": "Trepar al campamento de los centinelas, de donde llegan los mazazos."
+   "id": "el-aliento-helado-3-escena-llegada",
+   "descripcion": "Al alba, con el trozo de hielo del faro envuelto en una manta, salís de la taberna, donde Tormund se queda reponiéndose. Tras medio día de camino entráis por el oeste en el valle que marca el mapa de la Hermandad. Apenas habéis dado los primeros pasos por el prado nevado cuando cruje la nieve sobre vuestras cabezas. Del acantilado del sur saltan dos figuras: un guerrero de armadura negra, con un hacha de doble filo, y un enano de barba gris con una maza enorme. Caen en medio del grupo. No os da tiempo ni a desenvainar."
   },
   {
-   "id": "el-aliento-helado-3-gancho-campamento-5e0d739e",
-   "descripcion": "En lo alto del acantilado desde el que saltaron los centinelas, alguien parte barriles a mazazos y reclama a voces una paga que le deben."
+   "id": "el-aliento-helado-3-escena-llegada-despues",
+   "descripcion": "El guerrero de armadura negra cae en la nieve y el enano suelta su maza. Ambos llevan al cuello un broche con la calavera con cuernos: son centinelas de la Hermandad. Antes de quedarse sin aliento, el enano se ríe: «Llegáis tarde. La nave del amo viene a cargar mañana al anochecer, al otro lado del valle». Ahora sabéis que tenéis poco tiempo. El prado queda en silencio. Según el mapa de la Hermandad, la salida del valle está al este, y para llegar a ella hay que bajar hacia el sur. Pero justo por ahí, donde las orillas del riachuelo se estrechan, algo grande chapotea. Sin pelear podéis cruzar el agua hacia el norte, donde unas manchas moradas asoman en la nieve, o hacia el centro, donde algo azul destella tras un acantilado curvo, justo donde el mapa dibuja un cristal."
   },
   {
-   "id": "el-aliento-helado-3-opcion-saludarlo-a-su-manera-grunendo",
-   "descripcion": "Saludarlo a su manera, gruñendo."
+   "id": "el-aliento-helado-3-escena-paquidermo-despues",
+   "descripcion": "El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle."
   },
   {
-   "id": "el-aliento-helado-3-opcion-ofrecerle-algo-de-comer-para-que-se-calme",
-   "descripcion": "Ofrecerle algo de comer para que se calme."
+   "id": "el-aliento-helado-3-escena-este",
+   "descripcion": "Tomáis el camino del este, que se mete entre las paredes de roca. Es la única forma de llegar a la salida. No estáis solos: un gigante calvo, tan grande como el de la cocina del faro y también sin camisa a pesar del frío, os espera con una maza en la mano. A su lado, otro enano de barba gris sostiene un escudo redondo. Los dos llevan el broche de la calavera con cuernos. El coloso suelta una carcajada y carga contra vosotros."
   },
   {
-   "id": "el-aliento-helado-3-opcion-rebuscar-en-los-barriles-a-su-espalda",
-   "descripcion": "Rebuscar en los barriles a su espalda."
+   "id": "el-aliento-helado-3-escena-este-despues",
+   "descripcion": "El coloso cae como un árbol talado y el enano rueda por la nieve. El paso entre los acantilados queda libre. La salida del valle está hacia el este, al pie de otra pared de roca. Antes de llegar, hacia el sudeste, entre las peñas se abre un rincón apartado donde se ve un bulto largo envuelto en tela."
   },
   {
-   "id": "el-aliento-helado-3-opcion-bajar-y-dejarlo-desahogarse",
-   "descripcion": "Bajar y dejarlo desahogarse."
+   "id": "el-aliento-helado-3-escena-salida-despues",
+   "descripcion": "La bruja calla para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás."
   },
   {
-   "id": "el-aliento-helado-3-opcion-el-jabali-se-emociona",
-   "descripcion": "El jabalí se emociona."
+   "id": "el-aliento-helado-3-escena-fin",
+   "descripcion": "Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos, coméis, descansáis y se lo contáis todo a Tormund. El plan está claro: como la nave sube los barriles sin abrirlos, mañana antes del anochecer volveréis, os meteréis dentro de los vacíos y dejaréis que la propia Hermandad os suba a bordo."
   },
   {
-   "id": "el-aliento-helado-3-opcion-el-jabali-se-ofende",
-   "descripcion": "El jabalí se ofende."
+   "id": "el-aliento-helado-3-opcion-un-cajon-que-huele-a-pan-asoma-de-la-nieve-al-norte-del-prado-ir-a-verlo",
+   "descripcion": "Un cajón que huele a pan asoma de la nieve, al norte del prado: ir a verlo."
   },
   {
-   "id": "el-aliento-helado-3-opcion-bajar-antes-de-que-repita",
-   "descripcion": "Bajar antes de que repita."
+   "id": "el-aliento-helado-3-escena-arcon-arcon",
+   "descripcion": "Os acercáis al cajón. Es de los que la Hermandad manda cargar hacia la nave, y huele a pan, pero alrededor no hay una sola huella: nadie ha vuelto a por él. Sobre la tapa descansan un pimiento rojo como una brasa y una tablilla: «Solo un centinela de la Hermandad aguanta la brasa. Los demás, que no toquen la paga». Debajo se adivina un doble fondo."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-arcon-golpe",
+   "descripcion": "En cuanto la cantimplora toca sus labios, salta un resorte y una rociada de agujas de hielo sale disparada de la tapa. Quien probaba la brasa cae sentado en la nieve, tosiendo y arañado. El cajón vuelve a cerrarse con un golpe seco."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-arcon-fuera",
+   "descripcion": "Os miráis, miráis el pimiento y decidís que la Hermandad no regala nada. Os apartáis y dejáis el cajón bajo la pared de roca, con su tablilla y su brasa encima. Seguirá ahí cuando queráis comprobar quién de vosotros aguanta más."
+  },
+  {
+   "id": "el-aliento-helado-3-opcion-suenan-mazazos-en-lo-alto-del-acantilado-del-oeste-trepar-a-ver-quien-es",
+   "descripcion": "Suenan mazazos en lo alto del acantilado del oeste: trepar a ver quién es."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-campamento-saqueo",
+   "descripcion": "Trepáis hacia el estruendo. Arriba acampaban los centinelas, y un jabalí enorme con armadura de cuero está volcando sus barriles a mazazos. «¡Tres lunas cargando para la Hermandad y ni una moneda! ¡Y al último que me llamó como a los que se revuelcan en el corral lo mandé volando acantilado abajo!». Al veros, agacha la cabeza y escarba la nieve. Entre mazazo y mazazo resopla y gruñe: da la impresión de que solo escucha a quien le habla igual, a gruñidos."
   },
   {
    "id": "el-aliento-helado-3-escena-campamento-huida",
-   "descripcion": "Os dejáis caer por las rocas sin mirar atrás. Arriba, el jabalí sigue repartiendo mazazos entre sus barriles y os pregunta a gritos si pensáis volver. Con los huesos doloridos, ninguno tiene ganas de contestarle."
+   "descripcion": "Os dejáis caer por las rocas sin mirar atrás. Arriba, el jabalí sigue repartiendo mazazos entre sus barriles y os grita que no se os ocurra volver a asomar la cabeza. Con los huesos doloridos, ninguno tiene ganas de llevarle la contraria."
   },
   {
    "id": "el-aliento-helado-3-escena-campamento-reparto",
-   "descripcion": "«A mí me cazaron el hambre con un cajón en el prado: ni lo toquéis por delante». Vuelca el barril del pescado, saca la paga de los centinelas y os pasa vuestra parte. Después os tiende un martillo pequeño. «Es de la herrera. Se plantó y se largó sin él. Devolvédselo»."
+   "descripcion": "«Ojo con el cajón del prado: es una trampa, y casi caigo yo del hambre. Si os da por probar lo rojo, cortad antes el hilo de atrás». Vuelca el barril del pescado, saca la paga de los centinelas y os pasa vuestra parte. Después os tiende un martillo pequeño. «Es de una herrera enana que plantó a la Hermandad y se largó sin él, hacia el suroeste. Si os la cruzáis, devolvédselo»."
   },
   {
-   "id": "el-aliento-helado-3-escena-campamento-robo",
-   "descripcion": "Mientras el jabalí destroza un barril, metéis las manos en el de al lado y sacáis un puñado de monedas. Justo entonces se da la vuelta. La maza describe un arco precioso y alguien baja del acantilado mucho más deprisa de lo que subió."
+   "id": "el-aliento-helado-3-opcion-alguien-tose-escondido-mas-alla-de-los-dos-pinos-ir-a-ver-quien-es",
+   "descripcion": "Alguien tose escondido más allá de los dos pinos: ir a ver quién es."
   },
   {
-   "id": "el-aliento-helado-3-opcion-ir-hacia-el-golpeteo-al-pie-de-la-pena-del-suroeste",
-   "descripcion": "Ir hacia el golpeteo, al pie de la peña del suroeste."
+   "id": "el-aliento-helado-3-escena-goblin-goblin",
+   "descripcion": "Pasados los dos pinos, entre dos paredes de roca, un goblin de anteojos tirita sentado en una mochila más alta que él. Vino a apuntar cómo carga la nave de hueso y lleva dos días sin atreverse a salir. «A los brutos de la Hermandad no se les ocurre pensar», susurra. «Resolved mi acertijo y sabré que no sois como ellos. Entonces me fiaré, y os pagaré por decirme por dónde se sale de aquí»."
   },
   {
-   "id": "el-aliento-helado-3-gancho-herrera-cb00f45d",
-   "descripcion": "Al pie de la peña del suroeste suena un golpeteo torpe de piedra contra hierro y una voz que maldice. En lo alto de la roca asoma un cofre."
+   "id": "el-aliento-helado-3-escena-goblin-duda",
+   "descripcion": "El goblin lame la punta de la pluma y lee despacio de su libro: «Tres días conté los cajones que subían a la nave. El segundo día subieron el doble que el primero. El tercero, tres más que el segundo. En total, veintitrés. ¿Cuántos subieron el primer día?». Luego se cruza de brazos y empieza a contar copos en voz baja."
   },
   {
-   "id": "el-aliento-helado-3-opcion-devolverle-el-martillo-que-os-dio-el-jabali",
-   "descripcion": "Devolverle el martillo que os dio el jabalí."
+   "id": "el-aliento-helado-3-escena-goblin-acierto",
+   "descripcion": "El goblin repasa la cuenta con el dedo y respira por primera vez en dos días. Le explicáis por dónde habéis entrado y os cuenta tres monedas en la mano. «Y no todas las cajas subieron a la nave. Vi a la Hermandad meter una bajo las tablas de una cabaña, en ese gran cuadrado de nieve al este, y quemarla encima. Mañana vienen a recogerla»."
   },
   {
-   "id": "el-aliento-helado-3-opcion-contarle-un-recuerdo-del-pasado-de-vuestro-heroe",
-   "descripcion": "Contarle un recuerdo del pasado de vuestro héroe."
+   "id": "el-aliento-helado-3-escena-goblin-trampilla",
+   "descripcion": "Apartáis la nieve en el centro del cuadrado y aparecen tablas quemadas y una anilla de hierro. Es una trampilla, pegada al suelo por una costra de hielo. La madera de alrededor cruje cada vez que la pisáis, y debajo suena a hueco."
   },
   {
-   "id": "el-aliento-helado-3-opcion-dejarla-con-su-fragua-por-ahora",
-   "descripcion": "Dejarla con su fragua, por ahora."
+   "id": "el-aliento-helado-3-escena-goblin-tiron",
+   "descripcion": "Quien tira planta los pies a los lados de la anilla, se frota las manos y tira hacia arriba hasta ponerse rojo. El hielo cruje, la madera también, y no está nada claro cuál de las dos cosas va a ceder primero."
   },
   {
-   "id": "el-aliento-helado-3-escena-herrera-martillo",
-   "descripcion": "La enana toma el martillo, lo pesa en la mano y se le ablanda la cara entera. «Quien devuelve una herramienta no necesita contar nada». Lo besa, escupe en las palmas y mira el yunque como se mira a un viejo amigo."
+   "id": "el-aliento-helado-3-opcion-suenan-golpes-y-maldiciones-al-pie-de-la-pena-del-suroeste-ir-a-ver-quien-es",
+   "descripcion": "Suenan golpes y maldiciones al pie de la peña del suroeste: ir a ver quién es."
   },
   {
-   "id": "el-aliento-helado-3-escena-herrera-relato",
-   "descripcion": "La enana aparta un hierro de las brasas, se sienta en el borde del trineo y clava los ojos en quien habla. No interrumpe ni asiente. Solo escucha, con la fragua crujiendo entre palabra y palabra."
-  },
-  {
-   "id": "el-aliento-helado-3-pregunta-os-cree",
-   "descripcion": "¿Os cree?"
-  },
-  {
-   "id": "el-aliento-helado-3-opcion-se-ha-creido-la-historia",
-   "descripcion": "Se ha creído la historia."
-  },
-  {
-   "id": "el-aliento-helado-3-opcion-no-se-ha-creido-la-historia",
-   "descripcion": "No se ha creído la historia."
+   "id": "el-aliento-helado-3-escena-herrera-fragua",
+   "descripcion": "Junto a un trineo humea una fragua, y una enana de delantal de cuero golpea con una piedra a falta de martillo. «Me contrataron para forjar los anclajes que sujetan una cadena a una nave. Cuando supe que era la cadena de la dragona, me largué». Os mira de reojo. «Veo cómo miráis ese cofre de ahí arriba. Pagué caro fiarme de caras nuevas, así que, si queréis tratos conmigo, contadme algo vuestro, algo que pasó de verdad. Y que no falten tres cosas: el nombre de alguien, un lugar y algo que perdisteis»."
   },
   {
    "id": "el-aliento-helado-3-escena-herrera-duda",
-   "descripcion": "La enana tuerce la boca. «Eso se lo he oído a un juglar, y lo contaba mejor». Se levanta, remueve las brasas y os da la espalda. «Que pruebe otro. Y esta vez algo que le duela un poco recordar»."
+   "descripcion": "La enana levanta tres dedos y baja dos. «Os pedí un nombre, un lugar y algo perdido, y no me salen las cuentas». Se levanta, remueve las brasas y os da la espalda. «Que pruebe otro. Y que no se deje nada»."
   },
   {
-   "id": "el-aliento-helado-3-opcion-que-otro-le-cuente-algo-que-le-duele-recordar",
-   "descripcion": "Que otro le cuente algo que le duele recordar."
+   "id": "el-aliento-helado-3-opcion-algo-brilla-sobre-un-tronco-cortado-a-la-entrada-del-paso-del-este-ir-a-verlo",
+   "descripcion": "Algo brilla sobre un tronco cortado, a la entrada del paso del este: ir a verlo."
   },
   {
-   "id": "el-aliento-helado-3-opcion-dejarla-tranquila",
-   "descripcion": "Dejarla tranquila."
+   "id": "el-aliento-helado-3-escena-tocon-tocon",
+   "descripcion": "Os acercáis al tronco cortado. Encima hay una pila de monedas de oro muy ordenada, sin un solo copo, todas con la calavera con cuernos. Las huellas descalzas nacen aquí: algún cargador dejó su paga y echó a correr. Antes arañó en la madera, con trazos torcidos: «El oro del amo recuerda la mano que lo toca»."
   },
   {
-   "id": "el-aliento-helado-3-escena-herrera-relato2",
-   "descripcion": "El segundo se queda de pie, mirando la nieve un buen rato antes de empezar. La enana deja de atizar el fuego. Esta vez no le da la espalda a nadie, y el viento parece bajar la voz para dejar oír."
+   "id": "el-aliento-helado-3-escena-tocon-punado",
+   "descripcion": "Os ajustáis los guantes y vais guardando el oro, que pesa y tintinea de maravilla. Pero el frío atraviesa el cuero. Cuando quien las ha cogido se quita el guante, tiene en la palma, en negro, una calavera con cuernos que no se borra ni frotando con nieve. Siente que le tiran de algo por dentro, muy despacio, y que ese algo ya no es suyo."
   },
   {
-   "id": "el-aliento-helado-3-opcion-tampoco-se-cree-la-historia",
-   "descripcion": "Tampoco se cree la historia."
+   "id": "el-aliento-helado-3-escena-tocon-escarcha",
+   "descripcion": "En cuanto el trozo de hielo sale de la manta, las monedas empiezan a chillar como una tetera. Una tras otra revientan en un polvo negro y una ráfaga de escarcha os golpea la cara. En el tronco cortado no queda nada que valga la pena recoger."
   },
   {
-   "id": "el-aliento-helado-3-opcion-decirle-que-la-herrera-ha-plantado-a-la-hermandad",
-   "descripcion": "Decirle que la herrera ha plantado a la Hermandad."
+   "id": "el-aliento-helado-3-escena-tocon-luego",
+   "descripcion": "Dejáis el oro donde está, tan limpio y tan bien ordenado, y os apartáis muy despacio del tronco cortado. A cada paso cuesta más no volver la cabeza para mirar cómo brilla, tan quieto y tan ordenado, sobre la madera vieja."
+  },
+  {
+   "id": "el-aliento-helado-3-opcion-un-arco-tembloroso-asoma-en-la-roca-redonda-del-sudeste-acercarse-a-ver-quien-es",
+   "descripcion": "Un arco tembloroso asoma en la roca redonda del sudeste: acercarse a ver quién es."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-arquera-confia",
+   "descripcion": "«Seguí el trineo de una herrera hasta este valle. Anteanoche tumbé al que llevaba la paga a la nave y arrastré su cofre hasta aquí, con el pie así». Lo señala: está hinchado como una hogaza. «Sujetádmelo con dos ramas para que pueda marcharme y el cofre es vuestro. A la pata coja no me lo llevo»."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-arquera-entablillado",
+   "descripcion": "Cortáis dos ramas de las matas, las atáis con correas y apretáis mientras ella os insulta en voz baja. Prueba a apoyar el pie, tuerce el gesto y asiente. Empuja el cofre hacia vosotros. «El que llevaba la paga sigue ahí, bajo la nieve, al pie de la roca. Y su bolsa, con él»."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-arquera-bastante",
+   "descripcion": "Cargáis el cofre y la dejáis probando el pie contra la roca. La arquera se ajusta la capa, comprueba que el vendaje aguanta y empieza a cojear hacia la costa. No da las gracias, pero tampoco os apunta con nada, que en ella ya es mucho."
   }
  ]
 }

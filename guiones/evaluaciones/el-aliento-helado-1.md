@@ -1,210 +1,166 @@
-> Informe del revisor aislado (sonnet), SIN verificar contra el guion. La ejecución se cortó por límite de uso al repasar 3 archivos que no había abierto.
-
 # Evaluación: El Aliento Helado · capítulo 1 «Los muelles callados»
 
 ## Veredicto
-Se puede llevar a la mesa: no he encontrado nada que detenga la partida ni callejones sin salida en las condiciones.
-Lo peor es que el enigma pide una palabra que nunca se nombra y que su mapa marca la solución antes de resolverlo.
-Además, faltan datos de reglas (vida de la ofrenda, tiradas, comida obligatoria) y el camino «almacén avisado» reutiliza textos de sorpresa que lo contradicen.
-Conviene arreglar los 12 puntos confusos antes de jugar; el resto es pulido.
+Se puede llevar a la mesa: no he encontrado nada que detenga la partida ni rompa la historia.
+Lo peor está en el mapa, que ven los jugadores: una letra sobre la chimenea destripa el enigma, y «ir a casa de Tormund» y «volver a por brasas» señalan en muchas pantallas a otro sitio.
+Además, las brasas dependen de una chimenea que nunca se enciende en la narración, la puerta trasera «ganada» perjudica si el grupo está avisado y faltan cifras o condiciones en algunas reglas.
+Todo se arregla moviendo marcas y retocando textos cortos.
 
 ## Zonas con huecos
 | # | Gravedad | Dónde (escena · turnos) | Qué no se entiende | Arreglo propuesto |
 |---|---|---|---|---|
-| 1 | Confuso | Enigma · T006, T116 | Alude a una palabra que no se ha dicho | Nombrar LLAVE |
-| 2 | Confuso | Mapa del enigma · T006, T116 | La letra A señala la chimenea antes de resolver | Mover a ~(92,36) |
-| 3 | Confuso | Ofrenda de sangre · T006, T107 | No hay cantidad de vida | 1 de vida por héroe voluntario |
-| 4 | Confuso | Combates · T086–T088, T102, T147, T148 | «Quien falle una tirada»: cuál y contra qué | d20, falla con 1–5 |
-| 5 | Confuso | Comida al diablillo · T044, T047, T053 | Gasto obligatorio sin alternativa | Condicionar la opción |
-| 6 | Confuso | Lobos en puente, orilla y pasarela · T148, T151, T156, T159 | Se anuncia playa nevada en otros lugares | Título y despliegue por variante |
-| 7 | Confuso | Registro del sátiro · T019 tras, T020 y siguientes | La letra está fuera del almacén | Mover a ~(31,45) |
-| 8 | Confuso | Almacén avisado · T051–T053 y turnos afines | Textos de sorpresa tras haber sido descubiertos | Textos propios de la variante |
-| 9 | Confuso | Elección de puerta · T054, T071, T073, T076 | «Por dónde colaros» cuando ya os esperan | Contar que os han detectado |
-| 10 | Confuso | Rastro del mapa · T084, T155 y otros | Atraviesa agua y almacén | Puntos intermedios |
-| 11 | Confuso | Destino de Tormund · T012, T036 | Se da por sabido algo no mostrado | Añadir la pista a la narración |
-| 12 | Confuso | Chimenea · T007, T050, T074 y afines | Curar sin comer contradice la regla | Comer junto al fuego o declarar la excepción |
-| 13 | Menor | Brasas y yesca · T048, T074–T084, T157–T163 | Opciones casi iguales y letra lejos del destino | Reescribir y mover |
-| 14 | Menor | Fuego y humo · T050, T077–T083, T169 | Repite hechos ya narrados | Variante «Avivais el fuego» |
-| 15 | Menor | Pico y cofre · T001, T003, T007, T062 | Pico sin dibujar y cofre visible estando enterrado | Dibujar pico; ocultar icono |
-| 16 | Menor | Candado · T149 | «Estáis aquí» tapa la letra A | Mover a ~(23,53) |
-| 17 | Menor | Casa de Tormund · T003 tras, T129–T146, T165–T168 | La letra cae en el dormitorio | Moverla a la entrada |
-| 18 | Menor | Tarántula y lobos, «Cómo empieza» · T130, T132, T134, T156 | Se cuela texto de notas | Usar texto propio |
-| 19 | Menor | Lobos y diablillo · T003, T008, T054, T152 | Colores distintos a los del Bestiario | Unificar |
-| 20 | Menor | Arbustos · T003 tras | «Allí debían de esconderse» tras haberlos visto | Reescribir |
-| 21 | Menor | Llavero · T004 tras | No se sabe qué llave falta | Nombrarla |
-| 22 | Menor | Volver a la taberna · T011, T013, T015, T017 | La letra está sobre la barca | Mover a ~(56,92) |
-| 23 | Menor | Rana · T009, T052 | La nota y el despliegue la sitúan en sitios distintos | Unificar posición |
-| 24 | Menor | Entrada al almacén · T056, T058 | «Una cabeza verde y enorme» sin presentar | Presentar la rana |
-| 25 | Menor | Mesa a chimenea · T108 | Salto sin transición | «Corréis a la chimenea» |
+| 1 | Confuso | El cuaderno de Tormund · T006, T116, T125 | La letra del «Sí» está sobre la chimenea: revela la respuesta del enigma | Mover A a la mesa (95,38) |
+| 2 | Confuso | Opciones de ir a casa de Tormund · T003 tras combate y otras | La letra cae dentro del dormitorio, no en el puente | Mover a (53,64) |
+| 3 | Confuso | «Volvemos a la casa a por brasas» · T048 y otras | La letra está en la pasarela oeste, al otro lado del mapa | Mover a (82,30) |
+| 4 | Confuso | Brasas de la chimenea · T050, T077, T079, T081, T083 | La chimenea estaba fría y nadie la enciende; el humo solo consta en notas | Narrar el encendido y el humo |
+| 5 | Confuso | Calor en la chimenea · T007, T050, T074, T093, T097 | Se recupera vida sin comer, contra la regla | Añadir comida o cambiar la regla |
+| 6 | Confuso | Ojos desde la roca alta y puerta trasera · T054, T055 y otras | La puerta sin atrancar se presenta como ventaja y, avisados, es peor que la principal | Quitar la pérdida de movimiento o dar una ventaja |
+| 7 | Confuso | La viajera sin pasaje (evento) | Se puede contar lo del gorro sin haberlo visto | Condicionar la opción |
+| 8 | Confuso | Emboscada al trovador · T017–T041, T184 | El sátiro cae dentro del almacén, pero se le registra en la pasarela | Mover marcas a (31,48) |
+| 9 | Confuso | Combate de lobos · T147, T148, T150, T151, T158, T159 | La carta de playa no encaja en puente, almacén ni pasarela | Despliegue y táctica por lugar |
+| 10 | Confuso | Ofrenda de sangre · T006, T107 | No se dice cuánta vida se pierde | «Cada héroe pierde 1 de vida» |
+| 11 | Menor | Farol de la barca · T050, T077, T079, T081, T083 | «Estáis aquí» no está en el farol | Mover a (8,40) |
+| 12 | Menor | Cofre oculto · T062, T063 | Una nota promete 1 moneda que el cofre no menciona | Unificar |
+| 13 | Menor | «Cómo empieza» · T047, T130–T136, T151, T154, T156, T040, T041 | Repite notas de opción o falta | Escribir la situación inicial |
+| 14 | Menor | Lobos tras el almacén · T155 | «Han seguido vuestro rastro» sin haberlos visto antes | Cambiar la frase |
+| 15 | Menor | Huellas del mapa · T002, T054, T155 y otras | Rectas que cruzan laguna, canal y paredes | Trazar por puntos de paso |
+| 16 | Menor | Varios textos · T008, T009, T044, T051, T053, T107, T157 | Repeticiones y pequeñas incoherencias | Ver detalle |
 
 ## Detalle
 
-### 1. El enigma alude a una palabra que nadie ha dicho
-- Dónde: T006, T116, enigma de la nota
-- Cita: «os dejó una ayuda: la palabra que más le obsesionaba en sus últimos días» / «con la palabra que sabéis que aparece»
-- Evidencia: lo último legible antes (T005) es la frase «He escondido la llave», pero ningún texto la señala como la palabra de ayuda.
-- Por qué una persona no lo entendería: el máster y los jugadores no saben de qué palabra partir.
-- Arreglo: «…os dejó una ayuda: sabéis que en la nota aparece la palabra LLAVE».
+### 1. La letra del «Sí» destripa el enigma
+- Dónde: T006, T116, T125 — «El cuaderno de Tormund»
+- Cita: «Sí: sabemos dónde escondió la llave» (82,30)
+- Evidencia: en `pantallas/t006.png` la A está sobre la chimenea (recorte `mapa/zona-ne.png`). El texto del enigma resuelto dice que «la llave está en la chimenea».
+- Por qué una persona no lo entendería: los jugadores ven el mapa y las letras indican adónde lleva cada opción. Tienen la solución antes de descifrar nada.
+- Arreglo: poner A junto a B, en la mesa redonda (aprox. 95,38), sin solaparlas.
 
-### 2. El mapa destripa el enigma
-- Dónde: T006, T116
-- Cita: opción A «Sí: sabemos dónde escondió la llave»
-- Evidencia: en t006.png la letra A está sobre la chimenea (82,30), que es la solución.
-- Por qué es un problema: los jugadores ven dónde está la llave antes de descifrar nada.
-- Arreglo: mover la letra A junto a la mesa, ~(92,36).
+### 2. «Ir a casa de Tormund» señala el dormitorio
+- Dónde: T003 tras combate (A), T141, T143 A, T144 A, T145 B, T146 A, T148 tras combate (A), T151 A, T154 A, T156 A, T159 A, T166 A, T167 A, T168 A, y pantallas equivalentes entre T129 y T135.
+- Cita: «Cruzamos el puente hacia la casa de Tormund», «Vamos a buscar la llave a casa de Tormund», «Vamos a la casa de Tormund a buscar respuestas» (89,65)
+- Evidencia: en `pantallas/t003-tras-combate.png` la A está en (89,65). El recorte `mapa/zona-se.png` muestra ahí el suelo del dormitorio, junto a la cama. T149 C, T152 A, T157 B, T162 B, T163 C y T164 C usan (53,64), en el puente.
+- Por qué una persona no lo entendería: parece una opción para ir al dormitorio, que además es donde espera la tarántula.
+- Arreglo: usar (53,64) en todas.
 
-### 3. La ofrenda de sangre no tiene precio
+### 3. «Volver a la casa a por brasas» señala la pasarela oeste
+- Dónde: T048 B, T074, T076 C, T080 B, T082 C, T084 C, T089 B, T091 B, T093 C, T094 C, T096 C, T098 B, T101 B, T104 B, T106 B, T110 B, T119 B, T174 B.
+- Cita: «Volvemos a la casa a por brasas de la chimenea», «Llevamos brasas de casa de Tormund para encender el farol de la barca» (14,58)
+- Evidencia: en `pantallas/t048.png` la B está sobre las tablas de la pasarela ancha del oeste, junto a las redes (recorte `mapa/zona-mo.png`). La chimenea está en (82,29).
+- Por qué una persona no lo entendería: la letra está junto a la barca y en el extremo contrario a la casa.
+- Arreglo: mover a la chimenea (82,30).
+
+### 4. Brasas de una chimenea que nadie enciende
+- Dónde: T050, T077, T079, T081, T083
+- Cita: «En la chimenea de Tormund juntáis un buen montón de brasas y llenáis con ellas un caldero de hierro»
+- Evidencia: T004 dice «La chimenea de la sala lleva días apagada» y T007 habla de «ceniza fría». El encendido no se narra. La consecuencia solo está en la nota: «Si no habían encendido antes la chimenea, recuperan 1 de vida cada uno. El humo los ha delatado.»
+- Por qué una persona no lo entendería: no se sabe de dónde salen las brasas ni por qué luego los enemigos están avisados.
+- Arreglo: añadir a la narración: «Encendéis la chimenea con la leña que queda. Un humo espeso sube sobre la cala; desde el almacén tienen que haberlo visto.» Prever la variante para cuando ya estaba encendida.
+
+### 5. Curarse en la chimenea contradice la regla de la comida
+- Dónde: T007 (nota de la opción C), T050, T074, T093, T097
+- Cita: «+1 de vida cada uno, pero el humo los delata.» y «Cada héroe recupera 1 de vida»; en como-se-juega.md: «La vida solo se recupera comiendo».
+- Evidencia: las notas dan vida sin gastar comida. La frase de la regla también se lee al volver a la taberna (T012).
+- Por qué una persona no lo entendería: el máster no sabe si la chimenea es una excepción.
+- Arreglo: narrar que calientan y comen algo de la despensa, o escribir «La vida se recupera comiendo, salvo cuando una escena diga otra cosa».
+
+### 6. La puerta trasera sin atrancar es una trampa si están avisados
+- Dónde: T054, T071, T073, T076, T100, T112 (descubrimiento); T055, T056, T058, T061, T090, T181 (entrada)
+- Cita: «Esa puerta ha quedado abierta para quien llegue por la orilla.» Al entrar avisados: «Sin sorpresa: la rana dispara primero al que asome por la puerta trasera, y entrar les cuesta el primer movimiento.»
+- Evidencia: por delante y avisados solo ocurre que «La rana dispara primero desde las cajas.» (T052). Por detrás ocurre lo mismo y además se pierde el primer movimiento.
+- Por qué una persona no lo entendería: han invertido un turno en descubrir una entrada que se les presenta como ventaja y les castiga sin avisarles. Sin sorpresa, nunca conviene.
+- Arreglo: quitar la pérdida del primer movimiento y dar una ventaja (por ejemplo, la rana empieza mirando a la puerta principal), o avisar en la narración de que, estando alerta los de dentro, la puerta trasera es un paso estrecho y peligroso.
+
+### 7. La viajera pregunta por un gorro quizá no visto
+- Dónde: evento «La viajera sin pasaje», disponible desde La llave en la ceniza, La página se abre, Calor prestado y Ojos desde la roca alta.
+- Cita: «Le contamos lo del gorro de Tormund y el círculo quemado, a cambio de una moneda»
+- Evidencia: la opción aparece en la lista aunque el grupo no haya registrado los arbustos; solo la nota del máster lo limita a «si vieron el gorro de Tormund en los arbustos».
+- Por qué una persona no lo entendería: los jugadores oyen hablar de un gorro y un círculo que no conocen, y pueden elegirlo.
+- Arreglo: mostrar la opción solo si han visto «El gorro de Tormund».
+
+### 8. El sátiro cae dentro, pero se le registra fuera
+- Dónde: emboscada, T019, T038, T041, T184; opción «Registramos al sátiro» en T017 B, T019 tras combate (B), T023 B, T026 B, T028 C, T029 B, T032 B, T035 B, T038 B, T041 B; «Estáis aquí» de T024.
+- Cita: «El sátiro cae sobre sus propios toneles»; cabecera de T024: «JUNTO AL SÁTIRO CAÍDO».
+- Evidencia: en `pantallas/t019-tras-combate.png` la B está en (14,56), en la pasarela ancha del oeste (recorte `mapa/zona-mo.png`); «Estáis aquí» de `pantallas/t024.png` está en el mismo punto. Ese lugar solo es correcto para la pelea de la pasarela (T011).
+- Por qué una persona no lo entendería: el cuerpo está entre toneles, dentro del almacén, y el mapa lo pone en el muelle.
+- Arreglo: en la rama de la emboscada, mover letra y «Estáis aquí» al interior junto a la puerta (aprox. 31,48).
+
+### 9. La misma carta de lobos en lugares incompatibles
+- Dónde: T147, T148 (puente); T150, T151 (almacén); T158, T159 (pasarela)
+- Cita: «Intentan rodear al héroe más alejado del grupo; la arena está helada y resbala.», «Despliegue: Un lobo a cada lado del grupo, allí donde los sorprendieron.», cabecera «PLAYA NEVADA».
+- Evidencia: en el puente «solo caben dos héroes de frente» y el lobo «viene de atrás»; en la pasarela, «Pelean en la pasarela estrecha: como mucho dos héroes de frente, y los lobos llegan de uno en uno.»; junto al almacén pelean con la «pared del almacén a la espalda».
+- Por qué una persona no lo entendería: el máster no puede poner un lobo a cada lado ni rodear a nadie donde llegan de uno en uno, y no hay arena en las tablas.
+- Arreglo: cabecera, táctica y despliegue propios. Puente: «Los lobos llegan por detrás, desde la playa; dos héroes de frente». Almacén: «Los lobos cierran en abanico; los héroes, de espaldas a la pared». Pasarela: «Llegan en fila desde la playa; las tablas están heladas».
+
+### 10. Ofrenda de sangre sin cifra
 - Dónde: T006 (nota de la opción B), T107
-- Cita: «cada héroe pierde la vida que decida el máster» / «el máster decide cuánta vida pierde cada héroe que sangra sobre el cuaderno (o quién se ofrece)»
-- Por qué una persona no lo entendería: no hay cantidad ni se sabe si sangran todos, y el precio del fallo queda sin definir.
-- Arreglo: «Cada héroe que se ofrezca pierde 1 de vida; al menos uno debe hacerlo».
+- Cita: «cada héroe pierde la vida que decida el máster»; «Ofrenda de sangre: el máster decide cuánta vida pierde cada héroe que sangra sobre el cuaderno (o quién se ofrece).»
+- Evidencia: no hay cifra, rango ni criterio, ni queda claro si sangran todos o voluntarios.
+- Por qué una persona no lo entendería: el máster tiene que inventar el precio de fallar el enigma en plena partida.
+- Arreglo: «Cada héroe pierde 1 de vida». Si se admiten voluntarios: «El grupo reparte entre quienes quiera tantos puntos de vida como héroes haya».
 
-### 4. Tiradas sin definir en dos combates
-- Dónde: T086, T087, T088, T102; T147, T148
-- Cita: «quien falle una tirada empieza el combate tumbado» / «quien falle una tirada al recibir un golpe cae al agua y pierde 1 de vida»
-- Por qué una persona no lo entendería: como-se-juega solo habla de un d20; no se dice quién tira, cuándo ni qué resultado falla.
-- Arreglo: «Antes del combate cada héroe tira d20; con 1–5 empieza tumbado». En el puente: «Al recibir un golpe, tira d20; con 1–5 caes al agua y pierdes 1 de vida».
+### 11. «Estáis aquí» lejos del farol
+- Dónde: T050, T077, T079, T081, T083
+- Cita: «hasta la barca… farol de proa»
+- Evidencia: «Estáis aquí» está en (14,58), sobre la pasarela; la barca y su farol, en (7,40) (recorte `mapa/zona-mo.png`).
+- Por qué una persona no lo entendería: la narración termina en la barca y la marca no.
+- Arreglo: mover a (8,40).
 
-### 5. Gasto de comida obligatorio
-- Dónde: T044, T047, T053
-- Cita: «le tendéis pan» con la nota «Gastan 1 comida»; «Gastan otra comida»
-- Por qué una persona no lo entendería: no se dice qué pasa si el grupo no tiene comida.
-- Arreglo: ofrecer la opción solo si queda comida, o añadir: «Sin comida, el diablillo se enfada y empieza el combate».
+### 12. Moneda del cofre oculto
+- Dónde: T062 (nota de la opción A), T063
+- Cita: «Encuentran un cofre oculto: ganan 1 moneda.» frente a «Cofre oculto de nivel 1 («Gris pequeño»)»
+- Evidencia: ni T062 ni la nota del cofre en T063 vuelven a hablar de la moneda.
+- Por qué una persona no lo entendería: no se sabe si la moneda es el cofre, va dentro o se suma.
+- Arreglo: borrar «ganan 1 moneda» o añadir en T063 «además del cofre, ganan 1 moneda».
 
-### 6. Lobos «en la playa» fuera de la playa
-- Dónde: T148 (puente), T151, T156 (orilla oeste), T159 (pasarela estrecha)
-- Cita: título PLAYA NEVADA, «la arena está helada y resbala», «Un lobo a cada lado del grupo, allí donde los sorprendieron», frente a «solo caben dos héroes de frente» (T148) y «los lobos llegan de uno en uno» (T158); después, «cae sobre la nieve».
-- Por qué una persona no lo entendería: el máster no sabe dónde colocar las figuras, y el despliegue lateral choca con la ventaja del paso estrecho.
-- Arreglo: puente: título EL PUENTE, «Los dos lobos delante del grupo, en fila sobre las tablas», caída «sobre las tablas». Pasarela: título LA PASARELA y el mismo despliegue en fila. T156: título ORILLA OESTE.
+### 13. «Cómo empieza» no cuenta cómo empieza
+- Dónde: T130, T132, T134 (repiten la nota de la opción); T151 (incluye «más adelante no habrá sorpresa»); T154; T156 (repite la nota entera del máster: «La puerta trasera está atrancada por dentro: sin la llave no entran… La barca solo la han visto de lejos…»); T047 («Gastan otra comida…»); falta en T040, T041 y T136.
+- Cita: las de arriba.
+- Evidencia: el recuadro de inicio de combate trae consecuencias, información de rutas o nada.
+- Por qué una persona no lo entendería: el máster busca quién actúa primero y dónde; en T047 puede además descontar la comida dos veces.
+- Arreglo: una frase solo con la situación inicial (sorpresa, quién actúa primero, posiciones) en cada una.
 
-### 7. «Registramos al sátiro» marcado fuera del almacén
-- Dónde: T019 tras el combate, T020, T022, T024, T026, T028, T029 y demás turnos del camino de la emboscada
-- Cita: «Registramos al sátiro»
-- Evidencia: en t019-tras-combate.png la letra B está en la pasarela oeste (14,56); el sátiro cayó dentro, junto a la puerta principal, y «Estáis aquí» está en ~(33,40). En el camino del farol y el trovador la marca es correcta.
-- Por qué una persona no lo entendería: parece que haya que salir fuera a registrar otro cuerpo.
-- Arreglo: mover la letra a ~(31,45).
+### 14. Lobos que «han seguido vuestro rastro»
+- Dónde: T155
+- Cita: «Los lobos han seguido vuestro rastro.»
+- Evidencia: por el camino T149 → T152 → T155 el grupo no ha visto ningún lobo.
+- Por qué una persona no lo entendería: «¿qué lobos?».
+- Arreglo: «Unos lobos flacos han olido vuestro rastro».
 
-### 8. El almacén avisado usa los textos de la sorpresa
-- Dónde: T051–T053 (también T055, T060, T064, T066, T075, T099, T170)
-- Cita: T051 ya muestra la rana apuntando, el diablillo sobre las cajas y el brasero «tapado con una tapa de hierro»; T052 (igual que T009): «En cuanto el primero… oís el chasquido seco de una ballesta tensándose: la rana enorme está despierta… Junto al brasero, el diablillo… agarra las brasas… Ya no hay sorpresa posible: el almacén entero despierta»; T053 (igual que T044): «un croar furioso os corta… os apunta».
-- Por qué una persona no lo entendería: la rana «despierta» y «apunta» por segunda vez, el almacén despierta estando alerta y el brasero tapado vuelve a estar a mano.
-- Arreglo: variante de T052: «La rana, que ya os apuntaba, suelta el virote. El diablillo destapa el brasero y agarra las brasas». Variante de T053: «Levantáis las manos; la rana no baja la ballesta, pero tampoco dispara».
+### 15. Huellas que cruzan agua y paredes
+- Dónde: T002 y siguientes, T054, T055, T056, T059, T062, T072, T074, T077, T082, T086, T091, T101, T105, T145, T149, T155, T163
+- Cita: —
+- Evidencia: `pantallas/t002.png`, la línea hacia los arbustos pasa sobre la laguna helada y el embarcadero pequeño; `pantallas/t054.png`, dos rectas atraviesan el almacén y el canal; `pantallas/t155.png`, la línea sube por dentro del almacén aunque la narración dice «Rodeáis el almacén por la orilla oeste».
+- Por qué una persona no lo entendería: las huellas indican por dónde han pasado, y parece que hayan entrado en el almacén o cruzado el agua.
+- Arreglo: añadir puntos de paso por puente, pasarelas, puertas y orilla.
 
-### 9. «Ahora sabéis por dónde colaros» cuando ya os esperan
-- Dónde: T054, T071, T073, T076 en el camino avisado, sobre todo T050 → T054
-- Cita: «Ahora sabéis por dónde colaros»
-- Evidencia: las dos puertas llevan a emboscada (T055, T058). Tras T050 solo el máster lee «El humo los ha delatado».
-- Por qué una persona no lo entendería: elige puerta creyendo que puede sorprender y la sorpresa ya estaba perdida sin saberlo.
-- Arreglo: añadir a la narración de T050: «Dentro del almacén se oyen golpes y voces: han visto vuestro humo». En la variante avisada de T054: «Os esperan, pero aún podéis elegir por dónde entrar».
-
-### 10. El rastro cruza agua y paredes
-- Dónde: T155, T084; también T048, T054, T059, T062, T068, T091, T094, T100, T101, T105, T145, T149, T157, T163
-- Cita: «Rodeáis el almacén por la orilla oeste»
-- Evidencia: en t155.png el trazo sube desde la puerta principal por dentro del almacén hasta (38,14). En t084.png va en rectas del peñasco a la barca, cruzando el canal y el almacén.
-- Por qué una persona no lo entendería: el mapa contradice la narración y sugiere pasos que no existen.
-- Arreglo: añadir puntos intermedios por el puente, la playa y la orilla oeste; para T155: ~(20,45) → (4,25) → (12,12) → (38,14).
-
-### 11. El destino de Tormund no se muestra en el camino obligatorio
-- Dónde: T012, T014, T016, T021; T036
-- Cita: «Tormund fue hacia allí»; T036 «desgarrón de garra»
-- Evidencia: las pistas de que se lo llevaron están en hallazgos opcionales (gorro y huellas en T059, chubasquero en T036). La garra de piedra y que alguien se lo llevó solo figuran en la nota del máster.
-- Por qué una persona no lo entendería: quien no explore termina el capítulo sin saber por qué cree que Tormund fue allí.
-- Arreglo: añadir a T012, antes de esa frase: «En el zurrón del sátiro hay una nota: "Al viejo ya se lo han llevado al otro lado de la niebla"». En T036: «un desgarrón de garra de piedra; a Tormund se lo llevaron a rastras».
-
-### 12. La chimenea cura sin comer
-- Dónde: T007 (nota de la opción C), T050, T074, T089, T093, T096, T097, T111
-- Cita: «Cada héroe recupera 1 de vida»
-- Evidencia: como-se-juega y el texto de la taberna (T012) dicen «La vida solo se recupera comiendo».
-- Por qué una persona no lo entendería: dos reglas opuestas; además en T050 la recuperación no se cuenta a los jugadores.
-- Arreglo: «Coméis algo caliente junto al fuego: gastad 1 comida y cada héroe recupera 1 de vida», o declarar la excepción en las reglas y en la narración.
-
-### 13. Opciones de brasas duplicadas y letra desplazada
-- Dónde: T048, T074, T076, T080, T082, T084; yesca en T157, T162, T163
-- Cita: B «Volvemos a la casa a por brasas de la chimenea»; C «Vamos a la chimenea… a calentarnos»
-- Evidencia: la letra de brasas o yesca está en la pasarela oeste (14,58), lejos de la casa y de la barca (8,39).
-- Arreglo: B: «Llevamos brasas de casa de Tormund para encender el farol de la barca». Poner la letra del farol en ~(10,44).
-
-### 14. Fuego y humo narrados dos veces
-- Dónde: T050; T077, T079, T081, T083, T169 (tras T074 o T089)
-- Cita: «Hacéis un buen fuego en la chimenea de Tormund»; «Entonces os fijáis en el almacén… humo rojo» (ya visto en T048)
-- Arreglo: «Avivais el fuego que ya ardía…» y «El humo rojo del almacén se agita».
-
-### 15. Pico ausente y cofre visible
-- Dónde: T001, T003 (opción E y tras el combate), T007 (F), T062
-- Cita: «donde hay un pico tirado», «brilla el hierro de un pico», «está tirado el pico»
-- Evidencia: en el recorte zona-no solo hay plantas escarchadas. El icono amarillo de cofre (16,15) se ve desde T001 aunque el cofre está enterrado.
-- Arreglo: dibujar el pico en ~(12,12) y ocultar el icono hasta T063.
-
-### 16. Letra tapada en el candado
-- Dónde: T149
-- Cita: «Forzamos el candado»
-- Evidencia: en t149.png la letra A queda parcialmente bajo el cartel «Estáis aquí» (29,53).
-- Arreglo: mover la letra a ~(23,53).
-
-### 17. «Ir a casa de Tormund» apunta al dormitorio
-- Dónde: T003 tras (A), T004 tras (B), T129, T131, T133, T135, T137–T146, T165–T168
-- Cita: «Ir a casa de Tormund»
-- Evidencia: la letra está en (89,65), la cama, donde está la tarántula; en T001 la entrada se marcaba en el puente (59,59). En T004 tras, además, se apiña con «Estáis aquí».
-- Arreglo: mover la letra al puente o a la puerta, ~(59,59).
-
-### 18. Texto de notas en «Cómo empieza»
-- Dónde: T130, T132, T134, T156
-- Cita: «El pez es su sello: la llave estará en su casa.», «Quizá allí haya respuestas.», «Quizá dejó algo dicho en casa.»; en T156 se repite entera la nota del máster.
-- Arreglo: usar en los tres primeros el arranque de combate de T004, y en T156 una frase breve propia sobre la aparición de los lobos.
-
-### 19. Colores distintos a los del Bestiario
-- Dónde: T003; T008, T054, T152
-- Cita: «pelaje blanco» frente a «pelaje pardo» (ficha); «figurilla roja» frente a «Un diablillo verde»
-- Arreglo: «pelaje pardo cubierto de escarcha» y «figurilla verde, iluminada de rojo».
-
-### 20. Los lobos «debían de esconderse» donde ya se les vio
-- Dónde: T003 tras el combate (viniendo de T002)
-- Cita: «allí debían de esconderse»; D «Seguimos las huellas… hasta su escondite»
-- Arreglo: «Vuelven la vista a los arbustos de los que salieron: allí tenían la guarida»; D: «Registramos su guarida».
-
-### 21. Llavero sin referencia
-- Dónde: T004 tras el combate, en caminos donde no se ha visto el candado
-- Cita: «llavero vacío: le falta la llave»
-- Arreglo: «falta la llave marcada con un pez, la de su almacén».
-
-### 22. La letra de la taberna está sobre la barca
-- Dónde: T011, T013, T015, T017
-- Cita: «Volvemos a la taberna»
-- Evidencia: la letra está en (6,38), junto a la barca.
-- Arreglo: moverla a la salida sur, ~(56,92).
-
-### 23. La posición de la rana no coincide
-- Dónde: T009, T052
-- Cita: «La rana dispara primero desde las redes»; despliegue «sobre las cajas del centro»
-- Arreglo: «La rana dispara primero desde las cajas del centro».
-
-### 24. La rana aparece sin presentación
-- Dónde: T056, T058 (entrando directamente desde T054)
-- Cita: «una cabeza verde y enorme»
-- Evidencia: en ese camino no se ha descrito ninguna rana, y del diablillo solo se ha visto una «figurilla roja».
-- Arreglo: «una rana verde y enorme, del tamaño de una persona, armada con una ballesta».
-
-### 25. Salto de la mesa a la chimenea
-- Dónde: T108
-- Cita: escena CHIMENEA, «Metéis la mano entre la ceniza»
-- Evidencia: el turno anterior transcurre en la mesa con el cuaderno.
-- Arreglo: empezar con «Corréis a la chimenea y metéis la mano entre la ceniza».
+### 16. Retoques de texto
+- Dónde y cita:
+  - T009: «asoma por encima de las cajas, la rana enorme dispara desde lo alto de las cajas».
+  - T008, nota: «desde el acantilado», cuando el lugar se llama «roca alta».
+  - T051: «Os han oído llegar», cuando en el camino de T075 lo que delató fue el humo.
+  - T044 / T053: «la rana, harta de tanta charla, levanta su ballesta», pero en T051 ya «os apunta… con la ballesta tensada».
+  - T107: «los encapuchados sellaron el cuaderno para que nadie lo leyera», frente a T005, donde «Tormund lo escribió en clave, por miedo a que alguien lo leyera».
+  - T157: la opción dice «piedra de chispa» y la narración, «vuestra yesca».
+- Evidencia: comparación de los textos citados.
+- Por qué una persona no lo entendería: frenan la lectura en voz alta o hacen dudar de si se habla de lo mismo.
+- Arreglo: «en cuanto el primero asoma entre la mercancía, la rana dispara desde lo alto de las cajas»; «desde la roca alta»; «Os esperaban»; en la variante avisada, «la rana, harta de tanta charla, dispara»; «Tormund selló el cuaderno»; usar «yesca» en ambos.
 
 ## Dudas
-- La introducción de la ficha menciona garras bajo el muelle que no parecen tener consecuencia en este capítulo.
-- La narración habla de una flauta y el Bestiario de un laúd.
-- T107, «Este cuaderno es más antiguo que Tormund»: choca con que sea su diario con notas recientes, salvo que sea intencionado.
-- T016 vuelve a presentar la luz azul ya vista en T015.
-- T117: la letra C está en la chimenea (82,30), donde el grupo ya se encuentra.
+- T001: la leyenda de iconos dice dónde están los cofres ocultos («Enterrado en la punta de arena…», «Bajo el hielo…»). Si los jugadores la ven, se pierde el hallazgo.
+- T006: la ayuda es «la palabra que más le obsesionaba en sus últimos días», que la carta no nombra. El contexto habla de «la palabra que sabéis que aparece»; puede que la pantalla del enigma la aclare.
+- T008 B, T044 y el evento de la viajera piden comida: no se dice qué pasa si el grupo no tiene.
+- «Los de hueso» (desde T006/T007) nunca se identifican expresamente con los «encapuchados».
+- T048: «Ahí dentro arde un fuego que esta niebla no apaga» suena a narrador que sabe más que los héroes.
+- T150: «pomo de la espada» da por hecho que alguien lleva espada.
+- El evento del baúl puede hacer ruido antes de ver a los lobos, y no se dice si eso los hace salir, pese a la nota de T001 («o haga ruido»).
 
 ## Lo que funciona bien
-- Los lobos tienen motivo: patas en carne viva porque huyen de las montañas.
-- El gorro y las huellas enormes con garras (T059) son una pista excelente.
-- El fallo del enigma tiene un camino claro.
-- Explorar la puerta trasera se premia (T054, T086).
-- La lógica de barca, niebla y fuego de diablo da una razón sólida para no marcharse sin el farol.
-- El zurrón y la hoja de carga del trovador anticipan bien la trama, y el capítulo enlaza con el 2.
-- El contador de combates llega a 4/4 en lo revisado y las condiciones no dejan callejones sin salida.
+- El sistema de sorpresa y ruido, y la entrada por detrás cuando no están avisados (T085, T086).
+- T003 tras combate presenta con claridad la guarida y el pico.
+- T007 y T108 introducen la roca alta; T048 explica por qué hace falta fuego.
+- La pista del gorro de Tormund, la vista desde el puesto de pescado (T152) y la emboscada en el puente como idea.
+- Los eventos del baúl, el trilero y el secreto encajan con el mapa y la historia.
+- El final enlaza bien con el capítulo siguiente: farol rojo y amuleto del sátiro.
 
 ## Cobertura
-Leídos los bloques 01–08 (T001–T185), opciones-y-condiciones y despues; el recorrido reutiliza turnos, así que las listas de opciones filtradas según el estado real solo pude contrastarlas con el archivo de condiciones.
+Leídos los bloques 1–9 y las capturas de los bloques 1–7 (los bloques 8 y 9 no piden capturas); no comprobé el enigma por dentro, el desarrollo de los combates (dados por ganados) ni el mapa en los eventos opcionales, que no tienen captura.

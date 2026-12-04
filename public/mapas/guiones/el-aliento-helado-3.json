@@ -1,7 +1,7 @@
 {
   "_acerca": "Guion del capítulo III de «El Aliento Helado» («El valle del cristal»). FUENTE ÚNICA de la historia: la app lo carga (campo `guion` en public/mapas/campanas.json) y lo mezcla con la ficha (mapa, título, plano). Esquema, reglas y flujo de trabajo: guiones/LEEME.md. Vista legible generada (no editar): guiones/el-aliento-helado-3.md (make guiones).",
   "objetivo": "Cruzar el valle de oeste a este siguiendo el mapa de la Hermandad, para alcanzar el lugar donde carga la nave de hueso.",
-  "geografia": "Valle nevado visto desde arriba. Un riachuelo de agua azul, poco hondo (se cruza caminando), baja de norte a sur haciendo curvas. OESTE: se entra por un prado (izquierda, arriba); al sur del prado hay un acantilado desde cuyo borde saltan las bestias. Entre ese acantilado y el agua la orilla se estrecha: es el paso que guarda el Paquidermo. Desde el prado se puede cruzar al norte (hongos morados y cristal) sin pelear; para ir al sur hay que vencerlo. Abajo a la izquierda, un llano de nieve con la pala y el cofre enterrado. ESTE DEL RIACHUELO: arriba, junto al agua, los hongos morados. Un acantilado curvo en forma de C rodea el centro; por su punta norte se llega al cristal azul, cerca de dos pinos. Abajo, junto al agua, los hongos rojos. Entre los acantilados del centro y las peñas del sur corre hacia el este el paso que lleva a la SALIDA (derecha, un poco abajo del centro). Abajo a la derecha, un rincón entre peñas con el cuerpo amortajado. Sobre la salida, al norte, el acantilado desde el que saltan las últimas bestias. Solo en los eventos opcionales: un cajón de la Hermandad al norte del prado; el campamento de los centinelas, donde un jabalí parte barriles a mazazos, en lo alto del acantilado del oeste; un goblin escondido al este de los dos pinos y, unos pasos más allá, los restos enterrados de una cabaña quemada; al pie de la peña del suroeste, una herrera desertora con su fragua y su trineo, con un cofre en lo alto de la peña; un tocón con monedas y huellas descalzas a la entrada del paso del este, y una arquera herida sobre la roca redonda del sudeste.",
+  "geografia": "Valle nevado visto desde arriba. Un riachuelo de agua azul, poco hondo (se cruza caminando), baja de norte a sur haciendo curvas. OESTE: se entra por un prado (izquierda, arriba); al sur del prado hay un acantilado desde cuyo borde saltan las bestias. Entre ese acantilado y el agua la orilla se estrecha: es el paso que guarda el Paquidermo. Desde el prado se puede cruzar al norte (hongos morados y cristal) sin pelear; para ir al sur hay que vencerlo. Abajo a la izquierda, un llano de nieve con la pala y el cofre enterrado. ESTE DEL RIACHUELO: arriba, junto al agua, los hongos morados. Un acantilado curvo en forma de C rodea el centro; por su punta norte se llega al cristal azul, cerca de dos pinos. Abajo, junto al agua, los hongos rojos. Entre los acantilados del centro y las peñas del sur corre hacia el este el paso que lleva a la SALIDA (derecha, un poco abajo del centro). Abajo a la derecha, un rincón entre peñas con el cuerpo amortajado. Sobre la salida, al norte, el acantilado desde el que saltan las últimas bestias. Solo en los eventos opcionales: un cajón de la Hermandad al norte del prado; el campamento de los centinelas, donde un jabalí parte barriles a mazazos, en lo alto del acantilado del oeste; un goblin escondido al este de los dos pinos y, unos pasos más allá, los restos enterrados de una cabaña quemada; al pie de la peña del suroeste, una herrera desertora con su fragua y su trineo, con un cofre en lo alto de la peña; un tronco cortado con monedas y huellas descalzas a la entrada del paso del este, y una arquera herida sobre la roca redonda del sudeste.",
   "personajes": [
     {
       "nombre": "El Hechicero Demoníaco",
@@ -36,14 +36,14 @@
       "rol": "Bruja Cazacráneos y Devorador de Mentes",
       "quien": "La última guardia, apostada sobre la salida.",
       "como_interpretarlo": "Ella canta entre dientes y grita; él no pronuncia palabra.",
-      "que_sabe": "Tienen orden de que nadie cruce antes de que la nave parta."
+      "que_sabe": "Llevan la orden de los barriles: la nave los sube vacíos al anochecer, sin abrirlos."
     },
     {
       "nombre": "Gruñón el Jabalí",
       "rol": "PNJ",
       "quien": "Guerrero jabalí que cargaba barriles a sueldo para la Hermandad. No le han pagado y está ajustando cuentas con el campamento de los centinelas.",
       "como_interpretarlo": "Resopla y embiste antes de pensar; sentimental con su abuela.",
-      "que_sabe": "El cajón del prado es una trampa por delante. La herrera plantó a la Hermandad y se dejó el martillo."
+      "que_sabe": "El cajón del prado es una trampa que no muerde si se corta antes el hilo de atrás. La herrera plantó a la Hermandad y se dejó el martillo."
     },
     {
       "nombre": "Pimpo el Erudito",
@@ -55,7 +55,7 @@
     {
       "nombre": "Hilda Yunquefuerte",
       "rol": "PNJ",
-      "quien": "Herrera enana contratada por la Hermandad para forjar cadenas. Al saber que eran para la dragona se marchó; arregla su trineo al pie de la peña del suroeste.",
+      "quien": "Herrera enana contratada por la Hermandad para forjar los anclajes de una cadena a una nave. Al saber que la cadena era la de la dragona se marchó; arregla su trineo al pie de la peña del suroeste.",
       "como_interpretarlo": "Seca y desconfiada; se ablanda con las historias sinceras.",
       "que_sabe": "La paga se izaba a lo alto de la peña. Una arquera venía siguiendo su trineo."
     },
@@ -180,11 +180,11 @@
       "icono": "skull"
     },
     "monedas-malditas": {
-      "texto": "Un héroe cogió el oro del tocón: −2 de vida máxima para siempre",
+      "texto": "Un héroe cogió el oro del tronco cortado: −2 de vida máxima para siempre",
       "icono": "coins"
     },
     "sabe-cebo": {
-      "texto": "El jabalí les avisó: el cajón del prado es una trampa por delante",
+      "texto": "El jabalí les avisó: cortando el hilo de atrás, el cajón del prado no hace daño",
       "icono": "eye"
     },
     "hilda-libre": {
@@ -200,27 +200,27 @@
     "valle": {
       "opciones": [
         {
-          "opcion": "Vamos a las manchas moradas de la orilla norte",
-          "lectura": "Ir a las manchas moradas de la orilla norte.",
+          "opcion": "Vamos al norte, a ver las manchas moradas de la nieve, junto al riachuelo",
+          "lectura": "Ir al norte, a ver las manchas moradas de la nieve, junto al riachuelo.",
           "va_a": "hongos-morados",
           "salvo": [
             "hongos-morados"
           ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-a-las-manchas-moradas-de-la-orilla-norte.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-norte-a-ver-las-manchas-moradas-de-la-nieve-junto-al-riachuelo.mp3"
         },
         {
-          "opcion": "Vamos al destello azul, tras el acantilado curvo",
-          "lectura": "Ir al destello azul, tras el acantilado curvo.",
+          "opcion": "Vamos al centro del valle, a ver qué destella tras el acantilado curvo",
+          "lectura": "Ir al centro del valle, a ver qué destella tras el acantilado curvo.",
           "va_a": "cristal",
           "nota": "Enigma opcional.",
           "salvo": [
             "cristal"
           ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-destello-azul-tras-el-acantilado-curvo.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-centro-del-valle-a-ver-que-destella-tras-el-acantilado-curvo.mp3"
         },
         {
-          "opcion": "Volvemos al cristal a probar las runas",
-          "lectura": "Volver al cristal a probar las runas.",
+          "opcion": "Volvemos al cristal azul a resolver sus runas y sacar las dos monedas",
+          "lectura": "Volver al cristal azul a resolver sus runas y sacar las dos monedas.",
           "va_a": "cristal-runas",
           "si": [
             "cristal"
@@ -228,21 +228,22 @@
           "salvo": [
             "cristal-runas"
           ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-cristal-a-probar-las-runas.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-cristal-azul-a-resolver-sus-runas-y-sacar-las-dos-monedas.mp3",
+          "nota": "El enigma (Hitori), opcional."
         },
         {
-          "opcion": "Vamos al paso estrecho del sur, donde algo chapotea",
-          "lectura": "Ir al paso estrecho del sur, donde algo chapotea.",
+          "opcion": "Bajamos al sur, camino de la salida, por el paso donde algo grande chapotea",
+          "lectura": "Bajar al sur, camino de la salida, por el paso donde algo grande chapotea.",
           "va_a": "paquidermo",
           "nota": "Combate: el guardián cierra el paso al sur.",
           "salvo": [
             "paquidermo"
           ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-paso-estrecho-del-sur-donde-algo-chapotea.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-bajar-al-sur-camino-de-la-salida-por-el-paso-donde-algo-grande-chapotea.mp3"
         },
         {
-          "opcion": "Vamos a las manchas rojas junto al agua",
-          "lectura": "Ir a las manchas rojas junto al agua.",
+          "opcion": "Vamos a ver las manchas rojas, al sur, en la orilla este del riachuelo",
+          "lectura": "Ir a ver las manchas rojas, al sur, en la orilla este del riachuelo.",
           "va_a": "hongos-rojos",
           "si": [
             "paquidermo"
@@ -250,11 +251,11 @@
           "salvo": [
             "hongos-rojos"
           ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-a-las-manchas-rojas-junto-al-agua.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-ir-a-ver-las-manchas-rojas-al-sur-en-la-orilla-este-del-riachuelo.mp3"
         },
         {
-          "opcion": "Vamos al llano del suroeste",
-          "lectura": "Ir al llano del suroeste.",
+          "opcion": "Vamos al llano del suroeste, donde asoma de la nieve el mango de una herramienta",
+          "lectura": "Ir al llano del suroeste, donde asoma de la nieve el mango de una herramienta.",
           "va_a": "pala",
           "si": [
             "paquidermo"
@@ -262,11 +263,11 @@
           "salvo": [
             "pala"
           ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-llano-del-suroeste.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-llano-del-suroeste-donde-asoma-de-la-nieve-el-mango-de-una-herramienta.mp3"
         },
         {
-          "opcion": "Volvemos a la pala y cavamos",
-          "lectura": "Volver a la pala y cavar.",
+          "opcion": "Volvemos al llano del suroeste a cavar junto a la pala",
+          "lectura": "Volver al llano del suroeste a cavar junto a la pala.",
           "va_a": "cofre",
           "nota": "Cofre enterrado de nivel III.",
           "si": [
@@ -277,11 +278,11 @@
           ],
           "x": 14,
           "y": 87,
-          "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-la-pala-y-cavar.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-llano-del-suroeste-a-cavar-junto-a-la-pala.mp3"
         },
         {
-          "opcion": "Entramos en el paso entre los acantilados, rumbo a la salida",
-          "lectura": "Entrar en el paso entre los acantilados, rumbo a la salida.",
+          "opcion": "Tomamos el paso del este, entre las dos paredes de roca, camino de la salida",
+          "lectura": "Tomar el paso del este, entre las dos paredes de roca, camino de la salida.",
           "va_a": "este",
           "nota": "Combate obligatorio para llegar a la salida.",
           "si": [
@@ -290,11 +291,11 @@
           "salvo": [
             "este"
           ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-entrar-en-el-paso-entre-los-acantilados-rumbo-a-la-salida.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-tomar-el-paso-del-este-entre-las-dos-paredes-de-roca-camino-de-la-salida.mp3"
         },
         {
-          "opcion": "Vamos al rincón entre las peñas del sudeste",
-          "lectura": "Ir al rincón entre las peñas del sudeste.",
+          "opcion": "Vamos al rincón del sudeste, donde se ve un bulto largo envuelto en tela",
+          "lectura": "Ir al rincón del sudeste, donde se ve un bulto largo envuelto en tela.",
           "va_a": "cuerpo",
           "si": [
             "paso-libre"
@@ -302,11 +303,63 @@
           "salvo": [
             "cuerpo"
           ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-rincon-entre-las-penas-del-sudeste.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-rincon-del-sudeste-donde-se-ve-un-bulto-largo-envuelto-en-tela.mp3"
         },
         {
-          "opcion": "Vamos hacia la salida",
-          "lectura": "Ir hacia la salida.",
+          "opcion": "Volvemos a los hongos morados del norte y ahora sí los probamos",
+          "lectura": "Volver a los hongos morados del norte y probarlos.",
+          "va_a": "morados-comidos",
+          "nota": "Cada héroe que coma pierde 2 de vida.",
+          "si": [
+            "hongos-morados"
+          ],
+          "salvo": [
+            "morados-comidos"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-los-hongos-morados-del-norte-y-probarlos.mp3"
+        },
+        {
+          "opcion": "Volvemos a los hongos rojos del sur y ahora sí los probamos",
+          "lectura": "Volver a los hongos rojos del sur y probarlos.",
+          "va_a": "rojos-comidos",
+          "nota": "Cada héroe que coma recupera 2 de vida.",
+          "si": [
+            "hongos-rojos"
+          ],
+          "salvo": [
+            "rojos-comidos"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-los-hongos-rojos-del-sur-y-probarlos.mp3"
+        },
+        {
+          "opcion": "Volvemos al rincón del sudeste a abrir las sábanas del bulto",
+          "lectura": "Volver al rincón del sudeste a abrir las sábanas del bulto.",
+          "va_a": "cuerpo-abierto",
+          "nota": "Dentro hay una espada maldita.",
+          "si": [
+            "cuerpo"
+          ],
+          "salvo": [
+            "cuerpo-abierto"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-rincon-del-sudeste-a-abrir-las-sabanas-del-bulto.mp3"
+        },
+        {
+          "opcion": "Volvemos al rincón del sudeste a coger la espada maldita",
+          "lectura": "Volver al rincón del sudeste a coger la espada maldita.",
+          "va_a": "espada-tomada",
+          "nota": "Espada corta para quien la tome; −2 de vida máxima permanente.",
+          "si": [
+            "cuerpo-abierto"
+          ],
+          "salvo": [
+            "espada-tomada"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-rincon-del-sudeste-a-coger-la-espada-maldita.mp3"
+        },
+        {
+          "opcion": "Seguimos por el camino hasta la salida del valle, al este",
+          "lectura": "Seguir por el camino hasta la salida del valle, al este.",
           "va_a": "salida",
           "nota": "Último combate.",
           "si": [
@@ -315,17 +368,17 @@
           "salvo": [
             "salida"
           ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-hacia-la-salida.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-seguir-por-el-camino-hasta-la-salida-del-valle-al-este.mp3"
         },
         {
-          "opcion": "Salimos del valle",
-          "lectura": "Salir del valle.",
+          "opcion": "Damos por terminada la exploración: salimos del valle y volvemos a la taberna",
+          "lectura": "Dar por terminada la exploración, salir del valle y volver a la taberna.",
           "va_a": "fin",
-          "nota": "Fin del capítulo.",
+          "nota": "Fin del capítulo: lo que no hayan mirado se queda atrás.",
           "si": [
             "salida"
           ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-salir-del-valle.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-dar-por-terminada-la-exploracion-salir-del-valle-y-volver-a-la-taberna.mp3"
         }
       ]
     }
@@ -336,7 +389,7 @@
       "lugar": "Prado de la entrada, al oeste",
       "x": 9,
       "y": 31,
-      "narracion": "Al alba salís de la taberna, donde Tormund se queda reponiéndose, con el trozo de hielo del faro envuelto en su manta. Tras medio día de camino entráis por el oeste en el valle que marca el mapa de la Hermandad. Apenas habéis dado los primeros pasos por el prado nevado cuando cruje la nieve sobre vuestras cabezas. Del acantilado del sur saltan dos figuras: un guerrero de armadura negra, con un hacha de doble filo, y un enano de barba gris con una maza enorme. Caen en medio del grupo. No os da tiempo ni a desenvainar.",
+      "narracion": "Al alba, con el trozo de hielo del faro envuelto en una manta, salís de la taberna, donde Tormund se queda reponiéndose. Tras medio día de camino entráis por el oeste en el valle que marca el mapa de la Hermandad. Apenas habéis dado los primeros pasos por el prado nevado cuando cruje la nieve sobre vuestras cabezas. Del acantilado del sur saltan dos figuras: un guerrero de armadura negra, con un hacha de doble filo, y un enano de barba gris con una maza enorme. Caen en medio del grupo. No os da tiempo ni a desenvainar.",
       "master": "Empieza con un combate por sorpresa: no pueden reaccionar. Objetivo obligatorio: cruzar el valle de la entrada (oeste) a la salida (este); todo lo demás es opcional.",
       "audio": "narraciones/el-aliento-helado-3-escena-llegada.mp3",
       "combate": {
@@ -347,7 +400,7 @@
         "nota": "Sorpresa total: las dos bestias actúan primero.",
         "despliegue": "Los dos saltan desde el acantilado del sur y caen en medio del grupo, en el prado de la entrada."
       },
-      "despues": "El guerrero de armadura negra cae en la nieve y el enano suelta su maza. Ambos llevan al cuello un broche con la calavera con cuernos: son centinelas de la Hermandad. Antes de quedarse sin aliento, el enano se ríe: «Llegáis tarde. La nave del amo viene a cargar mañana al anochecer, al otro lado del valle». Ahora sabéis que tenéis poco tiempo. El prado queda en silencio. Delante, el riachuelo se puede cruzar caminando. Al otro lado, arriba, junto a la orilla, unas manchas moradas asoman en la nieve. Más abajo, tras un acantilado curvo, destella algo azul: el cristal que marca el mapa. Hacia el sur, donde las orillas se estrechan, se oye algo grande chapoteando.",
+      "despues": "El guerrero de armadura negra cae en la nieve y el enano suelta su maza. Ambos llevan al cuello un broche con la calavera con cuernos: son centinelas de la Hermandad. Antes de quedarse sin aliento, el enano se ríe: «Llegáis tarde. La nave del amo viene a cargar mañana al anochecer, al otro lado del valle». Ahora sabéis que tenéis poco tiempo. El prado queda en silencio. Según el mapa de la Hermandad, la salida del valle está al este, y para llegar a ella hay que bajar hacia el sur. Pero justo por ahí, donde las orillas del riachuelo se estrechan, algo grande chapotea. Sin pelear podéis cruzar el agua hacia el norte, donde unas manchas moradas asoman en la nieve, o hacia el centro, donde algo azul destella tras un acantilado curvo, justo donde el mapa dibuja un cristal.",
       "opciones": [
         {
           "comunes": "valle"
@@ -370,7 +423,7 @@
         "nota": "Combate en el paso, entre la orilla y el agua.",
         "despliegue": "El Paquidermo dentro del riachuelo; los héroes llegan desde el norte."
       },
-      "despues": "El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, junto a la orilla, se ven unas manchas rojas; al suroeste se extiende un llano de nieve. A un lado y otro del agua se abre la nieve del sur del valle, y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida.",
+      "despues": "El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle.",
       "pregunta": "¿Hacia dónde vais?",
       "opciones": [
         {
@@ -391,11 +444,11 @@
       "pregunta": "¿Qué hacéis?",
       "opciones": [
         {
-          "opcion": "Los probamos",
-          "lectura": "Probar los hongos.",
+          "opcion": "Probamos los hongos morados (cada uno decide si come)",
+          "lectura": "Probar los hongos morados. Cada uno decide si come.",
           "va_a": "morados-comidos",
           "nota": "Cada héroe que coma pierde 2 de vida.",
-          "audio": "narraciones/el-aliento-helado-3-opcion-probar-los-hongos.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-probar-los-hongos-morados-cada-uno-decide-si-come.mp3"
         },
         {
           "comunes": "valle"
@@ -430,11 +483,11 @@
       "pregunta": "¿Qué hacéis?",
       "opciones": [
         {
-          "opcion": "Intentamos leer las runas",
-          "lectura": "Intentar leer las runas.",
+          "opcion": "Intentamos resolver las runas para sacar las dos monedas",
+          "lectura": "Intentar resolver las runas para sacar las dos monedas.",
           "va_a": "cristal-runas",
           "nota": "El enigma (Hitori), opcional.",
-          "audio": "narraciones/el-aliento-helado-3-opcion-intentar-leer-las-runas.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-intentar-resolver-las-runas-para-sacar-las-dos-monedas.mp3"
         },
         {
           "comunes": "valle"
@@ -528,11 +581,11 @@
       "pregunta": "¿Qué hacéis?",
       "opciones": [
         {
-          "opcion": "Los probamos",
-          "lectura": "Probar los hongos.",
+          "opcion": "Probamos los hongos rojos (cada uno decide si come)",
+          "lectura": "Probar los hongos rojos. Cada uno decide si come.",
           "va_a": "rojos-comidos",
           "nota": "Cada héroe que coma recupera 2 de vida.",
-          "audio": "narraciones/el-aliento-helado-3-opcion-probar-los-hongos.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-probar-los-hongos-rojos-cada-uno-decide-si-come.mp3"
         },
         {
           "comunes": "valle"
@@ -566,11 +619,11 @@
       "pregunta": "¿Qué hacéis?",
       "opciones": [
         {
-          "opcion": "Cavamos donde la tierra está removida",
-          "lectura": "Cavar donde la tierra está removida.",
+          "opcion": "Cogemos la pala y cavamos en el bulto de nieve",
+          "lectura": "Coger la pala y cavar en el bulto de nieve.",
           "va_a": "cofre",
           "nota": "Hay un cofre enterrado de nivel III.",
-          "audio": "narraciones/el-aliento-helado-3-opcion-cavar-donde-la-tierra-esta-removida.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-coger-la-pala-y-cavar-en-el-bulto-de-nieve.mp3"
         },
         {
           "comunes": "valle"
@@ -605,7 +658,7 @@
       "lugar": "Paso entre los acantilados del este",
       "x": 61,
       "y": 63,
-      "narracion": "Tomáis el camino del este, que se mete entre las paredes de roca. Es la única forma de llegar a la salida. No estáis solos: un hombre calvo de más de dos metros, sin camisa a pesar del frío, os espera con una maza en la mano. A su lado, otro enano de barba gris sostiene un escudo redondo. Los dos llevan el broche de la calavera con cuernos. El coloso suelta una carcajada y carga contra vosotros.",
+      "narracion": "Tomáis el camino del este, que se mete entre las paredes de roca. Es la única forma de llegar a la salida. No estáis solos: un gigante calvo, tan grande como el de la cocina del faro y también sin camisa a pesar del frío, os espera con una maza en la mano. A su lado, otro enano de barba gris sostiene un escudo redondo. Los dos llevan el broche de la calavera con cuernos. El coloso suelta una carcajada y carga contra vosotros.",
       "combate": {
         "enemigos": [
           "Coloso Calvo",
@@ -614,7 +667,7 @@
         "nota": "No hay forma de rodearlos: para salir del valle hay que vencerlos.",
         "despliegue": "Los dos enemigos en mitad del paso; los héroes llegan desde el oeste."
       },
-      "despues": "El coloso cae como un árbol talado y el enano rueda por la nieve. El paso entre los acantilados queda libre. La salida del valle está hacia el este, al pie de otra pared de roca. Antes de llegar, hacia el sudeste, el terreno se mete entre las peñas hasta un rincón apartado.",
+      "despues": "El coloso cae como un árbol talado y el enano rueda por la nieve. El paso entre los acantilados queda libre. La salida del valle está hacia el este, al pie de otra pared de roca. Antes de llegar, hacia el sudeste, entre las peñas se abre un rincón apartado donde se ve un bulto largo envuelto en tela.",
       "pregunta": "¿Hacia dónde vais?",
       "opciones": [
         {
@@ -638,10 +691,10 @@
       "pregunta": "¿Qué hacéis?",
       "opciones": [
         {
-          "opcion": "Las abrimos",
-          "lectura": "Abrir las sábanas.",
+          "opcion": "Cortamos las cuerdas y abrimos las sábanas para ver qué hay dentro",
+          "lectura": "Cortar las cuerdas y abrir las sábanas para ver qué hay dentro.",
           "va_a": "cuerpo-abierto",
-          "audio": "narraciones/el-aliento-helado-3-opcion-abrir-las-sabanas.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-cortar-las-cuerdas-y-abrir-las-sabanas-para-ver-que-hay-dentro.mp3"
         },
         {
           "comunes": "valle"
@@ -660,11 +713,11 @@
       "pregunta": "¿Qué hacéis?",
       "opciones": [
         {
-          "opcion": "Uno de nosotros la toma",
-          "lectura": "Tomar la espada.",
+          "opcion": "Uno de nosotros coge la espada, aunque esté maldita",
+          "lectura": "Que uno coja la espada, aunque esté maldita.",
           "va_a": "espada-tomada",
           "nota": "Espada corta para quien la tome; −2 de vida máxima permanente.",
-          "audio": "narraciones/el-aliento-helado-3-opcion-tomar-la-espada.mp3"
+          "audio": "narraciones/el-aliento-helado-3-opcion-que-uno-coja-la-espada-aunque-este-maldita.mp3"
         },
         {
           "comunes": "valle"
@@ -706,7 +759,7 @@
         "nota": "Emboscada: las dos bestias actúan primero.",
         "despliegue": "Los dos saltan desde el acantilado del norte y caen sobre el camino, entre los héroes y la salida."
       },
-      "despues": "La bruja calla para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada y una sola orden: «Que nadie cruce el valle antes de que la nave parta, mañana al anochecer». Nadie más os corta la salida del valle.",
+      "despues": "La bruja calla para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás.",
       "pregunta": "¿A dónde vais?",
       "opciones": [
         {
@@ -723,7 +776,7 @@
       "lugar": "Salida del este",
       "x": 96,
       "y": 61,
-      "narracion": "Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos, coméis, descansáis y se lo contáis todo a Tormund. Mañana, antes del anochecer, regresaréis, os meteréis en unos barriles vacíos y dejaréis que ellos mismos os suban a bordo.",
+      "narracion": "Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos, coméis, descansáis y se lo contáis todo a Tormund. El plan está claro: como la nave sube los barriles sin abrirlos, mañana antes del anochecer volveréis, os meteréis dentro de los vacíos y dejaréis que la propia Hermandad os suba a bordo.",
       "fin": true,
       "audio": "narraciones/el-aliento-helado-3-escena-fin.mp3"
     }
@@ -735,10 +788,10 @@
         "hongos-morados",
         "morados-comidos"
       ],
-      "opcion": "Vamos a ver el cajón de la calavera, al norte del prado",
-      "lectura": "Ir a ver el cajón de la calavera, al norte del prado.",
-      "emoji": "🪤",
-      "titulo": "El cajón del cebo",
+      "opcion": "Un cajón que huele a pan asoma de la nieve, al norte del prado: vamos a verlo",
+      "lectura": "Un cajón que huele a pan asoma de la nieve, al norte del prado: ir a verlo.",
+      "emoji": "🌶️",
+      "titulo": "La brasa del centinela",
       "x": 21,
       "y": 21,
       "inicio": "arcon",
@@ -746,93 +799,145 @@
         "arcon": {
           "titulo": "El cajón del cebo",
           "lugar": "Norte del prado, junto a la orilla oeste",
-          "narracion": "Os acercáis al cajón. Es de los que la Hermandad manda cargar hacia la nave, pero este lo han dejado bien a la vista de quien vigile desde el acantilado del sur. Por la rendija asoma un brillo de oro y huele a pan. Desde aquí, un surco ancho se aleja por la nieve, como si hubieran arrastrado algo muy pesado.",
-          "master": "Es el cebo de los centinelas para cazar porteadores. No es un cofre del mapa y no da monedas. No lo digáis. Si ya hablaron con el jabalí, sale la forma segura de abrirlo.",
+          "narracion": "Os acercáis al cajón. Es de los que la Hermandad manda cargar hacia la nave, y huele a pan, pero alrededor no hay una sola huella: nadie ha vuelto a por él. Sobre la tapa descansan un pimiento rojo como una brasa y una tablilla: «Solo un centinela de la Hermandad aguanta la brasa. Los demás, que no toquen la paga». Debajo se adivina un doble fondo.",
+          "master": "Es la prueba de los centinelas. No es un cofre del mapa. Quien salga come picante y aguanta 1 minuto sin beber: 1 comida y 2 monedas; si bebe antes, salta la trampa (−2 de vida). Si el jabalí les avisó, pueden cortar antes el hilo. Antes de jugar: preguntad por alergias o problemas de estómago, dejad claro que quien salga puede negarse y tened agua o leche a mano.",
           "pregunta": "¿Qué hacéis con el cajón?",
           "opciones": [
             {
-              "opcion": "Hacemos caso al jabalí y lo abrimos por detrás, sin tocar el frente",
-              "lectura": "Hacer caso al jabalí y abrirlo por detrás, sin tocar el frente.",
-              "va_a": "desarmado",
+              "opcion": "Cortamos primero el hilo de atrás, como avisó el jabalí, y después aceptamos el reto",
+              "lectura": "Cortar primero el hilo de atrás, como avisó el jabalí, y después aceptar el reto.",
+              "va_a": "brasa-segura",
+              "nota": "Sin riesgo de daño.",
               "si": [
                 "sabe-cebo"
               ],
-              "audio": "narraciones/el-aliento-helado-3-opcion-hacer-caso-al-jabali-y-abrirlo-por-detras-sin-tocar-el-frente.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-cortar-primero-el-hilo-de-atras-como-aviso-el-jabali-y-despues-aceptar-el-reto.mp3"
             },
             {
-              "opcion": "Levantamos la tapa de golpe",
-              "lectura": "Levantar la tapa de golpe.",
-              "va_a": "golpe",
-              "audio": "narraciones/el-aliento-helado-3-opcion-levantar-la-tapa-de-golpe.mp3"
-            },
-            {
-              "opcion": "Uno de nosotros lo examina bien antes de abrirlo",
-              "lectura": "Examinar bien el cajón antes de abrirlo.",
-              "va_a": "examen",
-              "nota": "Tirada d20 de quien lo examine.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-examinar-bien-el-cajon-antes-de-abrirlo.mp3"
+              "opcion": "Aceptamos el reto: que el dado elija quién se come el pimiento rojo",
+              "lectura": "Aceptar el reto: que el dado elija quién se come el pimiento rojo.",
+              "va_a": "brasa",
+              "nota": "Si bebe antes de 1 minuto, −2 de vida.",
+              "salvo": [
+                "sabe-cebo"
+              ],
+              "audio": "narraciones/el-aliento-helado-3-opcion-aceptar-el-reto-que-el-dado-elija-quien-se-come-el-pimiento-rojo.mp3"
             },
             {
               "opcion": "Lo dejamos donde está y nos apartamos",
-              "lectura": "Dejar el cajón donde está y apartarse.",
+              "lectura": "Dejarlo donde está y apartarse.",
               "va_a": "fuera",
-              "audio": "narraciones/el-aliento-helado-3-opcion-dejar-el-cajon-donde-esta-y-apartarse.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejarlo-donde-esta-y-apartarse.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-arcon-arcon.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis-con-el-cajon.mp3"
         },
-        "examen": {
-          "titulo": "Con mucho tiento",
+        "brasa": {
+          "titulo": "Un minuto sin beber",
           "lugar": "Norte del prado, junto a la orilla oeste",
-          "narracion": "Uno se arrodilla en la nieve y acerca la cara a la rendija sin rozar la madera. Pasa un dedo por las juntas, sopla la escarcha de las bisagras y mira por debajo, mientras los demás contienen la respiración a unos pasos.",
-          "master": "Tirada d20: 11 o más descubre el resorte; 10 o menos lo dispara.",
-          "pregunta": "¿Cuánto saca quien lo examina?",
+          "narracion": "El dado señala a uno de vosotros. Coge el pimiento, mira a los demás y se lo lleva a la boca. La tablilla lo deja claro: tiene que aguantar un minuto entero sin beber, mientras los demás cuentan. Debajo de la tapa algo cruje, tenso. Todavía puede negarse.",
+          "master": "Numerad a los jugadores y tirad un dado: a quien salga come de verdad algo picante. Si bebe antes, pierde 2 de vida. Antes de jugar: preguntad por alergias o problemas de estómago, dejad claro que quien salga puede negarse y tened agua o leche a mano.",
+          "pregunta": "¿Cómo acaba la prueba?",
           "opciones": [
             {
-              "opcion": "Sacamos 11 o más",
-              "lectura": "Sacar once o más.",
-              "va_a": "desarmado",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-once-o-mas.mp3"
+              "opcion": "Aguanta un minuto entero sin beber",
+              "lectura": "Aguantar un minuto entero sin beber.",
+              "va_a": "premio",
+              "nota": "1 comida y 2 monedas.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-aguantar-un-minuto-entero-sin-beber.mp3"
             },
             {
-              "opcion": "Sacamos 10 o menos",
-              "lectura": "Sacar diez o menos.",
+              "opcion": "Bebe antes de que pase el minuto",
+              "lectura": "Beber antes de que pase el minuto.",
               "va_a": "golpe",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-diez-o-menos.mp3"
+              "nota": "Pierde 2 de vida.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-beber-antes-de-que-pase-el-minuto.mp3"
+            },
+            {
+              "opcion": "Prefiere no probarlo: nos apartamos del cajón",
+              "lectura": "Preferir no probarlo y apartarse del cajón.",
+              "va_a": "fuera",
+              "nota": "Sin castigo.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-preferir-no-probarlo-y-apartarse-del-cajon.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-3-escena-arcon-examen.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-cuanto-saca-quien-lo-examina.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-arcon-brasa.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-como-acaba-la-prueba.mp3"
         },
-        "desarmado": {
-          "titulo": "El resorte",
+        "brasa-segura": {
+          "titulo": "Un minuto sin beber",
           "lugar": "Norte del prado, junto a la orilla oeste",
-          "narracion": "Ahí está: un hilo fino que va de la tapa a un resorte cargado de agujas de hielo. Lo cortáis con cuidado y abrís. El oro eran piedras pintadas de amarillo. Lo único de verdad es un pan envuelto en un trapo, olvidado por quien montó la trampa. Menos da una piedra.",
-          "master": "Ganan 1 comida (Panes, cura 2). Ninguna moneda.",
+          "narracion": "Detrás del cajón está el hilo del que hablaba el jabalí: lo cortáis, y algo afloja dentro. Después el dado señala a uno de vosotros, que coge el pimiento y se lo lleva a la boca. Para que ceda el doble fondo tiene que aguantar un minuto entero sin beber. Todavía puede negarse.",
+          "master": "Numerad a los jugadores y tirad un dado: a quien salga come de verdad algo picante. Con el hilo cortado, beber no hace daño: solo se pierde el premio. Antes de jugar: preguntad por alergias o problemas de estómago, dejad claro que quien salga puede negarse y tened agua o leche a mano.",
+          "pregunta": "¿Cómo acaba la prueba?",
+          "opciones": [
+            {
+              "opcion": "Aguanta un minuto entero sin beber",
+              "lectura": "Aguantar un minuto entero sin beber.",
+              "va_a": "premio",
+              "nota": "1 comida y 2 monedas.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-aguantar-un-minuto-entero-sin-beber.mp3"
+            },
+            {
+              "opcion": "Bebe antes de que pase el minuto",
+              "lectura": "Beber antes de que pase el minuto.",
+              "va_a": "seco",
+              "nota": "Sin premio y sin daño.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-beber-antes-de-que-pase-el-minuto.mp3"
+            },
+            {
+              "opcion": "Prefiere no probarlo: nos apartamos del cajón",
+              "lectura": "Preferir no probarlo y apartarse del cajón.",
+              "va_a": "fuera",
+              "nota": "Sin castigo.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-preferir-no-probarlo-y-apartarse-del-cajon.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-3-escena-arcon-brasa-segura.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-como-acaba-la-prueba.mp3"
+        },
+        "premio": {
+          "titulo": "El doble fondo",
+          "lugar": "Norte del prado, junto a la orilla oeste",
+          "narracion": "Pasa el minuto. Con la boca ardiendo y las lágrimas heladas en las mejillas, se oye un clic: el doble fondo se levanta. Dentro hay un pan envuelto en un trapo y dos monedas de la paga de los centinelas. Ahora sí, que alguien le pase la cantimplora.",
+          "master": "Ganan 1 comida (Panes, cura 2) y 2 monedas (al que menos tiene).",
+          "monedas": 2,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-arcon-desarmado.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-arcon-premio.mp3"
         },
         "golpe": {
           "titulo": "¡Chas!",
           "lugar": "Norte del prado, junto a la orilla oeste",
-          "narracion": "Salta un resorte y una rociada de agujas de hielo sale disparada de la tapa. Quien la tenía más cerca grita y cae sentado en la nieve. Cuando os asomáis, el oro resulta ser un puñado de piedras pintadas de amarillo. Desde alguna parte, el viento parece reírse de vosotros.",
-          "master": "Quien abrió o examinó el arcón pierde 3 de vida. No hay nada que ganar.",
+          "narracion": "En cuanto la cantimplora toca sus labios, salta un resorte y una rociada de agujas de hielo sale disparada de la tapa. Quien probaba la brasa cae sentado en la nieve, tosiendo y arañado. El cajón vuelve a cerrarse con un golpe seco.",
+          "master": "Quien probó el pimiento pierde 2 de vida. Sin premio.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-3-escena-arcon-golpe.mp3"
+        },
+        "seco": {
+          "titulo": "Sin agujas y sin pan",
+          "lugar": "Norte del prado, junto a la orilla oeste",
+          "narracion": "Bebe a grandes tragos, con la cara del color del pimiento. El doble fondo no se mueve, y las agujas, con el hilo cortado, tampoco. El cajón se queda cerrado, y su pan, dentro.",
+          "master": "Sin daño y sin premio.",
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-3-escena-arcon-seco.mp3"
         },
         "fuera": {
           "titulo": "Mejor no",
           "lugar": "Norte del prado, junto a la orilla oeste",
-          "narracion": "Os miráis, miráis el cajón y decidís que la Hermandad no regala oro. Retrocedéis sin perderlo de vista y lo dejáis entornado bajo la pared de roca. Si es un descuido, que lo disfrute otro; si no lo es, seguirá ahí cuando queráis comprobarlo.",
+          "narracion": "Os miráis, miráis el pimiento y decidís que la Hermandad no regala nada. Os apartáis y dejáis el cajón bajo la pared de roca, con su tablilla y su brasa encima. Seguirá ahí cuando queráis comprobar quién de vosotros aguanta más.",
           "vuelve": true,
           "repetible": true,
           "audio": "narraciones/el-aliento-helado-3-escena-arcon-fuera.mp3"
         }
       },
-      "gancho": "En el norte del prado, bajo la pared de roca, asoma de la nieve un cajón con la calavera con cuernos. La tapa está entornada y dentro brilla algo amarillo.",
-      "audio": "narraciones/el-aliento-helado-3-opcion-ir-a-ver-el-cajon-de-la-calavera-al-norte-del-prado.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-3-gancho-arcon-614c65f4.mp3"
+      "audio": "narraciones/el-aliento-helado-3-opcion-un-cajon-que-huele-a-pan-asoma-de-la-nieve-al-norte-del-prado-ir-a-verlo.mp3",
+      "resumen": "Reto en la mesa: quien salga come picante y aguanta 1 minuto sin beber (1 comida y 2 monedas). Si bebe antes, −2 de vida, salvo que corten el hilo que avisó el jabalí.",
+      "vuelta": {
+        "opcion": "Volvemos al cajón de la calavera, al norte del prado",
+        "lectura": "Volver al cajón de la calavera, al norte del prado.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-cajon-de-la-calavera-al-norte-del-prado.mp3"
+      }
     },
     "campamento": {
       "en": [
@@ -841,10 +946,10 @@
         "pala",
         "cofre"
       ],
-      "opcion": "Trepamos al campamento de los centinelas, de donde llegan los mazazos",
-      "lectura": "Trepar al campamento de los centinelas, de donde llegan los mazazos.",
+      "opcion": "Suenan mazazos en lo alto del acantilado del oeste: trepamos a ver quién es",
+      "lectura": "Suenan mazazos en lo alto del acantilado del oeste: trepar a ver quién es.",
       "emoji": "🛢️",
-      "titulo": "El porteador sin paga",
+      "titulo": "El cargador sin paga",
       "x": 13,
       "y": 52,
       "inicio": "saqueo",
@@ -852,19 +957,19 @@
         "saqueo": {
           "titulo": "El jabalí que ajusta cuentas",
           "lugar": "Campamento de los centinelas",
-          "narracion": "Trepáis hacia el estruendo. Arriba acampaban los centinelas, y un jabalí enorme con armadura de cuero está volcando sus barriles a mazazos. «¡Tres lunas cargando para la Hermandad y ni una moneda!». Al veros, agacha la cabeza y escarba la nieve. Solo se fía de quien habla como en su casa.",
-          "master": "Gruñón fue porteador a sueldo de la Hermandad y no le pagaron. Si le convencen, reparte la paga, les da el martillo que se trajo de la fragua y avisa del cajón del prado. Si alguien en la mesa dice «cerdo», embiste: 4 de daño que la armadura no reduce.",
+          "narracion": "Trepáis hacia el estruendo. Arriba acampaban los centinelas, y un jabalí enorme con armadura de cuero está volcando sus barriles a mazazos. «¡Tres lunas cargando para la Hermandad y ni una moneda! ¡Y al último que me llamó como a los que se revuelcan en el corral lo mandé volando acantilado abajo!». Al veros, agacha la cabeza y escarba la nieve. Entre mazazo y mazazo resopla y gruñe: da la impresión de que solo escucha a quien le habla igual, a gruñidos.",
+          "master": "Gruñón fue cargador a sueldo de la Hermandad y no le pagaron. Si le convencen, reparte la paga, les da el martillo que se trajo de la fragua y avisa del cajón del prado. Ya ha avisado a voces de que no soporta que lo llamen como a un animal de corral: si alguien en la mesa dice «cerdo», embiste: 4 de daño que la armadura no reduce.",
           "pnj": [
             "grunon-el-jabali"
           ],
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Le saludamos a su manera, gruñendo",
-              "lectura": "Saludarlo a su manera, gruñendo.",
+              "opcion": "Le saludamos a gruñidos, como habla él",
+              "lectura": "Saludarlo a gruñidos, como habla él.",
               "va_a": "grunido",
               "nota": "Un jugador tiene que gruñir de verdad.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-saludarlo-a-su-manera-grunendo.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-saludarlo-a-grunidos-como-habla-el.mp3"
             },
             {
               "opcion": "Le ofrecemos algo de comer para que se calme",
@@ -874,16 +979,16 @@
               "audio": "narraciones/el-aliento-helado-3-opcion-ofrecerle-algo-de-comer-para-que-se-calme.mp3"
             },
             {
-              "opcion": "Rebuscamos en los barriles a su espalda",
-              "lectura": "Rebuscar en los barriles a su espalda.",
+              "opcion": "Aprovechamos que está de espaldas para registrar los barriles en busca de monedas",
+              "lectura": "Aprovechar que está de espaldas para registrar los barriles en busca de monedas.",
               "va_a": "robo",
-              "audio": "narraciones/el-aliento-helado-3-opcion-rebuscar-en-los-barriles-a-su-espalda.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-aprovechar-que-esta-de-espaldas-para-registrar-los-barriles-en-busca-de-monedas.mp3"
             },
             {
-              "opcion": "Bajamos y le dejamos desahogarse",
-              "lectura": "Bajar y dejarlo desahogarse.",
+              "opcion": "Bajamos sin decirle nada y ya volveremos cuando se calme",
+              "lectura": "Bajar sin decirle nada y volver cuando se calme.",
               "va_a": "bajar",
-              "audio": "narraciones/el-aliento-helado-3-opcion-bajar-y-dejarlo-desahogarse.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-bajar-sin-decirle-nada-y-volver-cuando-se-calme.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-campamento-saqueo.mp3",
@@ -930,10 +1035,10 @@
               "audio": "narraciones/el-aliento-helado-3-opcion-ofrecerle-algo-de-comer-para-que-se-calme.mp3"
             },
             {
-              "opcion": "Bajamos antes de que repita",
-              "lectura": "Bajar antes de que repita.",
+              "opcion": "Nos vamos antes de que vuelva a embestir y no volvemos",
+              "lectura": "Marcharse antes de que vuelva a embestir y no volver.",
               "va_a": "huida",
-              "audio": "narraciones/el-aliento-helado-3-opcion-bajar-antes-de-que-repita.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-marcharse-antes-de-que-vuelva-a-embestir-y-no-volver.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-campamento-ofendido.mp3",
@@ -942,7 +1047,7 @@
         "huida": {
           "titulo": "Retirada",
           "lugar": "Campamento de los centinelas",
-          "narracion": "Os dejáis caer por las rocas sin mirar atrás. Arriba, el jabalí sigue repartiendo mazazos entre sus barriles y os pregunta a gritos si pensáis volver. Con los huesos doloridos, ninguno tiene ganas de contestarle.",
+          "narracion": "Os dejáis caer por las rocas sin mirar atrás. Arriba, el jabalí sigue repartiendo mazazos entre sus barriles y os grita que no se os ocurra volver a asomar la cabeza. Con los huesos doloridos, ninguno tiene ganas de llevarle la contraria.",
           "master": "No ganan nada.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-3-escena-campamento-huida.mp3"
@@ -965,7 +1070,7 @@
         "reparto": {
           "titulo": "Reparto entre colegas",
           "lugar": "Campamento de los centinelas",
-          "narracion": "«A mí me cazaron el hambre con un cajón en el prado: ni lo toquéis por delante». Vuelca el barril del pescado, saca la paga de los centinelas y os pasa vuestra parte. Después os tiende un martillo pequeño. «Es de la herrera. Se plantó y se largó sin él. Devolvédselo».",
+          "narracion": "«Ojo con el cajón del prado: es una trampa, y casi caigo yo del hambre. Si os da por probar lo rojo, cortad antes el hilo de atrás». Vuelca el barril del pescado, saca la paga de los centinelas y os pasa vuestra parte. Después os tiende un martillo pequeño. «Es de una herrera enana que plantó a la Hermandad y se largó sin él, hacia el suroeste. Si os la cruzáis, devolvédselo».",
           "master": "Ganan 4 monedas (al que menos tiene) y el martillo de Hilda.",
           "monedas": 4,
           "marca": [
@@ -993,9 +1098,13 @@
           "audio": "narraciones/el-aliento-helado-3-escena-campamento-bajar.mp3"
         }
       },
-      "gancho": "En lo alto del acantilado desde el que saltaron los centinelas, alguien parte barriles a mazazos y reclama a voces una paga que le deben.",
-      "audio": "narraciones/el-aliento-helado-3-opcion-trepar-al-campamento-de-los-centinelas-de-donde-llegan-los-mazazos.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-3-gancho-campamento-5e0d739e.mp3"
+      "audio": "narraciones/el-aliento-helado-3-opcion-suenan-mazazos-en-lo-alto-del-acantilado-del-oeste-trepar-a-ver-quien-es.mp3",
+      "resumen": "Jabalí furioso sin su paga: gruñirle o darle comida. Da 4 monedas y el martillo de la herrera; robarle da 2 y cuesta vida. Decir «cerdo» lo enfurece.",
+      "vuelta": {
+        "opcion": "Volvemos a lo alto del acantilado del oeste, de donde llegaban los mazazos",
+        "lectura": "Volver a lo alto del acantilado del oeste, de donde llegaban los mazazos.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-lo-alto-del-acantilado-del-oeste-de-donde-llegaban-los-mazazos.mp3"
+      }
     },
     "goblin": {
       "en": [
@@ -1006,8 +1115,8 @@
         "cristal-resuelto",
         "cristal-fallado"
       ],
-      "opcion": "Vamos al este de los dos pinos, donde alguien se esconde",
-      "lectura": "Ir al este de los dos pinos, donde alguien se esconde.",
+      "opcion": "Alguien tose escondido más allá de los dos pinos: vamos a ver quién es",
+      "lectura": "Alguien tose escondido más allá de los dos pinos: ir a ver quién es.",
       "emoji": "🧠",
       "titulo": "El acertijo del goblin",
       "x": 68,
@@ -1016,8 +1125,8 @@
       "escenas": {
         "goblin": {
           "titulo": "El goblin escondido",
-          "lugar": "Hondonada al este de los dos pinos",
-          "narracion": "Pasados los dos pinos, entre dos paredes de roca, un goblin de anteojos tirita sentado en una mochila más alta que él. Vino a apuntar cómo carga la nave de hueso y lleva dos días sin atreverse a salir. «A los brutos de la Hermandad no se les ocurre pensar», susurra. «Resolved mi duda, me fiaré y os pagaré por decirme por dónde se sale».",
+          "lugar": "Zanja al este de los dos pinos",
+          "narracion": "Pasados los dos pinos, entre dos paredes de roca, un goblin de anteojos tirita sentado en una mochila más alta que él. Vino a apuntar cómo carga la nave de hueso y lleva dos días sin atreverse a salir. «A los brutos de la Hermandad no se les ocurre pensar», susurra. «Resolved mi acertijo y sabré que no sois como ellos. Entonces me fiaré, y os pagaré por decirme por dónde se sale de aquí».",
           "master": "Pimpo, cronista escondido. Si aciertan, se fía, paga 3 monedas por saber que el camino del oeste está despejado y cuenta lo que vio enterrar. Si fallan, solo habla si le dejan 1 moneda en prenda. No digáis lo que vio.",
           "pnj": [
             "pimpo-el-erudito"
@@ -1025,11 +1134,11 @@
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Aceptamos la prueba y escuchamos su duda",
-              "lectura": "Aceptar la prueba y escuchar su duda.",
+              "opcion": "Aceptamos la prueba y escuchamos su acertijo",
+              "lectura": "Aceptar la prueba y escuchar su acertijo.",
               "va_a": "duda",
               "nota": "Acertar: +3 monedas.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-aceptar-la-prueba-y-escuchar-su-duda.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-aceptar-la-prueba-y-escuchar-su-acertijo.mp3"
             },
             {
               "opcion": "Lo dejamos en su escondite y nos vamos",
@@ -1042,32 +1151,32 @@
           "audio": "narraciones/el-aliento-helado-3-escena-goblin-goblin.mp3"
         },
         "duda": {
-          "titulo": "La duda de Pimpo",
-          "lugar": "Hondonada al este de los dos pinos",
-          "narracion": "El goblin lame la punta de la pluma y lee despacio de su libro: «Cuantas más dais, más dejáis atrás. Os siguen a todas partes por la nieve y nunca os alcanzan. ¿Qué son?». Luego se cruza de brazos y empieza a contar copos en voz baja.",
-          "master": "Respuesta: las huellas (valen pisadas o pasos). El grupo solo puede contestar una vez.",
+          "titulo": "El acertijo de Pimpo",
+          "lugar": "Zanja al este de los dos pinos",
+          "narracion": "El goblin lame la punta de la pluma y lee despacio de su libro: «Tres días conté los cajones que subían a la nave. El segundo día subieron el doble que el primero. El tercero, tres más que el segundo. En total, veintitrés. ¿Cuántos subieron el primer día?». Luego se cruza de brazos y empieza a contar copos en voz baja.",
+          "master": "Respuesta: cuatro (4 + 8 + 11 = 23). El grupo solo puede contestar una vez; podéis repetir el audio.",
           "pregunta": "¿Habéis dado con la respuesta?",
           "opciones": [
             {
-              "opcion": "Sí, hemos acertado",
-              "lectura": "Sí, haber acertado.",
+              "opcion": "Hemos acertado",
+              "lectura": "Hemos acertado.",
               "va_a": "acierto",
-              "audio": "narraciones/el-aliento-helado-3-opcion-si-haber-acertado.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-hemos-acertado.mp3"
             },
             {
-              "opcion": "No, hemos fallado",
-              "lectura": "No, haber fallado.",
+              "opcion": "Hemos fallado",
+              "lectura": "Hemos fallado.",
               "va_a": "fallo",
-              "audio": "narraciones/el-aliento-helado-3-opcion-no-haber-fallado.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-hemos-fallado.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-goblin-duda.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-habeis-dado-con-la-respuesta.mp3"
         },
         "acierto": {
-          "titulo": "¡Las huellas!",
-          "lugar": "Hondonada al este de los dos pinos",
-          "narracion": "El goblin respira por primera vez en dos días. Le explicáis por dónde habéis entrado y os cuenta tres monedas en la mano. «Y hablando de huellas: las de la Hermandad iban hasta ese gran cuadrado de nieve, al este. Los vi meter una caja bajo las tablas de una cabaña y quemarla encima. Mañana vienen a recogerla».",
+          "titulo": "¡Cuatro!",
+          "lugar": "Zanja al este de los dos pinos",
+          "narracion": "El goblin repasa la cuenta con el dedo y respira por primera vez en dos días. Le explicáis por dónde habéis entrado y os cuenta tres monedas en la mano. «Y no todas las cajas subieron a la nave. Vi a la Hermandad meter una bajo las tablas de una cabaña, en ese gran cuadrado de nieve al este, y quemarla encima. Mañana vienen a recogerla».",
           "master": "Ganan 3 monedas (al que menos tiene).",
           "monedas": 3,
           "sigue": "trampilla",
@@ -1078,7 +1187,7 @@
         },
         "fallo": {
           "titulo": "Desconfianza",
-          "lugar": "Hondonada al este de los dos pinos",
+          "lugar": "Zanja al este de los dos pinos",
           "narracion": "«No, no, no», se encoge el goblin, y aprieta el libro contra el pecho. «Eso contestaría un bruto». Os estudia un buen rato por encima de los anteojos. «Si queréis que me fíe, dejadme una moneda en prenda de que no venís a hacerme daño, y os cuento lo que vi enterrar».",
           "master": "Sin la prenda no cuenta nada.",
           "pnj": [
@@ -1090,7 +1199,7 @@
               "opcion": "Le dejamos una moneda en prenda para que se fíe",
               "lectura": "Dejarle una moneda en prenda para que se fíe.",
               "va_a": "compra",
-              "nota": "−1 moneda.",
+              "nota": "−1 moneda (solo si tienen una).",
               "audio": "narraciones/el-aliento-helado-3-opcion-dejarle-una-moneda-en-prenda-para-que-se-fie.mp3"
             },
             {
@@ -1105,7 +1214,7 @@
         },
         "compra": {
           "titulo": "En voz muy baja",
-          "lugar": "Hondonada al este de los dos pinos",
+          "lugar": "Zanja al este de los dos pinos",
           "narracion": "El goblin muerde la moneda, la guarda en el bolsillo número doce y por fin baja la voz. «Unos pasos más al este, donde la nieve dibuja un gran cuadrado, los vi meter una caja bajo las tablas de una cabaña y quemarla encima. Mañana vienen a por ella».",
           "master": "Pierden 1 moneda.",
           "monedas": -1,
@@ -1117,19 +1226,19 @@
         },
         "trampilla": {
           "titulo": "La trampilla helada",
-          "lugar": "Bajo la nieve, al este de la hondonada",
-          "narracion": "Apartáis la nieve en el centro del cuadrado y aparecen tablas quemadas y una argolla de hierro. Es una trampilla, pegada al suelo por una costra de hielo. La madera de alrededor cruje cada vez que la pisáis, y debajo suena a hueco.",
+          "lugar": "Bajo la nieve, al este de la zanja",
+          "narracion": "Apartáis la nieve en el centro del cuadrado y aparecen tablas quemadas y una anilla de hierro. Es una trampilla, pegada al suelo por una costra de hielo. La madera de alrededor cruje cada vez que la pisáis, y debajo suena a hueco.",
           "master": "Hay un cofre en la bodega. Con una bebida con alcohol se derrite el hielo sin riesgo; a tirones, 11 o más en el d20.",
           "x": 80,
           "y": 35,
           "pregunta": "¿Cómo abrís la trampilla?",
           "opciones": [
             {
-              "opcion": "Uno tira de la argolla con todas sus fuerzas",
-              "lectura": "Tirar de la argolla con todas las fuerzas.",
+              "opcion": "Uno tira de la anilla con todas sus fuerzas",
+              "lectura": "Tirar de la anilla con todas las fuerzas.",
               "va_a": "tiron",
               "nota": "Tirada d20 de quien tire.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-tirar-de-la-argolla-con-todas-las-fuerzas.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-tirar-de-la-anilla-con-todas-las-fuerzas.mp3"
             },
             {
               "opcion": "Vertemos una bebida con alcohol en las juntas para soltar el hielo",
@@ -1139,10 +1248,10 @@
               "audio": "narraciones/el-aliento-helado-3-opcion-verter-una-bebida-con-alcohol-en-las-juntas-para-soltar-el-hielo.mp3"
             },
             {
-              "opcion": "La dejamos cerrada y nos marchamos",
-              "lectura": "Dejar la trampilla cerrada y marcharse.",
+              "opcion": "La dejamos cerrada y renunciamos a lo que haya debajo",
+              "lectura": "Dejar la trampilla cerrada y renunciar a lo que haya debajo.",
               "va_a": "cerrada",
-              "audio": "narraciones/el-aliento-helado-3-opcion-dejar-la-trampilla-cerrada-y-marcharse.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejar-la-trampilla-cerrada-y-renunciar-a-lo-que-haya-debajo.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-goblin-trampilla.mp3",
@@ -1150,8 +1259,8 @@
         },
         "tiron": {
           "titulo": "A tirones",
-          "lugar": "Bajo la nieve, al este de la hondonada",
-          "narracion": "Quien tira planta los pies a los lados de la argolla, se frota las manos y tira hacia arriba hasta ponerse rojo. El hielo cruje, la madera también, y no está nada claro cuál de las dos cosas va a ceder primero.",
+          "lugar": "Bajo la nieve, al este de la zanja",
+          "narracion": "Quien tira planta los pies a los lados de la anilla, se frota las manos y tira hacia arriba hasta ponerse rojo. El hielo cruje, la madera también, y no está nada claro cuál de las dos cosas va a ceder primero.",
           "master": "Tirada d20: 11 o más abre limpiamente.",
           "x": 80,
           "y": 35,
@@ -1159,15 +1268,15 @@
           "opciones": [
             {
               "opcion": "Sacamos 11 o más",
-              "lectura": "Sacar once o más.",
+              "lectura": "Once o más.",
               "va_a": "abierta",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-once-o-mas.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-once-o-mas.mp3"
             },
             {
               "opcion": "Sacamos 10 o menos",
-              "lectura": "Sacar diez o menos.",
+              "lectura": "Diez o menos.",
               "va_a": "hundida",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-diez-o-menos.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-diez-o-menos.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-goblin-tiron.mp3",
@@ -1175,7 +1284,7 @@
         },
         "abierta": {
           "titulo": "La bodega",
-          "lugar": "Bajo la nieve, al este de la hondonada",
+          "lugar": "Bajo la nieve, al este de la zanja",
           "narracion": "La costra salta en pedazos y la trampilla se abre de par en par. Abajo, en un hueco estrecho que huele a humo viejo, descansa un cofre gris, enorme, que la Hermandad pensaba recoger mañana. Lo subís entre todos, resoplando.",
           "master": "Cofre oculto: abridlo ahora en la pestaña Cofres (nivel 4, «Gris extra grande»).",
           "cofre": "cabana",
@@ -1186,7 +1295,7 @@
         },
         "hundida": {
           "titulo": "¡Crac!",
-          "lugar": "Bajo la nieve, al este de la hondonada",
+          "lugar": "Bajo la nieve, al este de la zanja",
           "narracion": "Las que ceden son las tablas bajo los pies. Quien tiraba se hunde en la bodega entre maderos quemados y aterriza de espaldas sobre algo duro y cuadrado. Duele mucho. Lo bueno es que ese algo es un cofre gris, enorme, y ya lo habéis encontrado.",
           "master": "Quien tiraba pierde 2 de vida. Cofre oculto: abridlo ahora en la pestaña Cofres (nivel 4, «Gris extra grande»).",
           "cofre": "cabana",
@@ -1197,7 +1306,7 @@
         },
         "bebida": {
           "titulo": "Un trago para el hielo",
-          "lugar": "Bajo la nieve, al este de la hondonada",
+          "lugar": "Bajo la nieve, al este de la zanja",
           "narracion": "Con todo el dolor del corazón, vaciáis la bebida en las juntas. El hielo sisea y se afloja, y la trampilla sube casi sin esfuerzo. Abajo, en un hueco que huele a humo viejo, descansa un cofre gris, enorme, que la Hermandad pensaba recoger mañana.",
           "master": "Gastan 1 bebida con alcohol (solo pueden elegir esto si tienen una). Cofre oculto: abridlo ahora en la pestaña Cofres (nivel 4, «Gris extra grande»).",
           "cofre": "cabana",
@@ -1208,7 +1317,7 @@
         },
         "cerrada": {
           "titulo": "Se queda cerrada",
-          "lugar": "Bajo la nieve, al este de la hondonada",
+          "lugar": "Bajo la nieve, al este de la zanja",
           "narracion": "Echáis la nieve encima de las tablas y os alejáis. Lo que hay ahí abajo seguirá esperando bajo el hielo hasta que mañana vengan a recogerlo. Alguno mira atrás dos veces antes de perder de vista el gran cuadrado de la nieve.",
           "master": "No hay cofre.",
           "vuelve": true,
@@ -1218,7 +1327,7 @@
         },
         "adios": {
           "titulo": "Cuaderno cerrado",
-          "lugar": "Hondonada al este de los dos pinos",
+          "lugar": "Zanja al este de los dos pinos",
           "narracion": "El goblin se encoge de hombros, cierra el libro de un golpe y se hunde todavía más detrás de su mochila. Su secreto se queda con él, bien guardado. Os marcháis con la duda dándoos vueltas en la cabeza y sin saber qué fue lo que vio.",
           "master": "No hay más trato.",
           "vuelve": true,
@@ -1226,22 +1335,20 @@
         },
         "luego": {
           "titulo": "Otro rato",
-          "lugar": "Hondonada al este de los dos pinos",
+          "lugar": "Zanja al este de los dos pinos",
           "narracion": "Os alejáis sin hacer ruido. El goblin os mira por encima de los anteojos, apunta «cobardes o con prisa» y vuelve a encogerse detrás de la mochila. De ahí no piensa moverse mientras no sepa que el camino es seguro.",
           "vuelve": true,
           "repetible": true,
           "audio": "narraciones/el-aliento-helado-3-escena-goblin-luego.mp3"
         }
       },
-      "gancho": "Al este de los dos pinos, entre las paredes de roca, alguien tose bajito y se manda callar a sí mismo en un susurro.",
-      "gancho_en": {
-        "llegada": {
-          "gancho": "Al otro lado del riachuelo, más allá de unos pinos, sube un hilillo de humo que alguien apaga a toda prisa.",
-          "audio_gancho": "narraciones/el-aliento-helado-3-gancho-goblin-4ee454ee.mp3"
-        }
-      },
-      "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-este-de-los-dos-pinos-donde-alguien-se-esconde.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-3-gancho-goblin-0516931a.mp3"
+      "audio": "narraciones/el-aliento-helado-3-opcion-alguien-tose-escondido-mas-alla-de-los-dos-pinos-ir-a-ver-quien-es.mp3",
+      "resumen": "Goblin cronista con un problema de cuentas sobre los cajones (respuesta: cuatro). Da 3 monedas y lleva a una trampilla con un cofre de nivel 4.",
+      "vuelta": {
+        "opcion": "Volvemos más allá de los dos pinos, donde alguien se escondía",
+        "lectura": "Volver más allá de los dos pinos, donde alguien se escondía.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-mas-alla-de-los-dos-pinos-donde-alguien-se-escondia.mp3"
+      }
     },
     "herrera": {
       "en": [
@@ -1252,8 +1359,8 @@
         "cofre",
         "este"
       ],
-      "opcion": "Vamos hacia el golpeteo, al pie de la peña del suroeste",
-      "lectura": "Ir hacia el golpeteo, al pie de la peña del suroeste.",
+      "opcion": "Suenan golpes y maldiciones al pie de la peña del suroeste: vamos a ver quién es",
+      "lectura": "Suenan golpes y maldiciones al pie de la peña del suroeste: ir a ver quién es.",
       "emoji": "📖",
       "titulo": "La herrera desertora",
       "x": 26,
@@ -1263,8 +1370,8 @@
         "fragua": {
           "titulo": "La herrera desertora",
           "lugar": "Peña del suroeste",
-          "narracion": "Junto a un trineo humea una fragua, y una enana de delantal de cuero golpea con una piedra a falta de martillo. «Me contrataron para forjar una cadena. Cuando supe que era para la dragona, me largué». Os mira de reojo. «Pagué caro fiarme de caras nuevas. Contadme algo vuestro, algo que pasó de verdad. Yo sabré si mentís».",
-          "master": "Un jugador cuenta una historia del pasado de su héroe. Sin tirada: el máster decide si suena creíble y sentida. Con el martillo de Hilda no hace falta historia.",
+          "narracion": "Junto a un trineo humea una fragua, y una enana de delantal de cuero golpea con una piedra a falta de martillo. «Me contrataron para forjar los anclajes que sujetan una cadena a una nave. Cuando supe que era la cadena de la dragona, me largué». Os mira de reojo. «Veo cómo miráis ese cofre de ahí arriba. Pagué caro fiarme de caras nuevas, así que, si queréis tratos conmigo, contadme algo vuestro, algo que pasó de verdad. Y que no falten tres cosas: el nombre de alguien, un lugar y algo que perdisteis».",
+          "master": "Un jugador cuenta un recuerdo de su héroe. Sin tirada: lo cree si dice las tres cosas (un nombre propio, un lugar y algo que perdió). Dos intentos, con jugadores distintos. Con el martillo de Hilda no hace falta historia.",
           "pnj": [
             "hilda-yunquefuerte"
           ],
@@ -1280,11 +1387,11 @@
               "audio": "narraciones/el-aliento-helado-3-opcion-devolverle-el-martillo-que-os-dio-el-jabali.mp3"
             },
             {
-              "opcion": "Uno de nosotros le cuenta un recuerdo de su pasado",
-              "lectura": "Contarle un recuerdo del pasado de vuestro héroe.",
+              "opcion": "Uno de nosotros le cuenta un recuerdo con un nombre, un lugar y algo que perdió",
+              "lectura": "Contarle un recuerdo con un nombre, un lugar y algo que se perdió.",
               "va_a": "relato",
-              "nota": "Un jugador narra; decide el máster.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-contarle-un-recuerdo-del-pasado-de-vuestro-heroe.mp3"
+              "nota": "Un jugador narra; tiene que decir las tres cosas.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-contarle-un-recuerdo-con-un-nombre-un-lugar-y-algo-que-se-perdio.mp3"
             },
             {
               "opcion": "La dejamos con su fragua, por ahora",
@@ -1307,37 +1414,37 @@
           "titulo": "Junto al fuego",
           "lugar": "Peña del suroeste",
           "narracion": "La enana aparta un hierro de las brasas, se sienta en el borde del trineo y clava los ojos en quien habla. No interrumpe ni asiente. Solo escucha, con la fragua crujiendo entre palabra y palabra.",
-          "master": "El jugador cuenta su historia (un minuto basta).",
-          "pregunta": "¿Os cree?",
+          "master": "El jugador cuenta su historia (un minuto basta). Contad con los dedos: nombre, lugar, pérdida.",
+          "pregunta": "¿Ha dicho el nombre, el lugar y lo que perdió?",
           "opciones": [
             {
-              "opcion": "Se la ha creído",
-              "lectura": "Se ha creído la historia.",
+              "opcion": "Ha dicho las tres cosas",
+              "lectura": "Ha dicho las tres cosas.",
               "va_a": "libre",
-              "audio": "narraciones/el-aliento-helado-3-opcion-se-ha-creido-la-historia.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-ha-dicho-las-tres-cosas.mp3"
             },
             {
-              "opcion": "No se la ha creído",
-              "lectura": "No se ha creído la historia.",
+              "opcion": "Le ha faltado alguna",
+              "lectura": "Le ha faltado alguna.",
               "va_a": "duda",
-              "audio": "narraciones/el-aliento-helado-3-opcion-no-se-ha-creido-la-historia.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-le-ha-faltado-alguna.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-herrera-relato.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-os-cree.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-ha-dicho-el-nombre-el-lugar-y-lo-que-perdio.mp3"
         },
         "duda": {
-          "titulo": "Eso suena a cuento",
+          "titulo": "Falta algo",
           "lugar": "Peña del suroeste",
-          "narracion": "La enana tuerce la boca. «Eso se lo he oído a un juglar, y lo contaba mejor». Se levanta, remueve las brasas y os da la espalda. «Que pruebe otro. Y esta vez algo que le duela un poco recordar».",
+          "narracion": "La enana levanta tres dedos y baja dos. «Os pedí un nombre, un lugar y algo perdido, y no me salen las cuentas». Se levanta, remueve las brasas y os da la espalda. «Que pruebe otro. Y que no se deje nada».",
           "master": "Queda un último intento con otro jugador.",
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Otro de nosotros le cuenta algo que le duele recordar",
-              "lectura": "Que otro le cuente algo que le duele recordar.",
+              "opcion": "Otro de nosotros lo intenta con su propio recuerdo, sin dejarse nada",
+              "lectura": "Que otro lo intente con su propio recuerdo, sin dejarse nada.",
               "va_a": "relato2",
-              "audio": "narraciones/el-aliento-helado-3-opcion-que-otro-le-cuente-algo-que-le-duele-recordar.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-que-otro-lo-intente-con-su-propio-recuerdo-sin-dejarse-nada.mp3"
             },
             {
               "opcion": "La dejamos tranquila",
@@ -1350,27 +1457,27 @@
           "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
         },
         "relato2": {
-          "titulo": "Algo que duele",
+          "titulo": "Segundo intento",
           "lugar": "Peña del suroeste",
           "narracion": "El segundo se queda de pie, mirando la nieve un buen rato antes de empezar. La enana deja de atizar el fuego. Esta vez no le da la espalda a nadie, y el viento parece bajar la voz para dejar oír.",
-          "master": "Escuchad la segunda historia.",
-          "pregunta": "¿Os cree?",
+          "master": "Segundo y último intento: nombre, lugar y pérdida.",
+          "pregunta": "¿Ha dicho el nombre, el lugar y lo que perdió?",
           "opciones": [
             {
-              "opcion": "Se la ha creído",
-              "lectura": "Se ha creído la historia.",
+              "opcion": "Ha dicho las tres cosas",
+              "lectura": "Ha dicho las tres cosas.",
               "va_a": "libre",
-              "audio": "narraciones/el-aliento-helado-3-opcion-se-ha-creido-la-historia.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-ha-dicho-las-tres-cosas.mp3"
             },
             {
-              "opcion": "Tampoco se la cree",
-              "lectura": "Tampoco se cree la historia.",
+              "opcion": "Le ha faltado alguna",
+              "lectura": "Le ha faltado alguna.",
               "va_a": "renuncia",
-              "audio": "narraciones/el-aliento-helado-3-opcion-tampoco-se-cree-la-historia.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-le-ha-faltado-alguna.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-herrera-relato2.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-os-cree.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-ha-dicho-el-nombre-el-lugar-y-lo-que-perdio.mp3"
         },
         "libre": {
           "titulo": "De vuestro lado",
@@ -1395,25 +1502,25 @@
           "pregunta": "¿Cómo subís a por el cofre?",
           "opciones": [
             {
-              "opcion": "Uno de nosotros le aguanta el fuelle",
-              "lectura": "Aguantarle el fuelle.",
+              "opcion": "Uno de nosotros le aguanta el fuelle para que forje el garfio",
+              "lectura": "Aguantarle el fuelle para que forje el garfio.",
               "va_a": "fuelle",
               "nota": "Tirada d20: 11 o más.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-aguantarle-el-fuelle.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-aguantarle-el-fuelle-para-que-forje-el-garfio.mp3"
             },
             {
-              "opcion": "Le damos algo de comer o de beber para que recupere fuerzas",
-              "lectura": "Darle algo de comer o de beber para que recupere fuerzas.",
+              "opcion": "Le damos comida o bebida para que recupere fuerzas y forje el garfio",
+              "lectura": "Darle comida o bebida para que recupere fuerzas y forje el garfio.",
               "va_a": "trueque",
               "nota": "Gastan 1 comida o 1 bebida.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-darle-algo-de-comer-o-de-beber-para-que-recupere-fuerzas.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-darle-comida-o-bebida-para-que-recupere-fuerzas-y-forje-el-garfio.mp3"
             },
             {
-              "opcion": "Uno trepa a pulso por la pared de hielo",
-              "lectura": "Trepar a pulso por la pared de hielo.",
+              "opcion": "Uno trepa sin garfio, a pulso, por la pared de hielo",
+              "lectura": "Trepar sin garfio, a pulso, por la pared de hielo.",
               "va_a": "pulso",
               "nota": "Tirada d20: 13 o más.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-trepar-a-pulso-por-la-pared-de-hielo.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-trepar-sin-garfio-a-pulso-por-la-pared-de-hielo.mp3"
             },
             {
               "opcion": "Renunciamos al cofre y nos vamos",
@@ -1434,15 +1541,15 @@
           "opciones": [
             {
               "opcion": "Sacamos 11 o más",
-              "lectura": "Sacar once o más.",
+              "lectura": "Once o más.",
               "va_a": "forjado",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-once-o-mas.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-once-o-mas.mp3"
             },
             {
               "opcion": "Sacamos 10 o menos",
-              "lectura": "Sacar diez o menos.",
+              "lectura": "Diez o menos.",
               "va_a": "chispas",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-diez-o-menos.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-diez-o-menos.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-herrera-fuelle.mp3",
@@ -1506,15 +1613,15 @@
           "opciones": [
             {
               "opcion": "Sacamos 13 o más",
-              "lectura": "Sacar trece o más.",
+              "lectura": "Trece o más.",
               "va_a": "arriba",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-trece-o-mas.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-trece-o-mas.mp3"
             },
             {
               "opcion": "Sacamos 12 o menos",
-              "lectura": "Sacar doce o menos.",
+              "lectura": "Doce o menos.",
               "va_a": "caida",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-doce-o-menos.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-doce-o-menos.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-herrera-pulso.mp3",
@@ -1534,7 +1641,7 @@
           "lugar": "Paso estrecho del suroeste, al pie de la peña",
           "narracion": "A media pared el hielo se parte y el trepador baja mucho más deprisa de lo que subió. La nieve no es tan blanda como parece. La enana se asoma, comprueba que respira y le pregunta si ahora querrá un garfio, como la gente con cabeza.",
           "master": "Quien trepaba pierde 3 de vida.",
-          "pregunta": "¿Os rendís?",
+          "pregunta": "¿Qué hacéis ahora?",
           "opciones": [
             {
               "opcion": "Le damos algo de comer o de beber para que recupere fuerzas",
@@ -1550,7 +1657,7 @@
               "audio": "narraciones/el-aliento-helado-3-opcion-renunciar-al-cofre-y-marcharse.mp3"
             }
           ],
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-os-rendis.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis-ahora.mp3",
           "audio": "narraciones/el-aliento-helado-3-escena-herrera-caida.mp3"
         },
         "renuncia": {
@@ -1570,9 +1677,13 @@
           "audio": "narraciones/el-aliento-helado-3-escena-herrera-luego.mp3"
         }
       },
-      "gancho": "Al pie de la peña del suroeste suena un golpeteo torpe de piedra contra hierro y una voz que maldice. En lo alto de la roca asoma un cofre.",
-      "audio": "narraciones/el-aliento-helado-3-opcion-ir-hacia-el-golpeteo-al-pie-de-la-pena-del-suroeste.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-3-gancho-herrera-cb00f45d.mp3"
+      "audio": "narraciones/el-aliento-helado-3-opcion-suenan-golpes-y-maldiciones-al-pie-de-la-pena-del-suroeste-ir-a-ver-quien-es.mp3",
+      "resumen": "Herrera desertora: le cuentan un recuerdo con nombre, lugar y pérdida, o le devuelven su martillo. Da 3 monedas y ayuda para subir a un cofre de nivel 3.",
+      "vuelta": {
+        "opcion": "Volvemos al pie de la peña del suroeste, donde sonaba el golpeteo",
+        "lectura": "Volver al pie de la peña del suroeste, donde sonaba el golpeteo.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-pie-de-la-pena-del-suroeste-donde-sonaba-el-golpeteo.mp3"
+      }
     },
     "tocon": {
       "en": [
@@ -1581,45 +1692,45 @@
         "rojos-comidos",
         "este"
       ],
-      "opcion": "Vamos al tocón de la entrada del paso, donde empiezan las huellas descalzas",
-      "lectura": "Ir al tocón de la entrada del paso, donde empiezan las huellas descalzas.",
+      "opcion": "Algo brilla sobre un tronco cortado, a la entrada del paso del este: vamos a verlo",
+      "lectura": "Algo brilla sobre un tronco cortado, a la entrada del paso del este: ir a verlo.",
       "emoji": "💀",
-      "titulo": "El oro del porteador",
+      "titulo": "El oro del cargador",
       "x": 54,
       "y": 67,
       "inicio": "tocon",
       "escenas": {
         "tocon": {
-          "titulo": "El oro del tocón",
-          "lugar": "Tocón a la boca del paso del este",
-          "narracion": "Os acercáis al tocón. Encima hay una pila de monedas de oro muy ordenada, sin un solo copo, todas con la calavera con cuernos. Las huellas descalzas nacen aquí: algún porteador dejó su paga y echó a correr. Antes arañó en la madera, con trazos torcidos: «El oro del amo recuerda la mano que lo toca».",
-          "master": "Las monedas están malditas al tacto de la mano desnuda. El agua corriente las limpia. El hielo del faro las destruye. No lo digáis.",
+          "titulo": "El oro del tronco cortado",
+          "lugar": "Tronco cortado a la boca del paso del este",
+          "narracion": "Os acercáis al tronco cortado. Encima hay una pila de monedas de oro muy ordenada, sin un solo copo, todas con la calavera con cuernos. Las huellas descalzas nacen aquí: algún cargador dejó su paga y echó a correr. Antes arañó en la madera, con trazos torcidos: «El oro del amo recuerda la mano que lo toca».",
+          "master": "Las monedas están malditas al tacto, con guante o sin él. El agua corriente las limpia. El hielo del faro las destruye. No lo digáis.",
           "pregunta": "¿Qué hacéis con las monedas?",
           "opciones": [
             {
-              "opcion": "Las cogemos a puñados y las guardamos",
-              "lectura": "Cogerlas a puñados y guardarlas.",
+              "opcion": "Las cogemos una a una con los guantes bien puestos y las guardamos",
+              "lectura": "Cogerlas una a una con los guantes bien puestos y guardarlas.",
               "va_a": "punado",
-              "audio": "narraciones/el-aliento-helado-3-opcion-cogerlas-a-punados-y-guardarlas.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-cogerlas-una-a-una-con-los-guantes-bien-puestos-y-guardarlas.mp3"
             },
             {
-              "opcion": "Las echamos a un casco con la punta de un arma y las lavamos en el riachuelo",
-              "lectura": "Echarlas a un casco con la punta de un arma y lavarlas en el riachuelo.",
+              "opcion": "Las empujamos a un casco con la punta de un arma y las lavamos en el riachuelo",
+              "lectura": "Empujarlas a un casco con la punta de un arma y lavarlas en el riachuelo.",
               "va_a": "lavado",
               "nota": "Tirada d20 de quien las lave.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-echarlas-a-un-casco-con-la-punta-de-un-arma-y-lavarlas-en-el-riachuelo.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-empujarlas-a-un-casco-con-la-punta-de-un-arma-y-lavarlas-en-el-riachuelo.mp3"
             },
             {
-              "opcion": "Les acercamos el trozo de hielo del faro",
-              "lectura": "Acercarles el trozo de hielo del faro.",
+              "opcion": "Les arrimamos con cuidado el trozo de hielo del faro para que les arranque el mal",
+              "lectura": "Arrimarles con cuidado el trozo de hielo del faro para que les arranque el mal.",
               "va_a": "escarcha",
-              "audio": "narraciones/el-aliento-helado-3-opcion-acercarles-el-trozo-de-hielo-del-faro.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-arrimarles-con-cuidado-el-trozo-de-hielo-del-faro-para-que-les-arranque-el-mal.mp3"
             },
             {
-              "opcion": "No tocamos nada y nos apartamos",
-              "lectura": "No tocar nada y apartarse.",
+              "opcion": "Las dejamos donde están, sin rozarlas, y nos apartamos despacio del tronco",
+              "lectura": "Dejarlas donde están, sin rozarlas, y apartarse despacio del tronco.",
               "va_a": "luego",
-              "audio": "narraciones/el-aliento-helado-3-opcion-no-tocar-nada-y-apartarse.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejarlas-donde-estan-sin-rozarlas-y-apartarse-despacio-del-tronco.mp3"
             }
           ],
           "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis-con-las-monedas.mp3",
@@ -1627,8 +1738,8 @@
         },
         "punado": {
           "titulo": "La mano marcada",
-          "lugar": "Tocón a la boca del paso del este",
-          "narracion": "El oro pesa y tintinea de maravilla. Pero en la palma de quien lo ha cogido queda dibujada, en negro, una calavera con cuernos que no se borra ni frotando con nieve. Siente que le tiran de algo por dentro, muy despacio, y que ese algo ya no es suyo.",
+          "lugar": "Tronco cortado a la boca del paso del este",
+          "narracion": "Os ajustáis los guantes y vais guardando el oro, que pesa y tintinea de maravilla. Pero el frío atraviesa el cuero. Cuando quien las ha cogido se quita el guante, tiene en la palma, en negro, una calavera con cuernos que no se borra ni frotando con nieve. Siente que le tiran de algo por dentro, muy despacio, y que ese algo ya no es suyo.",
           "master": "Ganan 3 monedas (al que menos tiene). Quien las cogió pierde 2 de vida máxima para el resto del juego.",
           "monedas": 3,
           "marca": [
@@ -1639,22 +1750,22 @@
         },
         "lavado": {
           "titulo": "Agua que corre",
-          "lugar": "Tocón a la boca del paso del este",
+          "lugar": "Tronco cortado a la boca del paso del este",
           "narracion": "Sin rozarlas con los dedos, las hacéis caer dentro de un casco y las lleváis hasta la orilla. El agua azul está tan fría que corta la respiración, y la corriente tira con ganas de todo lo que se le acerca.",
           "master": "Tirada d20: 9 o más no se le escapa el casco.",
           "pregunta": "¿Cuánto saca quien las lava?",
           "opciones": [
             {
               "opcion": "Sacamos 9 o más",
-              "lectura": "Sacar nueve o más.",
+              "lectura": "Nueve o más.",
               "va_a": "limpias",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-nueve-o-mas.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-nueve-o-mas.mp3"
             },
             {
               "opcion": "Sacamos 8 o menos",
-              "lectura": "Sacar ocho o menos.",
+              "lectura": "Ocho o menos.",
               "va_a": "corriente",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-ocho-o-menos.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-ocho-o-menos.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-tocon-lavado.mp3",
@@ -1662,7 +1773,7 @@
         },
         "limpias": {
           "titulo": "Oro limpio",
-          "lugar": "Tocón a la boca del paso del este",
+          "lugar": "Tronco cortado a la boca del paso del este",
           "narracion": "Bajo el agua, las calaveras sueltan un humo negro que la corriente se lleva río abajo. Cuando sacáis el casco, quedan tres monedas lisas, sin marca alguna, y los dedos de quien las lavó colorados como un tomate maduro. Pero enteros.",
           "master": "Ganan 3 monedas (al que menos tiene), sin maldición.",
           "monedas": 3,
@@ -1671,7 +1782,7 @@
         },
         "corriente": {
           "titulo": "Se las lleva",
-          "lugar": "Tocón a la boca del paso del este",
+          "lugar": "Tronco cortado a la boca del paso del este",
           "narracion": "La corriente da un tirón, el casco se vuelca y las monedas se esparcen por el fondo. Con los brazos en el agua helada hasta los codos, quien las lavaba solo consigue rescatar una, ya lisa y sin calavera, antes de dejar de sentir las manos.",
           "master": "Ganan 1 moneda (al que menos tiene). Quien las lavaba pierde 1 de vida por el frío.",
           "monedas": 1,
@@ -1680,24 +1791,28 @@
         },
         "escarcha": {
           "titulo": "Hielo contra oro",
-          "lugar": "Tocón a la boca del paso del este",
-          "narracion": "En cuanto el trozo de hielo sale de la manta, las monedas empiezan a chillar como una tetera. Una tras otra revientan en un polvo negro y una ráfaga de escarcha os golpea la cara. En el tocón no queda nada que valga la pena recoger.",
+          "lugar": "Tronco cortado a la boca del paso del este",
+          "narracion": "En cuanto el trozo de hielo sale de la manta, las monedas empiezan a chillar como una tetera. Una tras otra revientan en un polvo negro y una ráfaga de escarcha os golpea la cara. En el tronco cortado no queda nada que valga la pena recoger.",
           "master": "Cada héroe pierde 1 de vida. No hay monedas.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-3-escena-tocon-escarcha.mp3"
         },
         "luego": {
           "titulo": "Mejor no tocar",
-          "lugar": "Tocón a la boca del paso del este",
-          "narracion": "Dejáis el oro donde está, tan limpio y tan bien ordenado, y os apartáis muy despacio del tocón. A cada paso cuesta más no volver la cabeza para mirar cómo brilla, tan quieto y tan ordenado, sobre la madera vieja.",
+          "lugar": "Tronco cortado a la boca del paso del este",
+          "narracion": "Dejáis el oro donde está, tan limpio y tan bien ordenado, y os apartáis muy despacio del tronco cortado. A cada paso cuesta más no volver la cabeza para mirar cómo brilla, tan quieto y tan ordenado, sobre la madera vieja.",
           "vuelve": true,
           "repetible": true,
           "audio": "narraciones/el-aliento-helado-3-escena-tocon-luego.mp3"
         }
       },
-      "gancho": "A la entrada del paso del este, un tocón sostiene algo que brilla, y unas huellas de pies descalzos se alejan de él hacia el agua.",
-      "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-tocon-de-la-entrada-del-paso-donde-empiezan-las-huellas-descalzas.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-3-gancho-tocon-1cb63eb5.mp3"
+      "audio": "narraciones/el-aliento-helado-3-opcion-algo-brilla-sobre-un-tronco-cortado-a-la-entrada-del-paso-del-este-ir-a-verlo.mp3",
+      "resumen": "Oro maldito sobre un tronco: cogerlo, aun con guantes, quita 2 de vida máxima; lavarlo en el río lo limpia (hasta 3 monedas).",
+      "vuelta": {
+        "opcion": "Volvemos al tronco cortado con oro, a la entrada del paso del este",
+        "lectura": "Volver al tronco cortado con oro, a la entrada del paso del este.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-tronco-cortado-con-oro-a-la-entrada-del-paso-del-este.mp3"
+      }
     },
     "arquera": {
       "en": [
@@ -1707,8 +1822,8 @@
         "cuerpo-abierto",
         "espada-tomada"
       ],
-      "opcion": "Nos acercamos a la roca redonda del sudeste, donde asoma el arco",
-      "lectura": "Acercarse a la roca redonda del sudeste, donde asoma el arco.",
+      "opcion": "Un arco tembloroso asoma en la roca redonda del sudeste: nos acercamos a ver quién es",
+      "lectura": "Un arco tembloroso asoma en la roca redonda del sudeste: acercarse a ver quién es.",
       "emoji": "🏹",
       "titulo": "La arquera herida",
       "x": 79,
@@ -1774,15 +1889,15 @@
           "opciones": [
             {
               "opcion": "Sacamos 11 o más",
-              "lectura": "Sacar once o más.",
+              "lectura": "Once o más.",
               "va_a": "creido",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-once-o-mas.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-once-o-mas.mp3"
             },
             {
               "opcion": "Sacamos 10 o menos",
-              "lectura": "Sacar diez o menos.",
+              "lectura": "Diez o menos.",
               "va_a": "flechazo",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-diez-o-menos.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-diez-o-menos.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-arquera-habla.mp3",
@@ -1830,17 +1945,17 @@
         "confia": {
           "titulo": "El tobillo",
           "lugar": "Roca redonda del sudeste",
-          "narracion": "«Seguí el trineo de una herrera hasta este valle. Anteanoche tumbé al que llevaba la paga a la nave y arrastré su cofre hasta aquí, con el pie así». Lo señala: está hinchado como una hogaza. «Entablilladlo para que pueda marcharme y el cofre es vuestro. A la pata coja no me lo llevo».",
+          "narracion": "«Seguí el trineo de una herrera hasta este valle. Anteanoche tumbé al que llevaba la paga a la nave y arrastré su cofre hasta aquí, con el pie así». Lo señala: está hinchado como una hogaza. «Sujetádmelo con dos ramas para que pueda marcharme y el cofre es vuestro. A la pata coja no me lo llevo».",
           "pnj": [
             "zafira-la-arquera"
           ],
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Le entablillamos el tobillo con cuidado",
-              "lectura": "Entablillarle el tobillo con cuidado.",
+              "opcion": "Le sujetamos el tobillo con dos ramas, con cuidado",
+              "lectura": "Sujetarle el tobillo con dos ramas, con cuidado.",
               "va_a": "entablillado",
-              "audio": "narraciones/el-aliento-helado-3-opcion-entablillarle-el-tobillo-con-cuidado.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-sujetarle-el-tobillo-con-dos-ramas-con-cuidado.mp3"
             },
             {
               "opcion": "Le arrebatamos el cofre, ya que no puede levantarse",
@@ -1861,7 +1976,7 @@
         "entablillado": {
           "titulo": "Palabra cumplida",
           "lugar": "Roca redonda del sudeste",
-          "narracion": "Cortáis dos ramas de las matas, las atáis con correas y apretáis mientras ella os insulta en voz baja. Prueba a apoyar el pie, tuerce el gesto y asiente. Empuja el cofre hacia vosotros. «La bolsa de aquel se quedó con él, bajo la nieve, al pie de la roca».",
+          "narracion": "Cortáis dos ramas de las matas, las atáis con correas y apretáis mientras ella os insulta en voz baja. Prueba a apoyar el pie, tuerce el gesto y asiente. Empuja el cofre hacia vosotros. «El que llevaba la paga sigue ahí, bajo la nieve, al pie de la roca. Y su bolsa, con él».",
           "master": "Cofre a la vista: abridlo ahora en la pestaña Cofres (nivel 4, «Gris extra grande»).",
           "cofre": "roca",
           "pregunta": "¿Buscáis también la bolsa?",
@@ -1891,15 +2006,15 @@
           "opciones": [
             {
               "opcion": "Sacamos 10 o más",
-              "lectura": "Sacar diez o más.",
+              "lectura": "Diez o más.",
               "va_a": "bolsa",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-diez-o-mas.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-diez-o-mas.mp3"
             },
             {
               "opcion": "Sacamos 9 o menos",
-              "lectura": "Sacar nueve o menos.",
+              "lectura": "Nueve o menos.",
               "va_a": "media",
-              "audio": "narraciones/el-aliento-helado-3-opcion-sacar-nueve-o-menos.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-nueve-o-menos.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-arquera-escarba.mp3",
@@ -1926,7 +2041,7 @@
         "bastante": {
           "titulo": "Con el cofre basta",
           "lugar": "Roca redonda del sudeste",
-          "narracion": "Cargáis el cofre y la dejáis probando el pie contra la roca. La arquera se ajusta la capa, comprueba que el entablillado aguanta y empieza a cojear hacia la costa. No da las gracias, pero tampoco os apunta con nada, que en ella ya es mucho.",
+          "narracion": "Cargáis el cofre y la dejáis probando el pie contra la roca. La arquera se ajusta la capa, comprueba que el vendaje aguanta y empieza a cojear hacia la costa. No da las gracias, pero tampoco os apunta con nada, que en ella ya es mucho.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-3-escena-arquera-bastante.mp3"
         },
@@ -1956,9 +2071,14 @@
           "audio": "narraciones/el-aliento-helado-3-escena-arquera-luego.mp3"
         }
       },
-      "gancho": "Sobre la roca redonda del sudeste se mueve una capa oscura. Asoman un arco que tiembla y, a su lado, el bulto de un cofre.",
-      "audio": "narraciones/el-aliento-helado-3-opcion-acercarse-a-la-roca-redonda-del-sudeste-donde-asoma-el-arco.mp3",
-      "audio_gancho": "narraciones/el-aliento-helado-3-gancho-arquera-63160d06.mp3"
+      "audio": "narraciones/el-aliento-helado-3-opcion-un-arco-tembloroso-asoma-en-la-roca-redonda-del-sudeste-acercarse-a-ver-quien-es.mp3",
+      "resumen": "Arquera herida con un cofre de nivel 4: ganarse su confianza y vendarle el tobillo. Se pueden sacar además hasta 4 monedas.",
+      "vuelta": {
+        "opcion": "Volvemos a la roca redonda del sudeste, donde asomaba el arco",
+        "lectura": "Volver a la roca redonda del sudeste, donde asomaba el arco.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-la-roca-redonda-del-sudeste-donde-asomaba-el-arco.mp3"
+      }
     }
-  }
+  },
+  "eventos_recordados": true
 }

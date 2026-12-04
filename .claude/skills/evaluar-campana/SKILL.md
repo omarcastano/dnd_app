@@ -9,6 +9,8 @@ description: Evalúa uno o varios capítulos del Libro de campañas de La Tabern
 
 El usuario dice qué evaluar: «campaña 1» (= todos sus capítulos), «campaña 2, capítulo 1», «campaña 1, capítulos 1 y 3». La campaña es su número en el libro (orden de `public/mapas/campanas.json`) o su id. Si no dice campaña, pregunta; si no dice capítulos, son todos.
 
+**Lanza agentes: solo con orden explícita del usuario.** Si pidió evaluar sin ordenar usar el agente, dile cuántos capítulos son y que consume cuota, y espera su confirmación antes de lanzar nada (regla de `CLAUDE.md`).
+
 **Esta skill solo informa. No cambies guiones, campañas ni código** hasta que el usuario elija qué arreglar.
 
 ## Por qué el evaluador va aislado

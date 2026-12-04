@@ -65,7 +65,7 @@ with sync_playwright() as pw:
             mp3.clear(); av.locator(".aventura-lectura-decision [data-narracion]").click(); p.wait_for_timeout(8000)
             print("     sonaron:", mp3); continue
         elif paso == "ZOOM":
-            marcas = "els => els.map(e => e.className.split(' ')[0] + ':' + e.textContent.trim() + ':' + e.getAttribute('style')).sort()"
+            marcas = "els => els.map(e => e.className.split(' ')[0] + ':' + e.textContent.trim() + ':' + e.getAttribute('style').split('translate:')[0].trim()).sort()"
             peq = av.locator(".aventura-mapa .plano-lienzo > span").evaluate_all(marcas)
             av.locator(".aventura-mapa").click(); p.wait_for_timeout(400)
             plano = p.locator(".plano-visor[open]")

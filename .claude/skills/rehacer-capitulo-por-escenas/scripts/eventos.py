@@ -27,14 +27,14 @@ def revisar(e, capitulo, visibles):
 
     for i, v in EV.items():
         L = v.get("escenas", {})
-        for k in ("en", "gancho", "opcion", "lectura", "emoji", "titulo", "inicio", "x", "y"):
+        for k in ("en", "opcion", "lectura", "emoji", "titulo", "inicio", "x", "y"):
             if v.get(k) in (None, "", []): errores.append(f"evento {i}: falta `{k}`")
+        if e.get("eventos_recordados") and not (v.get("vuelta", {}).get("opcion") and v.get("vuelta", {}).get("lectura")):
+            errores.append(f"evento {i}: con `eventos_recordados` falta `vuelta` (`opcion` y `lectura`)")
         for sid in v.get("en", []):
             s = E.get(sid)
             if s is None: errores.append(f"evento {i}: `en` cita una escena que no existe: {sid}")
             elif s.get("sigue") or s.get("fin") or s.get("enigma"): errores.append(f"evento {i}: no puede colgar de {sid} (sigue, fin o enigma)")
-        for sid, g in v.get("gancho_en", {}).items():
-            if sid not in v.get("en", []) or not g.get("gancho"): errores.append(f"evento {i}: `gancho_en` de {sid} necesita estar en `en` y llevar `gancho`")
         if v.get("inicio") not in L: errores.append(f"evento {i}: inicio inexistente"); continue
         vistas = set()
 
