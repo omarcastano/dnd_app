@@ -1,3 +1,28 @@
 {
- "mapas": []
+ "mapas": [
+  {
+   "id": "el-aliento-helado-5-opcion-alzar-al-cielo-la-escama-gris-de-velgrima",
+   "descripcion": "Alzar al cielo la escama gris de Velgrima."
+  },
+  {
+   "id": "el-aliento-helado-5-escena-batalla-frente-despues",
+   "descripcion": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme."
+  },
+  {
+   "id": "el-aliento-helado-5-escena-batalla-lapidas-despues",
+   "descripcion": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme."
+  },
+  {
+   "id": "el-aliento-helado-5-escena-batalla-escama",
+   "descripcion": "Alzáis la escama gris. Está tibia, y brilla. Un rugido responde desde las cumbres y una sombra enorme pasa sobre las tumbas: Velgrima. Su resoplido cubre de escarcha la plaza entera y el Hechicero retrocede, cegado, maldiciendo. La dragona remonta el vuelo. El resto es cosa vuestra."
+  },
+  {
+   "id": "el-aliento-helado-5-escena-batalla-escama-despues",
+   "descripcion": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme."
+  },
+  {
+   "id": "el-aliento-helado-5-escena-orbe-roto",
+   "descripcion": "Estrelláis el orbe contra el pedestal de la estatua. Estalla en mil esquirlas y el aliento azul sube en un remolino hacia lo alto, donde la dragona de hueso lo recibe con las fauces abiertas. El viento deja de oler a hierro. Por primera vez en muchos meses, empieza a caer una lluvia tibia."
+  }
+ ]
 }

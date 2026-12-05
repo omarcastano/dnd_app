@@ -256,7 +256,7 @@
       "id": "vuelo-del-dragon",
       "nombre": "Vuelo del dragón",
       "resumen": "Una nave de madera surca el cielo a lomos de un dragón.",
-      "descripcion": "Llegáis al lomo del dragón cuando ya vuela sobre las nubes. Atada a su espalda viaja una nave de madera, con escaleras, compuertas y cubiertas estrechas, y a cada lado se extienden unas alas inmensas que baten como velas en la tormenta. El viento ruge en vuestros oídos y el aire huele a azufre y a relámpago. Abajo solo hay vacío. Cada aleteo hace temblar la madera bajo vuestros pies. Entonces el dragón gira la cabeza, os mira con un ojo de fuego, y se lanza en picado.",
+      "descripcion": "Llegáis al lomo del dragón de hueso cuando ya vuela sobre las nubes. Atada a su espalda viaja una nave de madera, con escaleras, compuertas y cubiertas estrechas, y a cada lado se extienden unas alas inmensas de hueso y piel gris que baten como velas en la tormenta. El viento ruge en vuestros oídos y el aire huele a azufre y a relámpago. Abajo solo hay vacío. Cada aleteo hace temblar la madera bajo vuestros pies. Entonces el dragón gira la cabeza, os mira con un ojo de fuego, y se lanza en picado.",
       "narracion": "narraciones/vuelo-del-dragon.mp3",
       "elementos": [
         "Cubierta estrecha sobre el vacío",

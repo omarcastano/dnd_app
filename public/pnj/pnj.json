@@ -128,14 +128,14 @@
       "oficio": "Trilero",
       "descripcion": "Enano de piel verde y orejas puntiagudas, con chistera enorme y chaleco elegante. Monta juegos de azar en la cantina.",
       "narracion": "narraciones/fortunato-el-trilero.mp3",
-      "saludo": "¡Pasen, pasen, valientes! Tres vasos, una bolita y una moneda. ¿Quién tiene el valor de probar suerte con Fortunato?",
+      "saludo": "¡Pasen, pasen, valientes! Un dado, un número y una moneda. ¿Quién tiene el valor de probar suerte con Fortunato?",
       "ultimas_palabras": "¡Ay… la banca siempre gana… menos hoy!",
       "reaccion": {
         "nombre": "Manos rápidas",
         "descripcion": "La primera vez que un jugador saca 1-4 al atacarle, le roba 1 moneda (o 1 comida o bebida); la devuelve si cae."
       },
       "trato": {
-        "via": "Los tres vasos",
+        "via": "Los dados",
         "tirada": false,
         "descripcion": "Un héroe apuesta 1 moneda (máximo, una vez) y tira 1d20: 20 gana el triple; 11-19, el doble; 2-10 la pierde; 1, todas sus monedas. Si gana, no pelea."
       },

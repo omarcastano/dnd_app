@@ -95,6 +95,25 @@ def paso(sid, marcas, comb, jefes, enigma, camino):
     if not v: errores.append("sin salida: " + " > ".join(camino)); return
     if len(v) == 1: avisos.append(f"solo 1 opción en {sid} tras " + " > ".join(camino[-3:]))
     for o in v: dfs(o["va_a"], m, comb, jefes, enigma, camino + [o["va_a"]])
+    # un evento opcional puede dejar una marca que cambia la historia: se sigue también el camino con ella puesta
+    for extra in marcas_de_eventos(sid, m):
+        for o in visibles(s, m | extra): dfs(o["va_a"], m | extra, comb, jefes, enigma, camino + [o["va_a"]])
+
+# marcas de eventos de las que dependen opciones de la historia
+CONDICIONES = {x for s in E.values() for o in opciones(s) for x in o.get("si", []) + o.get("salvo", [])}
+
+def marcas_de_eventos(sid, m):
+    for i, v in (e.get("eventos") or {}).items():
+        if sid not in v.get("en", []) or "hecho:" + i in m: continue
+        if not all(x in m for x in v.get("si", [])) or any(x in m for x in v.get("salvo", [])): continue
+        pila = [(v["inicio"], frozenset())]
+        while pila:
+            k, puestas = pila.pop()
+            s = v["escenas"][k]
+            puestas = puestas | (set(s.get("marca", [])) & CONDICIONES)
+            if s.get("vuelve") and puestas - m: yield puestas | {"hecho:" + i}
+            pila += [(o["va_a"], puestas) for o in s.get("opciones", [])
+                     if all(x in m for x in o.get("si", [])) and not any(x in m for x in o.get("salvo", []))]
 
 dfs(e["inicio"], frozenset(), 0, 0, False, [e["inicio"]])
 for k in E:

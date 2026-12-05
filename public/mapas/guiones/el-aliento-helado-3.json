@@ -55,7 +55,7 @@
     {
       "nombre": "Hilda Yunquefuerte",
       "rol": "PNJ",
-      "quien": "Herrera enana contratada por la Hermandad para forjar los anclajes de una cadena a una nave. Al saber que la cadena era la de la dragona se marchó; arregla su trineo al pie de la peña del suroeste.",
+      "quien": "Herrera enana contratada por la Hermandad para forjar los anclajes de una cubierta de barco. Al saber que iba clavada sobre el lomo de la dragona se marchó; arregla su trineo al pie de la peña del suroeste.",
       "como_interpretarlo": "Seca y desconfiada; se ablanda con las historias sinceras.",
       "que_sabe": "La paga se izaba a lo alto de la peña. Una arquera venía siguiendo su trineo."
     },
@@ -200,15 +200,6 @@
     "valle": {
       "opciones": [
         {
-          "opcion": "Vamos al norte, a ver las manchas moradas de la nieve, junto al riachuelo",
-          "lectura": "Ir al norte, a ver las manchas moradas de la nieve, junto al riachuelo.",
-          "va_a": "hongos-morados",
-          "salvo": [
-            "hongos-morados"
-          ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-norte-a-ver-las-manchas-moradas-de-la-nieve-junto-al-riachuelo.mp3"
-        },
-        {
           "opcion": "Vamos al centro del valle, a ver qué destella tras el acantilado curvo",
           "lectura": "Ir al centro del valle, a ver qué destella tras el acantilado curvo.",
           "va_a": "cristal",
@@ -242,45 +233,6 @@
           "audio": "narraciones/el-aliento-helado-3-opcion-bajar-al-sur-camino-de-la-salida-por-el-paso-donde-algo-grande-chapotea.mp3"
         },
         {
-          "opcion": "Vamos a ver las manchas rojas, al sur, en la orilla este del riachuelo",
-          "lectura": "Ir a ver las manchas rojas, al sur, en la orilla este del riachuelo.",
-          "va_a": "hongos-rojos",
-          "si": [
-            "paquidermo"
-          ],
-          "salvo": [
-            "hongos-rojos"
-          ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-a-ver-las-manchas-rojas-al-sur-en-la-orilla-este-del-riachuelo.mp3"
-        },
-        {
-          "opcion": "Vamos al llano del suroeste, donde asoma de la nieve el mango de una herramienta",
-          "lectura": "Ir al llano del suroeste, donde asoma de la nieve el mango de una herramienta.",
-          "va_a": "pala",
-          "si": [
-            "paquidermo"
-          ],
-          "salvo": [
-            "pala"
-          ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-llano-del-suroeste-donde-asoma-de-la-nieve-el-mango-de-una-herramienta.mp3"
-        },
-        {
-          "opcion": "Volvemos al llano del suroeste a cavar junto a la pala",
-          "lectura": "Volver al llano del suroeste a cavar junto a la pala.",
-          "va_a": "cofre",
-          "nota": "Cofre enterrado de nivel III.",
-          "si": [
-            "pala"
-          ],
-          "salvo": [
-            "cofre"
-          ],
-          "x": 14,
-          "y": 87,
-          "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-llano-del-suroeste-a-cavar-junto-a-la-pala.mp3"
-        },
-        {
           "opcion": "Tomamos el paso del este, entre las dos paredes de roca, camino de la salida",
           "lectura": "Tomar el paso del este, entre las dos paredes de roca, camino de la salida.",
           "va_a": "este",
@@ -292,70 +244,6 @@
             "este"
           ],
           "audio": "narraciones/el-aliento-helado-3-opcion-tomar-el-paso-del-este-entre-las-dos-paredes-de-roca-camino-de-la-salida.mp3"
-        },
-        {
-          "opcion": "Vamos al rincón del sudeste, donde se ve un bulto largo envuelto en tela",
-          "lectura": "Ir al rincón del sudeste, donde se ve un bulto largo envuelto en tela.",
-          "va_a": "cuerpo",
-          "si": [
-            "paso-libre"
-          ],
-          "salvo": [
-            "cuerpo"
-          ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-ir-al-rincon-del-sudeste-donde-se-ve-un-bulto-largo-envuelto-en-tela.mp3"
-        },
-        {
-          "opcion": "Volvemos a los hongos morados del norte y ahora sí los probamos",
-          "lectura": "Volver a los hongos morados del norte y probarlos.",
-          "va_a": "morados-comidos",
-          "nota": "Cada héroe que coma pierde 2 de vida.",
-          "si": [
-            "hongos-morados"
-          ],
-          "salvo": [
-            "morados-comidos"
-          ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-los-hongos-morados-del-norte-y-probarlos.mp3"
-        },
-        {
-          "opcion": "Volvemos a los hongos rojos del sur y ahora sí los probamos",
-          "lectura": "Volver a los hongos rojos del sur y probarlos.",
-          "va_a": "rojos-comidos",
-          "nota": "Cada héroe que coma recupera 2 de vida.",
-          "si": [
-            "hongos-rojos"
-          ],
-          "salvo": [
-            "rojos-comidos"
-          ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-los-hongos-rojos-del-sur-y-probarlos.mp3"
-        },
-        {
-          "opcion": "Volvemos al rincón del sudeste a abrir las sábanas del bulto",
-          "lectura": "Volver al rincón del sudeste a abrir las sábanas del bulto.",
-          "va_a": "cuerpo-abierto",
-          "nota": "Dentro hay una espada maldita.",
-          "si": [
-            "cuerpo"
-          ],
-          "salvo": [
-            "cuerpo-abierto"
-          ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-rincon-del-sudeste-a-abrir-las-sabanas-del-bulto.mp3"
-        },
-        {
-          "opcion": "Volvemos al rincón del sudeste a coger la espada maldita",
-          "lectura": "Volver al rincón del sudeste a coger la espada maldita.",
-          "va_a": "espada-tomada",
-          "nota": "Espada corta para quien la tome; −2 de vida máxima permanente.",
-          "si": [
-            "cuerpo-abierto"
-          ],
-          "salvo": [
-            "espada-tomada"
-          ],
-          "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-rincon-del-sudeste-a-coger-la-espada-maldita.mp3"
         },
         {
           "opcion": "Seguimos por el camino hasta la salida del valle, al este",
@@ -434,45 +322,6 @@
       "audio_despues": "narraciones/el-aliento-helado-3-escena-paquidermo-despues.mp3",
       "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-hacia-donde-vais.mp3"
     },
-    "hongos-morados": {
-      "titulo": "Hongos morados",
-      "lugar": "Norte del valle, orilla este",
-      "x": 48,
-      "y": 9,
-      "narracion": "Llegáis al extremo norte del valle, a la orilla este del riachuelo, entre el agua y las rocas. Allí, asomando entre la nieve, crece un corro de hongos de un morado intenso, gordos y brillantes. Huelen dulce, como a fruta madura. Con este frío, y después de tanto caminar, casi dan ganas de probarlos.",
-      "master": "Cada héroe que los coma pierde 2 de vida. No lo digáis antes de que decidan.",
-      "pregunta": "¿Qué hacéis?",
-      "opciones": [
-        {
-          "opcion": "Probamos los hongos morados (cada uno decide si come)",
-          "lectura": "Probar los hongos morados. Cada uno decide si come.",
-          "va_a": "morados-comidos",
-          "nota": "Cada héroe que coma pierde 2 de vida.",
-          "audio": "narraciones/el-aliento-helado-3-opcion-probar-los-hongos-morados-cada-uno-decide-si-come.mp3"
-        },
-        {
-          "comunes": "valle"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-3-escena-hongos-morados.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
-    },
-    "morados-comidos": {
-      "titulo": "Un sabor amargo",
-      "lugar": "Norte del valle, orilla este",
-      "x": 49,
-      "y": 12,
-      "narracion": "El primer bocado sabe dulce. El segundo, a hierro. Un ardor os baja por la garganta, se os revuelve el estómago y las piernas os flaquean. Tardáis un buen rato en dejar de ver la nieve teñida de morado. No ha sido una buena idea.",
-      "master": "Cada héroe que haya comido pierde 2 de vida.",
-      "pregunta": "¿Hacia dónde vais?",
-      "opciones": [
-        {
-          "comunes": "valle"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-3-escena-morados-comidos.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-hacia-donde-vais.mp3"
-    },
     "cristal": {
       "titulo": "El cristal azul",
       "lugar": "Centro del valle, tras el acantilado curvo",
@@ -536,7 +385,7 @@
       "lugar": "Centro del valle, tras el acantilado curvo",
       "x": 48,
       "y": 34,
-      "narracion": "La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una nave enorme hecha de hueso, con alas que crujen, que baja del cielo más allá de la salida del este, y en su proa un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos». El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído.",
+      "narracion": "La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. En la proa de esa nave viva hay un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos». El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído.",
       "master": "Quien resolvió el enigma gana 2 monedas.",
       "marca": [
         "cristal-hecho",
@@ -571,88 +420,6 @@
       "audio": "narraciones/el-aliento-helado-3-escena-cristal-fallado.mp3",
       "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-hacia-donde-vais.mp3"
     },
-    "hongos-rojos": {
-      "titulo": "Hongos rojos",
-      "lugar": "Sur del valle, orilla este",
-      "x": 53,
-      "y": 84,
-      "narracion": "Llegáis al extremo sur de la orilla este, al hueco que queda entre el riachuelo y las rocas. Junto a una piedra con matas, la nieve está salpicada de hongos rojos, redondos y firmes. Desprenden un calorcillo extraño: alrededor de cada uno la escarcha se ha derretido.",
-      "master": "Cada héroe que los coma recupera 2 de vida. No lo digáis antes de que decidan.",
-      "pregunta": "¿Qué hacéis?",
-      "opciones": [
-        {
-          "opcion": "Probamos los hongos rojos (cada uno decide si come)",
-          "lectura": "Probar los hongos rojos. Cada uno decide si come.",
-          "va_a": "rojos-comidos",
-          "nota": "Cada héroe que coma recupera 2 de vida.",
-          "audio": "narraciones/el-aliento-helado-3-opcion-probar-los-hongos-rojos-cada-uno-decide-si-come.mp3"
-        },
-        {
-          "comunes": "valle"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-3-escena-hongos-rojos.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
-    },
-    "rojos-comidos": {
-      "titulo": "Calor en el cuerpo",
-      "lugar": "Sur del valle, orilla este",
-      "x": 53,
-      "y": 88,
-      "narracion": "Saben a pan recién hecho y a pimienta. Un calor agradable os llega hasta la punta de los dedos, las heridas dejan de escocer y el cansancio del viaje se aligera. Ojalá hubiera más.",
-      "master": "Cada héroe que haya comido recupera 2 de vida (sin pasar de su máximo).",
-      "pregunta": "¿Hacia dónde vais?",
-      "opciones": [
-        {
-          "comunes": "valle"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-3-escena-rojos-comidos.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-hacia-donde-vais.mp3"
-    },
-    "pala": {
-      "titulo": "Una pala en la nieve",
-      "lugar": "Llano del suroeste",
-      "x": 17,
-      "y": 88,
-      "narracion": "Llegáis al llano del suroeste, una extensión de nieve al pie de los acantilados, al oeste del riachuelo. No hay huellas ni ruido. Solo una cosa rompe el blanco: una pala tirada, con el mango medio enterrado. Cerca de ella la nieve forma un bulto suave, como si alguien hubiera removido la tierra y tuviera prisa por marcharse.",
-      "pregunta": "¿Qué hacéis?",
-      "opciones": [
-        {
-          "opcion": "Cogemos la pala y cavamos en el bulto de nieve",
-          "lectura": "Coger la pala y cavar en el bulto de nieve.",
-          "va_a": "cofre",
-          "nota": "Hay un cofre enterrado de nivel III.",
-          "audio": "narraciones/el-aliento-helado-3-opcion-coger-la-pala-y-cavar-en-el-bulto-de-nieve.mp3"
-        },
-        {
-          "comunes": "valle"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-3-escena-pala.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3",
-      "master": "Si se van sin cavar, pueden volver."
-    },
-    "cofre": {
-      "titulo": "El cofre enterrado",
-      "lugar": "Llano del suroeste",
-      "x": 13,
-      "y": 93,
-      "narracion": "Junto al bulto de nieve, cogéis la pala y claváis la hoja en la tierra helada. Os turnáis, sudando a pesar del frío, hasta que el metal golpea madera. Apartáis la nieve y el barro con las manos y sacáis un cofre gris, grande y pesado, con los herrajes oxidados. Alguien lo escondió bien. La tapa cede con un crujido.",
-      "master": "Cofre oculto, uno de los 4 del mapa: abridlo ahora en la pestaña Cofres (nivel 3, «Gris grande»).",
-      "marca": [
-        "cofre-abierto"
-      ],
-      "pregunta": "¿Hacia dónde vais?",
-      "opciones": [
-        {
-          "comunes": "valle"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-3-escena-cofre.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-hacia-donde-vais.mp3",
-      "cofre": "pala"
-    },
     "este": {
       "titulo": "Los que cierran el paso",
       "lugar": "Paso entre los acantilados del este",
@@ -679,70 +446,6 @@
       ],
       "audio": "narraciones/el-aliento-helado-3-escena-este.mp3",
       "audio_despues": "narraciones/el-aliento-helado-3-escena-este-despues.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-hacia-donde-vais.mp3"
-    },
-    "cuerpo": {
-      "titulo": "El cuerpo envuelto",
-      "lugar": "Rincón del sudeste",
-      "x": 88,
-      "y": 91,
-      "narracion": "Bajáis hacia el sudeste, entre las peñas, hasta un rincón donde el viento no llega. En el suelo hay un cuerpo envuelto de pies a cabeza en sábanas, atado con cuerdas. Sobre la tela, alguien ha escrito con letras oscuras: «Mi acero está maldito. Quien lo empuñe me entregará parte de su vida, y no la recuperará jamás». Bajo las sábanas se marca algo largo y recto.",
-      "master": "Dentro hay una espada corta. Quien la tome pierde 2 de vida máxima para el resto del juego.",
-      "pregunta": "¿Qué hacéis?",
-      "opciones": [
-        {
-          "opcion": "Cortamos las cuerdas y abrimos las sábanas para ver qué hay dentro",
-          "lectura": "Cortar las cuerdas y abrir las sábanas para ver qué hay dentro.",
-          "va_a": "cuerpo-abierto",
-          "audio": "narraciones/el-aliento-helado-3-opcion-cortar-las-cuerdas-y-abrir-las-sabanas-para-ver-que-hay-dentro.mp3"
-        },
-        {
-          "comunes": "valle"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-3-escena-cuerpo.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
-    },
-    "cuerpo-abierto": {
-      "titulo": "El acero maldito",
-      "lugar": "Rincón del sudeste",
-      "x": 87,
-      "y": 94,
-      "narracion": "Cortáis las cuerdas y apartáis la tela. Debajo yace alguien consumido por el frío, que aprieta contra el pecho una espada corta. La hoja está limpia y afilada, sin una mancha de óxido, y despide un vaho helado. Las letras de la sábana parecen ahora más oscuras. La espada es vuestra si alguien se atreve.",
-      "master": "Si alguien la toma: gana una espada corta y pierde 2 de vida máxima para siempre.",
-      "pregunta": "¿Qué hacéis?",
-      "opciones": [
-        {
-          "opcion": "Uno de nosotros coge la espada, aunque esté maldita",
-          "lectura": "Que uno coja la espada, aunque esté maldita.",
-          "va_a": "espada-tomada",
-          "nota": "Espada corta para quien la tome; −2 de vida máxima permanente.",
-          "audio": "narraciones/el-aliento-helado-3-opcion-que-uno-coja-la-espada-aunque-este-maldita.mp3"
-        },
-        {
-          "comunes": "valle"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-3-escena-cuerpo-abierto.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
-    },
-    "espada-tomada": {
-      "titulo": "El precio del acero",
-      "lugar": "Rincón del sudeste",
-      "x": 85,
-      "y": 92,
-      "narracion": "En cuanto la mano se cierra sobre la empuñadura, el frío sube por el brazo hasta el pecho y se queda allí. Quien la sostiene palidece y le falta el aire un instante. La espada es ligera, perfecta. Pero algo de vuestro compañero se ha quedado en este rincón, y no va a volver.",
-      "master": "Quien la tomó: añade una espada corta y resta 2 a su vida máxima para el resto del juego.",
-      "marca": [
-        "maldito"
-      ],
-      "pregunta": "¿Hacia dónde vais?",
-      "opciones": [
-        {
-          "comunes": "valle"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-3-escena-espada-tomada.mp3",
       "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-hacia-donde-vais.mp3"
     },
     "salida": {
@@ -784,9 +487,7 @@
   "eventos": {
     "arcon": {
       "en": [
-        "llegada",
-        "hongos-morados",
-        "morados-comidos"
+        "llegada"
       ],
       "opcion": "Un cajón que huele a pan asoma de la nieve, al norte del prado: vamos a verlo",
       "lectura": "Un cajón que huele a pan asoma de la nieve, al norte del prado: ir a verlo.",
@@ -942,9 +643,7 @@
     "campamento": {
       "en": [
         "llegada",
-        "paquidermo",
-        "pala",
-        "cofre"
+        "paquidermo"
       ],
       "opcion": "Suenan mazazos en lo alto del acantilado del oeste: trepamos a ver quién es",
       "lectura": "Suenan mazazos en lo alto del acantilado del oeste: trepar a ver quién es.",
@@ -1109,8 +808,6 @@
     "goblin": {
       "en": [
         "llegada",
-        "hongos-morados",
-        "morados-comidos",
         "cristal",
         "cristal-resuelto",
         "cristal-fallado"
@@ -1353,10 +1050,6 @@
     "herrera": {
       "en": [
         "paquidermo",
-        "hongos-rojos",
-        "rojos-comidos",
-        "pala",
-        "cofre",
         "este"
       ],
       "opcion": "Suenan golpes y maldiciones al pie de la peña del suroeste: vamos a ver quién es",
@@ -1370,7 +1063,7 @@
         "fragua": {
           "titulo": "La herrera desertora",
           "lugar": "Peña del suroeste",
-          "narracion": "Junto a un trineo humea una fragua, y una enana de delantal de cuero golpea con una piedra a falta de martillo. «Me contrataron para forjar los anclajes que sujetan una cadena a una nave. Cuando supe que era la cadena de la dragona, me largué». Os mira de reojo. «Veo cómo miráis ese cofre de ahí arriba. Pagué caro fiarme de caras nuevas, así que, si queréis tratos conmigo, contadme algo vuestro, algo que pasó de verdad. Y que no falten tres cosas: el nombre de alguien, un lugar y algo que perdisteis».",
+          "narracion": "Junto a un trineo humea una fragua, y una enana de delantal de cuero golpea con una piedra a falta de martillo. «Me contrataron para forjar los anclajes de una cubierta de barco. Cuando supe que iban sobre el lomo de la dragona encadenada, me largué». Os mira de reojo. «Veo cómo miráis ese cofre de ahí arriba. Pagué caro fiarme de caras nuevas, así que, si queréis tratos conmigo, contadme algo vuestro, algo que pasó de verdad. Y que no falten tres cosas: el nombre de alguien, un lugar y algo que perdisteis».",
           "master": "Un jugador cuenta un recuerdo de su héroe. Sin tirada: lo cree si dice las tres cosas (un nombre propio, un lugar y algo que perdió). Dos intentos, con jugadores distintos. Con el martillo de Hilda no hace falta historia.",
           "pnj": [
             "hilda-yunquefuerte"
@@ -1688,8 +1381,6 @@
     "tocon": {
       "en": [
         "paquidermo",
-        "hongos-rojos",
-        "rojos-comidos",
         "este"
       ],
       "opcion": "Algo brilla sobre un tronco cortado, a la entrada del paso del este: vamos a verlo",
@@ -1817,10 +1508,7 @@
     "arquera": {
       "en": [
         "este",
-        "salida",
-        "cuerpo",
-        "cuerpo-abierto",
-        "espada-tomada"
+        "salida"
       ],
       "opcion": "Un arco tembloroso asoma en la roca redonda del sudeste: nos acercamos a ver quién es",
       "lectura": "Un arco tembloroso asoma en la roca redonda del sudeste: acercarse a ver quién es.",
@@ -2077,6 +1765,313 @@
         "opcion": "Volvemos a la roca redonda del sudeste, donde asomaba el arco",
         "lectura": "Volver a la roca redonda del sudeste, donde asomaba el arco.",
         "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-la-roca-redonda-del-sudeste-donde-asomaba-el-arco.mp3"
+      }
+    },
+    "hongos": {
+      "en": [
+        "llegada",
+        "paquidermo",
+        "cristal",
+        "cristal-resuelto",
+        "cristal-fallado",
+        "este",
+        "salida"
+      ],
+      "opcion": "Unas manchas moradas asoman en la nieve del norte, junto al riachuelo: vamos a verlas",
+      "lectura": "Unas manchas moradas asoman en la nieve del norte, junto al riachuelo: ir a verlas.",
+      "emoji": "🍄",
+      "titulo": "Hongos morados",
+      "x": 48,
+      "y": 9,
+      "inicio": "mirar",
+      "escenas": {
+        "mirar": {
+          "titulo": "Hongos morados",
+          "lugar": "Norte del valle, orilla este",
+          "narracion": "Llegáis al extremo norte del valle, a la orilla este del riachuelo, entre el agua y las rocas. Allí, asomando entre la nieve, crece un corro de hongos de un morado intenso, gordos y brillantes. Huelen dulce, como a fruta madura. Con este frío, y después de tanto caminar, casi dan ganas de probarlos.",
+          "master": "Cada héroe que los coma pierde 2 de vida. No lo digáis antes de que decidan.",
+          "audio": "narraciones/el-aliento-helado-3-escena-hongos-mirar.mp3",
+          "pregunta": "¿Qué hacéis?",
+          "opciones": [
+            {
+              "opcion": "Probamos los hongos morados (cada uno decide si come)",
+              "lectura": "Probar los hongos morados. Cada uno decide si come.",
+              "va_a": "comidos",
+              "nota": "Cada héroe que coma pierde 2 de vida.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-probar-los-hongos-morados-cada-uno-decide-si-come.mp3"
+            },
+            {
+              "opcion": "Los dejamos en la nieve de momento",
+              "lectura": "Dejarlos en la nieve de momento.",
+              "va_a": "dejados",
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejarlos-en-la-nieve-de-momento.mp3"
+            }
+          ],
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+        },
+        "comidos": {
+          "titulo": "Un sabor amargo",
+          "lugar": "Norte del valle, orilla este",
+          "narracion": "El primer bocado sabe dulce. El segundo, a hierro. Un ardor os baja por la garganta, se os revuelve el estómago y las piernas os flaquean. Tardáis un buen rato en dejar de ver la nieve teñida de morado. No ha sido una buena idea.",
+          "master": "Cada héroe que haya comido pierde 2 de vida.",
+          "audio": "narraciones/el-aliento-helado-3-escena-hongos-comidos.mp3",
+          "vuelve": true
+        },
+        "dejados": {
+          "titulo": "Mejor otro rato",
+          "lugar": "Norte del valle, orilla este",
+          "narracion": "Os quedáis mirando el corro un momento más. El olor dulce se os pega a la nariz, pero nadie alarga la mano. Los hongos siguen ahí, gordos y brillantes, por si cambiáis de idea. Volvéis sobre vuestros pasos.",
+          "vuelve": true,
+          "repetible": true,
+          "audio": "narraciones/el-aliento-helado-3-escena-hongos-dejados.mp3"
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-3-opcion-unas-manchas-moradas-asoman-en-la-nieve-del-norte-junto-al-riachuelo-ir-a-verlas.mp3",
+      "resumen": "Un corro de hongos morados: quien los coma pierde 2 de vida.",
+      "vuelta": {
+        "opcion": "Volvemos al corro de hongos morados, junto al riachuelo",
+        "lectura": "Volver al corro de hongos morados, junto al riachuelo.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-corro-de-hongos-morados-junto-al-riachuelo.mp3"
+      }
+    },
+    "pala": {
+      "en": [
+        "llegada",
+        "paquidermo",
+        "cristal",
+        "cristal-resuelto",
+        "cristal-fallado",
+        "este",
+        "salida"
+      ],
+      "si": [
+        "paquidermo"
+      ],
+      "opcion": "El mango de una herramienta asoma de la nieve en el llano del suroeste: vamos a verlo",
+      "lectura": "El mango de una herramienta asoma de la nieve en el llano del suroeste: ir a verlo.",
+      "emoji": "⛏️",
+      "titulo": "Una pala en la nieve",
+      "x": 17,
+      "y": 88,
+      "inicio": "mirar",
+      "escenas": {
+        "mirar": {
+          "titulo": "Una pala en la nieve",
+          "lugar": "Llano del suroeste",
+          "narracion": "Llegáis al llano del suroeste, una extensión de nieve al pie de los acantilados, al oeste del riachuelo. No hay huellas ni ruido. Solo una cosa rompe el blanco: una pala tirada, con el mango medio enterrado. Cerca de ella la nieve forma un bulto suave, como si alguien hubiera removido la tierra y tuviera prisa por marcharse.",
+          "audio": "narraciones/el-aliento-helado-3-escena-pala-mirar.mp3",
+          "pregunta": "¿Qué hacéis?",
+          "master": "Si se van sin cavar, pueden volver.",
+          "opciones": [
+            {
+              "opcion": "Cogemos la pala y cavamos en el bulto de nieve",
+              "lectura": "Coger la pala y cavar en el bulto de nieve.",
+              "va_a": "cofre",
+              "nota": "Hay un cofre enterrado de nivel III.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-coger-la-pala-y-cavar-en-el-bulto-de-nieve.mp3"
+            },
+            {
+              "opcion": "Dejamos la pala donde está de momento",
+              "lectura": "Dejar la pala donde está de momento.",
+              "va_a": "dejada",
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejar-la-pala-donde-esta-de-momento.mp3"
+            }
+          ],
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+        },
+        "cofre": {
+          "titulo": "El cofre enterrado",
+          "lugar": "Llano del suroeste",
+          "narracion": "Junto al bulto de nieve, cogéis la pala y claváis la hoja en la tierra helada. Os turnáis, sudando a pesar del frío, hasta que el metal golpea madera. Apartáis la nieve y el barro con las manos y sacáis un cofre gris, grande y pesado, con los herrajes oxidados. Alguien lo escondió bien. La tapa cede con un crujido.",
+          "master": "Cofre oculto, uno de los 4 del mapa: abridlo ahora en la pestaña Cofres (nivel 3, «Gris grande»).",
+          "marca": [
+            "cofre-abierto"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-escena-pala-cofre.mp3",
+          "cofre": "pala",
+          "vuelve": true
+        },
+        "dejada": {
+          "titulo": "La pala espera",
+          "lugar": "Llano del suroeste",
+          "narracion": "Dejáis la pala medio enterrada y el bulto de nieve sin tocar. Nadie más ha pasado por aquí, y no parece que vaya a hacerlo pronto. Volvéis sobre vuestros pasos.",
+          "vuelve": true,
+          "repetible": true,
+          "audio": "narraciones/el-aliento-helado-3-escena-pala-dejada.mp3"
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-3-opcion-el-mango-de-una-herramienta-asoma-de-la-nieve-en-el-llano-del-suroeste-ir-a-verlo.mp3",
+      "resumen": "Una pala marca un cofre de nivel 3 enterrado en el llano del suroeste.",
+      "vuelta": {
+        "opcion": "Volvemos al llano del suroeste, donde quedó la pala",
+        "lectura": "Volver al llano del suroeste, donde quedó la pala.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-llano-del-suroeste-donde-quedo-la-pala.mp3"
+      }
+    },
+    "rojos": {
+      "en": [
+        "llegada",
+        "paquidermo",
+        "cristal",
+        "cristal-resuelto",
+        "cristal-fallado",
+        "este",
+        "salida"
+      ],
+      "si": [
+        "paquidermo"
+      ],
+      "opcion": "Unas manchas rojas salpican la nieve al sur, en la orilla este del riachuelo: vamos a verlas",
+      "lectura": "Unas manchas rojas salpican la nieve al sur, en la orilla este del riachuelo: ir a verlas.",
+      "emoji": "🍄",
+      "titulo": "Hongos rojos",
+      "x": 53,
+      "y": 84,
+      "inicio": "mirar",
+      "escenas": {
+        "mirar": {
+          "titulo": "Hongos rojos",
+          "lugar": "Sur del valle, orilla este",
+          "narracion": "Llegáis al extremo sur de la orilla este, al hueco que queda entre el riachuelo y las rocas. Junto a una piedra con matas, la nieve está salpicada de hongos rojos, redondos y firmes. Desprenden un calorcillo extraño: alrededor de cada uno la escarcha se ha derretido.",
+          "master": "Cada héroe que los coma recupera 2 de vida. No lo digáis antes de que decidan.",
+          "audio": "narraciones/el-aliento-helado-3-escena-rojos-mirar.mp3",
+          "pregunta": "¿Qué hacéis?",
+          "opciones": [
+            {
+              "opcion": "Probamos los hongos rojos (cada uno decide si come)",
+              "lectura": "Probar los hongos rojos. Cada uno decide si come.",
+              "va_a": "comidos",
+              "nota": "Cada héroe que coma recupera 2 de vida.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-probar-los-hongos-rojos-cada-uno-decide-si-come.mp3"
+            },
+            {
+              "opcion": "Los dejamos entre las matas de momento",
+              "lectura": "Dejarlos entre las matas de momento.",
+              "va_a": "dejados",
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejarlos-entre-las-matas-de-momento.mp3"
+            }
+          ],
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+        },
+        "comidos": {
+          "titulo": "Calor en el cuerpo",
+          "lugar": "Sur del valle, orilla este",
+          "narracion": "Saben a pan recién hecho y a pimienta. Un calor agradable os llega hasta la punta de los dedos, las heridas dejan de escocer y el cansancio del viaje se aligera. Ojalá hubiera más.",
+          "master": "Cada héroe que haya comido recupera 2 de vida (sin pasar de su máximo).",
+          "audio": "narraciones/el-aliento-helado-3-escena-rojos-comidos.mp3",
+          "vuelve": true
+        },
+        "dejados": {
+          "titulo": "Para más tarde",
+          "lugar": "Sur del valle, orilla este",
+          "narracion": "Dejáis los hongos donde están, cada uno en su charco de nieve derretida. El calorcillo que desprenden cuesta de abandonar, pero allí seguirán si cambiáis de idea. Volvéis sobre vuestros pasos.",
+          "vuelve": true,
+          "repetible": true,
+          "audio": "narraciones/el-aliento-helado-3-escena-rojos-dejados.mp3"
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-3-opcion-unas-manchas-rojas-salpican-la-nieve-al-sur-en-la-orilla-este-del-riachuelo-ir-a-verlas.mp3",
+      "resumen": "Un corro de hongos rojos: quien los coma recupera 2 de vida.",
+      "vuelta": {
+        "opcion": "Volvemos al corro de hongos rojos del sur",
+        "lectura": "Volver al corro de hongos rojos del sur.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-corro-de-hongos-rojos-del-sur.mp3"
+      }
+    },
+    "momia": {
+      "en": [
+        "llegada",
+        "paquidermo",
+        "cristal",
+        "cristal-resuelto",
+        "cristal-fallado",
+        "este",
+        "salida"
+      ],
+      "si": [
+        "paso-libre"
+      ],
+      "opcion": "Un bulto largo envuelto en tela descansa en el rincón del sudeste: vamos a verlo",
+      "lectura": "Un bulto largo envuelto en tela descansa en el rincón del sudeste: ir a verlo.",
+      "emoji": "⚰️",
+      "titulo": "El cuerpo envuelto",
+      "x": 88,
+      "y": 91,
+      "inicio": "mirar",
+      "escenas": {
+        "mirar": {
+          "titulo": "El cuerpo envuelto",
+          "lugar": "Rincón del sudeste",
+          "narracion": "Bajáis hacia el sudeste, entre las peñas, hasta un rincón donde el viento no llega. En el suelo hay un cuerpo envuelto de pies a cabeza en sábanas, atado con cuerdas. Sobre la tela, alguien ha escrito con letras oscuras: «Mi acero está maldito. Quien lo empuñe me entregará parte de su vida, y no la recuperará jamás». Bajo las sábanas se marca algo largo y recto.",
+          "master": "Dentro hay una espada corta. Quien la tome pierde 2 de vida máxima para el resto del juego.",
+          "audio": "narraciones/el-aliento-helado-3-escena-momia-mirar.mp3",
+          "pregunta": "¿Qué hacéis?",
+          "opciones": [
+            {
+              "opcion": "Cortamos las cuerdas y abrimos las sábanas para ver qué hay dentro",
+              "lectura": "Cortar las cuerdas y abrir las sábanas para ver qué hay dentro.",
+              "va_a": "abierto",
+              "audio": "narraciones/el-aliento-helado-3-opcion-cortar-las-cuerdas-y-abrir-las-sabanas-para-ver-que-hay-dentro.mp3"
+            },
+            {
+              "opcion": "Dejamos el cuerpo en paz",
+              "lectura": "Dejar el cuerpo en paz.",
+              "va_a": "dejado",
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejar-el-cuerpo-en-paz.mp3"
+            }
+          ],
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+        },
+        "abierto": {
+          "titulo": "El acero maldito",
+          "lugar": "Rincón del sudeste",
+          "narracion": "Cortáis las cuerdas y apartáis la tela. Debajo yace alguien consumido por el frío, que aprieta contra el pecho una espada corta. La hoja está limpia y afilada, sin una mancha de óxido, y despide un vaho helado. Las letras de la sábana parecen ahora más oscuras. La espada es vuestra si alguien se atreve.",
+          "master": "Si alguien la toma: gana una espada corta y pierde 2 de vida máxima para siempre.",
+          "audio": "narraciones/el-aliento-helado-3-escena-momia-abierto.mp3",
+          "pregunta": "¿Qué hacéis?",
+          "opciones": [
+            {
+              "opcion": "Uno de nosotros coge la espada, aunque esté maldita",
+              "lectura": "Que uno coja la espada, aunque esté maldita.",
+              "va_a": "espada",
+              "nota": "Espada corta para quien la tome; −2 de vida máxima permanente.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-que-uno-coja-la-espada-aunque-este-maldita.mp3"
+            },
+            {
+              "opcion": "Dejamos el cuerpo en paz",
+              "lectura": "Dejar el cuerpo en paz.",
+              "va_a": "dejado",
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejar-el-cuerpo-en-paz.mp3"
+            }
+          ],
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
+        },
+        "espada": {
+          "titulo": "El precio del acero",
+          "lugar": "Rincón del sudeste",
+          "narracion": "En cuanto la mano se cierra sobre la empuñadura, el frío sube por el brazo hasta el pecho y se queda allí. Quien la sostiene palidece y le falta el aire un instante. La espada es ligera, perfecta. Pero algo de vuestro compañero se ha quedado en este rincón, y no va a volver.",
+          "master": "Quien la tomó: añade una espada corta y resta 2 a su vida máxima para el resto del juego.",
+          "marca": [
+            "maldito"
+          ],
+          "audio": "narraciones/el-aliento-helado-3-escena-momia-espada.mp3",
+          "vuelve": true
+        },
+        "dejado": {
+          "titulo": "Que descanse",
+          "lugar": "Rincón del sudeste",
+          "narracion": "Dejáis el cuerpo bien cubierto con sus sábanas y las cuerdas por encima, tal como lo encontrasteis. El rincón vuelve a quedar en silencio. Volvéis sobre vuestros pasos.",
+          "vuelve": true,
+          "repetible": true,
+          "audio": "narraciones/el-aliento-helado-3-escena-momia-dejado.mp3"
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-3-opcion-un-bulto-largo-envuelto-en-tela-descansa-en-el-rincon-del-sudeste-ir-a-verlo.mp3",
+      "resumen": "Un cuerpo envuelto guarda una espada corta maldita: quien la tome pierde 2 de vida máxima para siempre.",
+      "vuelta": {
+        "opcion": "Volvemos al cuerpo envuelto del rincón del sudeste",
+        "lectura": "Volver al cuerpo envuelto del rincón del sudeste.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-cuerpo-envuelto-del-rincon-del-sudeste.mp3"
       }
     }
   },

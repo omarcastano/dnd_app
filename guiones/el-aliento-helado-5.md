@@ -98,7 +98,7 @@ Llegan desde: `llegada`
 **Combate:** Hechicero Demoníaco + Wendigo del Musgo + Golem de Piedra. Combate normal. *Despliegue:* El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la izquierda y el Golem en el camino, al otro lado de la plaza.
 
 **Tras el combate:**
-> El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
+> El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
 
 **Pregunta:** ¿Qué hacéis con el orbe?
 
@@ -123,7 +123,7 @@ Llegan desde: `llegada`
 **Combate:** Hechicero Demoníaco + Wendigo del Musgo + Golem de Piedra. Quien falló la tirada empieza tumbado; el resto de héroes actúa primero. *Despliegue:* El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la derecha y el Golem en el camino, al otro lado de la plaza.
 
 **Tras el combate:**
-> El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
+> El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
 
 **Pregunta:** ¿Qué hacéis con el orbe?
 
@@ -148,7 +148,7 @@ Llegan desde: `llegada`
 **Combate:** Hechicero Demoníaco + Wendigo del Musgo + Golem de Piedra. Los héroes actúan primero. *Despliegue:* El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la izquierda y el Golem en el camino, al otro lado de la plaza.
 
 **Tras el combate:**
-> El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
+> El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
 
 **Pregunta:** ¿Qué hacéis con el orbe?
 

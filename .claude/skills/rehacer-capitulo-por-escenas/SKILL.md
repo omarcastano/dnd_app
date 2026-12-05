@@ -109,7 +109,7 @@ Después:
   - en `mapas.js`, que el contador `combatesHechos(...)/4` no cuente al jefe y muestre una corona cuando el jefe esté vencido;
   - que el icono y el tipo de la escena sean `jefe` (como `tipoPaso`);
   - el validador ya espera exactamente 1 jefe en el capítulo 4.
-  - Si el villano **escapa** (decisión del usuario en «El Aliento Helado»), ese quinto combate es el antefinal: `"antefinal": true` en `combate` (el código y el validador ya lo tratan como al jefe).
+  - Si el villano **escapa** (decisión del usuario en «El Aliento Helado»: en el cap. IV no se le combate, pelean sus guardianes y huye volando), ese quinto combate es el antefinal: `"antefinal": true` en `combate` (el código y el validador ya lo tratan como al jefe).
 - **Un enigma por capítulo**: el `enigma` que ya tenía el capítulo (id de `tienda/js/datos/puzzles.js` con `titulo`, `contexto`, `recompensa`, `fallo` y los campos propios del puzzle; ver CLAUDE.md, «Modo historia»). Va en la escena del enigma, y su `recompensa` y su `fallo` deben coincidir con las escenas a las que llevan «Sí» y «No».
   - **El enigma tiene que encajar con la historia; si no, se rehace.** No basta con reutilizar el que ya había. Comprueba cuatro cosas:
     - **Objeto real.** Representa algo que está en la escena: las runas de la lente, el cuaderno con el cierre, un candado.

@@ -53,11 +53,11 @@
       "que_sabe": "Que el diablillo y la rana pensaban mandarlo al faro en la barca, con el aceite."
     },
     {
-      "nombre": "Marena la Viajera",
+      "nombre": "Zorvan el Cantinero",
       "rol": "PNJ",
-      "quien": "Exploradora de la taberna que vino por las peñas a pagarle a Tormund un pasaje por mar",
-      "como_interpretarlo": "Seca y justa: cumple los tratos y no aguanta el regateo",
-      "que_sabe": "Sobre el cuello de la dragona vio una figura de túnica larga y máscara de calavera con cuernos."
+      "quien": "Cantinero que vino a cobrarle a Tormund unas rondas fiadas y presta dinero al doble",
+      "como_interpretarlo": "Suave y amable al ofrecer, muy preciso con las cuentas",
+      "que_sabe": "Tormund le debe unas rondas y no ha vuelto a pagarlas."
     },
     {
       "nombre": "Tobías el Asustadizo",
@@ -93,9 +93,9 @@
       "texto": "El farol de la barca está encendido: pueden cruzar la niebla",
       "icono": "sailboat"
     },
-    "brujula-marena": {
-      "texto": "Brújula de Marena: su dueño suma +2 a la iniciativa del próximo combate",
-      "icono": "compass"
+    "deuda-zorvan": {
+      "texto": "Deuda con Zorvan: pagan el doble de lo prestado al volver a la taberna tras el mapa II",
+      "icono": "coins"
     },
     "cuchillo-tobias": {
       "texto": "Cuchillo de Tobías: +1 de daño en el primer ataque del próximo combate",
@@ -1483,7 +1483,7 @@
       "lugar": "Pasarela ancha, junto al sátiro caído",
       "x": 14,
       "y": 56,
-      "narracion": "En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso, y de una dragona blanca que canta cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.",
+      "narracion": "En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso con alas grises, un barco que respira y que gime cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.",
       "audio": "narraciones/el-aliento-helado-1-escena-zurron.mp3",
       "master": "Ganan 1 comida. Pista para el capítulo II: el mástil del barco grande es el camino al acantilado. Primera mención de la nave de hueso y del Hechicero.",
       "pregunta": "¿Qué hacéis ahora?",
@@ -2017,7 +2017,7 @@
       "lugar": "Dentro del almacén, junto al sátiro caído",
       "x": 31,
       "y": 46,
-      "narracion": "En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso, y de una dragona blanca que canta cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.",
+      "narracion": "En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso con alas grises, un barco que respira y que gime cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.",
       "audio": "narraciones/el-aliento-helado-1-escena-zurron.mp3",
       "master": "Ganan 1 comida. Pista para el capítulo II: el mástil del barco grande es el camino al acantilado. Primera mención de la nave de hueso y del Hechicero.",
       "pregunta": "¿Qué hacéis ahora?",
@@ -2622,8 +2622,8 @@
           "pnj": [
             "fortunato-el-trilero"
           ],
-          "narracion": "Seguís los golpes hasta un barril con la tapa clavada. Por el agujero del tapón asoma un ojo. Dentro está Fortunato, un trilero de camino, que acaba de escupir la mordaza. Esta tarde pidió lumbre en el almacén, retó al diablillo a los tres vasos y le ganó tres veces seguidas. El diablillo no sabe perder: pensaban mandarlo al faro en la barca, como un tonel más. Ofrece una moneda por salir.",
-          "master": "Prisionero del diablillo y la rana. Al sacarlo paga 1 moneda de rescate y propone jugar: cobrar sin más; doble o nada (los tres vasos jugados de verdad en la mesa: 2 monedas o ninguna); o cobrar y pillarle la trampa en una partida de muestra (d20, 12 o más: 2 monedas más; 11 o menos: pierden 1 comida). Las monedas van al que menos tiene.",
+          "narracion": "Seguís los golpes hasta un barril con la tapa clavada. Por el agujero del tapón asoma un ojo. Dentro está Fortunato, un trilero de camino, que acaba de escupir la mordaza. Esta tarde pidió lumbre en el almacén, retó al diablillo a los dados y le ganó tres veces seguidas. El diablillo no sabe perder: pensaban mandarlo al faro en la barca, como un tonel más. Ofrece una moneda por salir.",
+          "master": "Prisionero del diablillo y la rana. Al sacarlo paga 1 moneda de rescate y propone jugar: cobrar sin más; doble o nada (el número más cercano con 1d20: 2 monedas o ninguna); o cobrar y pillarle la trampa en una partida de muestra (d20, 12 o más: 2 monedas más; 11 o menos: pierden 1 comida). Las monedas van al que menos tiene.",
           "pregunta": "¿Qué hacéis con el barril?",
           "opciones": [
             {
@@ -2645,7 +2645,7 @@
         "libre": {
           "titulo": "El forro de la chistera",
           "lugar": "Cobertizo de los barriles",
-          "narracion": "Salta la tapa y sale un enano de piel verde, entumecido, abrazado a una chistera aplastada. El diablillo le quitó la bolsa, pero no miró en el forro del sombrero. De allí saca la moneda prometida. Antes de soltarla mueve los dedos, planta tres vasos de cuero sobre un barril y os mira. «Necesito saber si aún me obedecen. ¿Os la jugáis?».",
+          "narracion": "Salta la tapa y sale un enano de piel verde, entumecido, abrazado a una chistera aplastada. El diablillo le quitó la bolsa, pero no miró en el forro del sombrero. De allí saca la moneda prometida. Antes de soltarla hace rodar un dado de veinte caras sobre un barril y os mira. «Necesito saber si la suerte todavía me quiere. ¿Os la jugáis?».",
           "master": "Elegid antes de que el enano entregue la moneda.",
           "pregunta": "¿Cómo cobráis el rescate?",
           "opciones": [
@@ -2656,11 +2656,11 @@
               "audio": "narraciones/el-aliento-helado-1-opcion-coger-la-moneda-del-rescate-y-no-jugar.mp3"
             },
             {
-              "opcion": "Doble o nada: jugamos a los tres vasos en la mesa; si acertamos, dos monedas; si fallamos, ninguna",
-              "lectura": "Doble o nada: jugar a los tres vasos en la mesa. Si acertáis, dos monedas; si falláis, ninguna.",
+              "opcion": "Doble o nada: jugamos al número más cercano; si ganamos, dos monedas; si perdemos, ninguna",
+              "lectura": "Doble o nada: jugar al número más cercano. Si ganáis, dos monedas; si perdéis, ninguna.",
               "va_a": "doble",
-              "nota": "Se juega de verdad en la mesa.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-doble-o-nada-jugar-a-los-tres-vasos-en-la-mesa-si-acertais-dos-monedas-si-fallais-ninguna.mp3"
+              "nota": "Un héroe juega contra Fortunato con 1d20.",
+              "audio": "narraciones/el-aliento-helado-1-opcion-doble-o-nada-jugar-al-numero-mas-cercano-si-ganais-dos-monedas-si-perdeis-ninguna.mp3"
             },
             {
               "opcion": "Cobramos y le dejamos jugar de muestra: si le pillamos la trampa paga dos monedas más; si no, puede quitarnos algo",
@@ -2677,7 +2677,7 @@
           "titulo": "Cuentas claras",
           "lugar": "Cobertizo de los barriles",
           "monedas": 1,
-          "narracion": "Alargáis la mano sin mirar los vasos. Fortunato suspira, os pone la moneda en la palma y guarda sus trastos. «Gente seria. Qué pena». Se cala la chistera y echa a andar hacia el sendero del sur, jurando que no vuelve a pedir lumbre donde huela a azufre.",
+          "narracion": "Alargáis la mano sin mirar el dado. Fortunato suspira, os pone la moneda en la palma y guarda sus trastos. «Gente seria. Qué pena». Se cala la chistera y echa a andar hacia el sendero del sur, jurando que no vuelve a pedir lumbre donde huela a azufre.",
           "master": "Ganan 1 moneda (al que menos tiene).",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-cobro.mp3"
@@ -2685,39 +2685,39 @@
         "doble": {
           "titulo": "Doble o nada",
           "lugar": "Cobertizo de los barriles",
-          "narracion": "Fortunato enseña la bolita, la tapa y empieza a cruzar los vasos sobre el barril. Al principio los dedos van torpes, azules de frío. Luego entran en calor y ya no hay quien los siga: izquierda, centro, derecha, una vuelta en el aire. Se detiene con las manos abiertas. «Uno de los tres».",
-          "master": "Jugadlo de verdad: tres vasos y una miga de pan bajo uno. El máster los cruza a la vista unos diez segundos, sin trampas, y la mesa señala uno. Un solo intento. Si no hay vasos a mano: d20, 11 o más acierta.",
-          "pregunta": "¿Habéis señalado el vaso bueno?",
+          "narracion": "Fortunato sopla el dado, lo frota contra el chaleco y cierra un ojo. Piensa un momento y suelta su número. «Ahora elegid otro, y que ruede. El que quede más cerca se lleva la moneda».",
+          "master": "Tú eres Fortunato: di tu número (1 a 20). Un héroe elige otro distinto. Tirad 1d20: gana quien quede más cerca. Si quedan a la misma distancia, se tira otra vez.",
+          "pregunta": "¿Quién ha quedado más cerca?",
           "opciones": [
             {
-              "opcion": "Hemos acertado el vaso",
-              "lectura": "Hemos acertado el vaso.",
+              "opcion": "Hemos quedado más cerca",
+              "lectura": "Hemos quedado más cerca.",
               "va_a": "doble-gana",
-              "audio": "narraciones/el-aliento-helado-1-opcion-hemos-acertado-el-vaso.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-hemos-quedado-mas-cerca.mp3"
             },
             {
-              "opcion": "Hemos fallado el vaso",
-              "lectura": "Hemos fallado el vaso.",
+              "opcion": "Fortunato ha quedado más cerca",
+              "lectura": "Fortunato ha quedado más cerca.",
               "va_a": "doble-pierde",
-              "audio": "narraciones/el-aliento-helado-1-opcion-hemos-fallado-el-vaso.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-fortunato-ha-quedado-mas-cerca.mp3"
             }
           ],
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-doble.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-habeis-senalado-el-vaso-bueno.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-quien-ha-quedado-mas-cerca.mp3"
         },
         "doble-gana": {
           "titulo": "La banca paga",
           "lugar": "Cobertizo de los barriles",
           "monedas": 2,
-          "narracion": "Señaláis un vaso y lo levanta él mismo: ahí está la bolita. Fortunato la mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge los vasos antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy».",
+          "narracion": "El dado se detiene más cerca de vuestro número. Fortunato lo mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge el dado antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy».",
           "master": "Ganan 2 monedas (al que menos tiene).",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-doble-gana.mp3"
         },
         "doble-pierde": {
-          "titulo": "Vaso vacío",
+          "titulo": "La suerte del enano",
           "lugar": "Cobertizo de los barriles",
-          "narracion": "Señaláis un vaso. Vacío. La bolita aparece bajo otro, que juraríais que ni había tocado. Fortunato besa su moneda y la devuelve al forro. «Pues sí que me obedecen». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur.",
+          "narracion": "El dado se detiene más cerca del número de Fortunato. El enano besa su moneda y la devuelve al forro. «Pues sí que me quiere». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur.",
           "master": "No ganan nada.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-doble-pierde.mp3"
@@ -2725,7 +2725,7 @@
         "mangas": {
           "titulo": "Ojos en las mangas",
           "lugar": "Cobertizo de los barriles",
-          "narracion": "Con la moneda ya a buen recaudo, el enano cruza los vasos con una gracia endiablada. No miráis la bolita: miráis sus muñecas, el borde de las mangas, el hueco entre los dedos. Él habla sin parar, se queja del frío, os pregunta por la familia. Quiere que apartéis la vista un solo instante.",
+          "narracion": "Con la moneda ya a buen recaudo, el enano hace rodar el dado con una gracia endiablada. No miráis el número: miráis sus muñecas, el borde de las mangas, el hueco entre los dedos. Él habla sin parar, se queja del frío, os pregunta por la familia. Quiere que apartéis la vista un solo instante.",
           "master": "Un héroe tira 1d20: 12 o más le pilla.",
           "pregunta": "¿Qué sale en el dado?",
           "opciones": [
@@ -2746,10 +2746,10 @@
           "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-sale-en-el-dado.mp3"
         },
         "pillado": {
-          "titulo": "La bolita en la manga",
+          "titulo": "El dado en la manga",
           "lugar": "Cobertizo de los barriles",
           "monedas": 3,
-          "narracion": "Le atrapáis la muñeca a medio camino de vuestra bolsa. De la manga caen la bolita y un trozo de pan que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con dos monedas más y se escabulle hacia el sendero del sur.",
+          "narracion": "Le atrapáis la muñeca a medio camino de vuestra bolsa. De la manga caen un segundo dado, cargado, y un trozo de pan que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con dos monedas más y se escabulle hacia el sendero del sur.",
           "master": "En total ganan 3 monedas (la del rescate y dos más), al que menos tiene.",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-pillado.mp3"
@@ -2758,7 +2758,7 @@
           "titulo": "Salvado y desagradecido",
           "lugar": "Cobertizo de los barriles",
           "monedas": 1,
-          "narracion": "Veis cada vaso, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su bolsa y falta comida. Al menos la moneda del rescate sigue en su sitio.",
+          "narracion": "Veis cada tirada, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su bolsa y falta comida. Al menos la moneda del rescate sigue en su sitio.",
           "master": "Ganan 1 moneda y pierden 1 comida (si no tienen, solo ganan la moneda).",
           "vuelve": true,
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-burlados.mp3"
@@ -2773,7 +2773,7 @@
         }
       },
       "audio": "narraciones/el-aliento-helado-1-opcion-alguien-pide-ayuda-desde-el-cobertizo-de-los-barriles-ir-a-ver-quien-es.mp3",
-      "resumen": "Un trilero encerrado paga 1 moneda por sacarlo y ofrece jugar: doble o nada con tres vasos reales, o pillarle la trampa (hasta 3 monedas, arriesgando 1 comida)."
+      "resumen": "Un trilero encerrado paga 1 moneda por sacarlo y ofrece jugar: doble o nada al número más cercano con 1d20, o pillarle la trampa (hasta 3 monedas, arriesgando 1 comida)."
     },
     "cofre-grua": {
       "en": [
@@ -2889,7 +2889,7 @@
       "audio": "narraciones/el-aliento-helado-1-opcion-un-cofre-cuelga-de-la-grua-detras-del-almacen-ir-a-bajarlo.mp3",
       "resumen": "Cofre colgado de la grúa: bajarlo con tiento (dado; todo y 1 moneda, o 1 de vida) o cortar la soga (sin daño, se pierde parte del botín). Cofre de nivel 1."
     },
-    "marena": {
+    "zorvan": {
       "en": [
         "llave-silencio",
         "llave-tras-destrozo",
@@ -2897,129 +2897,157 @@
         "chimenea",
         "vigilar"
       ],
-      "opcion": "Alguien llama a la puerta trasera de la casa: vamos a ver quién es",
-      "lectura": "Alguien llama a la puerta trasera de la casa: ir a ver quién es.",
-      "emoji": "🤝",
-      "titulo": "La viajera sin pasaje",
+      "opcion": "Tintinean monedas al otro lado de la puerta trasera: vamos a ver quién es",
+      "lectura": "Tintinean monedas al otro lado de la puerta trasera: ir a ver quién es.",
+      "emoji": "💰",
+      "titulo": "El prestamista de la puerta trasera",
       "x": 86,
       "y": 19,
-      "inicio": "mochila",
+      "inicio": "cofrecito",
       "escenas": {
-        "mochila": {
-          "titulo": "Una cara conocida",
+        "cofrecito": {
+          "titulo": "Cuentas pendientes",
           "lugar": "Patio de tierra detrás de la casa",
           "pnj": [
-            "marena-la-viajera"
+            "zorvan-el-cantinero"
           ],
-          "narracion": "En el patio está Marena, la viajera de la taberna. Huye de lo que vio en las montañas y vino por las peñas a pagarle a Tormund un pasaje en su barca. Vio telarañas en la casa y no se atrevió a entrar. Perdió las provisiones por el camino. Le quedan unas monedas, una brújula vieja y mucho sueño.",
-          "master": "Tres tratos (uno solo). Trueque: 1 comida por su brújula (+2 a la iniciativa del próximo combate). Riesgo: montar guardia mientras duerme (d20, 11 o más: 2 monedas; 10 o menos: quien vigila pierde 1 de vida por el frío). Noticia: si vieron el gorro de Tormund en los arbustos, contarle que no va a volver (1 moneda).",
-          "pregunta": "¿Qué tratáis con ella?",
+          "narracion": "En el patio, sentado sobre un cofrecito, está Zorvan, un cantinero de piel roja y cuernos de cabra que saca brillo a una copa. Venía a cobrarle a Tormund unas cuantas rondas fiadas. «El viejo no está y yo no camino en balde. ¿Os hace falta dinero? Presto hasta cinco monedas. Por cada una me devolvéis dos, cuando volváis a la taberna después de vuestro próximo viaje. Y al que no paga, todo le sale al doble».",
+          "master": "Un solo préstamo para todo el equipo, de 1 a 5 monedas. Devuelven el doble al volver a la taberna tras el mapa II. Si no pagan, los precios de la taberna suben un 100 % lo que resta de la partida.",
+          "pregunta": "¿Le pedís dinero a Zorvan?",
           "opciones": [
             {
-              "opcion": "Le cambiamos una ración de comida por su brújula, que según ella señala el peligro",
-              "lectura": "Cambiarle una ración de comida por su brújula, que según ella señala el peligro.",
-              "va_a": "brujula",
-              "nota": "Gastan 1 comida.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-cambiarle-una-racion-de-comida-por-su-brujula-que-segun-ella-senala-el-peligro.mp3"
+              "opcion": "Le pedimos un préstamo",
+              "lectura": "Pedirle un préstamo.",
+              "va_a": "cuanto",
+              "audio": "narraciones/el-aliento-helado-1-opcion-pedirle-un-prestamo.mp3"
             },
             {
-              "opcion": "Nos ofrecemos a montar guardia mientras duerme, a cambio de dos monedas",
-              "lectura": "Ofrecerse a montar guardia mientras duerme, a cambio de dos monedas.",
-              "va_a": "guardia",
-              "nota": "Sin gastar comida. Un héroe tira 1d20.",
-              "audio": "narraciones/el-aliento-helado-1-opcion-ofrecerse-a-montar-guardia-mientras-duerme-a-cambio-de-dos-monedas.mp3"
-            },
-            {
-              "opcion": "Le contamos lo del gorro de Tormund y el círculo quemado, a cambio de una moneda",
-              "lectura": "Contarle lo del gorro de Tormund y el círculo quemado, a cambio de una moneda.",
-              "va_a": "noticia",
-              "nota": "Sin gastar comida ni tirar.",
-              "si": [
-                "rastro"
-              ],
-              "audio": "narraciones/el-aliento-helado-1-opcion-contarle-lo-del-gorro-de-tormund-y-el-circulo-quemado-a-cambio-de-una-moneda.mp3"
-            },
-            {
-              "opcion": "No hacemos tratos ahora y la dejamos descansar",
-              "lectura": "No hacer tratos ahora y dejarla descansar.",
+              "opcion": "De momento no queremos deudas",
+              "lectura": "No pedir deudas de momento.",
               "va_a": "luego",
-              "audio": "narraciones/el-aliento-helado-1-opcion-no-hacer-tratos-ahora-y-dejarla-descansar.mp3"
+              "audio": "narraciones/el-aliento-helado-1-opcion-no-pedir-deudas-de-momento.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-1-escena-marena-mochila.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-tratais-con-ella.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-cofrecito.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-le-pedis-dinero-a-zorvan.mp3"
         },
-        "brujula": {
-          "titulo": "La brújula vieja",
+        "cuanto": {
+          "titulo": "La libreta",
           "lugar": "Patio de tierra detrás de la casa",
-          "marca": [
-            "brujula-marena"
-          ],
-          "narracion": "Marena acaricia la brújula antes de soltarla. La tapa está abollada y la aguja tiembla, pero siempre acaba señalando hacia donde viene el peligro, o eso asegura ella. Coge la comida, se echa la mochila al hombro y baja por la pasarela curva. «Cuidadla. Me ha sacado de peores sitios que este».",
-          "master": "Gastan 1 comida. Quien lleve la brújula suma +2 a la iniciativa del próximo combate.",
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-marena-brujula.mp3"
-        },
-        "guardia": {
-          "titulo": "La guardia",
-          "lugar": "Patio de tierra detrás de la casa",
-          "narracion": "Marena se tumba con la espada sobre el pecho y se duerme al instante. Os repartís el patio: uno vigila la pasarela curva, otro las peñas. El frío se mete por las botas y el rumor del mar invita a cerrar los ojos. Ella solo paga si al despertar encuentra a alguien despierto.",
-          "master": "Un héroe tira 1d20: 11 o más aguanta.",
-          "pregunta": "¿Qué sale en el dado?",
+          "narracion": "Zorvan deja la copa, abre el cofrecito y saca una libreta mugrienta. Moja la pluma con la lengua y la deja suspendida sobre la página en blanco. «Pensadlo bien. Lo que apunto aquí no se borra».",
+          "pregunta": "¿Cuántas monedas le pedís?",
           "opciones": [
             {
-              "opcion": "Sacamos 11 o más",
-              "lectura": "Sacar once o más.",
-              "va_a": "despierto",
-              "audio": "narraciones/el-aliento-helado-1-opcion-sacar-once-o-mas.mp3"
+              "opcion": "Pedimos una moneda y devolveremos dos",
+              "lectura": "Pedir una moneda y devolver dos.",
+              "va_a": "prestamo-1",
+              "audio": "narraciones/el-aliento-helado-1-opcion-pedir-una-moneda-y-devolver-dos.mp3"
             },
             {
-              "opcion": "Sacamos 10 o menos",
-              "lectura": "Sacar diez o menos.",
-              "va_a": "dormido",
-              "audio": "narraciones/el-aliento-helado-1-opcion-sacar-diez-o-menos.mp3"
+              "opcion": "Pedimos dos monedas y devolveremos cuatro",
+              "lectura": "Pedir dos monedas y devolver cuatro.",
+              "va_a": "prestamo-2",
+              "audio": "narraciones/el-aliento-helado-1-opcion-pedir-dos-monedas-y-devolver-cuatro.mp3"
+            },
+            {
+              "opcion": "Pedimos tres monedas y devolveremos seis",
+              "lectura": "Pedir tres monedas y devolver seis.",
+              "va_a": "prestamo-3",
+              "audio": "narraciones/el-aliento-helado-1-opcion-pedir-tres-monedas-y-devolver-seis.mp3"
+            },
+            {
+              "opcion": "Pedimos cuatro monedas y devolveremos ocho",
+              "lectura": "Pedir cuatro monedas y devolver ocho.",
+              "va_a": "prestamo-4",
+              "audio": "narraciones/el-aliento-helado-1-opcion-pedir-cuatro-monedas-y-devolver-ocho.mp3"
+            },
+            {
+              "opcion": "Pedimos cinco monedas y devolveremos diez",
+              "lectura": "Pedir cinco monedas y devolver diez.",
+              "va_a": "prestamo-5",
+              "audio": "narraciones/el-aliento-helado-1-opcion-pedir-cinco-monedas-y-devolver-diez.mp3"
+            },
+            {
+              "opcion": "Mejor no firmamos nada",
+              "lectura": "Mejor no firmar nada.",
+              "va_a": "luego",
+              "audio": "narraciones/el-aliento-helado-1-opcion-mejor-no-firmar-nada.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-1-escena-marena-guardia.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-sale-en-el-dado.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-cuanto.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-cuantas-monedas-le-pedis.mp3"
         },
-        "despierto": {
-          "titulo": "Un centinela de fiar",
-          "lugar": "Patio de tierra detrás de la casa",
-          "monedas": 2,
-          "narracion": "Cuando Marena abre un ojo, vuestro centinela sigue en pie, con escarcha en las cejas. Ella se estira, comprueba la mochila hebilla por hebilla y, satisfecha, os lanza dos monedas. «Hacía tiempo que no dormía sin sobresaltos». Se marcha por la pasarela curva.",
-          "master": "Ganan 2 monedas (al que menos tiene).",
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-marena-despierto.mp3"
-        },
-        "dormido": {
-          "titulo": "Centinela dormido",
-          "lugar": "Patio de tierra detrás de la casa",
-          "narracion": "La punta de una bota sacude a vuestro centinela, que ronca sentado en la tierra, tieso de frío y con escarcha en las pestañas. Marena ya tiene la mochila al hombro. «Por esa guardia no pago ni las gracias», dice, y se marcha por la pasarela curva meneando la cabeza.",
-          "master": "Quien vigilaba pierde 1 de vida. No hay paga.",
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-marena-dormido.mp3"
-        },
-        "luego": {
-          "titulo": "Que descanse",
-          "lugar": "Patio de tierra detrás de la casa",
-          "narracion": "La dejáis frotándose los pies sobre la mochila. Marena os dice adiós con dos dedos, sin levantarse: todavía le quedan fuerzas para un rato de descanso antes de reanudar el camino, y sus tratos siguen sobre la mesa. Volvéis sobre vuestros pasos.",
-          "vuelve": true,
-          "repetible": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-marena-luego.mp3"
-        },
-        "noticia": {
-          "titulo": "El barquero no vuelve",
+        "prestamo-1": {
+          "titulo": "Préstamo de una",
           "lugar": "Patio de tierra detrás de la casa",
           "monedas": 1,
-          "narracion": "Le habláis del gorro con el pez bordado, de la nieve derretida en un círculo negro y de los talones arrastrados. Marena no pregunta nada más: aprieta los labios y mira al cielo. De la bolsa del pasaje saca una moneda. «Me habéis ahorrado esperar a un hombre que no vuelve». Se carga la mochila y baja por la pasarela curva.",
-          "master": "Ganan 1 moneda (al que menos tiene).",
+          "marca": [
+            "deuda-zorvan"
+          ],
+          "narracion": "Zorvan cuenta una moneda sobre la tapa del cofrecito, muy despacio, y apunta dos en la libreta. «Dos me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.",
+          "master": "Ganan 1 moneda (al que menos tiene). Apuntad la deuda: 2 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-marena-noticia.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-1.mp3"
+        },
+        "prestamo-2": {
+          "titulo": "Préstamo de dos",
+          "lugar": "Patio de tierra detrás de la casa",
+          "monedas": 2,
+          "marca": [
+            "deuda-zorvan"
+          ],
+          "narracion": "Zorvan cuenta dos monedas sobre la tapa del cofrecito, muy despacio, y apunta cuatro en la libreta. «Cuatro me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.",
+          "master": "Ganan 2 monedas (al que menos tiene). Apuntad la deuda: 4 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.",
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-2.mp3"
+        },
+        "prestamo-3": {
+          "titulo": "Préstamo de tres",
+          "lugar": "Patio de tierra detrás de la casa",
+          "monedas": 3,
+          "marca": [
+            "deuda-zorvan"
+          ],
+          "narracion": "Zorvan cuenta tres monedas sobre la tapa del cofrecito, muy despacio, y apunta seis en la libreta. «Seis me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.",
+          "master": "Ganan 3 monedas (al que menos tiene). Apuntad la deuda: 6 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.",
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-3.mp3"
+        },
+        "prestamo-4": {
+          "titulo": "Préstamo de cuatro",
+          "lugar": "Patio de tierra detrás de la casa",
+          "monedas": 4,
+          "marca": [
+            "deuda-zorvan"
+          ],
+          "narracion": "Zorvan cuenta cuatro monedas sobre la tapa del cofrecito, muy despacio, y apunta ocho en la libreta. «Ocho me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.",
+          "master": "Ganan 4 monedas (al que menos tiene). Apuntad la deuda: 8 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.",
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-4.mp3"
+        },
+        "prestamo-5": {
+          "titulo": "Préstamo de cinco",
+          "lugar": "Patio de tierra detrás de la casa",
+          "monedas": 5,
+          "marca": [
+            "deuda-zorvan"
+          ],
+          "narracion": "Zorvan cuenta cinco monedas sobre la tapa del cofrecito, muy despacio, y apunta diez en la libreta. «Diez me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.",
+          "master": "Ganan 5 monedas (al que menos tiene). Apuntad la deuda: 10 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.",
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-5.mp3"
+        },
+        "luego": {
+          "titulo": "La oferta sigue en pie",
+          "lugar": "Patio de tierra detrás de la casa",
+          "narracion": "Zorvan se encoge de hombros y vuelve a sacar brillo a su copa. «El patio es cómodo y no tengo prisa. Cuando os apriete la bolsa, ya sabéis dónde estoy». Volvéis sobre vuestros pasos.",
+          "vuelve": true,
+          "repetible": true,
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-luego.mp3"
         }
       },
-      "audio": "narraciones/el-aliento-helado-1-opcion-alguien-llama-a-la-puerta-trasera-de-la-casa-ir-a-ver-quien-es.mp3",
-      "resumen": "Marena, la viajera, hace un solo trato: comida por su brújula, guardia con dado por 2 monedas, o la noticia del gorro por 1."
+      "audio": "narraciones/el-aliento-helado-1-opcion-tintinean-monedas-al-otro-lado-de-la-puerta-trasera-ir-a-ver-quien-es.mp3",
+      "resumen": "Zorvan presta de 1 a 5 monedas; hay que devolver el doble al volver a la taberna tras el mapa II o los precios suben un 100 %."
     },
     "tobias": {
       "en": [
@@ -3214,8 +3242,8 @@
         "marcas": {
           "titulo": "Letras en la cabecera",
           "lugar": "Habitación de Tormund",
-          "narracion": "Acercáis la cara a la cabecera de la cama de la manta azul. Lo que parecían arañazos son un pez diminuto y dos líneas grabadas con paciencia: «Lo mío duerme donde las tablas salen de la orilla y no llegan a ninguna parte, sobre un agua que no corre». Debajo, tres rayas y una cruz. Tormund guardaba algo fuera de casa.",
-          "master": "Acertijo: es el embarcadero pequeño que entra en la laguna helada, junto al sendero (no llega a la otra orilla y el agua está quieta, congelada).",
+          "narracion": "Acercáis la cara a la cabecera de la cama de la manta azul. Lo que parecían arañazos son un pez diminuto y unas palabras grabadas con paciencia: «Lo mío no lo guardo en casa. Sigue las tablas que entran en el agua y se acaban sin llevar a ningún sitio. Allí no hay olas ni espuma, porque el agua duerme bajo el hielo. Busca donde termina la última tabla». Tormund escondía algo fuera de casa.",
+          "master": "Acertijo: es el embarcadero pequeño de abajo, junto al sendero: entra unos pasos en la laguna helada y se acaba. La caja está bajo el hielo, en la punta. No es el baúl grande de al lado.",
           "pregunta": "¿Dónde buscáis?",
           "opciones": [
             {
