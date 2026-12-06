@@ -4,7 +4,7 @@
 // Taberna muestra la última que se abrió. Los jugadores lo ven (publicarEnTaberna). `taberna` de pnj.json = quién está.
 import { esc } from './util.js';
 import { atenderNarracion } from './narracion.js?v=2';
-import { atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=2';
+import { fichaPnj, atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=3';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 import { hayMaster, grupoActivo, suscribirSala, publicarEnTaberna, visitaEnVivo, PRINCIPAL } from '../../tienda/js/nucleo/sala-master.js?v=6';
 
@@ -14,10 +14,26 @@ const cargar = () => (datos ??= Promise.all([leerJson('../../pnj/pnj.json'), lee
   d: { niveles: enemigos.niveles, reglas: pnj.reglas, pnj: pnj.pnj },
   // Los de siempre y, en algunos momentos, quien la narración sienta allí (`taberna_extra`: visita → ids)
   // `taberna_si`: quien solo está si el grupo pasó por una escena (Fortunato, preso en un barril del capítulo I, hasta que lo liberan)
-  presentesEn: (l) => [...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? [])].filter((id) => cumple(pnj.taberna_si?.[id])).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
+  presentesEn: (l) => [...new Set([...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? []), ...encontradosHasta(l)])].filter((id) => cumple(pnj.taberna_si?.[id])).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
 })));
 
 const zonas = new Set();
+// Quienes encontraron por el camino y acabaron bien (los guarda el libro por capítulo): están en la taberna tras ese capítulo
+// y en el epílogo. `l` = «campaña:página[:taberna]»; en el prólogo no hay nadie todavía
+function encontradosHasta(l) {
+  const m = /^(.+):(\d+)(?::taberna)?$/.exec(l ?? '');
+  if (!m) return [];
+  const prefijo = `taberna:tienda:encontrados:${m[1]}:`;
+  const ids = [];
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      const n = k.startsWith(prefijo) && /^(\d+)(@.*)?$/.exec(k.slice(prefijo.length));
+      if (n && (n[2] ?? '') === delGrupo() && Number(n[1]) <= Number(m[2])) ids.push(...JSON.parse(localStorage.getItem(k)));
+    }
+  } catch {}
+  return ids;
+}
 // ¿Pasó este grupo por la escena que pide? Se mira el recorrido guardado de ese capítulo
 const cumple = (c) => {
   if (!c) return true;
@@ -43,7 +59,7 @@ function vistaDe({ d, presentesEn }, l) {
   const presentes = presentesEn(l);
   const { q, reg } = actual(presentes, l);
   return {
-    personajes: presentes.map((x) => ({ nombre: x.nombre, oficio: x.oficio, nivel: x.nivel, imagen: `pnj/imagenes/${x.id}.webp` })),
+    personajes: presentes.map((x) => fichaPnj(d, x)),
     hablando: q?.nombre ?? null,
     opciones: reg && !reg.cerrado ? [] : presentes.filter((x) => !estado(l).robos[x.id]?.cerrado).map((x, n) => ({ letra: 'ABCDEFGH'[n], texto: opcionRobar(x) })),
     robo: reg ? vistaRobo(d, q, reg) : null,

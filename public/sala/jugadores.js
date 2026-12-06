@@ -41,7 +41,8 @@ const bestia = (b) => `<li${b.vida === 0 ? ' class="jug-caida"' : ''}>
 // Intento de robo a un PNJ: la cifra del dado, lo que se llevan o que les han pillado
 const roboJug = (r) => (r ? `<div class="jug-robo jug-robo-${esc(r.estado)}"><h3>🤏 Robo a ${esc(r.nombre)}</h3>
   <p>${r.estado === 'tirando' ? `Quien roba tira un d20: necesita ${r.cifra} o más (suma sus dados de destreza).` : esc(r.texto)}</p>${r.objetos.map(objeto).join('')}</div>` : '');
-const personajeJug = (q) => `<li><img src="${url(q.imagen)}" alt="${esc(q.nombre)}"><div><b>${esc(q.nombre)}</b><small>${esc(q.oficio)} · Nivel ${q.nivel}</small></div></li>`;
+const personajeJug = (q) => `<li><img src="${url(q.imagen)}" alt="${esc(q.nombre)}"><div><b>${esc(q.nombre)}</b><small>${esc(q.oficio)} · Nivel ${q.nivel}</small>
+  ${q.trato ? `<p class="jug-trato"><i class="fa-solid fa-handshake"></i> <b>Trato:</b> ${esc(q.trato.via)}${q.trato.cifra ? ` · d20 ${q.trato.cifra}+` : ''}. ${esc(q.trato.texto)}</p>` : ''}</div></li>`;
 const decisionJug = (pregunta, opciones) => (opciones.length ? `<div class="jug-decision"><h2>${esc(pregunta)}</h2><ol>${opciones.map((o) => `<li><span>${esc(o.letra)}</span>${esc(o.texto)}</li>`).join('')}</ol><p>Decídanlo y díganselo al máster.</p></div>` : '');
 // Quién está en la taberna, con quién hablan, el intento de robo y la pelea si les pillan (en Historia y en su Taberna)
 const genteHtml = (t) => (t ? `<div class="jug-gente"><h3>Quién está en la taberna</h3><ul class="jug-bestias jug-personajes">${t.personajes.map(personajeJug).join('')}</ul>

@@ -3236,7 +3236,10 @@
         }
       },
       "audio": "narraciones/el-aliento-helado-1-opcion-alguien-solloza-en-la-despensa-de-la-casa-asomarse-a-ver-quien-es.mp3",
-      "resumen": "Mozo asustado con dos cuchillos: se calma repitiendo de memoria su recado. Da 1 moneda o un cuchillo (+1 de daño); entrar a la fuerza cuesta vida."
+      "resumen": "Mozo asustado con dos cuchillos: se calma repitiendo de memoria su recado. Da 1 moneda o un cuchillo (+1 de daño); entrar a la fuerza cuesta vida.",
+      "taberna": [
+        "trato"
+      ]
     },
     "dibujo": {
       "en": [

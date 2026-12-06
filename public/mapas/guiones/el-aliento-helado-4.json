@@ -1144,7 +1144,11 @@
         }
       },
       "audio": "narraciones/el-aliento-helado-4-opcion-alguien-os-pide-silencio-entre-los-barriles-de-la-izquierda-de-popa-ir-sin-ruido-a-ver-qui.mp3",
-      "resumen": "Enano paladín escondido: hay que explicarle la misión con mímica. Hasta 8 monedas (con 1 comida) o curar 3 de vida."
+      "resumen": "Enano paladín escondido: hay que explicarle la misión con mímica. Hasta 8 monedas (con 1 comida) o curar 3 de vida.",
+      "taberna": [
+        "jura",
+        "tarde"
+      ]
     },
     "oro": {
       "en": [
@@ -1318,7 +1322,10 @@
         "libre"
       ],
       "audio": "narraciones/el-aliento-helado-4-opcion-una-elfa-cuelga-de-la-borda-enganchada-en-la-ballesta-alta-de-la-izquierda-con-una-bolsa-d.mp3",
-      "resumen": "Elfa enganchada con 6 monedas a la vista. Matarla: 6 monedas ya. Salvarla: quien tira pierde 2 de vida y no recibe nada... hasta el final del abordaje, cuando paga 6 monedas y una pechera."
+      "resumen": "Elfa enganchada con 6 monedas a la vista. Matarla: 6 monedas ya. Salvarla: quien tira pierde 2 de vida y no recibe nada... hasta el final del abordaje, cuando paga 6 monedas y una pechera.",
+      "taberna": [
+        "salvada"
+      ]
     },
     "ala": {
       "en": [

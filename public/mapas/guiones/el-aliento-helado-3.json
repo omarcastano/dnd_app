@@ -806,7 +806,11 @@
         "opcion": "Volvemos a lo alto del acantilado del oeste, de donde llegaban los mazazos",
         "lectura": "Volver a lo alto del acantilado del oeste, de donde llegaban los mazazos.",
         "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-lo-alto-del-acantilado-del-oeste-de-donde-llegaban-los-mazazos.mp3"
-      }
+      },
+      "taberna": [
+        "suelto",
+        "comida"
+      ]
     },
     "goblin": {
       "en": [
@@ -1056,7 +1060,11 @@
         "opcion": "Volvemos más allá de los dos pinos, donde alguien se escondía",
         "lectura": "Volver más allá de los dos pinos, donde alguien se escondía.",
         "audio": "narraciones/el-aliento-helado-3-opcion-volver-mas-alla-de-los-dos-pinos-donde-alguien-se-escondia.mp3"
-      }
+      },
+      "taberna": [
+        "acierto",
+        "compra"
+      ]
     },
     "herrera": {
       "en": [
@@ -1389,7 +1397,10 @@
         "opcion": "Volvemos al pie de la peña del suroeste, donde sonaba el golpeteo",
         "lectura": "Volver al pie de la peña del suroeste, donde sonaba el golpeteo.",
         "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-pie-de-la-pena-del-suroeste-donde-sonaba-el-golpeteo.mp3"
-      }
+      },
+      "taberna": [
+        "libre"
+      ]
     },
     "tocon": {
       "en": [
@@ -1783,7 +1794,10 @@
         "opcion": "Volvemos a la roca redonda del sudeste, donde asomaba el arco",
         "lectura": "Volver a la roca redonda del sudeste, donde asomaba el arco.",
         "audio": "narraciones/el-aliento-helado-3-opcion-volver-a-la-roca-redonda-del-sudeste-donde-asomaba-el-arco.mp3"
-      }
+      },
+      "taberna": [
+        "confia"
+      ]
     },
     "hongos": {
       "en": [

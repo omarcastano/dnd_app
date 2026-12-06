@@ -6,8 +6,8 @@ import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
 import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=7';
 import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=5';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=4';
-import { atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=2';
-import { montarTaberna, olvidarVisita } from '../../../personajes/app/taberna-pnj.js?v=7';
+import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=3';
+import { montarTaberna, olvidarVisita } from '../../../personajes/app/taberna-pnj.js?v=8';
 import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
@@ -19,7 +19,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=89';
+const V = '?v=90';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -635,7 +635,7 @@ export async function initMapas() {
     return {
       letras,
       personajes: presentes.filter((id) => !(r?.reg?.estado === 'pillado' && id === r.q.id)).map((id) => listaPnj.find((x) => x.id === id)).filter(Boolean)
-        .map((q) => ({ nombre: q.nombre, oficio: q.oficio, nivel: q.nivel, imagen: `pnj/imagenes/${q.id}.webp` })),
+        .map((q) => fichaPnj(datosRobo, q)),
       capitulo: e.titulo, titulo: s.titulo, lugar: s.lugar,
       narracion: antesDelCombate ? s.narracion : regreso ? 'Estáis de vuelta aquí.' : s.combate ? s.despues : s.narracion,
       mapa: `mapas/imagenes/${e.mapa}.webp${V}`,
@@ -864,11 +864,24 @@ export async function initMapas() {
   const abrirTaberna = () => { const hueco = zonaLibro.querySelector('[data-taberna-pnj]'); if (hueco) montarTaberna(hueco, visitaDe()); };
 
   let direccion = 'adelante';
+  // Quienes se encuentran por el camino y acaban bien (`taberna` del evento: escenas de «los salvan», «los ayudan»…) pasan a la
+  // taberna tras ese capítulo, salvo los que les pilló robando o los que mataron. Se guarda por capítulo y lo lee la taberna.
+  const claveEncontrados = () => `taberna:tienda:encontrados:${campanas[campana]?.id ?? campana}:${pagina}${delGrupo()}`;
+  const registrarEncontrados = (e) => {
+    if (!e?.eventos) return;
+    const st = estadoAventura(e);
+    const vistas = new Set(st.pasos.map((p) => p.e));
+    const malos = pillados(st);
+    const ids = Object.entries(e.eventos).filter(([id, v]) => (v.taberna ?? []).some((x) => vistas.has(`${id}.${x}`)))
+      .map(([, v]) => v.escenas[v.inicio].pnj?.[0]).filter((id) => id && !malos.has(id));
+    if (ids.length) guardar(claveEncontrados(), ids); else olvidar(claveEncontrados());
+  };
   const dibujarAventura = () => {
     const e = escenarioActual();
     const caja = zonaLibro.querySelector('[data-aventura]');
     if (!e?.escenas || !caja) return;
     caja.innerHTML = aventuraHtml(e);
+    registrarEncontrados(e);
     const { sid, s } = vistaAventura(e);
     montarMesa(caja, sid, s);
     abrirTaberna();
@@ -921,7 +934,7 @@ export async function initMapas() {
       if (i === st.pasos.length - 1) return true;
       st.pasos = st.pasos.slice(0, i + 1); st.pasos.at(-1).o = null; st.fase = e.escenas[st.pasos.at(-1).e].combate ? 1 : 0;
       direccion = 'atras';
-    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidar(claveRobos()); olvidar(claveTaberna()); olvidarMesa(); olvidarVisita(baseVisita()); olvidarVisita(`${baseVisita()}:taberna`); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
+    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidar(claveRobos()); olvidar(claveTaberna()); olvidar(claveEncontrados()); olvidarMesa(); olvidarVisita(baseVisita()); olvidarVisita(`${baseVisita()}:taberna`); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
     else return false;
     guardarAventura(st);
     dibujarAventura();

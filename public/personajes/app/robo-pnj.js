@@ -88,6 +88,9 @@ export function olvidarPelea(prefijo) {
 }
 
 // ---------- Lo que ven los jugadores ----------
+// Cada PNJ que se encuentran, con el trato que pueden hacerle (vía, qué da y cifra del d20 si pide tirada)
+export const fichaPnj = (d, q) => ({ nombre: q.nombre, oficio: q.oficio, nivel: q.nivel, imagen: `pnj/imagenes/${q.id}.webp`,
+  trato: q.trato ? { via: q.trato.via, texto: q.trato.descripcion, cifra: q.trato.tirada === false ? null : d.reglas.trato_cd[q.nivel] } : null });
 const objeto = (x) => ({ tipo: x.tipo, texto: x.texto, detalle: x.detalle ?? null, robado: Boolean(x.robado) });
 export const vistaRobo = (d, q, registro) => ({ nombre: q.nombre, estado: registro.estado, cifra: cifraRobo(d, q),
   texto: TEXTOS_ROBO[registro.estado] ?? null, objetos: (registro.objetos ?? []).map(objeto) });

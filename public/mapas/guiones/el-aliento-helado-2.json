@@ -1728,7 +1728,10 @@
         }
       },
       "audio": "narraciones/el-aliento-helado-2-opcion-alguien-cuenta-hazanas-a-gritos-desde-la-roca-grande-del-norte-ir-en-la-barca-a-ver-quien.mp3",
-      "resumen": "Verdad o patraña con un capitán pirata (gana quien acierte dos de tres hazañas). Da un cofre de nivel 2 y, si buscan su ron, 2 monedas."
+      "resumen": "Verdad o patraña con un capitán pirata (gana quien acierte dos de tres hazañas). Da un cofre de nivel 2 y, si buscan su ron, 2 monedas.",
+      "taberna": [
+        "libre"
+      ]
     },
     "zorro": {
       "en": [
@@ -1856,7 +1859,10 @@
         }
       },
       "audio": "narraciones/el-aliento-helado-2-opcion-alguien-se-esconde-entre-las-rocas-del-sur-retroceder-a-ver-quien-es.mp3",
-      "resumen": "Un zorro ladrón ofrece abrir una de tres bolsas con carteles (la buena es la parda): 3 monedas, o trampa que quita 2 de vida."
+      "resumen": "Un zorro ladrón ofrece abrir una de tres bolsas con carteles (la buena es la parda): 3 monedas, o trampa que quita 2 de vida.",
+      "taberna": [
+        "bolsas"
+      ]
     },
     "cocinero": {
       "en": [
@@ -2024,7 +2030,11 @@
         }
       },
       "audio": "narraciones/el-aliento-helado-2-opcion-un-saco-estornuda-en-la-cocina-ir-a-ver-que-esconde.mp3",
-      "resumen": "Cocinero escondido en un saco: decir un trabalenguas tres veces. Da 2 monedas; cada fallo duele (cucharonazo)."
+      "resumen": "Cocinero escondido en un saco: decir un trabalenguas tres veces. Da 2 monedas; cada fallo duele (cucharonazo).",
+      "taberna": [
+        "bien",
+        "noticia"
+      ]
     },
     "torno": {
       "en": [
