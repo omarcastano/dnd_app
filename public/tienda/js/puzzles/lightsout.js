@@ -1,5 +1,5 @@
 import { copyGrid, directions, entero, gridOf, setPuzzleMsg } from "../nucleo/utilidades.js";
-import { enHistoria, comprobarHistoria, bloqueado, fallarHistoria } from "./historia.js?v=2";
+import { enHistoria, comprobarHistoria, bloqueado, fallarHistoria } from "./historia.js?v=3";
 
 const ID = "lightsout";
 // Modo historia: tablero 5×5 y solo 3 pulsaciones de margen sobre el mínimo: tocar al azar no llega.

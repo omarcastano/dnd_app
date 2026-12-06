@@ -1,9 +1,16 @@
 {
-  // Worker de Cloudflare que solo sirve archivos estáticos (sin código).
-  // Publica public/; lo que no debe salir se excluye en public/.assetsignore
-  "name": "dnd-app",
+  // Sitio estático (public/) + la sala de la partida en vivo (worker/sala.js: Worker + Durable Object, plan gratis).
+  // El nombre es el del Worker de PRUEBAS; para publicarlo en el sitio principal: `wrangler deploy --name dnd-app`.
+  // Lo que no debe salir se excluye en public/.assetsignore. La clave del máster es el secreto CLAVE_MASTER.
+  "name": "dnd-app-sala",
+  "main": "worker/sala.js",
   "compatibility_date": "2026-11-21",
   "assets": {
-    "directory": "./public"
-  }
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "SALA", "class_name": "Sala" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Sala"] }]
 }

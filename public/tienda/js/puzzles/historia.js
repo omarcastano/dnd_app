@@ -11,8 +11,9 @@ export const intentosRestantes = (id) => (enHistoria(id) ? estado.intentos : Inf
 // Datos propios del enigma en la campaña (el objeto `enigma` del paso: figura, palabra, desplazamiento…) o {}
 export const datosHistoria = (id) => (enHistoria(id) ? estado.datos : {});
 
-export function iniciarHistoria(id, { intentos = 3, tema = '', datos = {} } = {}) {
-  estado = { id, intentos, max: intentos, terminado: false, resultado: null, tema, datos: datos ?? {} };
+export function iniciarHistoria(id, { intentos = 3, quedan, rotulo = 'Intentos del equipo', tema = '', datos = {} } = {}) {
+  // `quedan`: intentos que restan si el enigma ya se había empezado (la página de los jugadores lo recuerda al recargar)
+  estado = { id, rotulo, intentos: quedan ?? intentos, max: intentos, terminado: false, resultado: null, tema, datos: datos ?? {} };
   const vista = document.getElementById('view-' + id);
   vista?.classList.add('modo-historia');
   if (tema) vista?.setAttribute('data-tema', tema);
@@ -89,5 +90,5 @@ function pintar() {
     pergamino ? pergamino.after(c) : vista.prepend(c);
   }
   const puntos = Array.from({ length: estado.max }, (_, i) => `<span class="intento${i < estado.intentos ? '' : ' gastado'}"></span>`).join('');
-  c.innerHTML = `<b>Intentos del equipo</b> ${puntos} <small>Solo «Comprobar» dice si está bien, y cada comprobación gasta un intento.</small>`;
+  c.innerHTML = `<b>${estado.rotulo}</b> ${puntos} <small>Solo «Comprobar» dice si está bien, y cada comprobación gasta un intento.</small>`;
 }

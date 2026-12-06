@@ -1,7 +1,7 @@
 // Hitori: tachar casillas hasta que ningún número se repita en su fila ni en su columna (sin tachadas pegadas y
 // con las libres unidas). En el libro de campañas (El Aliento Helado, cap. III) son las runas falsas del cristal de las estribaciones.
 import { directions, entero, gridOf, mezclar, setPuzzleMsg } from "../nucleo/utilidades.js";
-import { enHistoria, comprobarHistoria, bloqueado } from "./historia.js?v=2";
+import { enHistoria, comprobarHistoria, bloqueado } from "./historia.js?v=3";
 
 const N = 7;
 let valores = [];

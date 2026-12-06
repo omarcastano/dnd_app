@@ -4,7 +4,7 @@
 // (se les puede convencer sin pelear: d20 contra la cifra de su nivel). El panel de combate es el mismo que el de las bestias, sin nada propio.
 import { esc } from '../personajes/app/util.js';
 import { MEDALLON } from '../personajes/app/cartas.js';
-import { ROMANOS, ESQUINAS, filaAtaque, cartaVolteable, montarCatalogo } from '../personajes/app/combate.js?v=3';
+import { ROMANOS, ESQUINAS, filaAtaque, cartaVolteable, montarCatalogo } from '../personajes/app/combate.js?v=4';
 
 const RAIZ = new URL('./', import.meta.url);
 

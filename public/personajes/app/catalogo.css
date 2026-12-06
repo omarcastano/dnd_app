@@ -250,3 +250,9 @@ body:has(.tab-heroes.active) .admin-corner { position: absolute; }
 
   .tab-heroes.active .heroes:not(.con-clase) .clase { min-height: 100svh; scroll-margin-top: 8px; }
 }
+
+/* Partida en vivo: personaje que ya lleva otro jugador */
+:where(#tab-heroes) {
+  .opcion-ocupada .carta-sel { filter: grayscale(.9) brightness(.65); }
+  .opciones .btn-pri:disabled { filter: grayscale(1); opacity: .75; cursor: default; }
+}

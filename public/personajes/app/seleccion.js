@@ -4,6 +4,7 @@ import { esc } from './util.js';
 import { carasDeCarta, esperarImagenes, bloqueRoles, cartaCompanero } from './cartas.js';
 import { activarContador, ajustarEscala } from './carrusel.js?v=9';
 import { reproducirEfecto, temaDe, ponerAmbiente } from './efectos.js';
+import { partida } from './partida.js';
 
 // Portada de una opción con niveles (Forma Salvaje, Sanación): retrato + nombre + descripción. Es la primera cara del volteo.
 const portada = (o, cartas = []) => `<article class="carta-p portada"><i class="esquina a"></i><i class="esquina b"></i><i class="esquina c"></i><i class="esquina d"></i>
@@ -58,9 +59,17 @@ export function iniciarSeleccion(contenedor, datos) {
   const porId = new Map(datos.cartas.map((c) => [c.id, c]));
   const indices = []; // opción elegida en cada paso
   const clave = `taberna:${datos.id}:seleccion`;
-  const guardar = () => { try { localStorage.setItem(clave, JSON.stringify(indices)); } catch {} };
+  const enVivo = partida(); // página de los jugadores: la elección y la vida las guarda la sala
+  let mostrando = null;     // en vivo: firma del héroe cuyo resultado se ve (null = eligiendo)
+  let uniendo = false;
+  let refrescar = () => {};
+  const firma = (h) => `${h.personaje}:${h.poder}:${h.don}`;
+  const miHeroe = () => { const h = enVivo?.heroe(); return h?.clase === datos.id ? h : null; };
+  const indicesDe = (h) => [pasos[0].opciones.findIndex((o) => o.cartas[0] === h.personaje), h.poder, h.don];
+  const guardar = () => { if (enVivo) return; try { localStorage.setItem(clave, JSON.stringify(indices)); } catch {} };
   const olvidar = () => { try { localStorage.removeItem(clave); } catch {} };
   const recordada = () => {
+    if (enVivo) { const h = miHeroe(); return h ? indicesDe(h) : null; }
     try {
       const g = JSON.parse(localStorage.getItem(clave));
       if (Array.isArray(g) && g.length === pasos.length && g.every((k, i) => pasos[i].opciones[k])) return g;
@@ -83,6 +92,7 @@ export function iniciarSeleccion(contenedor, datos) {
 
   function paso(i) {
     ponerAmbiente('seleccion');
+    mostrando = null;
     contenedor.closest('.heroes')?.classList.remove('con-resultado');
     const p = pasos[i];
     const caras = p.opciones.map((o) => carasDeOpcion(o, porId, datos.etiquetas));
@@ -98,10 +108,19 @@ export function iniciarSeleccion(contenedor, datos) {
     const opciones = contenedor.querySelector('.opciones');
     if (contenedor.closest('.heroes')?.classList.contains('con-clase')) contenedor.querySelector('.paso').scrollIntoView({ block: 'start', behavior: 'instant' });
     const elegir = async (k) => {
+      if (uniendo) return;
       if (p.opciones[k].efecto) await reproducirEfecto(p.opciones[k].efecto);
       indices.length = i;
       indices[i] = k;
       if (i + 1 < pasos.length) return paso(i + 1);
+      if (enVivo) {
+        uniendo = true;
+        const [quien, poder, don] = indices;
+        const dentro = await enVivo.elegir({ clase: datos.id, personaje: pasos[0].opciones[quien].cartas[0], poder, don });
+        uniendo = false;
+        if (!dentro) { indices.length = 0; return paso(0); }
+        if (mostrando) return;
+      }
       guardar();
       resultado();
     };
@@ -117,7 +136,19 @@ export function iniciarSeleccion(contenedor, datos) {
     });
     activarContador(contenedor.querySelector('.contador'), opciones);
     ajustarEscala(true);
+    if (i === 0) marcarOcupados();
     contenedor.querySelector('[data-atras]')?.addEventListener('click', () => paso(i - 1));
+  }
+
+  // En vivo: nadie puede llevar exactamente el mismo personaje que otro
+  function marcarOcupados() {
+    if (!enVivo || indices.length) return;
+    contenedor.querySelectorAll('.opciones [data-elegir]').forEach((b) => {
+      const quien = enVivo.ocupado(datos.id, pasos[0].opciones[Number(b.dataset.elegir)]?.cartas[0]);
+      b.disabled = Boolean(quien);
+      b.textContent = quien ? `Lo lleva ${quien}` : 'Elegir';
+      b.closest('.opcion-caja').classList.toggle('opcion-ocupada', Boolean(quien));
+    });
   }
 
   async function resultado(desplazar = true) {
@@ -140,8 +171,10 @@ export function iniciarSeleccion(contenedor, datos) {
       </div>
       <div class="contador"></div>
       <div class="opciones">${sel.map((o, k) => tarjetaOpcion(o, k, caras[k], false, companero(o))).join('')}</div>`;
-    let vida = Math.min(leerVida(), VIDA_INI);   // las cartas arrancan en nivel 1
-    let tope = VIDA_INI;                          // máximo según la cara del poder (nivel 1 o 2)
+    const h0 = miHeroe();
+    if (enVivo) mostrando = h0 ? firma(h0) : null;
+    let vida = h0 ? h0.vida : Math.min(leerVida(), VIDA_INI);   // las cartas arrancan en nivel 1
+    let tope = h0 ? h0.max : VIDA_INI;                          // máximo según la cara del poder (nivel 1 o 2)
     const vidaEl = contenedor.querySelector('.vida');
     const pintarVida = () => {
       vidaEl.querySelector('b').textContent = vida;
@@ -152,15 +185,17 @@ export function iniciarSeleccion(contenedor, datos) {
     vidaEl.addEventListener('click', (e) => {
       const b = e.target.closest('[data-vida]');
       if (!b) return;
+      if (enVivo) return enVivo.vida(Number(b.dataset.vida));
       vida = Math.min(tope, Math.max(0, vida + Number(b.dataset.vida)));
       guardarVida(vida);
       pintarVida();
     });
     pintarVida();
-    contenedor.querySelector('[data-reiniciar]').addEventListener('click', (e) => { indices.length = 0; olvidar(); olvidarVida(); e.target.dispatchEvent(new CustomEvent('heroes:reiniciar', { bubbles: true })); });
+    contenedor.querySelector('[data-reiniciar]').addEventListener('click', (e) => { if (enVivo) { enVivo.dejar(); indices.length = 0; return paso(0); } indices.length = 0; olvidar(); olvidarVida(); e.target.dispatchEvent(new CustomEvent('heroes:reiniciar', { bubbles: true })); });
     const girar = (v) => {                        // al girar el poder con vida: nivel 2 → +10 de vida (hasta el máximo del nivel 2); vuelta a nivel 1 → -10
       const k = indiceCaja(v), idx = voltear(v, caras[k]);
       nivelCompanero(v, sel[k], caras[k][idx]);
+      if (enVivo) { if (k === 1) enVivo.nivel(idx + 1); return; }   // girar el poder sube o baja de nivel en la sala
       if (!sel[k].vida || !sel[k].vida_nivel_2) return;
       if (idx === 1) { tope = VIDA_MAX; vida = Math.min(tope, vida + 10); }
       else { tope = VIDA_INI; vida = Math.min(tope, vida); }
@@ -177,9 +212,26 @@ export function iniciarSeleccion(contenedor, datos) {
     });
     activarContador(contenedor.querySelector('.contador'), opciones);
     ajustarEscala(true);
+    // En vivo: si el héroe ya está en nivel 2, la carta del poder aparece girada; la vida llega de la sala
+    const cartaPoder = opciones.children[1]?.querySelector('.volteo.gira');
+    if (h0?.nivel === 2 && cartaPoder) nivelCompanero(cartaPoder, sel[1], caras[1][voltear(cartaPoder, caras[1])]);
+    refrescar = (h) => { vida = h.vida; tope = h.max; pintarVida(); };
     await esperarImagenes(opciones);
     if (desplazar) contenedor.querySelector('.contador')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); // las pestañas y el título quedan arriba; el foco es la carta
   }
+
+  enVivo?.registrar({
+    contenedor,
+    sincronizar() {
+      if (uniendo) return;
+      const h = miHeroe();
+      if (!h) { if (mostrando) { indices.length = 0; paso(0); } else marcarOcupados(); return; }
+      if (mostrando === firma(h)) return refrescar(h);
+      indices.length = 0;
+      indices.push(...indicesDe(h));
+      resultado(false);
+    },
+  });
 
   const previa = recordada();
   if (previa) { indices.push(...previa); resultado(false); } else paso(0);

@@ -35,7 +35,7 @@ const olvidar = (clave) => { try { localStorage.removeItem(clave); } catch {} };
 export const CLAVE_JUGADORES = 'taberna:bestiario:jugadores'; // el mismo grupo para Bestiario, PNJ y la mesa de combate de Mapas
 
 // ---------- Botín: al llegar a 0 de vida se tira según el nivel (pesos en enemigos.json) y puede salir cualquier ítem de la tienda ----------
-const ICONOS_BOTIN = { moneda: ['coins', '#d4a54a'], comida: ['drumstick-bite', '#c0813a'], bebida: ['beer-mug-empty', '#d4a54a'], dado: ['dice-d20', '#6a9a4a'],
+export const ICONOS_BOTIN = { moneda: ['coins', '#d4a54a'], comida: ['drumstick-bite', '#c0813a'], bebida: ['beer-mug-empty', '#d4a54a'], dado: ['dice-d20', '#6a9a4a'],
   arma: ['khanda', '#c0392b'], armadura: ['shield-halved', '#3498db'], nada: ['skull-crossbones', '#7a6845'] };
 const limpio = (t) => String(t).replace(/<[^>]*>/g, '').trim(); // los nombres de la tienda pueden llevar iconos HTML
 const filasTienda = (grupo) => TIENDA.find((g) => g.name === grupo)?.table ?? [];
@@ -164,7 +164,7 @@ function abrirFicha(zona, d, e, o) {
     }
     q('.botin').hidden = vida > 0;
     zona.classList.toggle('derrotado', vida <= 0);
-    o.alPintar(zona, e, { vida, maximo: maximo() });
+    o.alPintar(zona, e, { vida, maximo: maximo(), botin: vida > 0 ? null : leer(claveBotin(jugadores), null), robo });
   };
   zona.onclick = (ev) => {
     if (atenderNarracion(ev)) return;

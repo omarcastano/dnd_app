@@ -1,0 +1,166 @@
+// Página de los jugadores: la historia que lleva el máster, la Taberna y la pestaña Héroes de siempre (cartas, efectos y
+// zoom incluidos), conectada a la sala para que cada uno reclame su héroe y maneje su vida. Sin notas del máster.
+import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
+import { initAmbiente } from '../tienda/js/nucleo/ambiente.js';
+import { initNavegacion } from '../tienda/js/nucleo/navegacion.js?v=6';
+import { initTienda } from '../tienda/js/secciones/tienda.js';
+import { initHeroes } from '../tienda/js/secciones/heroes.js?v=8';
+import { initTablas } from '../tienda/js/secciones/tablas.js';
+import { conectarSala, guardado } from '../tienda/js/nucleo/sala.js?v=2';
+import { conectarPartida } from '../personajes/app/partida.js';
+import { esc } from '../personajes/app/util.js';
+import { initLightsOut } from '../tienda/js/puzzles/lightsout.js?v=4';
+import { initCipher } from '../tienda/js/puzzles/cifrado.js?v=6';
+import { initHitori } from '../tienda/js/puzzles/hitori.js?v=3';
+import { initPolvora } from '../tienda/js/puzzles/polvora.js?v=2';
+import { botonEnigma, crearEnigmas } from './enigmas.js?v=1';
+import { ICONOS_BOTIN } from '../personajes/app/combate.js?v=4';
+
+const SITIO = new URL('../', import.meta.url);
+const GRUPO = new URLSearchParams(location.search).get('g') ?? undefined; // cada grupo tiene su enlace
+const url = (ruta) => new URL(ruta, SITIO).href;
+const $ = (id) => document.getElementById(id);
+
+let estado = null, conectada = false, sala = null, espera = null, fuera = null, pidiendoSalir = false;
+const pintado = {};
+// Solo se redibuja lo que cambió, para no perder el scroll
+const poner = (id, html) => { if (pintado[id] !== html) { pintado[id] = html; $(id).innerHTML = html; } };
+const mio = () => estado?.heroes.find((h) => h.mio);
+const barra = (v, max) => `<span class="jug-vida-barra"><i style="width:${(100 * v) / max}%"></i><em>${v} / ${max}</em></span>`;
+const irA = (tab) => document.querySelector(`.tabs [data-tab="${tab}"]`).click();
+
+let avisoT = null;
+const avisar = (texto) => { $('jug-aviso').textContent = texto; $('jug-aviso').hidden = false; clearTimeout(avisoT); avisoT = setTimeout(() => { $('jug-aviso').hidden = true; }, 4000); };
+
+// ---------- Historia ----------
+const objeto = (o) => { const [icono, color] = ICONOS_BOTIN[o.tipo] ?? ICONOS_BOTIN.nada; return `<span class="jug-objeto${o.robado ? ' jug-robado' : ''}"><i class="fa-solid fa-${icono}" style="color:${color}"></i> <b>${esc(o.texto)}</b>${o.detalle ? ` · ${esc(o.detalle)}` : ''}${o.robado ? ' <em>(robado)</em>' : ''}</span>`; };
+const bestia = (b) => `<li${b.vida === 0 ? ' class="jug-caida"' : ''}>
+  ${b.imagen ? `<img src="${url(b.imagen)}" alt="">` : ''}<div><b>${esc(b.nombre)}</b>${b.nivel ? `<small>Nivel ${b.nivel}${b.vida === 0 ? ' · 💀 Derrotado' : ''}</small>` : ''}${b.max ? barra(b.vida, b.max) : ''}</div>
+  ${b.botin ? `<div class="jug-botin"><h4>Botín que deja</h4>${objeto(b.botin)}</div>` : ''}
+  ${b.lleva ? `<div class="jug-botin"><h4>Lo que lleva encima</h4>${b.lleva.length ? b.lleva.map(objeto).join('') : '<span class="jug-objeto">No lleva nada</span>'}</div>` : ''}</li>`;
+const marca = (q, clase) => `<span class="${clase}" style="left:${q.x}%;top:${q.y}%"></span>`;
+function historia() {
+  const v = estado?.vista;
+  if (!v) return poner('jug-historia', `<p class="jug-espera">${estado ? 'El máster todavía no ha iniciado la partida.' : 'Entrando en la taberna…'}</p>`);
+  poner('jug-historia', `
+    <p class="jug-capitulo">${esc(v.capitulo)}${v.botin ? ` <span>🪙 ${v.botin.monedas}/${v.botin.meta} · 🧰 ${v.botin.cofres}/${v.botin.total}</span>` : ''}</p>
+    <div class="tab-subtitle"><h2>${esc(v.titulo)}</h2></div><p class="jug-lugar">${esc(v.lugar)}</p>
+    ${v.mapa ? `<div class="jug-mapa"><img src="${url(v.mapa)}" alt="Mapa">${v.huellas.map((q) => marca(q, 'jug-huella')).join('')}${v.aqui ? marca(v.aqui, 'jug-aqui') : ''}${(v.letras ?? []).map((q) => `<span class="jug-letra" style="left:${q.x}%;top:${q.y}%">${esc(q.letra)}</span>`).join('')}</div>` : ''}
+    ${v.personajes?.length ? `<ul class="jug-bestias jug-personajes">${v.personajes.map((q) => `<li><img src="${url(q.imagen)}" alt="${esc(q.nombre)}"><div><b>${esc(q.nombre)}</b><small>${esc(q.oficio)} · Nivel ${q.nivel}</small></div></li>`).join('')}</ul>` : ''}
+    ${v.bestias.length ? `<ul class="jug-bestias">${v.bestias.map(bestia).join('')}</ul>` : ''}
+    ${v.narracion ? `<p class="jug-narracion">${esc(v.narracion)}</p>` : ''}
+    ${botonEnigma(v.enigma)}
+    ${v.opciones.length ? `<div class="jug-decision"><h2>${esc(v.pregunta)}</h2><ol>${v.opciones.map((o) => `<li><span>${esc(o.letra)}</span>${esc(o.texto)}</li>`).join('')}</ol><p>Decídanlo y díganselo al máster.</p></div>` : ''}
+    ${v.fin ? '<p class="jug-enigma">🏁 Fin del capítulo</p>' : ''}`);
+}
+
+function grupo() {
+  const hs = estado?.heroes ?? [];
+  poner('jug-grupo', `<div class="tab-subtitle"><h2><i class="fa-solid fa-user-group"></i> ${esc(estado?.nombreGrupo ?? 'El grupo')}</h2></div>${hs.length ? `<ul class="jug-bestias">${hs.map((h) => `<li${h.vida === 0 ? ' class="jug-caida"' : ''}><img src="${url(h.imagen)}" alt="">
+    <div><b>${esc(h.nombre)}${h.mio ? ' (tú)' : ''}</b><small><i class="jug-punto${h.conectado ? ' jug-si' : ''}"></i> ${esc(h.jugador)} · ${esc(h.claseNombre)} nivel ${h.nivel}<br>${esc(h.poderNombre)} · ${esc(h.donNombre)}</small>${barra(h.vida, h.max)}</div></li>`).join('')}</ul>` : '<p class="jug-espera">Aún no se ha unido nadie.</p>'}
+    ${estado ? `<button type="button" class="jug-salir" data-salir${conectada ? '' : ' disabled'}>${pidiendoSalir ? '¿Seguro? Se libera tu héroe. Toca otra vez' : '<i class="fa-solid fa-right-from-bracket"></i> Salir de la partida'}</button>` : ''}`);
+}
+
+function pintar() {
+  const h = mio();
+  const b = $('jug-estado');
+  b.innerHTML = `<i class="jug-punto${conectada ? ' jug-si' : ''}"></i> ${fuera ? 'Fuera del grupo' : !conectada ? 'Reconectando…' : h ? `${esc(h.nombre.split(' ')[0])} <span>♥ ${h.vida}/${h.max}</span>` : 'En vivo · elige héroe'}`;
+  historia();
+  grupo();
+}
+
+// ---------- Enigmas y regreso a la historia ----------
+let enigmas = null;
+// Los enigmas no tienen pestaña en la barra: se entra desde la historia
+const mostrarTab = (tab) => {
+  document.querySelectorAll('.tab-content').forEach((t) => t.classList.toggle('active', t.id === `tab-${tab}`));
+  document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === tab));
+};
+const volverAHistoria = () => { irA('historia'); document.querySelector('.tabs').scrollIntoView({ block: 'start', behavior: 'instant' }); };
+
+// ---------- Puente con la pestaña Héroes (personajes/app/partida.js) ----------
+const instancias = new Set();
+const sincronizar = () => instancias.forEach((x) => { if (x.contenedor.isConnected) x.sincronizar(); else instancias.delete(x); });
+const resolver = (v) => { if (!espera) return; const e = espera; espera = null; clearTimeout(e.tiempo); e.ok(v); };
+const pedirNombre = () => new Promise((ok) => {
+  const d = $('jug-dialogo');
+  $('jug-nombre').value = guardado.leer('taberna:sala:jugador') ?? '';
+  d.returnValue = 'no';
+  d.addEventListener('close', () => {
+    const n = $('jug-nombre').value.trim();
+    if (d.returnValue !== 'si') return ok(null);
+    if (n) guardado.escribir('taberna:sala:jugador', n);
+    ok(n || 'Jugador');
+  }, { once: true });
+  d.showModal();
+});
+const enviar = (m) => { const ok = sala?.enviar(m); if (!ok) avisar('Sin conexión: espera a que vuelva «En vivo»'); return ok; };
+conectarPartida({
+  heroe: mio,
+  ocupado: (clase, carta) => estado?.heroes.find((h) => !h.mio && h.clase === clase && h.personaje === carta)?.jugador ?? null,
+  async elegir(datos) {
+    const jugador = await pedirNombre();
+    if (!jugador || !enviar({ t: 'elegir', jugador, ...datos })) return false;
+    return new Promise((ok) => { espera = { datos, ok, tiempo: setTimeout(() => { avisar('La sala no respondió, inténtalo de nuevo'); resolver(false); }, 8000) }; });
+  },
+  dejar: () => enviar({ t: 'dejar' }),
+  vida: (delta) => enviar({ t: 'vida', delta }),
+  nivel: (nivel) => enviar({ t: 'nivel', nivel }),
+  registrar: (instancia) => instancias.add(instancia),
+});
+
+async function iniciar() {
+  await cargarPartes();
+  for (const init of [initAmbiente, initNavegacion, initTienda, initHeroes, initLightsOut, initCipher, initHitori, initPolvora, initTablas]) {
+    try { init()?.catch?.((e) => console.error(e)); } catch (e) { console.error(e); }
+  }
+  enigmas = crearEnigmas({ mostrarTab, volver: volverAHistoria, avisar, alCambiar: () => pintar() });
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('[data-abrir-enigma]') && estado?.vista?.enigma) enigmas.abrir(estado.vista.enigma);
+    if (e.target.closest('#jug-volver')) volverAHistoria();
+  });
+  pintar();
+  let primera = true;
+  sala = conectarSala({
+    grupo: () => GRUPO,
+    nombre: () => guardado.leer('taberna:sala:jugador') ?? undefined,
+    alEstado: (m) => {
+      estado = m;
+      const h = mio();
+      if (espera && h && ['clase', 'personaje', 'poder', 'don'].every((k) => h[k] === espera.datos[k])) resolver(true);
+      pintar();
+      sincronizar();
+      enigmas.revisar(m.vista?.enigma);
+      if (primera) { primera = false; if (!h) irA('heroes'); }
+    },
+    alConexion: (v) => { conectada = v; pintar(); },
+    alError: (m) => {
+      resolver(false);
+      if (!['expulsado', 'grupo', 'cerrado', 'salio'].includes(m.codigo)) return avisar(m.texto);
+      // Fuera del grupo: se borra lo que se veía y se explica por qué
+      fuera = m.texto; estado = null;
+      pintar(); sincronizar();
+      $('jug-fuera-texto').textContent = m.texto;
+      $('jug-reintentar').textContent = m.codigo === 'salio' ? 'Volver a entrar' : 'Volver a intentar';
+      document.querySelectorAll('dialog[open]').forEach((d) => d.close());
+      $('jug-fuera').showModal();
+    },
+  });
+  $('jug-fuera').addEventListener('cancel', (e) => e.preventDefault());
+  $('jug-reintentar').addEventListener('click', () => location.reload());
+  // Salir pide un segundo toque; tocar cualquier otra cosa lo cancela
+  document.addEventListener('click', (e) => {
+    const salir = e.target.closest('[data-salir]');
+    if (!salir) { if (pidiendoSalir) { pidiendoSalir = false; pintar(); } return; }
+    if (pidiendoSalir) enviar({ t: 'salir' });
+    pidiendoSalir = !pidiendoSalir;
+    pintar();
+  });
+  // La píldora de abajo lleva a tu héroe
+  $('jug-estado').addEventListener('click', () => {
+    irA('heroes');
+    const h = mio();
+    if (h && location.hash !== `#${h.clase}`) location.hash = h.clase;
+  });
+}
+iniciar();

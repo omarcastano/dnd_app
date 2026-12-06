@@ -740,3 +740,23 @@
 @media (max-width: 760px) {
   :where(#tab-mapas, .mapas-zona) { .aventura-barra { flex-wrap: wrap; } .aventura-barra .aventura-migas { order: 5; flex-basis: 100%; } .aventura-botin { font-size: .75rem; padding: 3px 7px; margin-left: auto; } .aventura-botin + .aventura-botin { margin-left: 0; } }
 }
+
+/* Mesa en vivo: botón pequeño que muestra esta página o capítulo en los celulares de los jugadores */
+:where(#tab-mapas, .mapas-zona) {
+  .libro-en-vivo { display: flex; justify-content: center; margin: 4px 0 14px; }
+  .libro-en-vivo .aventura-en-vivo { cursor: pointer; padding: 8px 18px; font-size: .85rem; font-family: var(--fuente-encabezado); border-width: 1px; border-style: solid; }
+  /* Como máster la barra tiene un botón más: salta de línea y el recorrido (migas) va abajo, a lo ancho y sin barra gris */
+  .aventura-barra:has(.aventura-en-vivo) { flex-wrap: wrap; row-gap: 8px; }
+  .aventura-barra:has(.aventura-en-vivo) .aventura-migas { order: 5; flex-basis: 100%; scrollbar-width: none; }
+  .aventura-barra:has(.aventura-en-vivo) .aventura-migas::-webkit-scrollbar { display: none; }
+  .aventura-barra .aventura-en-vivo { margin-left: auto; }
+  .aventura-barra .aventura-en-vivo, .libro-en-vivo .aventura-en-vivo { flex: none; padding: 4px 10px; border-radius: 999px; font-size: .72rem; border-color: #8a6a2a; background: #d4af5a; color: #1a1109; font-weight: 700; }
+  .aventura-barra .aventura-en-vivo-si, .libro-en-vivo .aventura-en-vivo-si { border-color: #82a85c; background: #3f5a2c; color: #f0ffe4; }
+}
+
+/* Puntos y cofres bajo el mapa de la aventura: desplegable */
+:where(#tab-mapas, .mapas-zona) {
+  .aventura-puntos { margin-top: 10px; border: 1px solid rgba(232, 196, 120, .4); border-radius: 8px; padding: 0 10px; }
+  .aventura-puntos > summary { cursor: pointer; padding: 9px 0; font-family: var(--fuente-encabezado); font-size: .85rem; color: #f3e6c4; }
+  .aventura-puntos > .puntos-leyenda { margin: 0 0 10px; }
+}

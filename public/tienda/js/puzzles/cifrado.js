@@ -1,5 +1,5 @@
 import { entero, mezclar, setPuzzleMsg } from "../nucleo/utilidades.js";
-import { enHistoria, comprobarHistoria, bloqueado, datosHistoria } from "./historia.js?v=2";
+import { enHistoria, comprobarHistoria, bloqueado, datosHistoria } from "./historia.js?v=3";
 
 // Tres rondas: César (desplazamiento oculto), sustitución (alfabeto desordenado) y Vigenère (clave con varias letras).
 // César NO muestra el texto descifrado en vivo: el dial es solo una tabla de traducción. El salto se deduce de una

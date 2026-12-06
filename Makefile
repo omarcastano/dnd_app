@@ -2,7 +2,7 @@ PORT ?= 8080
 UV ?= uv
 PY := .venv/bin/python
 
-.PHONY: run setup audio-setup audio audio-borrador audio-final guiones validar-guion check cartas catalogo simular probar probar-enigmas check-css
+.PHONY: sala deploy-sala run setup audio-setup audio audio-borrador audio-final guiones validar-guion check cartas catalogo simular probar probar-enigmas check-css
 
 # Invitación en http://localhost:$(PORT)/ y la app completa en /mesa-k7q2.html
 run:
@@ -61,3 +61,11 @@ probar-enigmas:
 # Avisa si una clase CSS se define en secciones distintas sin estar dentro del contenedor de su sección
 check-css:
 	python3 pruebas/check_css.py
+
+# Sitio + sala en vivo en http://localhost:8787 (máster: /mesa-k7q2#clave=prueba · jugadores: /jugadores)
+sala:
+	npx --yes wrangler@4 dev --port 8787 --var CLAVE_MASTER:prueba
+
+# Publica en el Worker de pruebas dnd-app-sala (la clave se pone una vez: npx wrangler secret put CLAVE_MASTER)
+deploy-sala:
+	npx --yes wrangler@4 deploy

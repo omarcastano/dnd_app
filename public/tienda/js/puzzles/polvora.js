@@ -3,7 +3,7 @@
 // dejan una única solución: no hay respuesta a cada tanteo. En el libro de campañas (El Aliento Helado, cap. IV) es el
 // cañón que rompe la pared de hielo de la proa.
 import { entero, mezclar, setPuzzleMsg } from "../nucleo/utilidades.js";
-import { enHistoria, comprobarHistoria, bloqueado } from "./historia.js?v=2";
+import { enHistoria, comprobarHistoria, bloqueado } from "./historia.js?v=3";
 
 const ID = "polvora";
 const SACOS = [

@@ -3,9 +3,10 @@
 // Imágenes en mapas/imagenes/<id>.webp; audios en mapas/narraciones/ (rutas en los campos `audio*` del JSON).
 import { MEDALLON } from '../../../personajes/app/cartas.js';
 import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
-import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=6';
-import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=3';
-import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=2';
+import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=7';
+import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=4';
+import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=3';
+import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=2';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
 const INTENTOS = {};
@@ -447,7 +448,9 @@ export async function initMapas() {
   };
 
   // ----- Aventura -----
-  const claveAventura = () => `taberna:mapas:${campanas[campana]?.id ?? campana}:${pagina}:aventura`;
+  // Cada grupo de la mesa en vivo lleva su propio avance (el principal, y sin mesa, usa las claves de siempre)
+  const delGrupo = () => (hayMaster() && grupoActivo() !== PRINCIPAL ? `@${grupoActivo()}` : '');
+  const claveAventura = () => `taberna:mapas:${campanas[campana]?.id ?? campana}:${pagina}:aventura${delGrupo()}`;
   const estadoAventura = (e) => {
     const g = leerGuardado(claveAventura());
     const ok = g && Array.isArray(g.pasos) && g.pasos.length && g.pasos.every((p) => e.escenas[p?.e]);
@@ -458,7 +461,7 @@ export async function initMapas() {
   // Mesa de combate: en cada escena con combate, una ficha por bestia (la misma carta y el mismo motor que el Bestiario:
   // vida según 4/5/6 jugadores, voltear la carta, botín al llegar a 0 y robo del Pícaro). Vida y botín se guardan por escena.
   // Usa el mismo enemigos.json que ya se cargó al arrancar (`bestiario`).
-  const prefijoMesa = () => `taberna:mapas:${campanas[campana]?.id ?? campana}:${pagina}:combate`;
+  const prefijoMesa = () => `taberna:mapas:${campanas[campana]?.id ?? campana}:${pagina}:combate${delGrupo()}`;
   const olvidarMesa = () => { try { Object.keys(localStorage).filter((k) => k.startsWith(prefijoMesa() + ':')).forEach((k) => localStorage.removeItem(k)); } catch {} };
   const MOVIL_MESA = 700; // por debajo, la mesa es un carrusel: una bestia por pantalla y se pasa deslizando
   const mesaHtml = (s) => {
@@ -492,7 +495,8 @@ export async function initMapas() {
         const zona = mesa.querySelector(`[data-mesa-bestia="${i}"]`);
         const bestia = bestiario.enemigos.find((x) => x.nombre === nombre);
         if (!bestia) { zona.innerHTML = `<p class="mapas-bestia-falta">${esc(nombre)}: no está en el Bestiario.</p>`; return; }
-        montarFicha(mesa, zona, d, bestia, { carta: cartaEnemigo, subtitulo: subtituloEnemigo, raizUrl: RAIZ_ENEMIGOS, prefijo: `${prefijoMesa()}:${sid}:${i}`, escala: escala() });
+        montarFicha(mesa, zona, d, bestia, { carta: cartaEnemigo, subtitulo: subtituloEnemigo, raizUrl: RAIZ_ENEMIGOS, prefijo: `${prefijoMesa()}:${sid}:${i}`, escala: escala(),
+          alPintar: (_z, _b, v) => { vidasBestias.set(`${prefijoMesa()}:${sid}:${i}`, v); programarPublicacion(); } });
       });
     };
     montar();
@@ -530,6 +534,94 @@ export async function initMapas() {
       else if (paso) irA(actual() + Number(paso.dataset.mesaPaso));
     });
   };
+  // ----- Mesa en vivo: lo que ven los jugadores del capítulo marcado (nunca notas del máster, ni lo que aún no ha pasado) -----
+  const vidasBestias = new Map(); // «prefijo:escena:i» → { vida, maximo }, según lo va pintando cada ficha
+  // Primer sitio libre cerca del punto: se prueba una lista cerrada de desplazamientos (nunca un bucle abierto)
+  const DESPLAZOS = [0, 1, -1, 2, -2, 3, -3].flatMap((f) => [0, 1, -1, 2, -2, 3, -3].map((c) => [c * 7.5, f * 9]))
+    .sort(([a, b], [c, d]) => Math.hypot(a, b) - Math.hypot(c, d));
+  const hueco = (q, puestas) => {
+    for (const [dx, dy] of DESPLAZOS) {
+      const x = q.x + dx; const y = q.y + dy;
+      if ((dx || dy) && (x < 3 || x > 97 || y < 4 || y > 96)) continue;
+      if (!puestas.some((p) => Math.abs(p.x - x) < 7 && Math.abs(p.y - y) < 9)) return { x, y };
+    }
+    return q;
+  };
+  // El enigma de la escena para que cada jugador lo abra en su celular. El sello cambia al reiniciar el capítulo
+  // (así se les devuelven los intentos)
+  const claveSello = () => `${claveAventura()}:sello`;
+  const enigmaJugadores = (en) => {
+    let sello = leerGuardado(claveSello());
+    if (!sello) { sello = Math.random().toString(36).slice(2, 8); guardar(claveSello(), sello); }
+    return {
+      id: en.id, sello, titulo: en.titulo ?? nombreEnigma(en.id), disponible: existeEnigma(en.id),
+      origen: `${campanas[campana].nombre} · Capítulo ${ROMANOS[pagina - 1]}`,
+      contexto: en.contexto ?? null, recompensa: en.recompensa ?? null, fallo: en.fallo ?? null,
+      intentos: en.intentos ?? INTENTOS[en.id] ?? 3, tema: en.tema ?? TEMAS[en.id] ?? '', mensaje: en.mensaje ?? null, datos: en,
+    };
+  };
+  const vistaJugadores = (e) => {
+    const { st, sid, s, antesDelCombate, pregunta, visibles, extras } = vistaAventura(e);
+    const regreso = st.pasos.at(-1).regreso;
+    const botin = botinMapa(e, st);
+    const conOpciones = !antesDelCombate && !s.sigue && !s.fin && !s.vuelve;
+    const punto = (q) => (enEl(q) ? { x: q.x, y: q.y } : null);
+    const ofrecidas = conOpciones ? [...visibles, ...extras] : [];
+    // Letras sobre el mapa, en el sitio al que lleva cada opción; si dos caen casi juntas, se apartan
+    const letras = [];
+    for (const [o, letra] of ofrecidas) {
+      const q = punto(enEl(o) ? o : e.escenas[o.va_a]);
+      if (!q) continue;
+      letras.push({ letra, ...hueco(q, letras) });
+    }
+    // Personajes presentes: los de la escena y, dentro de un encuentro, los que salieron al empezarlo mientras dure
+    const presentes = s.pnj ?? (s.evento ? e.escenas[`${s.evento}.${e.eventos[s.evento].inicio}`]?.pnj : null) ?? [];
+    return {
+      letras,
+      personajes: presentes.map((id) => listaPnj.find((x) => x.id === id)).filter(Boolean)
+        .map((q) => ({ nombre: q.nombre, oficio: q.oficio, nivel: q.nivel, imagen: `pnj/imagenes/${q.id}.webp` })),
+      capitulo: e.titulo, titulo: s.titulo, lugar: s.lugar,
+      narracion: antesDelCombate ? s.narracion : regreso ? 'Estáis de vuelta aquí.' : s.combate ? s.despues : s.narracion,
+      mapa: `mapas/imagenes/${e.mapa}.webp${V}`,
+      aqui: punto(s), huellas: st.pasos.slice(0, -1).map((p) => punto(e.escenas[p.e])).filter(Boolean),
+      pregunta: conOpciones ? pregunta : null,
+      opciones: ofrecidas.map(([o, letra]) => ({ letra, texto: o.opcion })),
+      // Durante el combate y justo después de ganarlo (para que sigan viendo el botín): vida, botín al caer y, si ya se
+      // develó con «Ver qué lleva», lo que carga cada bestia
+      bestias: s.combate && !regreso ? s.combate.enemigos.map((nombre, i) => {
+        const b = bestiario.enemigos.find((x) => x.nombre === nombre);
+        const v = vidasBestias.get(`${prefijoMesa()}:${sid}:${i}`);
+        const objeto = (x) => ({ tipo: x.tipo, texto: x.texto, detalle: x.detalle ?? null, robado: Boolean(x.robado) });
+        return { nombre, nivel: b?.nivel ?? null, imagen: b ? `enemigos/imagenes/${b.id}.webp` : null, vida: v?.vida ?? null, max: v?.maximo ?? null,
+          botin: v?.botin ? objeto(v.botin) : null, lleva: v?.robo ? v.robo.map(objeto) : null };
+      }) : [],
+      enigma: !antesDelCombate && s.enigma ? enigmaJugadores(s.enigma) : null,
+      fin: Boolean(s.fin),
+      botin: e.eventos ? { monedas: botin.monedas, meta: MONEDAS_EVENTOS[pagina - 1], cofres: botin.cofres.size, total: e.cofres.length } : null,
+    };
+  };
+  // Prólogo y epílogo: los jugadores ven el texto que se lee en voz alta (nada de villano ni ruta)
+  const paginaSuelta = () => {
+    const c = campanas[campana];
+    if (!c || (pagina !== 0 && pagina !== ultima(c))) return null;
+    return { campana: c, titulo: pagina === 0 ? 'Prólogo' : 'Epílogo', texto: pagina === 0 ? c.introduccion : c.epilogo };
+  };
+  const publicar = () => {
+    if (!hayMaster() || campana === null || capituloEnMesa() !== claveAventura()) return;
+    const suelta = paginaSuelta();
+    const e = escenarioActual();
+    if (suelta) publicarVista({ capitulo: suelta.campana.nombre, titulo: suelta.titulo, lugar: suelta.campana.gancho, narracion: suelta.texto, mapa: null, aqui: null, huellas: [], pregunta: null, opciones: [], bestias: [], enigma: null, fin: false, botin: null });
+    else if (e?.escenas && zonaLibro.querySelector('[data-aventura]')) publicarVista(vistaJugadores(e));
+  };
+  let publicacion = null;
+  const programarPublicacion = () => { clearTimeout(publicacion); publicacion = setTimeout(publicar, 60); };
+  const botonMesa = (texto = 'Iniciar partida', enVivo = 'En vivo') => {
+    if (!hayMaster()) return '';
+    const puesto = capituloEnMesa() === claveAventura();
+    return `<button type="button" class="aventura-boton aventura-en-vivo${puesto ? ' aventura-en-vivo-si' : ''}" data-av-mesa aria-pressed="${puesto}" title="${puesto ? 'Los jugadores lo ven (tocar para dejar de mostrar)' : 'Mostrar esto en los celulares de los jugadores'}">
+      <i class="fa-solid fa-${puesto ? 'tower-broadcast' : 'play'}" aria-hidden="true"></i> ${puesto ? enVivo : texto}</button>`;
+  };
+
   const esJefe = (s) => Boolean(s.combate?.jefe || s.combate?.antefinal);
   const tiposEscena = (s) => (esJefe(s) ? 'jefe' : s.combate ? 'combate' : s.enigma ? 'enigma' : s.fin ? 'fin' : s.evento ? 'extra' : 'evento');
   const ICONO_ESCENA = { jefe: 'crown', combate: 'khanda', enigma: 'puzzle-piece', fin: 'flag-checkered', evento: 'feather', extra: 'star' };
@@ -596,6 +688,11 @@ export async function initMapas() {
             <div class="aventura-opciones">${lista.map(([o, letra, i]) => `<button type="button" class="aventura-opcion aventura-extra" ${o.id ? `data-av-evento="${esc(o.id)}"` : `data-av-opcion="${i}"`} data-av-ref="${letra}">
               <span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>${esc(o.emoji ?? '')} ${esc(o.opcion)}</b>${!o.id && o.nota ? `<small>${esc(o.nota)}</small>` : ''}</span></button>`).join('')}</div>` : '');
 
+  // La lista de puntos y cofres bajo el mapa ocupa mucho: va recogida y solo se queda abierta si el máster la abre
+  let puntosAbiertos = false;
+  zonaLibro.addEventListener('toggle', (ev) => { if (ev.target.matches?.('.aventura-puntos')) puntosAbiertos = ev.target.open; }, true);
+  const puntosDesplegable = (lista) => (lista ? `<details class="aventura-puntos"${puntosAbiertos ? ' open' : ''}><summary><i class="fa-solid fa-list" aria-hidden="true"></i> Puntos y cofres del mapa</summary>${lista}</details>` : '');
+
   const aventuraHtml = (e) => {
     const { st, sid, s, antesDelCombate, pregunta, visibles, extras, estados, marcas } = vistaAventura(e);
     const botin = botinMapa(e, st);
@@ -651,12 +748,13 @@ export async function initMapas() {
         <span class="aventura-contador" title="Combates obligatorios ganados">${e.solo_jefe ? `<i class="fa-solid fa-crown"></i> ${combatesHechos(e, st, true)}/1` : `<i class="fa-solid fa-khanda"></i> ${combatesHechos(e, st)}/4${combatesHechos(e, st, true) ? ' <i class="fa-solid fa-crown"></i>' : ''}`}</span>
         ${e.eventos ? `<span class="aventura-botin" title="Monedas de eventos sacadas en este mapa (meta: ${MONEDAS_EVENTOS[pagina - 1]})">🪙 ${botin.monedas}/${MONEDAS_EVENTOS[pagina - 1]}</span><span class="aventura-botin" title="Cofres abiertos">🧰 ${botin.cofres.size}/${e.cofres.length}</span>` : ''}
         <button type="button" class="aventura-boton" data-av-reiniciar title="Empezar el capítulo de nuevo"><i class="fa-solid fa-rotate-left"></i></button>
+        ${botonMesa()}
       </div>
       <div class="aventura-escenario">
         <div class="aventura-lado">
           <button type="button" class="aventura-mapa" data-ver-paso="-1" aria-label="Ampliar el plano"><span class="plano-lienzo"><img src="${img(e.mapa)}" alt="">${marcas}</span></button>
           ${estadosHtml(estados)}
-          ${puntosLeyenda(e, true, botin.cofres, botin.hechos)}
+          ${puntosDesplegable(puntosLeyenda(e, true, botin.cofres, botin.hechos))}
         </div>
         <article class="aventura-carta" aria-live="polite">
           <header class="aventura-cabecera"><span class="aventura-tipo ${tiposEscena(s)}"><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(s)]}"></i></span>
@@ -698,12 +796,14 @@ export async function initMapas() {
     const { sid, s } = vistaAventura(e);
     montarMesa(caja, sid, s);
     vigilarLetras(caja);
+    programarPublicacion();
     const carta = caja.querySelector('.aventura-carta');
     if (!sinMovimiento()) carta.classList.add(`aventura-entra-${direccion}`);
     caja.querySelector('.aventura-migas [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   };
   // Acciones de la aventura; devuelve true si el botón era suyo
   const atenderAventura = (b) => {
+    if (b.dataset.avMesa !== undefined) { ponerEnMesa(capituloEnMesa() === claveAventura() ? null : claveAventura()); redibujarMesa(); return true; }
     const e = escenarioActual();
     if (!e?.escenas || !b.closest('[data-aventura]')) return false;
     const st = estadoAventura(e);
@@ -729,7 +829,7 @@ export async function initMapas() {
       if (i === st.pasos.length - 1) return true;
       st.pasos = st.pasos.slice(0, i + 1); st.pasos.at(-1).o = null; st.fase = e.escenas[st.pasos.at(-1).e].combate ? 1 : 0;
       direccion = 'atras';
-    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidarMesa(); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
+    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidarMesa(); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
     else return false;
     guardarAventura(st);
     dibujarAventura();
@@ -743,14 +843,23 @@ export async function initMapas() {
     caja.querySelector('.aventura-carta .aventura-opcion, .aventura-carta .aventura-ganado, .aventura-carta button')?.focus({ preventScroll: true });
   };
 
-  const prologo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Prólogo</h3>${lectura(c.introduccion, c.audio_introduccion)}
+  const paginaEnVivo = () => (hayMaster() ? `<div class="libro-en-vivo">${botonMesa(pagina === 0 ? 'Iniciar partida' : 'Mostrar a los jugadores', 'En vivo: los jugadores lo ven')}</div>` : '');
+  // Tras tocar el botón o cambiar de grupo: en prólogo y epílogo se repinta la página; en un capítulo, solo la aventura
+  const redibujarMesa = () => {
+    if (!paginaSuelta()) return dibujarAventura();
+    const caja = zonaLibro.querySelector('[data-en-vivo]');
+    if (caja) caja.innerHTML = paginaEnVivo();
+    programarPublicacion();
+  };
+
+  const prologo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Prólogo</h3><div data-en-vivo>${paginaEnVivo()}</div>${lectura(c.introduccion, c.audio_introduccion)}
     ${c.villano ? `<div class="libro-villano"><i class="fa-solid fa-skull"></i><div><small>Jefe final${NIVEL_BESTIA[c.villano.bestia] ? ` · nivel ${NIVEL_BESTIA[c.villano.bestia]}` : ''}</small><b>${esc(c.villano.nombre)}</b><p>${esc(c.villano.descripcion)}</p></div></div>` : ''}
     ${c.villano?.lugarteniente ? `<div class="libro-villano libro-lugarteniente"><i class="fa-solid fa-crown"></i><div><small>En las sombras · nivel 6</small><b>${esc(c.villano.lugarteniente.nombre)}</b><p>${esc(c.villano.lugarteniente.descripcion)}</p></div></div>` : ''}
     <h4>La ruta</h4><ol class="libro-ruta">${c.escenarios.map((e, i) => `<li><button type="button" data-pagina="${i + 1}">
       <img src="${img(e.mapa)}" alt="" loading="lazy"><span><small>${c.final ? 'Gran final' : `Capítulo ${ROMANOS[i]}`} · ${esc(mapaDe[e.mapa]?.nombre)}</small><b>${esc(e.titulo)}</b>
       ${c.final ? '<span class="nivel nivel-7">Nivel 7</span>' : e.solo_jefe ? `<span class="nivel nivel-${NIVEL_BESTIA[c.villano?.bestia] ?? 6}">Batalla final</span>` : `<span class="nivel nivel-${i + 1}">Nivel ${i + 1}–${i + 2}</span>`}</span></button></li>`).join('')}</ol></section>`;
 
-  const epilogo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Epílogo</h3>${lectura(c.epilogo, c.audio_epilogo)}</section>`;
+  const epilogo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Epílogo</h3><div data-en-vivo>${paginaEnVivo()}</div>${lectura(c.epilogo, c.audio_epilogo)}</section>`;
 
   const etiquetaPagina = (c, i) => (i === 0 ? 'Prólogo' : i === ultima(c) ? 'Epílogo' : c.final ? 'Gran final' : `Capítulo ${ROMANOS[i - 1]}`);
 
@@ -770,7 +879,12 @@ export async function initMapas() {
     if (pagina > 0 && pagina < ultima(c)) ajustarRutas(zonaLibro, c.escenarios[pagina - 1].plano?.ruta);
     direccion = 'adelante';
     dibujarAventura();
+    programarPublicacion();
   }
+
+  const modoMesa = () => `${hayMaster()}:${grupoActivo()}`;
+  let modo = modoMesa();
+  suscribirSala(() => { if (modoMesa() !== modo) { modo = modoMesa(); redibujarMesa(); } });
 
   // ---------- Catálogo de mapas ----------
   let filtro = 'todos';

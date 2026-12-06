@@ -4,8 +4,11 @@
 // query string se carga dos veces y pierde el estado compartido (p. ej. el modo historia).
 import { puzzleCodes } from "../datos/puzzles.js?v=5";
 import { openPuzzle, closePuzzle } from "./vistas.js";
-import { cifradoDeHistoria } from "./cifrado.js?v=5";
-import { iniciarHistoria, salirHistoria } from "./historia.js?v=2";
+import { cifradoDeHistoria } from "./cifrado.js?v=6";
+import { iniciarHistoria, salirHistoria, intentosRestantes } from "./historia.js?v=3";
+
+// Intentos que le quedan al enigma de historia abierto (Infinity si no es ese)
+export const intentosDeHistoria = (id) => intentosRestantes(id);
 
 // Nombre visible de un enigma por su id (tents, cipher…), o '' si no existe
 export const nombreEnigma = (id) => puzzleCodes.find((p) => p.id === id)?.name ?? "";
@@ -30,7 +33,7 @@ export function abrirEnigmaDeHistoria(id, { historia = null, pergamino = "" } = 
   openPuzzle(id);
   const vista = document.getElementById("view-" + id);
   if (pergamino && vista) vista.insertAdjacentHTML("afterbegin", pergamino);
-  if (historia) iniciarHistoria(id, { intentos: historia.intentos, tema: historia.tema, datos: historia.datos });
+  if (historia) iniciarHistoria(id, { intentos: historia.intentos, quedan: historia.quedan, rotulo: historia.rotulo, tema: historia.tema, datos: historia.datos });
   return vista;
 }
 
