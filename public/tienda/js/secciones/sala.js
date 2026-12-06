@@ -1,7 +1,7 @@
 // Panel «Mesa» del máster: grupos (cada uno con su enlace, héroes y avance), quién está dentro y qué hacer con cada uno.
 // La vida de los héroes solo se mira.
 import { esc } from '../../../personajes/app/util.js';
-import { salaDisponible, suscribirSala, entrarComoMaster, salirDeMaster, ordenMaster, verGrupo, capituloEnMesa, PRINCIPAL } from '../nucleo/sala-master.js?v=4';
+import { salaDisponible, suscribirSala, entrarComoMaster, salirDeMaster, ordenMaster, verGrupo, capituloEnMesa, PRINCIPAL } from '../nucleo/sala-master.js?v=5';
 
 export function initSala() {
   if (!salaDisponible()) return;

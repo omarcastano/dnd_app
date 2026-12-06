@@ -2761,7 +2761,8 @@
           "narracion": "Veis cada tirada, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su bolsa y falta comida. Al menos la moneda del rescate sigue en su sitio.",
           "master": "Ganan 1 moneda y pierden 1 comida (si no tienen, solo ganan la moneda).",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-burlados.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-burlados.mp3",
+          "sin_robo": true
         },
         "tapado": {
           "titulo": "Un poco de paciencia",
@@ -2769,7 +2770,8 @@
           "narracion": "Os apartáis del barril. Dentro, la voz pasa de las súplicas a las ofertas y de las ofertas a los insultos, y vuelve a las súplicas. La tapa sigue bien clavada y el prisionero no va a irse a ninguna parte. Volvéis sobre vuestros pasos.",
           "vuelve": true,
           "repetible": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-tapado.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-tapado.mp3",
+          "sin_robo": true
         }
       },
       "audio": "narraciones/el-aliento-helado-1-opcion-alguien-pide-ayuda-desde-el-cobertizo-de-los-barriles-ir-a-ver-quien-es.mp3",
@@ -3153,7 +3155,8 @@
           "narracion": "Entráis todos a la vez en un cuarto donde apenas cabe uno. Hay gritos, sacos por el aire y un tajo que no iba para nadie y acaba en alguien. Cuando le arrancáis los cuchillos, Tobías sale corriendo por la puerta, cruza el puente sin parar de chillar y se pierde en la nieve con su bolsa bien apretada.",
           "master": "Quien entró primero pierde 1 de vida. No consiguen nada.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-tobias-fuerza.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-tobias-fuerza.mp3",
+          "sin_robo": true
         },
         "trato": {
           "titulo": "Un favor con precio",
@@ -3187,7 +3190,8 @@
           "narracion": "Cruzáis el puente y la playa con Tobías pegado a vuestras espaldas, dando un respingo con cada ola. Al llegar al sendero, junto al mástil caído, rebusca en el delantal, os paga con una moneda pegajosa y echa a correr cuesta arriba. Volvéis por donde habéis venido.",
           "master": "Ganan 1 moneda (al que menos tiene).",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-tobias-paga.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-tobias-paga.mp3",
+          "sin_robo": true
         },
         "cuchillo": {
           "titulo": "El cuchillo bueno",
@@ -3200,7 +3204,8 @@
           "narracion": "Cruzáis el puente y la playa con Tobías pegado a vuestras espaldas, dando un respingo con cada ola. Al llegar al sendero, junto al mástil caído, os entrega el cuchillo bueno por el mango, con mucha pena, y echa a correr cuesta arriba. Está afilado como una cuchilla de afeitar. Volvéis por donde habéis venido.",
           "master": "Quien lleve el cuchillo hace +1 de daño en su primer ataque del próximo combate.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-tobias-cuchillo.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-tobias-cuchillo.mp3",
+          "sin_robo": true
         },
         "abandono": {
           "titulo": "La puerta cerrada",

@@ -5,11 +5,12 @@ import { initTienda } from "./secciones/tienda.js";
 import { initCofres } from "./secciones/cofres.js?v=2";
 import { initAdmin } from "./secciones/admin.js?v=4";
 import { initHeroes } from "./secciones/heroes.js?v=8";
-import { initBestiario } from "./secciones/bestiario.js?v=6";
-import { initPnj } from "./secciones/pnj.js?v=4";
-import { initMapas } from "./secciones/mapas.js?v=101";
+import { initBestiario } from "./secciones/bestiario.js?v=7";
+import { initPnj } from "./secciones/pnj.js?v=5";
+import { initMapas } from "./secciones/mapas.js?v=102";
+import { initTabernaPnj } from "./secciones/taberna-pnj.js?v=1";
 import { initTablas } from "./secciones/tablas.js";
-import { initSala } from "./secciones/sala.js?v=7";
+import { initSala } from "./secciones/sala.js?v=8";
 import { initMenu } from "./puzzles/menu.js?v=5";
 import { initLightsOut } from "./puzzles/lightsout.js?v=4";
 import { initCipher } from "./puzzles/cifrado.js?v=6";
@@ -19,7 +20,7 @@ import { initPolvora } from "./puzzles/polvora.js?v=2";
 // Se ejecutan en orden una vez cargadas las partes HTML. initTablas va al final: envuelve las tablas ya generadas.
 const MODULOS = [
   initAmbiente, initNavegacion,
-  initTienda, initCofres, initAdmin, initHeroes, initBestiario, initPnj, initMapas,
+  initTienda, initTabernaPnj, initCofres, initAdmin, initHeroes, initBestiario, initPnj, initMapas,
   initMenu, initLightsOut, initCipher, initHitori, initPolvora,
   initTablas, initSala
 ];

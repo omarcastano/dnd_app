@@ -1,3 +1,189 @@
 {
- "pendientes": []
+ "pendientes": [
+  {
+   "ruta": "public/pnj/narraciones/robo/dejar.mp3",
+   "id": "dejar",
+   "texto": "Dejarlo en paz y seguir a lo vuestro."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/logrado.mp3",
+   "id": "logrado",
+   "texto": "Lo habéis conseguido sin que se dé cuenta."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/pillado.mp3",
+   "id": "pillado",
+   "texto": "¡Os han pillado! Se revuelve contra vosotros: hay pelea."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/pregunta.mp3",
+   "id": "pregunta",
+   "texto": "¿Qué hacéis antes de separaros?"
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-aelwen-la-trovadora.mp3",
+   "id": "robar-aelwen-la-trovadora",
+   "texto": "Intentar robarle a Aelwen la Trovadora."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-aldebran-el-mago.mp3",
+   "id": "robar-aldebran-el-mago",
+   "texto": "Intentar robarle a Aldebrán el Mago."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-anselmo-el-flautista.mp3",
+   "id": "robar-anselmo-el-flautista",
+   "texto": "Intentar robarle a Anselmo el Flautista."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-barbanegra-el-corsario.mp3",
+   "id": "robar-barbanegra-el-corsario",
+   "texto": "Intentar robarle a Barbanegra el Corsario."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-bartolo-el-tabernero.mp3",
+   "id": "robar-bartolo-el-tabernero",
+   "texto": "Intentar robarle a Bartolo el Tabernero."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-brunilda-barbacobre.mp3",
+   "id": "robar-brunilda-barbacobre",
+   "texto": "Intentar robarle a Brunilda Barbacobre."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-canela-la-juglaresa.mp3",
+   "id": "robar-canela-la-juglaresa",
+   "texto": "Intentar robarle a Canela la Juglaresa."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-capitan-leoncio.mp3",
+   "id": "robar-capitan-leoncio",
+   "texto": "Intentar robarle a Capitán Leoncio."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-doctor-corvino.mp3",
+   "id": "robar-doctor-corvino",
+   "texto": "Intentar robarle a Doctor Corvino."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-durgan-martillo-de-fe.mp3",
+   "id": "robar-durgan-martillo-de-fe",
+   "texto": "Intentar robarle a Durgan Martillo de Fe."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-el-encapuchado.mp3",
+   "id": "robar-el-encapuchado",
+   "texto": "Intentar robarle a El Encapuchado."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-elyndra-la-hechicera-eterna.mp3",
+   "id": "robar-elyndra-la-hechicera-eterna",
+   "texto": "Intentar robarle a Elyndra la Hechicera Eterna."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-fortunato-el-trilero.mp3",
+   "id": "robar-fortunato-el-trilero",
+   "texto": "Intentar robarle a Fortunato el Trilero."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-fray-anacleto.mp3",
+   "id": "robar-fray-anacleto",
+   "texto": "Intentar robarle a Fray Anacleto."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-grumbo-el-trol.mp3",
+   "id": "robar-grumbo-el-trol",
+   "texto": "Intentar robarle a Grumbo el Trol."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-grunon-el-jabali.mp3",
+   "id": "robar-grunon-el-jabali",
+   "texto": "Intentar robarle a Gruñón el Jabalí."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-hermano-bruno.mp3",
+   "id": "robar-hermano-bruno",
+   "texto": "Intentar robarle a Hermano Bruno."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-hilda-yunquefuerte.mp3",
+   "id": "robar-hilda-yunquefuerte",
+   "texto": "Intentar robarle a Hilda Yunquefuerte."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-isolda-la-mesera.mp3",
+   "id": "robar-isolda-la-mesera",
+   "texto": "Intentar robarle a Isolda la Mesera."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-lady-elanor.mp3",
+   "id": "robar-lady-elanor",
+   "texto": "Intentar robarle a Lady Elanor."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-lili.mp3",
+   "id": "robar-lili",
+   "texto": "Intentar robarle a Lili."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-maese-evaristo.mp3",
+   "id": "robar-maese-evaristo",
+   "texto": "Intentar robarle a Maese Evaristo."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-marena-la-viajera.mp3",
+   "id": "robar-marena-la-viajera",
+   "texto": "Intentar robarle a Marena la Viajera."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-morgana-la-archimaga.mp3",
+   "id": "robar-morgana-la-archimaga",
+   "texto": "Intentar robarle a Morgana la Archimaga."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-pimpo-el-erudito.mp3",
+   "id": "robar-pimpo-el-erudito",
+   "texto": "Intentar robarle a Pimpo el Erudito."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-ramiro-el-cocinero.mp3",
+   "id": "robar-ramiro-el-cocinero",
+   "texto": "Intentar robarle a Ramiro el Cocinero."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-rufo-el-zorro.mp3",
+   "id": "robar-rufo-el-zorro",
+   "texto": "Intentar robarle a Rufo el Zorro."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-sir-gualterio.mp3",
+   "id": "robar-sir-gualterio",
+   "texto": "Intentar robarle a Sir Gualterio."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-tobias-el-asustadizo.mp3",
+   "id": "robar-tobias-el-asustadizo",
+   "texto": "Intentar robarle a Tobías el Asustadizo."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-tormund.mp3",
+   "id": "robar-tormund",
+   "texto": "Intentar robarle a Tormund."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-zafira-la-arquera.mp3",
+   "id": "robar-zafira-la-arquera",
+   "texto": "Intentar robarle a Zafira la Arquera."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/robar-zorvan-el-cantinero.mp3",
+   "id": "robar-zorvan-el-cantinero",
+   "texto": "Intentar robarle a Zorvan el Cantinero."
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/volver.mp3",
+   "id": "volver",
+   "texto": "Volver a lo vuestro."
+  }
+ ]
 }

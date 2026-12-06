@@ -1,0 +1,152 @@
+{
+ "mapas": [
+  {
+   "id": "pregunta",
+   "descripcion": "¿Qué hacéis antes de separaros?"
+  },
+  {
+   "id": "volver",
+   "descripcion": "Volver a lo vuestro."
+  },
+  {
+   "id": "dejar",
+   "descripcion": "Dejarlo en paz y seguir a lo vuestro."
+  },
+  {
+   "id": "logrado",
+   "descripcion": "Lo habéis conseguido sin que se dé cuenta."
+  },
+  {
+   "id": "pillado",
+   "descripcion": "¡Os han pillado! Se revuelve contra vosotros: hay pelea."
+  },
+  {
+   "id": "robar-zorvan-el-cantinero",
+   "descripcion": "Intentar robarle a Zorvan el Cantinero."
+  },
+  {
+   "id": "robar-bartolo-el-tabernero",
+   "descripcion": "Intentar robarle a Bartolo el Tabernero."
+  },
+  {
+   "id": "robar-isolda-la-mesera",
+   "descripcion": "Intentar robarle a Isolda la Mesera."
+  },
+  {
+   "id": "robar-fortunato-el-trilero",
+   "descripcion": "Intentar robarle a Fortunato el Trilero."
+  },
+  {
+   "id": "robar-brunilda-barbacobre",
+   "descripcion": "Intentar robarle a Brunilda Barbacobre."
+  },
+  {
+   "id": "robar-canela-la-juglaresa",
+   "descripcion": "Intentar robarle a Canela la Juglaresa."
+  },
+  {
+   "id": "robar-aelwen-la-trovadora",
+   "descripcion": "Intentar robarle a Aelwen la Trovadora."
+  },
+  {
+   "id": "robar-tormund",
+   "descripcion": "Intentar robarle a Tormund."
+  },
+  {
+   "id": "robar-grumbo-el-trol",
+   "descripcion": "Intentar robarle a Grumbo el Trol."
+  },
+  {
+   "id": "robar-anselmo-el-flautista",
+   "descripcion": "Intentar robarle a Anselmo el Flautista."
+  },
+  {
+   "id": "robar-tobias-el-asustadizo",
+   "descripcion": "Intentar robarle a Tobías el Asustadizo."
+  },
+  {
+   "id": "robar-marena-la-viajera",
+   "descripcion": "Intentar robarle a Marena la Viajera."
+  },
+  {
+   "id": "robar-lili",
+   "descripcion": "Intentar robarle a Lili."
+  },
+  {
+   "id": "robar-doctor-corvino",
+   "descripcion": "Intentar robarle a Doctor Corvino."
+  },
+  {
+   "id": "robar-rufo-el-zorro",
+   "descripcion": "Intentar robarle a Rufo el Zorro."
+  },
+  {
+   "id": "robar-ramiro-el-cocinero",
+   "descripcion": "Intentar robarle a Ramiro el Cocinero."
+  },
+  {
+   "id": "robar-pimpo-el-erudito",
+   "descripcion": "Intentar robarle a Pimpo el Erudito."
+  },
+  {
+   "id": "robar-maese-evaristo",
+   "descripcion": "Intentar robarle a Maese Evaristo."
+  },
+  {
+   "id": "robar-hilda-yunquefuerte",
+   "descripcion": "Intentar robarle a Hilda Yunquefuerte."
+  },
+  {
+   "id": "robar-fray-anacleto",
+   "descripcion": "Intentar robarle a Fray Anacleto."
+  },
+  {
+   "id": "robar-hermano-bruno",
+   "descripcion": "Intentar robarle a Hermano Bruno."
+  },
+  {
+   "id": "robar-aldebran-el-mago",
+   "descripcion": "Intentar robarle a Aldebrán el Mago."
+  },
+  {
+   "id": "robar-durgan-martillo-de-fe",
+   "descripcion": "Intentar robarle a Durgan Martillo de Fe."
+  },
+  {
+   "id": "robar-capitan-leoncio",
+   "descripcion": "Intentar robarle a Capitán Leoncio."
+  },
+  {
+   "id": "robar-barbanegra-el-corsario",
+   "descripcion": "Intentar robarle a Barbanegra el Corsario."
+  },
+  {
+   "id": "robar-lady-elanor",
+   "descripcion": "Intentar robarle a Lady Elanor."
+  },
+  {
+   "id": "robar-morgana-la-archimaga",
+   "descripcion": "Intentar robarle a Morgana la Archimaga."
+  },
+  {
+   "id": "robar-el-encapuchado",
+   "descripcion": "Intentar robarle a El Encapuchado."
+  },
+  {
+   "id": "robar-sir-gualterio",
+   "descripcion": "Intentar robarle a Sir Gualterio."
+  },
+  {
+   "id": "robar-grunon-el-jabali",
+   "descripcion": "Intentar robarle a Gruñón el Jabalí."
+  },
+  {
+   "id": "robar-zafira-la-arquera",
+   "descripcion": "Intentar robarle a Zafira la Arquera."
+  },
+  {
+   "id": "robar-elyndra-la-hechicera-eterna",
+   "descripcion": "Intentar robarle a Elyndra la Hechicera Eterna."
+  }
+ ]
+}

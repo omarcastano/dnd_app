@@ -25,6 +25,7 @@ SECCIONES = {
                ["#tab-heroes", ".tab-heroes", ".heroes", ".visor", ".efecto", ".ambiente-*"]),
     "bestiario": ([CSS + "bestiario.css"], ["#tab-bestiario", ".tab-bestiario", "#tab-pnj", ".tab-pnj"]),  # PNJ comparte la vista
     "mapas": ([CSS + "mapas.css"], ["#tab-mapas", ".mapas-zona", ".mapa-visor", ".plano-visor", ".enigma-historia"]),
+    "robo-pnj": ([CSS + "robo-pnj.css"], ["#tab-shop", "#tab-mapas", ".mapas-zona"]),  # Taberna y libro de campañas
     "sala": ([CSS + "sala.css"], [".sala-boton", ".sala-panel"]),
     "enigmas": ([CSS + "puzzles.css", CSS + "enigmas-historia*.css"], ["#tab-puzzles", ".admin-corner"]),
 }

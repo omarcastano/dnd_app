@@ -2,7 +2,7 @@
 .tab-bestiario, .tab-pnj { max-width: none; padding: 0; }
 /* La pestaña PNJ reutiliza esta vista (raíz .bestiario.pnj); lo suyo propio lleva prefijo pnj-.
    La mesa de combate del libro de campañas (Mapas, .mapas-mesa) monta las mismas fichas: panel de vida, botín, robo y dorso. */
-:where(#tab-bestiario, #tab-pnj, .mapas-mesa, .invitacion) {
+:where(#tab-bestiario, #tab-pnj, .mapas-mesa, .robo-pnj-mesa, .invitacion) {
   .bestiario { position: relative; font-family: Georgia, serif; font-size: 16px; line-height: normal; color: #fff; min-height: 100dvh; padding: 8px 16px 80px;
     background: radial-gradient(120% 60% at 50% 0%, #3a2a1c 0%, #17110c 70%) fixed; }
   .bestiario * { box-sizing: border-box; }
@@ -93,7 +93,7 @@
 }
 
 /* PNJ: trato en el dorso */
-:where(#tab-pnj) {
+:where(#tab-pnj, .robo-pnj-mesa) {
   .pnj-trato b { color: #2a5a7a; }
   .pnj-trato strong { font-family: var(--titulo); color: #2a5a7a; }
 }

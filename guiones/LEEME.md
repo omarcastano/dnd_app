@@ -137,7 +137,8 @@ De cada capítulo, **2 cofres a la vista** (`visible: true`, seña 👁️ en el
         "marca": ["maldito-x"],          // marcas nuevas (con su texto en `estados`)
         // y UNA de estas tres: "pregunta" + "opciones" [{opcion, lectura, va_a (id local), nota, si, salvo}],
         // "sigue": "<id local>", o "vuelve": true   (devuelve al grupo a la escena de la historia de la que salió)
-        "repetible": true                // junto a "vuelve": se echaron atrás; el evento se sigue ofreciendo (sin monedas ni cofre en ese camino)
+        "repetible": true,               // junto a "vuelve": se echaron atrás; el evento se sigue ofreciendo (sin monedas ni cofre en ese camino)
+        "sin_robo": true                 // junto a "vuelve": el PNJ ya no está al alcance (se fue, murió…); si falta, se ofrece robarle
       }
     }
   }

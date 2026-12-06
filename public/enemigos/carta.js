@@ -2,7 +2,7 @@
 // y las escenas de combate del libro de campañas (Mapas), para que la bestia se vea igual en los dos sitios.
 import { esc } from '../personajes/app/util.js';
 import { MEDALLON } from '../personajes/app/cartas.js';
-import { ROMANOS, ESQUINAS, filaAtaque, cartaVolteable } from '../personajes/app/combate.js?v=4';
+import { ROMANOS, ESQUINAS, filaAtaque, cartaVolteable } from '../personajes/app/combate.js?v=5';
 
 export const RAIZ_ENEMIGOS = new URL('./', import.meta.url);
 

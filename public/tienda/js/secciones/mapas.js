@@ -4,9 +4,10 @@
 import { MEDALLON } from '../../../personajes/app/cartas.js';
 import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
 import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=7';
-import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=4';
-import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=3';
-import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=4';
+import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=5';
+import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=4';
+import { atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=1';
+import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=5';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
 const INTENTOS = {};
@@ -17,7 +18,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=85';
+const V = '?v=86';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -240,13 +241,14 @@ function aplanarEventos(e) {
     }
   }
 }
-const eventosDe = (e, sid, m) => {
+const eventosDe = (e, sid, m, pillados = new Set()) => {
   const s = e.escenas[sid];
   if (s.evento || s.enigma || s.sigue || s.fin) return [];
   // Con `eventos_recordados`, un lugar ya visto (se ofreció antes o se entró en él) sigue disponible desde cualquier escena,
   // con su texto de `vuelta`; van detrás de los nuevos.
   const visto = (id, v) => Boolean(e.eventos_recordados) && (m.has(`${id}.${v.inicio}`) || v.en.some((x) => x !== sid && m.has(x)));
-  return Object.entries(e.eventos ?? {}).filter(([id, v]) => (v.en.includes(sid) || visto(id, v)) && !m.has(`hecho:${id}`) && opcionVisible(v, m))
+  return Object.entries(e.eventos ?? {}).filter(([id, v]) => (v.en.includes(sid) || visto(id, v)) && !m.has(`hecho:${id}`) && opcionVisible(v, m)
+    && !(v.escenas[v.inicio].pnj ?? []).some((x) => pillados.has(x))) // quien les pilló robando ya no les ofrece nada
     .map(([id, v]) => {
       const recordado = visto(id, v);
       const texto = recordado ? v.vuelta ?? v : v;
@@ -269,9 +271,11 @@ export async function initMapas() {
   const zonaLibro = document.getElementById('mapas-campanas');
   const zonaCatalogo = document.getElementById('mapas-catalogo');
   if (!zonaLibro || !zonaCatalogo) return;
-  const [{ mapas, ambientes }, { campanas }, bestiario, { pnj: listaPnj }] = await Promise.all([leer('mapas.json'), leer('campanas.json'),
+  const [{ mapas, ambientes }, { campanas }, bestiario, datosPnj] = await Promise.all([leer('mapas.json'), leer('campanas.json'),
     fetch(new URL('../enemigos/enemigos.json' + V, RAIZ)).then((r) => r.json()).catch(() => ({ enemigos: [] })),
     fetch(new URL('../pnj/pnj.json' + V, RAIZ)).then((r) => r.json()).catch(() => ({ pnj: [] }))]);
+  const listaPnj = datosPnj.pnj;
+  const datosRobo = { niveles: bestiario.niveles, reglas: datosPnj.reglas, pnj: listaPnj };
   // Un capítulo puede tener su guion aparte (`guion`: escenas, opciones, estados… en mapas/guiones/<campaña>-<n>.json):
   // se carga y se mezcla con la ficha de campanas.json, así el guion es la única fuente de la historia.
   await Promise.all(campanas.flatMap((c) => c.escenarios.filter((e) => e.guion)
@@ -541,6 +545,34 @@ export async function initMapas() {
       else if (paso) irA(actual() + Number(paso.dataset.mesaPaso));
     });
   };
+  // ----- Robar a un PNJ -----
+  // Solo al acabar un encuentro (escena `vuelve`, salvo `sin_robo`): el PNJ sigue ahí y el grupo ya ha tratado con él. La
+  // opción sale junto a «Volver a lo vuestro» y desaparece al irse. Un intento por PNJ y capítulo. Registro: id → { estado,
+  // objetos, sid, paso } (en qué paso del recorrido fue, para que «Atrás» y otra ruta lo dejen sin efecto en pantalla)
+  const claveRobos = () => `${claveAventura()}:robos`;
+  const robos = () => leerGuardado(claveRobos()) ?? {};
+  const pillados = (st) => new Set(Object.entries(robos()).filter(([, r]) => r.estado === 'pillado' && st.pasos[r.paso]?.e === r.sid).map(([id]) => id));
+  const pnjDe = (e, s) => { const ids = s.pnj ?? (s.evento ? e.escenas[`${s.evento}.${e.eventos[s.evento].inicio}`]?.pnj : null); return listaPnj.find((x) => x.id === ids?.[0]); };
+  const roboDe = (e, st) => {
+    const paso = st.pasos.length - 1;
+    const sid = st.pasos[paso].e;
+    const s = e.escenas[sid];
+    const q = s.vuelve && !s.sin_robo && datosRobo.reglas && bestiario.niveles ? pnjDe(e, s) : null;
+    if (!q) return null;
+    const reg = robos()[q.id];
+    return reg && (reg.sid !== sid || reg.paso !== paso) ? null : { q, reg, sid, paso };
+  };
+  const prefijoPelea = (r) => `${prefijoMesa()}:robo-${r.q.id}`;
+  const botonVolver = '<button type="button" class="aventura-ganado" data-av-regresar><i class="fa-solid fa-rotate-left"></i> Volver a lo vuestro</button>';
+  const decisionRobo = (r) => {
+    if (r.reg) return roboHtml(datosRobo, r.q, r.reg, () => botonVolver);
+    const volver = TEXTOS_ROBO.volver.replace(/\.$/, '');
+    return `${lecturaRobo(TEXTOS_ROBO.pregunta, [[volver, 'volver'], [opcionRobar(r.q), `robar-${r.q.id}`]])}
+      <div class="aventura-opciones">
+        <button type="button" class="aventura-opcion" data-av-regresar data-av-ref="A"><span class="aventura-letra">A</span><span class="aventura-texto"><b>${esc(volver)}</b></span></button>
+        <button type="button" class="aventura-opcion aventura-extra" data-av-robar data-av-ref="B"><span class="aventura-letra">B</span><span class="aventura-texto"><b>🤏 ${esc(opcionRobar(r.q))}</b><small>Tirada de d20 en la mesa. Si le pillan, hay pelea.</small></span></button></div>`;
+  };
+
   // ----- Mesa en vivo: lo que ven los jugadores del capítulo marcado (nunca notas del máster, ni lo que aún no ha pasado) -----
   const vidasBestias = new Map(); // «prefijo:escena:i» → { vida, maximo }, según lo va pintando cada ficha
   // Primer sitio libre cerca del punto: se prueba una lista cerrada de desplazamientos (nunca un bucle abierto)
@@ -574,6 +606,8 @@ export async function initMapas() {
     const conOpciones = !antesDelCombate && !s.sigue && !s.fin && !s.vuelve;
     const punto = (q) => (enEl(q) ? { x: q.x, y: q.y } : null);
     const ofrecidas = conOpciones ? [...visibles, ...extras] : [];
+    const r = roboDe(e, st);
+    const opcionesRobo = r && !r.reg ? [{ letra: 'A', texto: TEXTOS_ROBO.volver.replace(/\.$/, '') }, { letra: 'B', texto: opcionRobar(r.q) }] : null;
     // Letras sobre el mapa: copia exacta de dónde quedaron en el mapa del máster (con la línea hasta su sitio si se
     // apartaron). Mientras ese mapa aún no se ha medido (imagen cargando) se reparten con `hueco`
     const medidas = zonaLibro.querySelector('.aventura-mapa .plano-lienzo')?.letrasPuestas ?? [];
@@ -594,11 +628,12 @@ export async function initMapas() {
       narracion: antesDelCombate ? s.narracion : regreso ? 'Estáis de vuelta aquí.' : s.combate ? s.despues : s.narracion,
       mapa: `mapas/imagenes/${e.mapa}.webp${V}`,
       aqui: punto(s), huellas: st.pasos.slice(0, -1).map((p) => punto(e.escenas[p.e])).filter(Boolean),
-      pregunta: conOpciones ? pregunta : null,
-      opciones: ofrecidas.map(([o, letra]) => ({ letra, texto: o.opcion })),
+      pregunta: opcionesRobo ? TEXTOS_ROBO.pregunta : conOpciones ? pregunta : null,
+      opciones: opcionesRobo ?? ofrecidas.map(([o, letra]) => ({ letra, texto: o.opcion })),
+      robo: r?.reg ? vistaRobo(datosRobo, r.q, r.reg) : null,
       // Durante el combate y justo después de ganarlo (para que sigan viendo el botín): vida, botín al caer y, si ya se
       // develó con «Ver qué lleva», lo que carga cada bestia
-      bestias: s.combate && !regreso ? s.combate.enemigos.map((nombre, i) => {
+      bestias: r?.reg?.estado === 'pillado' ? [vistaPelea(r.q, vidasBestias.get(prefijoPelea(r)))] : s.combate && !regreso ? s.combate.enemigos.map((nombre, i) => {
         const b = bestiario.enemigos.find((x) => x.nombre === nombre);
         const v = vidasBestias.get(`${prefijoMesa()}:${sid}:${i}`);
         const objeto = (x) => ({ tipo: x.tipo, texto: x.texto, detalle: x.detalle ?? null, robado: Boolean(x.robado) });
@@ -690,7 +725,7 @@ export async function initMapas() {
     // lo que marca una escena de combate no se anuncia hasta ganarlo
     const sabidas = antesDelCombate ? marcasDe(e, st.pasos.slice(0, -1)) : m;
     const estados = Object.entries(e.estados ?? {}).filter(([k]) => sabidas.has(k));
-    const extras = antesDelCombate ? [] : eventosDe(e, sid, m).map((o, n) => [o, LETRAS[visibles.length + n], o.id]);
+    const extras = antesDelCombate ? [] : eventosDe(e, sid, m, pillados(st)).map((o, n) => [o, LETRAS[visibles.length + n], o.id]);
     const enMapa = antesDelCombate || s.sigue || s.fin || s.vuelve ? [] : [...visibles, ...extras];
     return { st, sid, s, antesDelCombate, pregunta, visibles, extras, estados, marcas: marcasAventura(e, st, enMapa) };
   };
@@ -735,7 +770,7 @@ export async function initMapas() {
         ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> en este mapa habéis sacado <b>${botin.monedas}</b> monedas de eventos y <b>${botin.cofres.size} de ${e.cofres.length}</b> cofres. Aquí no se regala nada: lo que no encontrasteis se queda atrás. Los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
             ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>` : ''}</div>`
         : s.vuelve
-        ? `<button type="button" class="aventura-ganado" data-av-regresar><i class="fa-solid fa-rotate-left"></i> Volver a lo vuestro</button>`
+        ? (roboDe(e, st) ? decisionRobo(roboDe(e, st)) : botonVolver)
         : s.fin
         ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> el equipo recibe ${MONEDAS_EVENTOS[pagina - 1] ?? 0} monedas de eventos (al que menos tiene), ${cofresDelMapa(e) ? 'abre los cofres del mapa que le queden sin abrir' : 'abre los 4 cofres'}, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
             ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>` : ''}</div>`
@@ -774,7 +809,8 @@ export async function initMapas() {
           ${cuerpo}
         </article>
       </div>
-      ${antesDelCombate ? mesaHtml(s) : ''}`;
+      ${antesDelCombate ? mesaHtml(s) : ''}
+      ${roboDe(e, st)?.reg?.estado === 'pillado' ? '<div data-robo-pelea></div>' : ''}`;
   };
 
   // Personajes del juego que aparecen en una escena (`pnj`: ids de pnj/pnj.json): solo el retrato; su saludo de la pestaña PNJ
@@ -807,6 +843,8 @@ export async function initMapas() {
     caja.innerHTML = aventuraHtml(e);
     const { sid, s } = vistaAventura(e);
     montarMesa(caja, sid, s);
+    const r = roboDe(e, estadoAventura(e));
+    if (r?.reg?.estado === 'pillado') montarPelea(caja.querySelector('[data-robo-pelea]'), datosRobo, r.q, { prefijo: prefijoPelea(r), alPintar: (v) => { vidasBestias.set(prefijoPelea(r), v); programarPublicacion(); } });
     vigilarLetras(caja);
     programarPublicacion();
     const carta = caja.querySelector('.aventura-carta');
@@ -823,6 +861,19 @@ export async function initMapas() {
     const s = e.escenas[actual.e];
     const ir = (o, destino) => { actual.o = o; st.pasos.push({ e: destino, o: null }); st.fase = 0; direccion = 'adelante'; };
     const d = b.dataset;
+    if (d.avRobar !== undefined || d.robo !== undefined) {
+      const r = roboDe(e, st);
+      if (!r) return true;
+      const todos = robos();
+      const nuevo = d.avRobar !== undefined ? { estado: 'tirando', sid: r.sid, paso: r.paso } : atenderRobo(datosRobo, r.q, r.reg, d.robo);
+      if (d.robo === 'repetir') olvidarPelea(prefijoPelea(r));
+      if (nuevo) todos[r.q.id] = nuevo; else delete todos[r.q.id];
+      guardar(claveRobos(), todos);
+      direccion = 'adelante';
+      dibujarAventura();
+      enfocarAventura();
+      return true;
+    }
     if (d.avOpcion !== undefined) { const o = opcionesEscena(e, s).lista[Number(d.avOpcion)]; if (!e.escenas[o?.va_a]) return true; ir(Number(d.avOpcion), o.va_a); }
     else if (d.avSigue !== undefined) ir(-1, s.sigue);
     else if (d.avEvento !== undefined) { const v = e.eventos?.[d.avEvento]; if (!v) return true; ir(-2, `${d.avEvento}.${v.inicio}`); }
@@ -841,7 +892,7 @@ export async function initMapas() {
       if (i === st.pasos.length - 1) return true;
       st.pasos = st.pasos.slice(0, i + 1); st.pasos.at(-1).o = null; st.fase = e.escenas[st.pasos.at(-1).e].combate ? 1 : 0;
       direccion = 'atras';
-    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidarMesa(); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
+    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidar(claveRobos()); olvidarMesa(); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
     else return false;
     guardarAventura(st);
     dibujarAventura();

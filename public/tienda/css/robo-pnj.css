@@ -1,0 +1,53 @@
+/* Robar a un PNJ: lo comparten la pestaña Taberna (quién está, opciones) y el libro de campañas (panel del intento y pelea) */
+:where(#tab-shop, #tab-mapas, .mapas-zona) {
+  .robo-pnj-taberna { margin-bottom: 16px; }
+  .robo-pnj-taberna > h3 { font-family: var(--fuente-encabezado); color: var(--oro-claro); text-align: center; font-size: 1.05rem; margin-bottom: 10px; }
+  .robo-pnj-gente { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; padding: 0; margin: 0; }
+  .robo-pnj-persona { display: flex; flex-direction: column; align-items: center; gap: 3px; width: 100%; height: 100%; padding: 10px 6px; border: 1px solid var(--oro-oscuro); border-radius: 10px; background: var(--madera-2); color: var(--texto-tenue); font: inherit; text-align: center; cursor: pointer; }
+  .robo-pnj-persona img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: top; border: 2px solid var(--oro-oscuro); }
+  .robo-pnj-persona b { color: var(--oro-claro); font-family: var(--fuente-encabezado); font-size: .85rem; }
+  .robo-pnj-persona small { font-size: .78rem; }
+  .robo-pnj-persona em { margin-top: auto; font-style: normal; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--oro); }
+  .robo-pnj-persona.robo-pnj-actual { border-color: var(--oro-claro); box-shadow: 0 0 0 2px var(--oro-claro); }
+  .robo-pnj-persona:disabled { opacity: .45; cursor: default; }
+
+  .robo-pnj-lectura { margin-top: 12px; padding: 10px 12px; border-radius: 8px; border: 1px solid rgba(90, 60, 20, .35); background: #fffaee; color: #1c1005; }
+  .robo-pnj-lectura > div { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-family: var(--fuente-encabezado); font-size: .78rem; text-transform: uppercase; color: #5a2a0c; }
+  .robo-pnj-lectura p { margin: 6px 0; }
+  .robo-pnj-lectura ol { list-style: none; padding: 0; margin: 0; }
+  .robo-pnj-opciones { display: grid; gap: 8px; margin-top: 10px; }
+  .robo-pnj-opciones button { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px; border: 1px solid var(--oro-oscuro); border-radius: 10px; background: var(--madera-2); color: var(--oro-claro); font: inherit; text-align: left; cursor: pointer; }
+  .robo-pnj-opciones span { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: radial-gradient(circle at 35% 30%, var(--oro-claro), var(--oro-oscuro)); color: var(--noche); font-family: var(--fuente-encabezado); font-weight: 700; }
+
+  .robo-pnj-panel { margin-top: 12px; padding: 12px; border-radius: 10px; border: 2px solid var(--oro-oscuro); background: #fffaf0; color: #1c1005; }
+  .robo-pnj-panel p { margin: 8px 0; }
+  .robo-pnj-panel.robo-pnj-pillado { border-color: #9a2a22; }
+  .robo-pnj-panel.robo-pnj-logrado { border-color: #24694a; }
+  .robo-pnj-quien { display: flex; align-items: center; gap: 12px; line-height: 1.25; }
+  .robo-pnj-quien img { flex: none; width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: top; }
+  .robo-pnj-quien b { display: block; color: #5a2a0c; font-family: var(--fuente-encabezado); }
+  .robo-pnj-quien small { color: #6b5a3c; }
+  .robo-pnj-que { font-style: italic; }
+  .robo-pnj-dado strong { font-size: 1.25rem; color: #5a2a0c; }
+  .robo-pnj-aviso { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-weight: 600; }
+  .robo-pnj-titulo { font-family: var(--fuente-encabezado); text-transform: uppercase; font-size: .8rem; color: #5a2a0c; }
+  .robo-pnj-botin { list-style: none; display: grid; gap: 6px; padding: 0; margin: 0; }
+  .robo-pnj-botin li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 8px; background: #2a1d0e; color: #f2dc9b; }
+  .robo-pnj-botin small { opacity: .8; }
+  .robo-pnj-botones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .robo-pnj-boton { flex: 1 1 auto; min-height: 42px; padding: 8px 14px; border-radius: 8px; border: 1px solid #8a6a2a; background: #f1e6c7; color: #2a1d0e; font: inherit; font-weight: 600; cursor: pointer; }
+  .robo-pnj-boton.robo-pnj-si { background: #24694a; border-color: #24694a; color: #fff; }
+  .robo-pnj-boton.robo-pnj-no { background: #9a2a22; border-color: #9a2a22; color: #fff; }
+  .robo-pnj-boton.robo-pnj-nueva { display: block; margin: 12px auto 0; }
+
+  .robo-pnj-mesa { margin-top: 14px; padding: 12px 8px 18px; border-radius: 10px; border: 1px solid #d4af5a66; background: radial-gradient(120% 80% at 50% 0%, #3a2a1c 0%, #17110c 80%); font-family: Georgia, serif; line-height: normal; color: #fff; text-align: center; }
+  .robo-pnj-mesa * { box-sizing: border-box; }
+  .robo-pnj-mesa > h4 { margin: 0 0 8px; font-family: "Cinzel", Georgia, serif; font-size: 17px; letter-spacing: .1em; text-transform: uppercase; color: #f2dc9b; }
+  .robo-pnj-jugadores { display: flex; justify-content: center; align-items: center; gap: 6px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #d4af5a; }
+  .robo-pnj-jugadores button { all: unset; cursor: pointer; box-sizing: border-box; min-width: 34px; height: 30px; padding: 0 10px; display: inline-grid; place-items: center; border: 1px solid #d4af5a; border-radius: 999px; color: #f2dc9b; }
+  .robo-pnj-jugadores button.activo { background: linear-gradient(#f2dc9b, #d4af5a); color: #2a1d0e; font-weight: 700; }
+  .robo-pnj-ficha { display: flex; flex-direction: column; align-items: center; width: min(360px, 100%); margin: 0 auto; }
+  .robo-pnj-ficha .jugadores { display: none; }
+  .robo-pnj-ficha .carta-sel { zoom: var(--escala-bestiario, 1); }
+  .robo-pnj-ficha.derrotado .carta-p.personaje .retrato-p img { filter: grayscale(1) brightness(.6); }
+}

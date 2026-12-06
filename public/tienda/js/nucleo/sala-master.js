@@ -9,7 +9,7 @@ export const PRINCIPAL = 'mesa';
 // La sala solo existe donde corre el Worker (Cloudflare o `make sala`); en GitHub Pages o `make run` no se muestra nada
 export const salaDisponible = () => location.hostname.endsWith('.workers.dev') || location.port === '8787' || Boolean(guardado.leer('taberna:sala:forzar'));
 
-let conexion = null, ultimaVista, enviada = null;
+let conexion = null, ultimaVista, enviada = null, enTaberna = null;
 const estado = { clave: guardado.leer(CLAVE), grupo: guardado.leer(GRUPO) ?? PRINCIPAL, grupos: [], personas: [], cerrado: false, conectada: false, heroes: [], mirando: 0, error: '' };
 const oyentes = new Set();
 const avisar = () => oyentes.forEach((f) => f(estado));
@@ -17,7 +17,7 @@ export function suscribirSala(f) { oyentes.add(f); f(estado); }
 
 const enviarVista = () => {
   if (ultimaVista === undefined) return;
-  const m = { t: 'vista', grupo: estado.grupo, vista: ultimaVista };
+  const m = { t: 'vista', grupo: estado.grupo, vista: ultimaVista?.taberna ? { ...ultimaVista, enTaberna } : ultimaVista };
   const texto = JSON.stringify(m);
   if (texto !== enviada && conexion?.enviar(m)) enviada = texto;
 };
@@ -25,7 +25,7 @@ const enviarVista = () => {
 const adoptarGrupo = (id) => {
   if (estado.grupo === id) return;
   Object.assign(estado, { grupo: id, heroes: [], personas: [], mirando: 0 });
-  ultimaVista = undefined; enviada = null;
+  ultimaVista = undefined; enviada = null; enTaberna = null;
   guardado.escribir(GRUPO, id);
 };
 export function entrarComoMaster(clave) {
@@ -67,3 +67,5 @@ export const grupoActivo = () => estado.grupo;
 export const capituloEnMesa = () => guardado.leer(claveCapitulo());
 export const ponerEnMesa = (id) => { guardado.escribir(claveCapitulo(), id); if (!id) publicarVista(null); avisar(); };
 export function publicarVista(vista) { ultimaVista = vista; enviarVista(); }
+// Quién está en la taberna y lo que pasa con ellos (pestaña Taberna): se añade a la vista cuando los jugadores la tienen abierta
+export function publicarEnTaberna(datos) { enTaberna = datos; enviarVista(); }

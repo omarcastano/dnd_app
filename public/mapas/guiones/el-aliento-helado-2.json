@@ -1720,7 +1720,8 @@
           "lugar": "Roca grande del norte",
           "narracion": "Soltáis la barca de la roca y remáis de vuelta por donde habéis venido. A vuestra espalda, el capitán se pone en pie sobre la piedra y os grita que sois los peores marineros que ha visto en su vida, y que ojalá volváis vivos para contárselo.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-2-escena-corsario-adios.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-corsario-adios.mp3",
+          "sin_robo": true
         }
       },
       "audio": "narraciones/el-aliento-helado-2-opcion-alguien-cuenta-hazanas-a-gritos-desde-la-roca-grande-del-norte-ir-en-la-barca-a-ver-quien.mp3",
@@ -1777,7 +1778,8 @@
           "narracion": "Cerráis el puño sobre la gabardina y tiráis. Os quedáis con la gabardina. El zorro, en mangas de camisa, salta entre las rocas con sus tres bolsas y os dedica una reverencia desde lo alto. En un bolsillo olvidado encontráis un trozo de queso duro, que algo es algo.",
           "master": "Ganan 1 comida. No hay monedas.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-2-escena-zorro-tiron.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-zorro-tiron.mp3",
+          "sin_robo": true
         },
         "pasar": {
           "titulo": "Cada uno a lo suyo",
@@ -1828,7 +1830,8 @@
           "narracion": "Al deshacer el nudo salta un muelle y una nube de polvo de hueso os quema la mano y los ojos. Dentro no hay más que guijarros. El zorro mira las otras dos bolsas, decide que no quiere saber nada de ellas, las tira entre las rocas y se escabulle sin despedirse.",
           "master": "Quien abrió la bolsa pierde 2 de vida. No ganan nada.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-2-escena-zorro-trampa.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-zorro-trampa.mp3",
+          "sin_robo": true
         },
         "plata": {
           "titulo": "A medias",
@@ -1837,14 +1840,16 @@
           "master": "Ganan 3 monedas (se reparten al que menos tiene).",
           "monedas": 3,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-2-escena-zorro-plata.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-zorro-plata.mp3",
+          "sin_robo": true
         },
         "negarse": {
           "titulo": "Cada uno por su lado",
           "lugar": "Tablones caídos del camino del sur",
           "narracion": "Decidís que ya hay bastantes trampas en este cabo y apartáis las manos. El zorro recoge sus tres bolsas, las sopesa una por una y se las guarda en la gabardina con cara de pena. «Gracias por no gritar, al menos». Se aleja entre las rocas sin hacer ruido.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-2-escena-zorro-negarse.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-zorro-negarse.mp3",
+          "sin_robo": true
         }
       },
       "audio": "narraciones/el-aliento-helado-2-opcion-alguien-se-esconde-entre-las-rocas-del-sur-retroceder-a-ver-quien-es.mp3",
@@ -1994,7 +1999,8 @@
           "narracion": "El cocinero niega con la cabeza, muy triste, se mete de nuevo en su saco y se lo ata por dentro. Desde ahí os informa de que lo que guarda no es para gente que no sabe hablar, y de que la harina está muy calentita.",
           "master": "No hay monedas.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-negado.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-negado.mp3",
+          "sin_robo": true
         },
         "noticia": {
           "titulo": "Gente del capitán",
@@ -2010,7 +2016,8 @@
           "lugar": "Rincón de abajo de la cocina",
           "narracion": "Levantáis las manos: ya habéis tenido bastante cucharón. El cocinero asiente con dignidad, se sacude la harina y se mete otra vez en su saco. «Practicad», os aconseja antes de desaparecer del todo.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-adios.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-cocinero-adios.mp3",
+          "sin_robo": true
         }
       },
       "audio": "narraciones/el-aliento-helado-2-opcion-un-saco-estornuda-en-la-cocina-ir-a-ver-que-esconde.mp3",

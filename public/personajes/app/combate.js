@@ -69,7 +69,11 @@ const tirarBotin = (n) => itemDe(elegirTipo(n.botin.pesos), n.botin.monedas);
 const pesosRobo = ({ botin: { pesos }, robo }) => robo.pesos ?? (({ nada = 0, monedas = 0, ...resto }) => ({ monedas: monedas + nada, ...resto }))(pesos);
 const tirarRobo = (n, e) => Array.from({ length: Number(elegirTipo(e.robo?.objetos ?? n.robo.objetos)) }, () => ({ ...itemDe(elegirTipo(pesosRobo(n)), n.robo.monedas ?? n.botin.monedas), robado: false }));
 
-const botinHtml = ({ tipo, texto, detalle }) => {
+// Botín de robarle a un PNJ tranquilo (pestaña Taberna y libro de campañas): siempre se lleva algo; `cantidades` = pesos de
+// llevarse 1, 2, 3… objetos (pnj.json, `reglas.robo_objetos` del nivel) y los tipos, los del robo de ese nivel
+export const botinRobado = (n, cantidades) => Array.from({ length: Number(elegirTipo(cantidades)) }, () => itemDe(elegirTipo(pesosRobo(n)), n.robo.monedas ?? n.botin.monedas));
+
+export const botinHtml = ({ tipo, texto, detalle }) => {
   const [icono, color] = ICONOS_BOTIN[tipo];
   return `<i class="fa-solid fa-${icono}" style="color:${color}"></i><b>${esc(texto)}</b>${detalle ? `<small>${esc(detalle)}</small>` : ''}`;
 };

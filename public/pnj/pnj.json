@@ -12,8 +12,56 @@
       "5": 14,
       "6": 16,
       "7": 18
+    },
+    "robo": "A un PNJ tranquilo se le puede robar una vez: solo si está cerca y el grupo ya ha tratado con él. Quien lo intenta tira un d20 de verdad, suma sus dados de destreza (tope 20) y lo consigue con la cifra de su nivel o más: se lleva lo que salga (más cuanto más alto el nivel). Si falla, le pillan y empieza la pelea.",
+    "robo_cd": {
+      "1": 10,
+      "2": 11,
+      "3": 12,
+      "4": 13,
+      "5": 15,
+      "6": 17,
+      "7": 19
+    },
+    "robo_objetos": {
+      "1": {
+        "1": 80,
+        "2": 20
+      },
+      "2": {
+        "1": 55,
+        "2": 45
+      },
+      "3": {
+        "1": 20,
+        "2": 65,
+        "3": 15
+      },
+      "4": {
+        "2": 55,
+        "3": 45
+      },
+      "5": {
+        "2": 20,
+        "3": 60,
+        "4": 20
+      },
+      "6": {
+        "3": 55,
+        "4": 45
+      },
+      "7": {
+        "4": 60,
+        "5": 40
+      }
     }
   },
+  "taberna": [
+    "bartolo-el-tabernero",
+    "zorvan-el-cantinero",
+    "isolda-la-mesera",
+    "fortunato-el-trilero"
+  ],
   "pnj": [
     {
       "id": "zorvan-el-cantinero",

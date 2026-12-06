@@ -749,7 +749,8 @@
           "narracion": "Os dejáis caer por las rocas sin mirar atrás. Arriba, el jabalí sigue repartiendo mazazos entre sus barriles y os grita que no se os ocurra volver a asomar la cabeza. Con los huesos doloridos, ninguno tiene ganas de llevarle la contraria.",
           "master": "No ganan nada.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-campamento-huida.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-campamento-huida.mp3",
+          "sin_robo": true
         },
         "suelto": {
           "titulo": "Como de la familia",
@@ -786,7 +787,8 @@
           "master": "Ganan 2 monedas (al que menos tiene). Uno de los que registraban pierde 3 de vida. No hay martillo ni aviso.",
           "monedas": 2,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-campamento-robo.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-campamento-robo.mp3",
+          "sin_robo": true
         },
         "bajar": {
           "titulo": "Que se desahogue",
@@ -1359,7 +1361,8 @@
           "narracion": "La enana apaga la fragua a patadas de nieve, ata sus cosas al trineo y echa a andar hacia la costa sin mirar atrás. El cofre sigue en lo alto de la peña, y nadie se ha quedado para ayudaros a bajarlo.",
           "master": "No hay cofre.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-herrera-renuncia.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-herrera-renuncia.mp3",
+          "sin_robo": true
         },
         "luego": {
           "titulo": "La piedra sigue sonando",

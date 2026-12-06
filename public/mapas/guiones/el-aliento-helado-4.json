@@ -1288,7 +1288,8 @@
             "elfa-muerta"
           ],
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-muerte.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-muerte.mp3",
+          "sin_robo": true
         },
         "salvada": {
           "titulo": "Ni las gracias",
@@ -1651,7 +1652,8 @@
           "master": "Os roba: el grupo pierde 4 monedas (las pone quien más tiene).",
           "monedas": -4,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-atado-traicion.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-atado-traicion.mp3",
+          "sin_robo": true
         },
         "mano": {
           "titulo": "Una mano suelta",
@@ -1682,7 +1684,8 @@
           "master": "Ganan 8 monedas.",
           "monedas": 8,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-atado-trato.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-atado-trato.mp3",
+          "sin_robo": true
         },
         "prueba": {
           "titulo": "Hambre antes que oro",
@@ -1739,14 +1742,16 @@
           "narracion": "Os agacháis a registrarle y la mano que parecía atada sale disparada con una daga. El tajo es corto y rápido. Saltáis atrás. Él corta la cuerda que le quedaba, hace una reverencia burlona y se deja caer sobre las copas de los pinos con su paga intacta.",
           "master": "Quien registraba pierde 2 de vida.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-atado-corte.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-atado-corte.mp3",
+          "sin_robo": true
         },
         "abandono": {
           "titulo": "Atado se queda",
           "lugar": "La proa, al pie del hueso largo",
           "narracion": "Le dais la espalda y camináis hacia la gran calavera. Al cabo de un momento volvéis la vista: bajo el hueso largo solo cuelgan unas cuerdas cortadas que bailan con el viento. Fuera quien fuera, no necesitaba vuestra ayuda tanto como decía.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-atado-abandono.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-atado-abandono.mp3",
+          "sin_robo": true
         },
         "escondite": {
           "titulo": "Sin secretos",
@@ -1755,7 +1760,8 @@
           "master": "Ganan 8 monedas.",
           "monedas": 8,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-atado-escondite.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-atado-escondite.mp3",
+          "sin_robo": true
         },
         "examen": {
           "titulo": "Ojos en las cuerdas",
@@ -1839,7 +1845,8 @@
           "master": "Ganan 5 monedas.",
           "monedas": 5,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-atado-agarrado.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-atado-agarrado.mp3",
+          "sin_robo": true
         }
       },
       "audio": "narraciones/el-aliento-helado-4-opcion-alguien-pide-ayuda-desde-la-punta-de-la-proa-ir-a-ver-quien-es.mp3",
