@@ -44,10 +44,22 @@ const letrasMapa = (letras) => {
   const guiadas = letras.filter((q) => q.sitio);
   return `${guiadas.length ? `<svg class="jug-guias" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${guiadas.map((q) => `<line x1="${q.sitio.x}" y1="${q.sitio.y}" x2="${q.x}" y2="${q.y}"/>`).join('')}</svg>${guiadas.map((q) => marca(q.sitio, 'jug-sitio')).join('')}` : ''}${letras.map((q) => `<span class="jug-letra" style="left:${q.x}%;top:${q.y}%">${esc(q.letra)}</span>`).join('')}`;
 };
+// La Taberna solo está cuando el máster la abre
+const invitacionTaberna = () => (estado?.taberna ? `<button type="button" class="jug-taberna" data-ir-taberna><img src="${url('tienda/imagenes/taberna.webp')}" alt="La taberna"><span><i class="fa-solid fa-beer-mug-empty"></i> La taberna está abierta: entrar a comprar</span></button>` : '');
+let tabernaAntes = false;
+function taberna() {
+  const abierta = Boolean(estado?.taberna);
+  const pestana = document.querySelector('.tabs [data-tab="shop"]');
+  pestana.hidden = !abierta;
+  if (!abierta && $('tab-shop').classList.contains('active')) irA('historia');
+  if (abierta && !tabernaAntes) avisar('🍺 ¡La taberna está abierta!');
+  tabernaAntes = abierta;
+}
 function historia() {
   const v = estado?.vista;
-  if (!v) return poner('jug-historia', `<p class="jug-espera">${estado ? 'El máster todavía no ha iniciado la partida.' : 'Entrando en la taberna…'}</p>`);
+  if (!v) return poner('jug-historia', `${invitacionTaberna()}<p class="jug-espera">${estado ? 'El máster todavía no ha iniciado la partida.' : 'Entrando en la taberna…'}</p>`);
   poner('jug-historia', `
+    ${invitacionTaberna()}
     <p class="jug-capitulo">${esc(v.capitulo)}${v.botin ? ` <span>🪙 ${v.botin.monedas}/${v.botin.meta} · 🧰 ${v.botin.cofres}/${v.botin.total}</span>` : ''}</p>
     <div class="tab-subtitle"><h2>${esc(v.titulo)}</h2></div><p class="jug-lugar">${esc(v.lugar)}</p>
     ${v.mapa ? `<div class="jug-mapa"><img src="${url(v.mapa)}" alt="Mapa">${v.huellas.map((q) => marca(q, 'jug-huella')).join('')}${v.aqui ? marca(v.aqui, 'jug-aqui') : ''}${letrasMapa(v.letras ?? [])}</div>` : ''}
@@ -70,6 +82,7 @@ function pintar() {
   const h = mio();
   const b = $('jug-estado');
   b.innerHTML = `<i class="jug-punto${conectada ? ' jug-si' : ''}"></i> ${fuera ? 'Fuera del grupo' : !conectada ? 'Reconectando…' : h ? `${esc(h.nombre.split(' ')[0])} <span>♥ ${h.vida}/${h.max}</span>` : 'En vivo · elige héroe'}`;
+  taberna();
   historia();
   grupo();
 }
@@ -123,6 +136,7 @@ async function iniciar() {
   document.addEventListener('click', (e) => {
     if (e.target.closest('[data-abrir-enigma]') && estado?.vista?.enigma) enigmas.abrir(estado.vista.enigma);
     if (e.target.closest('#jug-volver')) volverAHistoria();
+    if (e.target.closest('[data-ir-taberna]')) { irA('shop'); document.querySelector('.tabs').scrollIntoView({ block: 'start' }); }
   });
   pintar();
   let primera = true;

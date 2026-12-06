@@ -13,7 +13,7 @@ Uso:
   generar_imagen.py --tipo retrato --prompt "..." --salida clases/x/imagenes/nombre.webp [--referencia foto.png --fuerza 0.6]
   generar_imagen.py --lote lote.json          # lista de {tipo, prompt, salida, [semilla, referencia, fuerza, negativo]}
   --modelo gemini   probar primero con Gemini (Antigravity) y usar qwen de respaldo
-Tipos: retrato | don | portada | habilidad   (ver TIPOS). Solo biblioteca estándar + Pillow.
+Tipos: retrato | escena | don | portada | habilidad   (ver TIPOS). Solo biblioteca estándar + Pillow.
 Rutas relativas de `salida` se resuelven desde la raíz del repo. Si la salida existe, se omite salvo --forzar.
 """
 import argparse
@@ -51,6 +51,9 @@ TIPOS = {
     'retrato':   dict(ancho=896,  alto=1104, final=(907, 1117), circulo=False, pasos=32, cfg=7.0,
                       estilo='comic book ink illustration, bold black linework, detailed cel shading, rich colors, fantasy D&D character portrait, three-quarter view, dynamic pose, detailed background',
                       neg='photo, 3d render, blurry, low quality, deformed hands, extra fingers, extra limbs, text, watermark, signature, cropped head'),
+    'escena':    dict(ancho=1344, alto=1008, final=(1200, 896), circulo=False, pasos=30, cfg=7.0,
+                      estilo='hand painted fantasy RPG illustration in the style of a colorful tabletop battle map, clean dark outlines, soft cel shading, warm lighting',
+                      neg='photo, blurry, text, watermark, signature'),
     'don':       dict(ancho=1024, alto=1024, final=(800, 800), circulo=False, pasos=32, cfg=7.0,
                       estilo='digital fantasy illustration, vibrant colors, dramatic lighting, epic composition, highly detailed',
                       neg='blurry, low quality, deformed, text, watermark, signature'),

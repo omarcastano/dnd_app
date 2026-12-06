@@ -760,3 +760,11 @@
   .aventura-puntos > summary { cursor: pointer; padding: 9px 0; font-family: var(--fuente-encabezado); font-size: .85rem; color: #f3e6c4; }
   .aventura-puntos > .puntos-leyenda { margin: 0 0 10px; }
 }
+
+/* Botón del máster para abrir la Taberna a los jugadores */
+:where(#tab-mapas, .mapas-zona) {
+  .libro-en-vivo { flex-wrap: wrap; gap: 8px; }
+  .libro-en-vivo .aventura-taberna, .aventura-fin .aventura-taberna { cursor: pointer; padding: 8px 18px; border-radius: 999px; border: 1px solid #8a6a2a; background: #d4af5a; color: #1a1109; font-family: var(--fuente-encabezado); font-size: .85rem; font-weight: 700; }
+  .aventura-fin .aventura-taberna { width: 100%; margin-bottom: 10px; }
+  .libro-en-vivo .aventura-taberna[aria-pressed="true"], .aventura-fin .aventura-taberna[aria-pressed="true"] { border-color: #82a85c; background: #3f5a2c; color: #f0ffe4; }
+}

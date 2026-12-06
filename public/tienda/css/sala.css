@@ -40,6 +40,8 @@
   .sala-grupo { margin-top: 14px; padding-top: 6px; border-top: 1px solid var(--oro-oscuro); }
   .sala-entrada { width: 100%; margin-top: 10px; }
   .sala-entrada[aria-pressed="true"] { border-color: var(--sangre); color: var(--sangre-claro); }
+  .sala-taberna { width: 100%; margin-top: 10px; }
+  .sala-taberna[aria-pressed="true"] { border-color: var(--esmeralda); background: #3f5a2c; color: #f0ffe4; }
   .sala-acciones { display: grid; gap: 6px; }
   .sala-persona { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px; border-radius: 10px; background: var(--madera-2); }
   .sala-iniciar { width: 100%; margin-top: 12px; padding: 13px; background: var(--oro); color: var(--noche); font-weight: 700; }

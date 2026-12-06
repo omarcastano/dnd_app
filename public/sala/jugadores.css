@@ -1,5 +1,8 @@
 /* Página de los jugadores (jugadores.html). La Taberna y Héroes usan sus estilos de siempre; aquí solo lo propio (jug-) */
 :where(#tab-historia, #tab-grupo) {
+  .jug-taberna { display: block; width: 100%; margin-bottom: 16px; padding: 0; overflow: hidden; border: 2px solid var(--oro); border-radius: 10px; background: var(--oro); color: var(--noche); font-family: var(--fuente-encabezado); font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: var(--sombra-carta); }
+  .jug-taberna img { display: block; width: 100%; }
+  .jug-taberna span { display: block; padding: 12px; }
   .jug-espera { text-align: center; padding: 40px 10px; color: var(--texto-tenue); font-style: italic; }
   .jug-capitulo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-family: var(--fuente-encabezado); font-size: 13px; color: var(--texto-tenue); margin-bottom: 10px; }
   .jug-lugar { text-align: center; color: var(--texto-tenue); margin: -16px 0 14px; font-style: italic; }
@@ -37,6 +40,7 @@
   .jug-vida-barra i { position: absolute; inset: 0 auto 0 0; background: var(--sangre); transition: width .35s; }
   .jug-vida-barra em { position: relative; display: block; text-align: center; font-style: normal; font-size: 0.9rem; line-height: 22px; color: #fff; text-shadow: 0 1px 2px #000; }
 }
+.tabs .tab-btn[hidden] { display: none; }
 #tab-grupo .jug-salir { display: block; margin: 28px auto 0; padding: 12px 20px; border-radius: 999px; border: 1px solid var(--sangre); background: transparent; color: var(--sangre-claro); font-family: var(--fuente-encabezado); cursor: pointer; }
 #tab-grupo .jug-salir:disabled { opacity: .5; }
 @keyframes jug-pulso { 0% { box-shadow: 0 0 0 0 #fff9; } 100% { box-shadow: 0 0 0 16px #fff0; } }

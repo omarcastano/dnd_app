@@ -1,5 +1,7 @@
 /* Tarjetas de la taberna: cuero oscuro con filo dorado */
 :where(#tab-shop) {
+  .tienda-escena { display: block; width: 100%; height: auto; margin-bottom: 16px; border: 2px solid var(--oro-oscuro); border-radius: 10px; box-shadow: var(--sombra-carta); }
+
   .card {
     position: relative;
     background:

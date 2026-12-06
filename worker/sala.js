@@ -8,7 +8,7 @@ const MAX_GRUPOS = 12;
 const MAX_PERSONAS = 40;
 const PRINCIPAL = 'mesa'; // grupo del enlace /jugadores sin ?g=
 
-const grupoNuevo = (id, nombre) => ({ id, nombre, cerrado: false, vista: null, heroes: {}, personas: {} });
+const grupoNuevo = (id, nombre) => ({ id, nombre, cerrado: false, taberna: false, vista: null, heroes: {}, personas: {} });
 const texto24 = (t) => String(t ?? '').trim().slice(0, 24);
 const MAX_MENSAJE = 64 * 1024;
 
@@ -83,9 +83,10 @@ export class Sala extends DurableObject {
     if (!g) return;
     if (m.t === 'ver') { ws.serializeAttachment({ ...yo, grupo: g.id }); return this.difundir(); }
     if (m.t === 'vista') g.vista = m.vista ?? null;
+    else if (m.t === 'taberna') g.taberna = Boolean(m.abierta);
     else if (m.t === 'renombrar') g.nombre = texto24(m.nombre) || g.nombre;
     else if (m.t === 'entrada') g.cerrado = Boolean(m.cerrado);
-    else if (m.t === 'nueva') { g.vista = null; g.heroes = {}; g.personas = {}; }
+    else if (m.t === 'nueva') { g.vista = null; g.taberna = false; g.heroes = {}; g.personas = {}; }
     else if (m.t === 'liberar') {
       const token = Object.keys(g.heroes).find((k) => g.heroes[k].id === m.id);
       if (!token) return;
@@ -221,7 +222,7 @@ export class Sala extends DurableObject {
       if (!g) continue;
       const dentro = this.presentes(g.id, saliente);
       const heroes = Object.entries(g.heroes).map(([token, h]) => ({ ...h, pid: yo.master ? g.personas[token]?.pid : undefined, mio: !yo.master && token === yo.token, conectado: dentro.has(token) }));
-      const estado = { t: 'estado', master: yo.master, grupo: g.id, nombreGrupo: g.nombre, cerrado: g.cerrado, vista: g.vista, heroes, mirando: dentro.size };
+      const estado = { t: 'estado', master: yo.master, grupo: g.id, nombreGrupo: g.nombre, cerrado: g.cerrado, taberna: Boolean(g.taberna), vista: g.vista, heroes, mirando: dentro.size };
       if (yo.master) {
         estado.grupos = Object.values(this.grupos).sort((a, b) => (b.id === PRINCIPAL) - (a.id === PRINCIPAL)).map((x) => ({ id: x.id, nombre: x.nombre, heroes: Object.keys(x.heroes).length, conectados: this.presentes(x.id, saliente).size }));
         estado.personas = Object.entries(g.personas).map(([token, p]) => ({ pid: p.pid, nombre: p.nombre, expulsado: p.expulsado, conectado: dentro.has(token), conHeroe: Boolean(g.heroes[token]) }));
