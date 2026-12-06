@@ -39,13 +39,18 @@ const bestia = (b) => `<li${b.vida === 0 ? ' class="jug-caida"' : ''}>
   ${b.botin ? `<div class="jug-botin"><h4>Botín que deja</h4>${objeto(b.botin)}</div>` : ''}
   ${b.lleva ? `<div class="jug-botin"><h4>Lo que lleva encima</h4>${b.lleva.length ? b.lleva.map(objeto).join('') : '<span class="jug-objeto">No lleva nada</span>'}</div>` : ''}</li>`;
 const marca = (q, clase) => `<span class="${clase}" style="left:${q.x}%;top:${q.y}%"></span>`;
+// Letras donde las puso el mapa del máster; las que se apartaron llevan una línea hasta su sitio real
+const letrasMapa = (letras) => {
+  const guiadas = letras.filter((q) => q.sitio);
+  return `${guiadas.length ? `<svg class="jug-guias" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${guiadas.map((q) => `<line x1="${q.sitio.x}" y1="${q.sitio.y}" x2="${q.x}" y2="${q.y}"/>`).join('')}</svg>${guiadas.map((q) => marca(q.sitio, 'jug-sitio')).join('')}` : ''}${letras.map((q) => `<span class="jug-letra" style="left:${q.x}%;top:${q.y}%">${esc(q.letra)}</span>`).join('')}`;
+};
 function historia() {
   const v = estado?.vista;
   if (!v) return poner('jug-historia', `<p class="jug-espera">${estado ? 'El máster todavía no ha iniciado la partida.' : 'Entrando en la taberna…'}</p>`);
   poner('jug-historia', `
     <p class="jug-capitulo">${esc(v.capitulo)}${v.botin ? ` <span>🪙 ${v.botin.monedas}/${v.botin.meta} · 🧰 ${v.botin.cofres}/${v.botin.total}</span>` : ''}</p>
     <div class="tab-subtitle"><h2>${esc(v.titulo)}</h2></div><p class="jug-lugar">${esc(v.lugar)}</p>
-    ${v.mapa ? `<div class="jug-mapa"><img src="${url(v.mapa)}" alt="Mapa">${v.huellas.map((q) => marca(q, 'jug-huella')).join('')}${v.aqui ? marca(v.aqui, 'jug-aqui') : ''}${(v.letras ?? []).map((q) => `<span class="jug-letra" style="left:${q.x}%;top:${q.y}%">${esc(q.letra)}</span>`).join('')}</div>` : ''}
+    ${v.mapa ? `<div class="jug-mapa"><img src="${url(v.mapa)}" alt="Mapa">${v.huellas.map((q) => marca(q, 'jug-huella')).join('')}${v.aqui ? marca(v.aqui, 'jug-aqui') : ''}${letrasMapa(v.letras ?? [])}</div>` : ''}
     ${v.personajes?.length ? `<ul class="jug-bestias jug-personajes">${v.personajes.map((q) => `<li><img src="${url(q.imagen)}" alt="${esc(q.nombre)}"><div><b>${esc(q.nombre)}</b><small>${esc(q.oficio)} · Nivel ${q.nivel}</small></div></li>`).join('')}</ul>` : ''}
     ${v.bestias.length ? `<ul class="jug-bestias">${v.bestias.map(bestia).join('')}</ul>` : ''}
     ${v.narracion ? `<p class="jug-narracion">${esc(v.narracion)}</p>` : ''}

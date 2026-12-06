@@ -6,6 +6,10 @@
   .jug-mapa { position: relative; border: 2px solid var(--oro-oscuro); border-radius: 10px; overflow: hidden; box-shadow: var(--sombra-carta); }
   .jug-mapa img { display: block; width: 100%; }
   .jug-letra { position: absolute; transform: translate(-50%, -50%); width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; border: 2px solid #1a1109; background: #f2d27a; color: #1a1109; font-family: var(--fuente-encabezado); font-size: 14px; font-weight: 700; box-shadow: 0 2px 6px #000c; z-index: 2; }
+  .jug-guias { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; stroke: #fff; stroke-width: 1.5; filter: drop-shadow(0 0 2px #000); }
+  .jug-guias line { vector-effect: non-scaling-stroke; }
+  .jug-sitio { position: absolute; transform: translate(-50%, -50%); width: 6px; height: 6px; border-radius: 50%; background: #fff; box-shadow: 0 0 3px #000; z-index: 1; }
+  @media (max-width: 700px) { .jug-letra { width: 22px; height: 22px; font-size: 12px; } }
   .jug-aqui, .jug-huella { position: absolute; transform: translate(-50%, -50%); border-radius: 50%; }
   .jug-aqui { width: 20px; height: 20px; background: var(--rubi); border: 3px solid #fff; animation: jug-pulso 1.4s ease-out infinite; }
   .jug-huella { width: 9px; height: 9px; background: var(--oro-claro); border: 1px solid #000; }

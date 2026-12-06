@@ -73,7 +73,7 @@ function separarLetras(lienzo) {
   const circulo = (el, peso) => ({ x: el.offsetLeft, y: el.offsetTop, r: el.offsetWidth / 2, peso });
   const fijos = [...[...lienzo.querySelectorAll(':scope > .aventura-aqui')].map((el) => circulo(el, 100)),
     ...[...lienzo.querySelectorAll(':scope > .plano-punto, :scope > .plano-cofre')].map((el) => circulo(el, 3))];
-  const guias = [];
+  const guias = []; const puestas = [];
   lienzo.querySelectorAll(':scope > .aventura-destino').forEach((el) => {
     // el sitio real es su `left`/`top` en % de la imagen
     const r = el.offsetWidth / 2; const base = { x: (parseFloat(el.style.left) / 100) * W, y: (parseFloat(el.style.top) / 100) * H };
@@ -88,10 +88,17 @@ function separarLetras(lienzo) {
     }
     el.style.translate = `${Math.round(mejor.x - el.offsetLeft)}px ${Math.round(mejor.y - el.offsetTop)}px`;
     fijos.push({ x: mejor.x, y: mejor.y, r, peso: 100 });
-    if (Math.hypot(mejor.x - base.x, mejor.y - base.y) > r) guias.push(`<line x1="${base.x}" y1="${base.y}" x2="${Math.round(mejor.x)}" y2="${Math.round(mejor.y)}"/><circle cx="${base.x}" cy="${base.y}" r="3"/>`);
+    const apartada = Math.hypot(mejor.x - base.x, mejor.y - base.y) > r;
+    const enPorciento = (x, y) => ({ x: +((x / W) * 100).toFixed(2), y: +((y / H) * 100).toFixed(2) });
+    puestas.push({ letra: el.textContent, ...enPorciento(mejor.x, mejor.y), sitio: { x: parseFloat(el.style.left), y: parseFloat(el.style.top) }, guia: apartada });
+    if (apartada) guias.push(`<line x1="${base.x}" y1="${base.y}" x2="${Math.round(mejor.x)}" y2="${Math.round(mejor.y)}"/><circle cx="${base.x}" cy="${base.y}" r="3"/>`);
   });
   lienzo.querySelector(':scope > .aventura-guias')?.remove();
   if (guias.length) lienzo.insertAdjacentHTML('beforeend', `<svg class="aventura-guias" viewBox="0 0 ${W} ${H}" aria-hidden="true">${guias.join('')}</svg>`);
+  // La mesa en vivo copia las letras tal como quedan aquí: se avisa solo cuando cambian
+  const antes = JSON.stringify(lienzo.letrasPuestas ?? null);
+  lienzo.letrasPuestas = puestas;
+  if (JSON.stringify(puestas) !== antes) lienzo.dispatchEvent(new CustomEvent('letras-puestas', { bubbles: true }));
 }
 // Un mismo observador para el mapa pequeño y el plano ampliado; suelta los mapas que ya no están en la página
 const observadorLetras = new ResizeObserver((cambios) => cambios.forEach((c) => (c.target.isConnected ? separarLetras(c.target) : observadorLetras.unobserve(c.target))));
@@ -567,12 +574,15 @@ export async function initMapas() {
     const conOpciones = !antesDelCombate && !s.sigue && !s.fin && !s.vuelve;
     const punto = (q) => (enEl(q) ? { x: q.x, y: q.y } : null);
     const ofrecidas = conOpciones ? [...visibles, ...extras] : [];
-    // Letras sobre el mapa, en el sitio al que lleva cada opción; si dos caen casi juntas, se apartan
+    // Letras sobre el mapa: copia exacta de dónde quedaron en el mapa del máster (con la línea hasta su sitio si se
+    // apartaron). Mientras ese mapa aún no se ha medido (imagen cargando) se reparten con `hueco`
+    const medidas = zonaLibro.querySelector('.aventura-mapa .plano-lienzo')?.letrasPuestas ?? [];
     const letras = [];
     for (const [o, letra] of ofrecidas) {
       const q = punto(enEl(o) ? o : e.escenas[o.va_a]);
       if (!q) continue;
-      letras.push({ letra, ...hueco(q, letras) });
+      const m = medidas.find((x) => x.letra === letra && Math.abs(x.sitio.x - q.x) < 0.01 && Math.abs(x.sitio.y - q.y) < 0.01);
+      letras.push(m ? { letra, x: m.x, y: m.y, ...(m.guia ? { sitio: q } : {}) } : { letra, ...hueco(q, letras) });
     }
     // Personajes presentes: los de la escena y, dentro de un encuentro, los que salieron al empezarlo mientras dure
     const presentes = s.pnj ?? (s.evento ? e.escenas[`${s.evento}.${e.eventos[s.evento].inicio}`]?.pnj : null) ?? [];
@@ -884,6 +894,7 @@ export async function initMapas() {
 
   const modoMesa = () => `${hayMaster()}:${grupoActivo()}`;
   let modo = modoMesa();
+  zonaLibro.addEventListener('letras-puestas', () => programarPublicacion());
   suscribirSala(() => { if (modoMesa() !== modo) { modo = modoMesa(); redibujarMesa(); } });
 
   // ---------- Catálogo de mapas ----------
