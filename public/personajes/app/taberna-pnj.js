@@ -4,7 +4,7 @@
 // Taberna muestra la última que se abrió. Los jugadores lo ven (publicarEnTaberna). `taberna` de pnj.json = quién está.
 import { esc } from './util.js';
 import { atenderNarracion } from './narracion.js?v=2';
-import { fichaPnj, atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=3';
+import { fichaPnj, atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=4';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 import { hayMaster, grupoActivo, suscribirSala, publicarEnTaberna, visitaEnVivo, PRINCIPAL } from '../../tienda/js/nucleo/sala-master.js?v=6';
 
@@ -59,7 +59,7 @@ function vistaDe({ d, presentesEn }, l) {
   const presentes = presentesEn(l);
   const { q, reg } = actual(presentes, l);
   return {
-    personajes: presentes.map((x) => fichaPnj(d, x)),
+    personajes: presentes.map((x) => fichaPnj(d, x, true)),
     hablando: q?.nombre ?? null,
     opciones: reg && !reg.cerrado ? [] : presentes.filter((x) => !estado(l).robos[x.id]?.cerrado).map((x, n) => ({ letra: 'ABCDEFGH'[n], texto: opcionRobar(x) })),
     robo: reg ? vistaRobo(d, q, reg) : null,

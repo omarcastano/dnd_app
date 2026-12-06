@@ -82,6 +82,8 @@ def texto_de(carta):
         habilidades += f" Reacción, {carta['reaccion']['nombre']}. {carta['reaccion']['descripcion']}"
     if carta.get("trato"):
         habilidades += f" Trato, {carta['trato']['via']}. {carta['trato']['descripcion']}"
+    if carta.get("trato_taberna"):
+        habilidades += f" Trato en la taberna, {carta['trato_taberna']['via']}. {carta['trato_taberna']['descripcion']}"
     return para_voz(f"{texto} {habilidades}".strip())
 
 

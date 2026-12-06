@@ -15,12 +15,15 @@ const frente = (e) => `${ESQUINAS}
 // Cifra del d20 que pide el trato (por nivel, en reglas.trato_cd). Con `trato.tirada: false` no hay tirada (contar un chiste, invitarle a una ronda…)
 const cifraTrato = (reglas, e) => reglas.trato_cd[e.nivel];
 
+const bloqueTrato = (reglas, e, t) => `<div class="habilidad-e pnj-trato"><b>${esc(t.via)}</b><p>${t.tirada === false ? '' : `<strong>d20 ${cifraTrato(reglas, e)}+</strong> · `}${esc(t.descripcion)}</p></div>`;
+
 const dorso = (e, n, reglas) => `${ESQUINAS}
   <div class="placa"><h3>${esc(e.nombre)}</h3><div class="nivel-p">Nivel ${ROMANOS[e.nivel]}</div></div>
   <div class="cuerpo-p">
     <div class="bloque desc-e"><p class="desc-p">${esc(e.descripcion)}</p></div>
     <div class="bloque"><h5>Reacción</h5><div class="habilidad-e"><b>${esc(e.reaccion.nombre)}</b><p>${esc(e.reaccion.descripcion)}</p></div></div>
-    <div class="bloque"><h5>Trato</h5><div class="habilidad-e pnj-trato"><b>${esc(e.trato.via)}</b><p>${e.trato.tirada === false ? '' : `<strong>d20 ${cifraTrato(reglas, e)}+</strong> · `}${esc(e.trato.descripcion)}</p></div></div>
+    <div class="bloque"><h5>${e.trato_taberna ? 'Trato en el camino' : 'Trato'}</h5>${bloqueTrato(reglas, e, e.trato)}</div>
+    ${e.trato_taberna ? `<div class="bloque"><h5>Trato en la taberna</h5>${bloqueTrato(reglas, e, e.trato_taberna)}</div>` : ''}
     <div class="bloque"><h5>Ataques</h5>${e.ataques.map((a) => filaAtaque(a, n)).join('')}<p class="nota-e">Con 1-4 falla.</p></div>
   </div>`;
 

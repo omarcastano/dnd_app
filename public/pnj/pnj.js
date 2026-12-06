@@ -3,7 +3,7 @@
 // Lo que les hace distintos de las bestias: una REACCIÓN (una vez por combate, la dispara algo que hace el grupo), un TRATO
 // (se les puede convencer sin pelear: d20 contra la cifra de su nivel). El panel de combate es el mismo que el de las bestias, sin nada propio.
 import { montarCatalogo } from '../personajes/app/combate.js?v=5';
-import { RAIZ_PNJ as RAIZ, cartaPnj, subtituloPnj } from './carta.js?v=1';
+import { RAIZ_PNJ as RAIZ, cartaPnj, subtituloPnj } from './carta.js?v=2';
 
 export async function initPnj() {
   const raiz = document.querySelector('.bestiario.pnj');

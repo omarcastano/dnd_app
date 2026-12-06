@@ -98,6 +98,8 @@ Por cada PNJ: nombre, oficio, nivel con su vida (4/5/6) y daño (de `mostrar_tab
 - `public/pnj/pnj.js` (carta) + `public/tienda/partes/pnj.html` + `tienda/js/secciones/pnj.js` (registro en `main.js`).
 - Motor común con el Bestiario: `public/personajes/app/combate.js` (lista, vida 4/5/6, botín, robo). Estilos: `tienda/css/bestiario.css` acotado a `:where(#tab-bestiario, #tab-pnj)`; lo propio de PNJ lleva prefijo `pnj-`.
 
+**Si el PNJ puede acabar en la taberna** (lo encuentran en el camino y pasa a la taberna, ver `taberna` en el guion), añade `trato_taberna`: otra prueba distinta y propia de ese lugar (la escena y la taberna no comparten trato salvo que tenga sentido, como el prestamista o los dados del trilero).
+
 **El trato nunca dice «deja de pelear» ni «se rinde»** (regla del usuario): es un intercambio con sentido para ese personaje (el prestamista presta, el trilero apuesta, la herrera afila un arma…), no el final de una pelea, y su recompensa es concreta y de peso para su nivel (nada flojo: comida que cura, una bebida, un dado, +1 de daño o de tirada en el próximo combate…). **Si cambias un trato, hay que regenerar la narración del PNJ**: la carta lee descripción, reacción y trato (`make audio ARGS="public/pnj/pnj.json --id <id>"`).
 
 ## Audio de robo (obligatorio)

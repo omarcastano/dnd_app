@@ -93,8 +93,8 @@
         "descripcion": "Al primer golpe que recibe, quien se lo dio sufre 2 de daño de fuego que la armadura no reduce (dracónidos inmunes)."
       },
       "trato": {
-        "via": "Persuasión o 2 monedas",
-        "descripcion": "Se le paga una ronda (2 monedas) o se le convence: saca el vino especiado de la casa y cada jugador recupera 2 de vida."
+        "via": "Regatear una ronda",
+        "descripcion": "Se le paga la ronda (2 monedas) o se le regatea el precio con una tirada. Zorvan apunta la cuenta con orgullo y saca el vino de la casa: cada jugador recupera 1 de vida."
       },
       "ataques": [
         {
@@ -128,8 +128,9 @@
         "descripcion": "La primera vez que un jugador se le acerca para atacarle cuerpo a cuerpo, le lanza harina a los ojos: ese jugador tiene −2 en su siguiente tirada."
       },
       "trato": {
-        "via": "Persuasión: alabar su pan",
-        "descripcion": "Si se le gana el orgullo, sirve pan caliente recién horneado: cada jugador recupera 1 de vida y el grupo se lleva una hogaza para el camino (1 comida que cura 2)."
+        "via": "Alabar su pan",
+        "tirada": false,
+        "descripcion": "Cada jugador le dedica un halago distinto sobre su pan, sin repetir ninguno ni pasarse de empalagoso (decide el máster). Si se le gana el orgullo, sirve una hogaza recién horneada: cada jugador recupera 1 de vida."
       },
       "ataques": [
         {
@@ -163,9 +164,9 @@
         "descripcion": "La primera vez que le aciertan un golpe, se cubre con la bandeja: ese golpe le hace 2 de daño menos."
       },
       "trato": {
-        "via": "Contarle un chiste",
+        "via": "Ayudarla a servir",
         "tirada": false,
-        "descripcion": "Si el chiste la hace reír (decide el máster), trae de la cocina un cuenco de estofado: el grupo gana 1 comida que cura 3."
+        "descripcion": "Un jugador lleva una jarra llena sobre una bandeja de un extremo de la mesa al otro sin derramar ni una gota. Isolda, aliviada, trae un cuenco de estofado: el grupo gana 1 comida que cura 2."
       },
       "ataques": [
         {
@@ -240,8 +241,9 @@
         "descripcion": "La primera vez que baja de la mitad de su vida, se bebe la jarra de un trago y recupera 2 de vida."
       },
       "trato": {
-        "via": "Reto de beber",
-        "descripcion": "Un jugador le aguanta jarra a jarra. Si gana, ella le regala su cantimplora de cerveza enana: 1 bebida que cura 3, y quien bebió suma +1 a su primera tirada del próximo combate."
+        "via": "Brindis encadenados",
+        "tirada": false,
+        "descripcion": "Un jugador y Brunilda brindan por turnos: cada uno repite todos los brindis anteriores y añade uno nuevo. Si el jugador llega al quinto sin trabarse ni olvidar ninguno, ella le regala su cantimplora de cerveza: 1 bebida que cura 3."
       },
       "ataques": [
         {
@@ -275,9 +277,9 @@
         "descripcion": "La primera vez que alguien del grupo cura a un compañero, rasga un acorde chirriante: esa curación es 2 menor."
       },
       "trato": {
-        "via": "Cantar con ella",
+        "via": "Terminar su copla",
         "tirada": false,
-        "descripcion": "Si un jugador canta el estribillo con ella (decide el máster), toca para el grupo su canción de camino: cada jugador tiene +1 en su primera tirada del próximo combate."
+        "descripcion": "El máster dice los dos primeros versos de una copla y un jugador inventa los dos siguientes, que tienen que rimar (decide el máster). Canela se la aprende y toca su canción de camino: cada jugador tiene +1 en su primera tirada del próximo combate."
       },
       "ataques": [
         {
@@ -311,9 +313,9 @@
         "descripcion": "Si la atacan antes de que ella ataque, toca una nana: el atacante se duerme y pierde su siguiente turno (despierta si recibe daño)."
       },
       "trato": {
-        "via": "Recitarle unos versos",
+        "via": "Una historia entre todos",
         "tirada": false,
-        "descripcion": "Si un jugador le recita una rima inventada que le guste (decide el máster), le dedica una balada que cura: cada jugador recupera 2 de vida."
+        "descripcion": "Aelwen empieza una historia y cada jugador añade una frase, sin dudar más de 5 segundos. Si llega a un final con sentido (decide el máster), le dedica una balada: cada jugador recupera 1 de vida."
       },
       "ataques": [
         {
@@ -347,8 +349,8 @@
         "descripcion": "La primera vez que dos jugadores le atacan en la misma ronda, lanza su red sobre el segundo: ese ataque se enreda y falla."
       },
       "trato": {
-        "via": "Destreza: atar un nudo",
-        "descripcion": "Si el nudo aguanta, le regala su anzuelo de la suerte: quien lo lleve repite una tirada, una sola vez."
+        "via": "Nudo de pescador a ciegas",
+        "descripcion": "Destreza: Tormund enseña un nudo y un jugador lo ata con los ojos cerrados (con un cordón; sin él, solo la tirada). Si aguanta, le regala su anzuelo de la suerte: quien lo lleve repite una tirada, una sola vez."
       },
       "ataques": [
         {
@@ -382,9 +384,9 @@
         "descripcion": "Si un jugador intenta huir o pasar de largo, le cierra el paso con la barriga: recibe 2 de daño que la armadura no reduce."
       },
       "trato": {
-        "via": "Acertar su adivinanza",
+        "via": "Una excusa para no pagar",
         "tirada": false,
-        "descripcion": "Si el grupo acierta a la primera la adivinanza del máster, el trol le deja pasar sin pagar peaje y le regala su queso: 1 comida que cura 3."
+        "descripcion": "Un jugador tiene 30 segundos para inventar una excusa creíble para no pagar el peaje del puente. Si el trol se la cree (decide el máster), les deja pasar y les regala su queso: 1 comida que cura 3."
       },
       "ataques": [
         {
@@ -418,8 +420,8 @@
         "descripcion": "Si un jugador usa contra él una habilidad de su carta, llama a las ratas: él y el más cercano reciben 1 de daño que la armadura no reduce."
       },
       "trato": {
-        "via": "Acrobacias: bailar a su son",
-        "descripcion": "Si el jugador baila sin perder el paso, el flautista le regala pan de viaje (1 comida que cura 2) y toca una melodía animada: cada jugador recupera 1 de vida."
+        "via": "Bailar a su son",
+        "descripcion": "Acrobacias: el flautista cambia el ritmo tres veces y un jugador baila sin perder el paso. Si lo consigue, le regala pan de viaje: 1 comida que cura 2."
       },
       "ataques": [
         {
@@ -453,8 +455,14 @@
         "descripcion": "Si tres jugadores están a la vez junto a él, lanza cuchilladas a ciegas: el de más vida recibe 2 de daño que la armadura no reduce."
       },
       "trato": {
-        "via": "Medicina: calmar su susto",
-        "descripcion": "Si se le calma, le regala su cuchillo: quien lo lleve hace +1 de daño en su primer ataque del próximo combate."
+        "via": "Respirar con él",
+        "tirada": false,
+        "descripcion": "Un jugador le enseña a respirar: cuatro tiempos para tomar aire y cuatro para soltarlo, tres veces seguidas, sin que nadie más hable (decide el máster). Si se le pasa el susto, le regala su cuchillo: quien lo lleve hace +1 de daño en su primer ataque del próximo combate."
+      },
+      "trato_taberna": {
+        "via": "Ayudarle con el reparto",
+        "tirada": false,
+        "descripcion": "Tobías reparte los pedidos de la carnicería por las mesas. El máster le dicta cuatro pedidos (quién pide qué) una sola vez y un jugador los repite sin fallar. Si acierta, Tobías le regala una tira de carne salada: 1 comida que cura 2."
       },
       "ataques": [
         {
@@ -495,7 +503,7 @@
       "trato": {
         "via": "Trueque: darle 1 comida",
         "tirada": false,
-        "descripcion": "Si se le da 1 comida, le regala su brújula: su dueño suma +2 a la iniciativa del próximo combate."
+        "descripcion": "Si se le da 1 comida, Marena la cambia por su brújula: su dueño suma +2 a la iniciativa del próximo combate."
       },
       "ataques": [
         {
@@ -531,7 +539,7 @@
       "trato": {
         "via": "Adivinar la mano",
         "tirada": false,
-        "descripcion": "Un jugador elige mano (el máster decide en secreto). Si acierta, la niña le da su manzana más grande: 1 comida que cura 3."
+        "descripcion": "Un jugador elige mano (el máster decide en secreto). Si acierta, la niña le da una manzana: comida que cura 2."
       },
       "ataques": [
         {
@@ -570,8 +578,9 @@
         "descripcion": "La primera vez que un jugador baja de la mitad de su vida, le sangra: recibe 2 de daño sin armadura y Corvino se cura 2."
       },
       "trato": {
-        "via": "Engaño: fingirse enfermo",
-        "descripcion": "Si se lo cree, le receta un tónico: 1 bebida que cura 2 y quita veneno o miedo."
+        "via": "Fingir una dolencia",
+        "tirada": false,
+        "descripcion": "Un jugador describe unos síntomas y Corvino le hace tres preguntas de médico; si responde las tres sin contradecirse (decide el máster), le receta un tónico: 1 bebida que cura 2 y quita veneno o miedo."
       },
       "ataques": [
         {
@@ -605,8 +614,14 @@
         "descripcion": "La primera vez que un jugador come o bebe en combate, se lo arrebata: esa comida o bebida se pierde sin curar."
       },
       "trato": {
-        "via": "Intimidación",
-        "descripcion": "Si se asusta, le hace precio de amigo: las 2 siguientes compras al tabernero cuestan 1 moneda menos cada una."
+        "via": "El regateo",
+        "tirada": false,
+        "descripcion": "Un jugador ofrece un objeto de su mochila y pide un precio; Rufo contraoferta y regatean tres rondas. Si el jugador cierra por más de la mitad de lo que vale (decide el máster), Rufo le hace precio de amigo: 1 moneda menos en la siguiente compra al tabernero."
+      },
+      "trato_taberna": {
+        "via": "Pares o nones",
+        "tirada": false,
+        "descripcion": "Un jugador y Rufo juegan a pares o nones con los dedos, al mejor de tres. Si gana el jugador, el zorro le hace precio de amigo: 1 moneda menos en la siguiente compra al tabernero."
       },
       "ataques": [
         {
@@ -646,8 +661,14 @@
         "descripcion": "La primera vez que le atacan a distancia (flecha, piedra o arma lanzada), para el golpe con la sartén: no le hace daño."
       },
       "trato": {
-        "via": "Aguantar su guindilla",
-        "descripcion": "Si aguanta sin llorar, le llena la fiambrera: 1 guiso que cura 4."
+        "via": "Adivinar su receta",
+        "tirada": false,
+        "descripcion": "Ramiro piensa en un guiso y dice cinco de sus ingredientes; el sexto es secreto. Los jugadores le hacen hasta 5 preguntas de sí o no para adivinarlo. Si lo aciertan, les llena la fiambrera: 1 guiso que cura 4."
+      },
+      "trato_taberna": {
+        "via": "Charada de platos",
+        "tirada": false,
+        "descripcion": "Un jugador hace mímica de un plato, sin hablar, y los demás tienen 30 segundos para adivinarlo. Si lo aciertan, Ramiro les llena la fiambrera: 1 guiso que cura 4."
       },
       "ataques": [
         {
@@ -681,8 +702,14 @@
         "descripcion": "Si un jugador le ataca dos turnos seguidos, ya conoce su estilo: ese segundo ataque tiene −3."
       },
       "trato": {
-        "via": "Inteligencia: completar su mapa",
-        "descripcion": "Si le ayudan a completar el mapa, le paga con 1 dado d4 de la tienda a elección del grupo (ataque, destreza o sanación)."
+        "via": "Dibujar su mapa",
+        "tirada": false,
+        "descripcion": "Un jugador dibuja en un papel el camino que ha recorrido el grupo, con tres lugares que Pimpo reconozca (decide el máster). Si los reconoce, le paga con 1 dado d4 de la tienda a elección del grupo (ataque, destreza o sanación)."
+      },
+      "trato_taberna": {
+        "via": "El juego de la mochila",
+        "tirada": false,
+        "descripcion": "El máster pone seis objetos en la mesa durante 10 segundos y los tapa. Si un jugador recuerda cinco o más, Pimpo le paga con 1 dado d4 de la tienda a elección del grupo (ataque, destreza o sanación)."
       },
       "ataques": [
         {
@@ -720,9 +747,9 @@
         "descripcion": "Si el grupo falla un trato con él, apunta el error: quien lo intentó tiene −2 en sus dos siguientes tiradas."
       },
       "trato": {
-        "via": "Contarle algo que no sepa",
+        "via": "Un debate absurdo",
         "tirada": false,
-        "descripcion": "Si le cuentan un dato curioso que no sabía (decide el máster), da un pergamino de curación: cura 3."
+        "descripcion": "Un jugador defiende una opinión disparatada (por ejemplo, que los gatos son mejores que los dragones) con tres argumentos serios en un minuto. Si convence a Evaristo (decide el máster), le regala un pergamino de curación: cura 3."
       },
       "ataques": [
         {
@@ -756,8 +783,14 @@
         "descripcion": "La primera vez que la golpea un jugador con armadura, se la abolla: reduce 2 menos hasta el final del combate."
       },
       "trato": {
-        "via": "Atletismo: darle al fuelle",
-        "descripcion": "Si aguanta el fuelle, le afila un arma: +1 de daño en todo el próximo combate."
+        "via": "Seguir el ritmo del yunque",
+        "tirada": false,
+        "descripcion": "Hilda marca un ritmo de golpes sobre la mesa y un jugador lo repite sin perder el compás durante 20 golpes (decide el máster). Si aguanta, le afila un arma: +1 de daño en todo el próximo combate."
+      },
+      "trato_taberna": {
+        "via": "Tasar dos armas",
+        "tirada": false,
+        "descripcion": "Hilda deja dos armas sobre la mesa y un jugador dice cuál es mejor y por qué, en dos frases (decide el máster). Si la herrera queda conforme, le afila un arma: +1 de daño en todo el próximo combate."
       },
       "ataques": [
         {
@@ -829,7 +862,7 @@
       "trato": {
         "via": "Echarle un pulso de verdad",
         "tirada": false,
-        "descripcion": "Si un jugador le gana el pulso al máster, le enseña a encajar: −2 al primer golpe recibido."
+        "descripcion": "Si un jugador le gana el pulso al máster, Bruno le enseña a encajar: −2 al primer golpe recibido."
       },
       "ataques": [
         {
@@ -863,8 +896,9 @@
         "descripcion": "La primera vez que un jugador suma un dado de la tienda a un ataque contra él, lo disipa: ese dado no suma."
       },
       "trato": {
-        "via": "Arcanos: leer su runa",
-        "descripcion": "Si la lee bien, le encanta una armadura: reduce 1 más en el próximo combate."
+        "via": "Adivinar su elemento",
+        "tirada": false,
+        "descripcion": "Aldebrán conjura una ilusión y describe sus efectos sin nombrar el elemento. El grupo tiene 3 preguntas de sí o no para adivinar cuál es (fuego, hielo, rayo…). Si lo aciertan, le encanta una armadura: reduce 1 más en el próximo combate."
       },
       "ataques": [
         {
@@ -900,7 +934,12 @@
       "trato": {
         "via": "Prestar un juramento",
         "tirada": false,
-        "descripcion": "Si un jugador jura en voz alta algo heroico que le guste (decide el máster), impone las manos: cura 3."
+        "descripcion": "Si un jugador jura en voz alta algo heroico que le guste (decide el máster), Durgan impone las manos: cura 3."
+      },
+      "trato_taberna": {
+        "via": "Brindar por los caídos",
+        "tirada": false,
+        "descripcion": "Cada jugador brinda en una frase por alguien a quien admira o echa de menos. Si el brindis le llega al paladín (decide el máster), Durgan impone las manos: cura 3."
       },
       "ataques": [
         {
@@ -936,7 +975,7 @@
       "trato": {
         "via": "Formar firmes",
         "tirada": false,
-        "descripcion": "Si todo el grupo se pone en pie y le saluda, les escolta: para el primer golpe del próximo combate."
+        "descripcion": "Si todo el grupo se pone en pie y le saluda, Leoncio les escolta: para el primer golpe del próximo combate."
       },
       "ataques": [
         {
@@ -970,8 +1009,14 @@
         "descripcion": "La primera vez que un jugador acaba su turno sin atacarle, le dispara: 2 de daño que la armadura no reduce."
       },
       "trato": {
-        "via": "Percepción: hallar su ron escondido",
-        "descripcion": "Si lo encuentra, brinda con él y le paga 3 monedas de oro pirata."
+        "via": "Una hazaña exagerada",
+        "tirada": false,
+        "descripcion": "Un jugador cuenta una hazaña descabellada y Barbanegra le hace dos preguntas dudando de cada detalle. Si no se contradice (decide el máster), el corsario brinda y le paga 2 monedas de oro pirata."
+      },
+      "trato_taberna": {
+        "via": "Navegar sobre la mesa",
+        "tirada": false,
+        "descripcion": "Barbanegra coloca tres objetos de la mesa como islas y dicta una ruta de memoria («dos al norte, una al este…»). Un jugador la repite moviendo un salero sin errores. Si acierta, el corsario le regala su catalejo: +1 a la iniciativa del próximo combate."
       },
       "ataques": [
         {
@@ -1005,8 +1050,14 @@
         "descripcion": "La primera vez que un jugador la ataca sin haberle dicho antes su nombre en voz alta, ese ataque falla."
       },
       "trato": {
-        "via": "Etiqueta: saludo regio",
-        "descripcion": "Si lo hace bien, le regala su broche: su dueño no sufre miedo en el próximo combate."
+        "via": "Presentaciones con etiqueta",
+        "tirada": false,
+        "descripcion": "Un jugador hace una reverencia y presenta a cada miembro del grupo con su nombre completo, su oficio y un título inventado, sin repetirse (decide el máster). Si lo hace con elegancia, Elanor le regala su broche: su dueño no sufre miedo en el próximo combate."
+      },
+      "trato_taberna": {
+        "via": "El lema de la casa",
+        "tirada": false,
+        "descripcion": "Un jugador inventa en 30 segundos el lema de su familia, de tres palabras, y lo defiende en una frase (decide el máster). Si Elanor lo aprueba, le regala su broche: su dueño no sufre miedo en el próximo combate."
       },
       "ataques": [
         {
@@ -1042,7 +1093,7 @@
       "trato": {
         "via": "Deletrear al revés",
         "tirada": false,
-        "descripcion": "Si alguien deletrea al revés la palabra del máster sin fallar, regala 1 poción que cura 4."
+        "descripcion": "Si alguien deletrea al revés la palabra del máster sin fallar, Morgana le regala 1 poción que cura 4."
       },
       "ataques": [
         {
@@ -1076,8 +1127,9 @@
         "descripcion": "La primera vez que un jugador se queda sin ningún compañero a su lado, lo apuñala: 3 de daño que la armadura no reduce."
       },
       "trato": {
-        "via": "Perspicacia: leer su mirada",
-        "descripcion": "Si acierta, le da una daga envenenada: +2 al primer golpe del próximo combate."
+        "via": "Aguantarle la mirada",
+        "tirada": false,
+        "descripcion": "Un jugador y el máster se miran fijamente 20 segundos sin reírse ni apartar la vista. Si el jugador aguanta, el encapuchado le da una daga envenenada: +2 al primer golpe del próximo combate."
       },
       "ataques": [
         {
@@ -1111,8 +1163,9 @@
         "descripcion": "La primera vez que llega a 0 de vida, aprieta los dientes y sigue en pie con 5 de vida."
       },
       "trato": {
-        "via": "Constitución: aguantar su golpe",
-        "descripcion": "Si aguanta, le da su cinto: si cae a 0 en el próximo combate, queda con 1 de vida."
+        "via": "Aguantar la guardia",
+        "tirada": false,
+        "descripcion": "Un jugador mantiene un brazo extendido sosteniendo un libro o una jarra durante 30 segundos sin bajarlo ni quejarse. Si aguanta, Gualterio le da su cinto: si cae a 0 en el próximo combate, queda con 1 de vida."
       },
       "ataques": [
         {
@@ -1148,7 +1201,12 @@
       "trato": {
         "via": "Gruñir como un jabalí",
         "tirada": false,
-        "descripcion": "Si el gruñido le convence (decide el máster), regala una pata asada: 1 comida que cura 3."
+        "descripcion": "Si el gruñido le convence (decide el máster), Grunon regala una pata asada: 1 comida que cura 3."
+      },
+      "trato_taberna": {
+        "via": "El gruñido de tres tonos",
+        "tirada": false,
+        "descripcion": "Grunon gruñe tres veces con distinto tono (grave, agudo y largo) y un jugador lo repite igual, en el mismo orden (decide el máster). Si lo consigue, le regala una pata asada: 1 comida que cura 3."
       },
       "ataques": [
         {
@@ -1184,7 +1242,12 @@
       "trato": {
         "via": "Encestar una moneda",
         "tirada": false,
-        "descripcion": "Si alguien encesta una moneda en un vaso (3 intentos), da 1 flecha de fuego: +3 a un ataque."
+        "descripcion": "Si alguien encesta una moneda en un vaso (3 intentos), Zafira le da 1 flecha de fuego: +3 a un ataque."
+      },
+      "trato_taberna": {
+        "via": "Quieto como una cazadora",
+        "tirada": false,
+        "descripcion": "Un jugador se queda totalmente quieto y en silencio 30 segundos mientras el máster intenta distraerle con ruidos y bromas, sin tocarle. Si aguanta, Zafira le da 1 flecha de fuego: +3 a un ataque."
       },
       "ataques": [
         {
@@ -1218,8 +1281,9 @@
         "descripcion": "La primera vez que un jugador saca 20 al atacarla, rebobina el tiempo: ese jugador repite la tirada."
       },
       "trato": {
-        "via": "Sabiduría: leer sus runas",
-        "descripcion": "Si las lee bien, bendice al grupo: cada jugador recupera 4 de vida."
+        "via": "Responder su pregunta",
+        "tirada": false,
+        "descripcion": "Elyndra pregunta a cada jugador qué dejaría atrás para salvar a sus compañeros. Si todos responden con una frase sincera y distinta, sin burlas (decide el máster), bendice al grupo: cada jugador recupera 2 de vida."
       },
       "ataques": [
         {

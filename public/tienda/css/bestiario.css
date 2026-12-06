@@ -92,6 +92,12 @@
   .cabeza { align-items: center; } .cabeza .vida-valor { height: 38px; align-items: center; }
 }
 
+/* PNJ con dos tratos (camino y taberna): el dorso no cabe entero, el cuerpo se desplaza */
+:where(#tab-pnj, .mapas-mesa, .robo-pnj-mesa) {
+  .carta-p.pnj-dorso .cuerpo-p { overflow-y: auto; }
+  .carta-p.pnj-dorso .cuerpo-p > .bloque { flex: none; }
+}
+
 /* PNJ: trato en el dorso */
 :where(#tab-pnj, .robo-pnj-mesa) {
   .pnj-trato b { color: #2a5a7a; }
