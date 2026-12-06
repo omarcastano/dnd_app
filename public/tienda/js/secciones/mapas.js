@@ -7,7 +7,7 @@ import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnig
 import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=5';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=4';
 import { atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=2';
-import { montarTaberna, olvidarVisita } from '../../../personajes/app/taberna-pnj.js?v=4';
+import { montarTaberna, olvidarVisita } from '../../../personajes/app/taberna-pnj.js?v=5';
 import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa

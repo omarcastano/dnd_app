@@ -4,7 +4,7 @@
 // Taberna muestra la última que se abrió. Los jugadores lo ven (publicarEnTaberna). `taberna` de pnj.json = quién está.
 import { esc } from './util.js';
 import { atenderNarracion } from './narracion.js?v=2';
-import { atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from './robo-pnj.js?v=2';
+import { atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=2';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 import { hayMaster, grupoActivo, suscribirSala, publicarEnTaberna, visitaEnVivo, PRINCIPAL } from '../../tienda/js/nucleo/sala-master.js?v=6';
 
@@ -38,7 +38,7 @@ function vistaDe({ d, presentesEn }, l) {
   return {
     personajes: presentes.map((x) => ({ nombre: x.nombre, oficio: x.oficio, nivel: x.nivel, imagen: `pnj/imagenes/${x.id}.webp` })),
     hablando: q?.nombre ?? null,
-    opciones: q && !reg ? [{ letra: 'A', texto: opcionRobar(q) }, { letra: 'B', texto: 'Dejarlo en paz' }] : [],
+    opciones: reg && !reg.cerrado ? [] : presentes.filter((x) => !estado(l).robos[x.id]?.cerrado).map((x, n) => ({ letra: 'ABCDEFGH'[n], texto: opcionRobar(x) })),
     robo: reg ? vistaRobo(d, q, reg) : null,
     pelea: reg?.estado === 'pillado' ? vistaPelea(q, peleas.get(prefijo(q.id, l))) : null,
   };
@@ -52,26 +52,20 @@ function pintar(zona, { d, presentesEn }) {
   const l = lugarDe(zona);
   const presentes = presentesEn(l);
   const { st, q, reg } = actual(presentes, l);
-  const ocupado = reg && !reg.cerrado; // con una tirada o una pelea a medias no se cambia de persona
-  const tarjeta = (x) => {
+  const ocupado = reg && !reg.cerrado; // con una tirada o una pelea a medias no se pasa a otro
+  // Cada persona de la taberna trae su opción de robarle (A, B, C…): no hay que elegir con quién hablar
+  let letra = 0;
+  const opcion = (x) => {
     const r = st.robos[x.id];
     const hecho = r?.cerrado;
-    return `<li><button type="button" class="robo-pnj-persona${x.id === st.hablando ? ' robo-pnj-actual' : ''}" data-tpnj-hablar="${esc(x.id)}"${hecho || (ocupado && x.id !== st.hablando) ? ' disabled' : ''}>
+    const l2 = hecho ? '' : 'ABCDEFGH'[letra++];
+    return `<li><button type="button" class="robo-pnj-persona${x.id === st.hablando ? ' robo-pnj-actual' : ''}" data-tpnj-robar="${esc(x.id)}"${hecho || ocupado ? ' disabled' : ''}>
       <img src="${retratoPnj(x)}" alt=""><b>${esc(x.nombre)}</b><small>${esc(x.oficio)} · Nivel ${x.nivel}</small>
-      <em>${hecho ? (r.estado === 'pillado' ? 'Os pilló' : 'Ya le robaron') : x.id === st.hablando ? 'Hablando' : 'Hablar'}</em></button></li>`;
+      <em>${hecho ? (r.estado === 'pillado' ? 'Os pilló' : 'Ya le robaron') : `${l2} · 🤏 Intentar robarle`}</em></button></li>`;
   };
-  let panel = '';
-  if (q && !reg) {
-    const volver = TEXTOS_ROBO.dejar.replace(/\.$/, '');
-    panel = `${lecturaRobo(`Estáis hablando con ${q.nombre}. ¿Qué hacéis?`, [[opcionRobar(q), `robar-${q.id}`], [volver, 'dejar']], `hablar-${q.id}`)}
-      <div class="robo-pnj-opciones">
-        <button type="button" data-tpnj-robar><span>A</span><b>${esc(opcionRobar(q))}</b></button>
-        <button type="button" data-tpnj-dejar><span>B</span><b>Dejarlo en paz</b></button></div>`;
-  } else if (reg) {
-    panel = roboHtml(d, q, reg, (e) => `<button type="button" class="robo-pnj-boton robo-pnj-si" data-tpnj-cerrar><i class="fa-solid fa-flag-checkered"></i> ${e === 'pillado' ? 'Pelea terminada' : 'Seguir a lo vuestro'}</button>`);
-  }
+  const panel = reg ? roboHtml(d, q, reg, (e) => `<button type="button" class="robo-pnj-boton robo-pnj-si" data-tpnj-cerrar><i class="fa-solid fa-flag-checkered"></i> ${e === 'pillado' ? 'Pelea terminada' : 'Seguir a lo vuestro'}</button>`) : '';
   zona.innerHTML = `<section class="robo-pnj-taberna"><h3><i class="fa-solid fa-users"></i> Quién está en la taberna</h3>
-    <ul class="robo-pnj-gente">${presentes.map(tarjeta).join('')}</ul>${panel}
+    <ul class="robo-pnj-gente">${presentes.map(opcion).join('')}</ul>${panel}
     ${reg?.estado === 'pillado' ? '<div data-tpnj-pelea></div>' : ''}
     ${Object.keys(st.robos).length ? `<button type="button" class="robo-pnj-boton robo-pnj-nueva" data-tpnj-nueva><i class="fa-solid fa-door-open"></i> ${repetirVisita ? '¿Seguro? Toca otra vez' : 'Nueva visita a la taberna'}</button>` : ''}</section>`;
   if (reg?.estado === 'pillado') {
@@ -97,12 +91,15 @@ function atender(ev, zona, { d, presentesEn }) {
   if (!b) return;
   const l = lugarDe(zona);
   const { st, q } = actual(presentesEn(l), l);
+  const p = presentesEn(l);
   if (b.dataset.tpnjNueva !== undefined) {
     if (!repetirVisita) { repetirVisita = true; return dibujar(); }
     olvidarVisita(l);
-  } else if (b.dataset.tpnjHablar) { st.hablando = b.dataset.tpnjHablar; guardar(l, st); }
-  else if (b.dataset.tpnjRobar !== undefined) { st.robos[q.id] = { estado: 'tirando' }; guardar(l, st); }
-  else if (b.dataset.tpnjDejar !== undefined) { st.hablando = null; guardar(l, st); }
+  } else if (b.dataset.tpnjRobar) {
+    const x = p.find((y) => y.id === b.dataset.tpnjRobar);
+    if (!x || (q && !st.robos[q.id]?.cerrado) || st.robos[x.id]) return;
+    st.hablando = x.id; st.robos[x.id] = { estado: 'tirando' }; guardar(l, st);
+  }
   else if (b.dataset.tpnjCerrar !== undefined) { st.robos[q.id].cerrado = true; st.hablando = null; guardar(l, st); }
   else if (b.dataset.robo) {
     const nuevo = atenderRobo(d, q, st.robos[q.id], b.dataset.robo);

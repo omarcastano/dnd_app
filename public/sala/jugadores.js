@@ -45,7 +45,7 @@ const personajeJug = (q) => `<li><img src="${url(q.imagen)}" alt="${esc(q.nombre
 const decisionJug = (pregunta, opciones) => (opciones.length ? `<div class="jug-decision"><h2>${esc(pregunta)}</h2><ol>${opciones.map((o) => `<li><span>${esc(o.letra)}</span>${esc(o.texto)}</li>`).join('')}</ol><p>Decídanlo y díganselo al máster.</p></div>` : '');
 // Quién está en la taberna, con quién hablan, el intento de robo y la pelea si les pillan (en Historia y en su Taberna)
 const genteHtml = (t) => (t ? `<div class="jug-gente"><h3>Quién está en la taberna</h3><ul class="jug-bestias jug-personajes">${t.personajes.map(personajeJug).join('')}</ul>
-  ${decisionJug(`Estáis hablando con ${t.hablando}. ¿Qué hacéis?`, t.opciones)}${roboJug(t.robo)}
+  ${decisionJug('En la taberna, ¿qué hacéis?', t.opciones)}${roboJug(t.robo)}
   ${t.pelea ? `<ul class="jug-bestias">${bestia(t.pelea)}</ul>` : ''}</div>` : '');
 const gente = () => poner('taberna-pnj', genteHtml(estado?.vista?.enTaberna));
 const marca = (q, clase) => `<span class="${clase}" style="left:${q.x}%;top:${q.y}%"></span>`;

@@ -99,5 +99,4 @@ Por cada PNJ: nombre, oficio, nivel con su vida (4/5/6) y daño (de `mostrar_tab
 - Motor común con el Bestiario: `public/personajes/app/combate.js` (lista, vida 4/5/6, botín, robo). Estilos: `tienda/css/bestiario.css` acotado a `:where(#tab-bestiario, #tab-pnj)`; lo propio de PNJ lleva prefijo `pnj-`.
 
 ## Audio de robo (obligatorio)
-Si además se sienta en la taberna (`taberna` o `taberna_extra` de `pnj.json`), añade también `hablar-<id>`: «Estáis hablando con <nombre>. ¿Qué hacéis?».
 A todos los PNJ se les puede robar. Genera la opción hablada del nuevo: añade `{"id": "robar-<id>", "descripcion": "Intentar robarle a <nombre>."}` a `narracion/pendiente-robo.json` y corre `make audio-borrador ARGS="narracion/pendiente-robo.json --salida public/pnj/narraciones/robo"` (con `--id robar-<id>` para solo ese). Si el PNJ roba menos o más que su nivel, no hace falta nada: el botín sale de `reglas.robo_objetos`.

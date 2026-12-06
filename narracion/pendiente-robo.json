@@ -9,10 +9,6 @@
    "descripcion": "Volver a lo vuestro."
   },
   {
-   "id": "dejar",
-   "descripcion": "Dejarlo en paz y seguir a lo vuestro."
-  },
-  {
    "id": "logrado",
    "descripcion": "Lo habéis conseguido sin que se dé cuenta."
   },
@@ -147,30 +143,6 @@
   {
    "id": "robar-elyndra-la-hechicera-eterna",
    "descripcion": "Intentar robarle a Elyndra la Hechicera Eterna."
-  },
-  {
-   "id": "hablar-bartolo-el-tabernero",
-   "descripcion": "Estáis hablando con Bartolo el Tabernero. ¿Qué hacéis?"
-  },
-  {
-   "id": "hablar-zorvan-el-cantinero",
-   "descripcion": "Estáis hablando con Zorvan el Cantinero. ¿Qué hacéis?"
-  },
-  {
-   "id": "hablar-isolda-la-mesera",
-   "descripcion": "Estáis hablando con Isolda la Mesera. ¿Qué hacéis?"
-  },
-  {
-   "id": "hablar-fortunato-el-trilero",
-   "descripcion": "Estáis hablando con Fortunato el Trilero. ¿Qué hacéis?"
-  },
-  {
-   "id": "hablar-marena-la-viajera",
-   "descripcion": "Estáis hablando con Marena la Viajera. ¿Qué hacéis?"
-  },
-  {
-   "id": "hablar-tormund",
-   "descripcion": "Estáis hablando con Tormund. ¿Qué hacéis?"
   }
  ]
 }
