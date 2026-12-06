@@ -50,15 +50,17 @@ COMIDA = {"Tarta de fresa": (4, 3, 2), "Huevos fritos": (3, 4, 3), "Postres": (8
 BEBIDA = {"Con alcohol": (8, 4, 4), "Sin alcohol": (8, 3, 2)}
 ARMAS = {"Espada corta": (7, 4, 1, 1), "Espada larga": (1, 5, 2, 1), "Alabarda": (6, 7, 3, 2),
          "Espada doble": (1, 7, 3, 2), "Puñal": (1, 3, 1, 1), "Daga": (4, 4, 1, 1), "Arco": (2, 6, 2, 2),
-         "Hacha corta": (2, 4, 1, 1), "Maza": (1, 5, 2, 1)}
-ARMADURAS = {"Escudo": (2, 5, 6), "Pechera": (4, 7, 5), "Casco": (4, 6, 3)}
+         "Hacha corta": (2, 4, 1, 1), "Maza": (1, 5, 2, 1),
+         "Bastón": (3, 4, 1, 1), "Libro de conjuros": (3, 4, 1, 1)}
+ARMADURAS = {"Escudo grande": (3, 5, 6), "Escudo pequeño": (3, 3, 2), "Pechera": (5, 7, 5), "Casco": (6, 6, 3)}
+ESCUDOS = ("Escudo grande", "Escudo pequeño")
 PRECIO_DADO = {"ataque": 4, "sanacion": 3, "destreza": 4}   # d4 por tipo (los d6 de la tienda no se simulan)
 PUEDE_ESCUDO = {"guerrero-orco", "paladin", "berserker"}
 PUEDE_ARMA = {"guerrero-orco": {"Hacha corta", "Espada larga", "Maza", "Alabarda"},
               "paladin": {"Maza", "Espada corta"},
               "picaro": {"Daga", "Puñal", "Espada corta"},
-              "druida": set(),       # Bastón y Libro no se venden
-              "mago": set(), "nigromante": set(), "chamana": set(),
+              "druida": {"Bastón", "Libro de conjuros"},
+              "mago": {"Bastón", "Libro de conjuros"}, "nigromante": {"Bastón", "Libro de conjuros"}, "chamana": {"Bastón"},
               "cazador": {"Arco", "Daga", "Hacha corta"},
               "cazadora-de-dragones": {"Espada doble", "Espada larga", "Espada corta"},
               "berserker": {"Hacha corta", "Alabarda"}}
@@ -203,7 +205,7 @@ class Jugador:
                 self.m_armas.remove(x)
         mejor = self.armadura
         for a in self.m_armaduras:
-            if a == "Escudo" and self.clase not in PUEDE_ESCUDO:
+            if a in ESCUDOS and self.clase not in PUEDE_ESCUDO:
                 continue
             if mejor is None or ARMADURAS[a][2] > ARMADURAS[mejor][2]:
                 mejor = a
@@ -312,7 +314,7 @@ class Partida:
             elif cat == "armadura":
                 a = pick(ARMADURAS)
                 h.m_armaduras.append(a)
-                if a == "Escudo" and h.clase not in PUEDE_ESCUDO: self.log["armadura_inutil"] += 1
+                if a in ESCUDOS and h.clase not in PUEDE_ESCUDO: self.log["armadura_inutil"] += 1
                 h.equipar()
             elif cat == "dado":
                 d = rng.choice(["ataque", "sanacion", "destreza"])
@@ -492,9 +494,9 @@ class Partida:
         if j.mordisco:                                        # Lupina: una vez por combate, quien la golpea recibe 1
             j.mordisco = False
             self.dano_a_enemigo(j, e, 1)
-        if j.armadura == "Escudo" and j.clase == "guerrero-orco" and not j.recibio_ronda:
+        if j.armadura in ESCUDOS and j.clase == "guerrero-orco" and not j.recibio_ronda:
             red += 1
-        runa = (RUNA_REDUCCION + (ARMADURAS["Escudo"][2] if j.armadura == "Escudo" else 0)) if j.runa > 0 else 0       # Runa: cada golpe mientras dure; con escudo, sus puntos se duplican
+        runa = (RUNA_REDUCCION + (j.reduccion if j.armadura in ESCUDOS else 0)) if j.runa > 0 else 0       # Runa: cada golpe mientras dure; con escudo, sus puntos se duplican
         sin_extra = max(1, dano - red)
         final = max(1, dano - red - runa)
         self.log["mitigado_runa"] += sin_extra - final
@@ -779,7 +781,7 @@ def comprar_heroe(j, gastos):
             dinero -= ARMAS[a][1]; j.armas = mejor_combo(list(j.armas) + [a]); gastos[a] += 1
             continue
         arm = [(red, a) for a, (_, precio, red) in ARMADURAS.items()
-               if (a != "Escudo" or j.clase in PUEDE_ESCUDO) and precio <= dinero and red > j.reduccion]
+               if (a not in ESCUDOS or j.clase in PUEDE_ESCUDO) and precio <= dinero and red > j.reduccion]
         if arm:
             _, a = max(arm)
             dinero -= ARMADURAS[a][1]; j.armadura = a; gastos[a] += 1
@@ -868,9 +870,9 @@ def prioridad_tanque(p, gastos):
     tanque = next((j for j in p.jug if j.rol == "tanque"), None)
     if not tanque:
         return
-    _, precio, reduccion = ARMADURAS["Escudo"]
-    if tanque.clase in PUEDE_ESCUDO and tanque.armadura != "Escudo" and tanque.reduccion <= reduccion and aportar_al_tanque(p, tanque, precio):
-        tanque.armadura = "Escudo"; gastos["Escudo"] += 1
+    _, precio, reduccion = ARMADURAS["Escudo grande"]
+    if tanque.clase in PUEDE_ESCUDO and tanque.armadura != "Escudo grande" and tanque.reduccion <= reduccion and aportar_al_tanque(p, tanque, precio):
+        tanque.armadura = "Escudo grande"; gastos["Escudo grande"] += 1
     if tanque.nivel_carta == 1 and aportar_al_tanque(p, tanque, PRECIO_NIVEL):
         tanque.subir_nivel(); gastos["nivel 2"] += 1
     if DADO_DESTREZA_AL_TANQUE and not tanque.dado_destreza and aportar_al_tanque(p, tanque, PRECIO_DADO["destreza"]):

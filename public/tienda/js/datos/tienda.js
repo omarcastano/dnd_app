@@ -59,7 +59,9 @@ export const groups = [
       ["Daga", 4, 4, 1, 1],
       ["Arco", 2, 6, 2, 2],
       ["Hacha corta", 2, 4, 1, 1],
-      ["Maza", 1, 5, 2, 1]
+      ["Maza", 1, 5, 2, 1],
+      ["Bastón", 3, 4, 1, 1],
+      ["Libro de conjuros", 3, 4, 1, 1]
     ],
     items: []
   },
@@ -68,15 +70,16 @@ export const groups = [
     icon: '<i class="fa-solid fa-user-shield" style="color:var(--hielo)"></i>',
     lema: "La armadura te quita daño de cada golpe que recibes.",
     reglas: [
-      { icono: "user-shield", titulo: "Solo una", texto: "Puedes llevar una sola armadura a la vez (el escudo cuenta como armadura)." },
+      { icono: "user-shield", titulo: "Solo una", texto: "Puedes llevar una sola armadura a la vez (los escudos cuentan como armadura)." },
       { icono: "shield-halved", titulo: "Cómo protege", texto: "A cada golpe que te dan le restas los puntos de tu armadura. Un golpe que acierta siempre hace <b>al menos 1</b> de daño." },
-      { icono: "scroll", titulo: "Tu clase", tono: "aviso", texto: "El escudo solo lo pueden llevar las clases que lo tienen en su carta." }
+      { icono: "scroll", titulo: "Tu clase", tono: "aviso", texto: "Los escudos, grande o pequeño, solo los pueden llevar las clases que tienen escudo en su carta." }
     ],
     headers: ["Armadura", "Unidades", "Precio", "Reduce"],
     table: [
-      ['<i class="fa-solid fa-shield-halved" style="color:var(--hielo)"></i> Escudo', 2, 5, 6],
-      ['<svg viewBox="0 0 64 64" width="28" height="28"><path d="M32 8 L48 20 L50 44 L42 54 L22 54 L14 44 L16 20 Z" fill="none" stroke="#8e6b3e" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 20 L32 14 L40 20" fill="none" stroke="#8e6b3e" stroke-width="2.5" stroke-linejoin="round"/><line x1="32" y1="14" x2="32" y2="48" stroke="#8e6b3e" stroke-width="2" opacity="0.5"/><line x1="18" y1="32" x2="46" y2="32" stroke="#8e6b3e" stroke-width="2" opacity="0.5"/></svg> Pechera', 4, 7, 5],
-      ['<svg viewBox="0 0 64 64" width="28" height="28"><path d="M12 38c0-16 8-26 20-26s20 10 20 26" fill="none" stroke="#7f8c8d" stroke-width="4" stroke-linecap="round"/><rect x="8" y="36" width="48" height="8" rx="3" fill="#7f8c8d" opacity="0.9"/><rect x="28" y="20" width="8" height="24" rx="2" fill="#1a1008" opacity="0.6"/><path d="M14 44v8M50 44v8" stroke="#7f8c8d" stroke-width="3" stroke-linecap="round"/></svg> Casco', 4, 6, 3]
+      ['<i class="fa-solid fa-shield-halved" style="color:var(--hielo)"></i> Escudo grande', 3, 5, 6],
+      ['<i class="fa-solid fa-shield" style="color:var(--hielo)"></i> Escudo pequeño', 3, 3, 2],
+      ['<svg viewBox="0 0 64 64" width="28" height="28"><path d="M32 8 L48 20 L50 44 L42 54 L22 54 L14 44 L16 20 Z" fill="none" stroke="#8e6b3e" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 20 L32 14 L40 20" fill="none" stroke="#8e6b3e" stroke-width="2.5" stroke-linejoin="round"/><line x1="32" y1="14" x2="32" y2="48" stroke="#8e6b3e" stroke-width="2" opacity="0.5"/><line x1="18" y1="32" x2="46" y2="32" stroke="#8e6b3e" stroke-width="2" opacity="0.5"/></svg> Pechera', 5, 7, 5],
+      ['<svg viewBox="0 0 64 64" width="28" height="28"><path d="M12 38c0-16 8-26 20-26s20 10 20 26" fill="none" stroke="#7f8c8d" stroke-width="4" stroke-linecap="round"/><rect x="8" y="36" width="48" height="8" rx="3" fill="#7f8c8d" opacity="0.9"/><rect x="28" y="20" width="8" height="24" rx="2" fill="#1a1008" opacity="0.6"/><path d="M14 44v8M50 44v8" stroke="#7f8c8d" stroke-width="3" stroke-linecap="round"/></svg> Casco', 6, 6, 3]
     ],
     items: []
   },
