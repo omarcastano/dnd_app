@@ -6,7 +6,7 @@ import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
 import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=7';
 import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=4';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=3';
-import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, tabernaAbierta, abrirTaberna, PRINCIPAL } from '../nucleo/sala-master.js?v=3';
+import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=4';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
 const INTENTOS = {};
@@ -607,6 +607,8 @@ export async function initMapas() {
       }) : [],
       enigma: !antesDelCombate && s.enigma ? enigmaJugadores(s.enigma) : null,
       fin: Boolean(s.fin),
+      // La Taberna de los jugadores se abre sola al acabar el capítulo
+      taberna: Boolean(s.fin) && !antesDelCombate,
       botin: e.eventos ? { monedas: botin.monedas, meta: MONEDAS_EVENTOS[pagina - 1], cofres: botin.cofres.size, total: e.cofres.length } : null,
     };
   };
@@ -620,7 +622,7 @@ export async function initMapas() {
     if (!hayMaster() || campana === null || capituloEnMesa() !== claveAventura()) return;
     const suelta = paginaSuelta();
     const e = escenarioActual();
-    if (suelta) publicarVista({ capitulo: suelta.campana.nombre, titulo: suelta.titulo, lugar: suelta.campana.gancho, narracion: suelta.texto, mapa: null, aqui: null, huellas: [], pregunta: null, opciones: [], bestias: [], enigma: null, fin: false, botin: null });
+    if (suelta) publicarVista({ capitulo: suelta.campana.nombre, titulo: suelta.titulo, lugar: suelta.campana.gancho, narracion: suelta.texto, mapa: null, aqui: null, huellas: [], pregunta: null, opciones: [], bestias: [], enigma: null, fin: false, taberna: true, botin: null });
     else if (e?.escenas && zonaLibro.querySelector('[data-aventura]')) publicarVista(vistaJugadores(e));
   };
   let publicacion = null;
@@ -631,12 +633,6 @@ export async function initMapas() {
     return `<button type="button" class="aventura-boton aventura-en-vivo${puesto ? ' aventura-en-vivo-si' : ''}" data-av-mesa aria-pressed="${puesto}" title="${puesto ? 'Los jugadores lo ven (tocar para dejar de mostrar)' : 'Mostrar esto en los celulares de los jugadores'}">
       <i class="fa-solid fa-${puesto ? 'tower-broadcast' : 'play'}" aria-hidden="true"></i> ${puesto ? enVivo : texto}</button>`;
   };
-
-  // Abrir y cerrar la Taberna de los jugadores desde donde la historia vuelve a ella (prólogo, epílogo y fin de capítulo)
-  const abiertaAqui = () => tabernaAbierta() && capituloEnMesa() === claveAventura();
-  const textoTaberna = () => `<i class="fa-solid fa-beer-mug-empty" aria-hidden="true"></i> ${abiertaAqui() ? 'Taberna abierta (tocar para cerrar)' : 'Abrir la taberna a los jugadores'}`;
-  const botonTaberna = () => (hayMaster() ? `<button type="button" class="aventura-boton aventura-taberna" data-av-taberna aria-pressed="${abiertaAqui()}">${textoTaberna()}</button>` : '');
-  const pintarTaberna = () => zonaLibro.querySelectorAll('[data-av-taberna]').forEach((b) => { b.setAttribute('aria-pressed', abiertaAqui()); b.innerHTML = textoTaberna(); });
 
   const esJefe = (s) => Boolean(s.combate?.jefe || s.combate?.antefinal);
   const tiposEscena = (s) => (esJefe(s) ? 'jefe' : s.combate ? 'combate' : s.enigma ? 'enigma' : s.fin ? 'fin' : s.evento ? 'extra' : 'evento');
@@ -733,15 +729,15 @@ export async function initMapas() {
         </div>`;
     } else {
       const decision = s.fin && e.solo_jefe
-        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-flag-checkered"></i> <b>Fin de la campaña.</b></p>${botonTaberna()}
+        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-flag-checkered"></i> <b>Fin de la campaña.</b></p>
             <button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al epílogo</button></div>`
         : s.fin && e.eventos
-        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> en este mapa habéis sacado <b>${botin.monedas}</b> monedas de eventos y <b>${botin.cofres.size} de ${e.cofres.length}</b> cofres. Aquí no se regala nada: lo que no encontrasteis se queda atrás. Los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>${botonTaberna()}
+        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> en este mapa habéis sacado <b>${botin.monedas}</b> monedas de eventos y <b>${botin.cofres.size} de ${e.cofres.length}</b> cofres. Aquí no se regala nada: lo que no encontrasteis se queda atrás. Los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
             ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>` : ''}</div>`
         : s.vuelve
         ? `<button type="button" class="aventura-ganado" data-av-regresar><i class="fa-solid fa-rotate-left"></i> Volver a lo vuestro</button>`
         : s.fin
-        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> el equipo recibe ${MONEDAS_EVENTOS[pagina - 1] ?? 0} monedas de eventos (al que menos tiene), ${cofresDelMapa(e) ? 'abre los cofres del mapa que le queden sin abrir' : 'abre los 4 cofres'}, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>${botonTaberna()}
+        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> el equipo recibe ${MONEDAS_EVENTOS[pagina - 1] ?? 0} monedas de eventos (al que menos tiene), ${cofresDelMapa(e) ? 'abre los cofres del mapa que le queden sin abrir' : 'abre los 4 cofres'}, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
             ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>` : ''}</div>`
         : s.sigue
           ? `<button type="button" class="aventura-ganado" data-av-sigue>${e.escenas[s.sigue]?.combate ? '<i class="fa-solid fa-khanda"></i> ¡Al combate!' : '<i class="fa-solid fa-arrow-right"></i> Continuar'}</button>`
@@ -819,12 +815,6 @@ export async function initMapas() {
   };
   // Acciones de la aventura; devuelve true si el botón era suyo
   const atenderAventura = (b) => {
-    if (b.dataset.avTaberna !== undefined) {
-      const abrir = !abiertaAqui();
-      if (abrir && capituloEnMesa() !== claveAventura()) { ponerEnMesa(claveAventura()); redibujarMesa(); }
-      abrirTaberna(abrir);
-      return true;
-    }
     if (b.dataset.avMesa !== undefined) { ponerEnMesa(capituloEnMesa() === claveAventura() ? null : claveAventura()); redibujarMesa(); return true; }
     const e = escenarioActual();
     if (!e?.escenas || !b.closest('[data-aventura]')) return false;
@@ -865,7 +855,7 @@ export async function initMapas() {
     caja.querySelector('.aventura-carta .aventura-opcion, .aventura-carta .aventura-ganado, .aventura-carta button')?.focus({ preventScroll: true });
   };
 
-  const paginaEnVivo = () => (hayMaster() ? `<div class="libro-en-vivo">${botonMesa(pagina === 0 ? 'Iniciar partida' : 'Mostrar a los jugadores', 'En vivo: los jugadores lo ven')}${botonTaberna()}</div>` : '');
+  const paginaEnVivo = () => (hayMaster() ? `<div class="libro-en-vivo">${botonMesa(pagina === 0 ? 'Iniciar partida' : 'Mostrar a los jugadores', 'En vivo: los jugadores lo ven')}</div>` : '');
   // Tras tocar el botón o cambiar de grupo: en prólogo y epílogo se repinta la página; en un capítulo, solo la aventura
   const redibujarMesa = () => {
     if (!paginaSuelta()) return dibujarAventura();
@@ -907,7 +897,7 @@ export async function initMapas() {
   const modoMesa = () => `${hayMaster()}:${grupoActivo()}`;
   let modo = modoMesa();
   zonaLibro.addEventListener('letras-puestas', () => programarPublicacion());
-  suscribirSala(() => { if (modoMesa() !== modo) { modo = modoMesa(); redibujarMesa(); } else pintarTaberna(); });
+  suscribirSala(() => { if (modoMesa() !== modo) { modo = modoMesa(); redibujarMesa(); } });
 
   // ---------- Catálogo de mapas ----------
   let filtro = 'todos';

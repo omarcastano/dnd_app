@@ -1,7 +1,7 @@
 // Panel «Mesa» del máster: grupos (cada uno con su enlace, héroes y avance), quién está dentro y qué hacer con cada uno.
 // La vida de los héroes solo se mira.
 import { esc } from '../../../personajes/app/util.js';
-import { salaDisponible, suscribirSala, entrarComoMaster, salirDeMaster, ordenMaster, verGrupo, capituloEnMesa, abrirTaberna, PRINCIPAL } from '../nucleo/sala-master.js?v=3';
+import { salaDisponible, suscribirSala, entrarComoMaster, salirDeMaster, ordenMaster, verGrupo, capituloEnMesa, PRINCIPAL } from '../nucleo/sala-master.js?v=4';
 
 export function initSala() {
   if (!salaDisponible()) return;
@@ -41,7 +41,6 @@ export function initSala() {
         <form class="sala-linea" data-forma="renombrar"><input name="nombre" maxlength="24" value="${esc(g.nombre)}" data-grupo="${g.id}" aria-label="Nombre de este grupo" required><button type="submit">Renombrar</button></form>
         <div class="sala-enlace"><span>${esc(enlace())}</span><button type="button" data-sala="compartir">${copiado ? '¡Copiado!' : 'Compartir enlace'}</button></div>
         <button type="button" class="sala-entrada" data-sala="entrada" aria-pressed="${estado.cerrado}">${estado.cerrado ? '🔒 Entrada cerrada (tocar para abrir)' : '🔓 Entrada abierta (tocar para cerrar)'}</button>
-        <button type="button" class="sala-taberna" data-sala="taberna" aria-pressed="${estado.taberna}">${estado.taberna ? '🍺 Taberna abierta (tocar para cerrar)' : '🚪 Taberna cerrada (tocar para abrir)'}</button>
         <button type="button" class="sala-iniciar" data-sala="iniciar">${capituloEnMesa() ? '▶ Ir a la historia en curso' : '▶ Iniciar la historia'}</button>
         <p class="sala-ayuda">${capituloEnMesa() ? 'Este grupo ya está en partida: ve lo que vas eligiendo.' : 'Elige campaña y capítulo y toca «Iniciar partida».'}</p>
         ${lista(`Héroes (${estado.heroes.length})`, estado.heroes.map(heroe)) || '<p class="sala-ayuda">Todavía nadie tiene héroe.</p>'}
@@ -98,7 +97,6 @@ export function initSala() {
     }
     if (que === 'ver') { confirmar = null; copiado = false; return verGrupo(id); }
     if (que === 'entrada') return ordenMaster({ t: 'entrada', cerrado: !estado.cerrado });
-    if (que === 'taberna') return abrirTaberna(!estado.taberna);
     if (que === 'readmitir') return ordenMaster({ t: 'readmitir', pid: id });
     if (que === 'compartir') {
       try {

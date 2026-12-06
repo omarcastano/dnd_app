@@ -44,11 +44,11 @@ const letrasMapa = (letras) => {
   const guiadas = letras.filter((q) => q.sitio);
   return `${guiadas.length ? `<svg class="jug-guias" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${guiadas.map((q) => `<line x1="${q.sitio.x}" y1="${q.sitio.y}" x2="${q.x}" y2="${q.y}"/>`).join('')}</svg>${guiadas.map((q) => marca(q.sitio, 'jug-sitio')).join('')}` : ''}${letras.map((q) => `<span class="jug-letra" style="left:${q.x}%;top:${q.y}%">${esc(q.letra)}</span>`).join('')}`;
 };
-// La Taberna solo está cuando el máster la abre
-const invitacionTaberna = () => (estado?.taberna ? `<button type="button" class="jug-taberna" data-ir-taberna><img src="${url('tienda/imagenes/taberna.webp')}" alt="La taberna"><span><i class="fa-solid fa-beer-mug-empty"></i> La taberna está abierta: entrar a comprar</span></button>` : '');
+// La Taberna se abre sola en el prólogo, el epílogo y el fin de cada capítulo (lo marca la vista publicada)
+const invitacionTaberna = () => (estado?.vista?.taberna ? `<button type="button" class="jug-taberna" data-ir-taberna><img src="${url('tienda/imagenes/taberna.webp')}" alt="La taberna"><span><i class="fa-solid fa-beer-mug-empty"></i> La taberna está abierta: entrar a comprar</span></button>` : '');
 let tabernaAntes = false;
 function taberna() {
-  const abierta = Boolean(estado?.taberna);
+  const abierta = Boolean(estado?.vista?.taberna);
   const pestana = document.querySelector('.tabs [data-tab="shop"]');
   pestana.hidden = !abierta;
   if (!abierta && $('tab-shop').classList.contains('active')) irA('historia');
