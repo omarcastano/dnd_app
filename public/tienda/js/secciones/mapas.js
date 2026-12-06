@@ -19,7 +19,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=90';
+const V = '?v=91';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -169,9 +169,12 @@ const destinosHtml = (e, opciones) => opciones.map(([o, letra]) => {
   return enEl(d) ? `<span class="aventura-destino" style="${pos(d)}" data-av-ref="${letra}" title="${letra}: ${esc(o.opcion)}">${letra}</span>` : '';
 }).join('');
 
-// Texto para leer en voz alta, con su botón de audio
-const lectura = (texto, ruta, etiqueta = 'Leer en voz alta') => (texto ? `<div class="lectura">
-  <div class="lectura-cabecera"><span><i class="fa-solid fa-scroll"></i> ${etiqueta}</span>${audio(ruta)}</div><p>${esc(texto)}</p></div>` : '');
+// Texto para leer en voz alta, con su botón de audio. Va plegado (el ▶ se ve siempre en la cabecera, sin desplegar) y recuerda
+// cuáles se abrieron mientras no cambie de texto, para que repintar la escena no los cierre
+const abiertas = new Set();
+const claveLectura = (texto) => String(texto).slice(0, 60);
+const lectura = (texto, ruta, etiqueta = 'Leer en voz alta') => (texto ? `<details class="lectura lectura-plegable"${abiertas.has(claveLectura(texto)) ? ' open' : ''} data-lectura="${esc(claveLectura(texto))}">
+  <summary class="lectura-cabecera"><span><i class="fa-solid fa-scroll"></i> ${etiqueta}</span>${audio(ruta)}<i class="lectura-flecha fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>${esc(texto)}</p></details>` : '');
 
 // Elecciones de las decisiones, recordadas en este dispositivo (si no hay localStorage, no se recuerdan)
 const leerGuardado = (clave) => { try { const v = localStorage.getItem(clave); return v === null ? null : JSON.parse(v); } catch { return null; } };
@@ -720,10 +723,10 @@ export async function initMapas() {
   const lecturaDecision = (e, s, pregunta, visibles) => {
     const ap = s.audio_pregunta ?? (typeof s.opciones === 'string' ? e.opciones_comunes?.[s.opciones]?.audio_pregunta : null);
     const rutas = [ap, ...visibles.map(([o]) => o.audio)].filter(Boolean).map((r) => new URL(r + V, RAIZ).href);
-    return `<div class="lectura aventura-lectura-decision">
-      <div class="lectura-cabecera"><span><i class="fa-solid fa-signs-post"></i> Leer en voz alta</span>${rutas.length ? MEDALLON(rutas.join('|')) : ''}</div>
+    return `<details class="lectura lectura-plegable aventura-lectura-decision"${abiertas.has(claveLectura(`d:${pregunta}`)) ? ' open' : ''} data-lectura="${esc(claveLectura(`d:${pregunta}`))}">
+      <summary class="lectura-cabecera"><span><i class="fa-solid fa-signs-post"></i> Leer las opciones en voz alta</span>${rutas.length ? MEDALLON(rutas.join('|')) : ''}<i class="lectura-flecha fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
       <p class="aventura-pregunta">${esc(pregunta)}</p>
-      <ol class="aventura-lecturas">${visibles.map(([o, letra]) => `<li${o.id || o.especial ? ' class="aventura-lectura-extra"' : ''}><b>${letra}.</b> ${esc(o.lectura ?? o.opcion)}</li>`).join('')}</ol></div>`;
+      <ol class="aventura-lecturas">${visibles.map(([o, letra]) => `<li${o.id || o.especial ? ' class="aventura-lectura-extra"' : ''}><b>${letra}.</b> ${esc(o.lectura ?? o.opcion)}</li>`).join('')}</ol></details>`;
   };
 
   // Estado que se ve ahora (escena, opciones visibles con su letra, estados activos): lo comparten la carta, el mapa pequeño y el plano ampliado
@@ -751,6 +754,7 @@ export async function initMapas() {
               <span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>${esc(o.emoji ?? '')} ${esc(o.opcion)}</b>${!o.id && o.nota ? `<small>${esc(o.nota)}</small>` : ''}</span></button>`).join('')}</div>` : '');
 
   // La lista de puntos y cofres bajo el mapa ocupa mucho: va recogida y solo se queda abierta si el máster la abre
+  document.addEventListener('toggle', (ev) => { const k = ev.target.dataset?.lectura; if (k !== undefined) (ev.target.open ? abiertas.add(k) : abiertas.delete(k)); }, true);
   let puntosAbiertos = false;
   zonaLibro.addEventListener('toggle', (ev) => { if (ev.target.matches?.('.aventura-puntos')) puntosAbiertos = ev.target.open; }, true);
   const puntosDesplegable = (lista) => (lista ? `<details class="aventura-puntos"${puntosAbiertos ? ' open' : ''}><summary><i class="fa-solid fa-list" aria-hidden="true"></i> Puntos y cofres del mapa</summary>${lista}</details>` : '');

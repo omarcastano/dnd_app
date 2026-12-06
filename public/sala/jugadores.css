@@ -24,6 +24,12 @@
   .jug-aqui, .jug-huella { position: absolute; transform: translate(-50%, -50%); border-radius: 50%; }
   .jug-aqui { width: 20px; height: 20px; background: var(--rubi); border: 3px solid #fff; animation: jug-pulso 1.4s ease-out infinite; }
   .jug-huella { width: 9px; height: 9px; background: var(--oro-claro); border: 1px solid #000; }
+  .jug-leer { margin-top: 16px; }
+  .jug-leer > summary { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-radius: 10px; border: 1px solid var(--oro-oscuro); background: var(--madera-2); color: var(--oro-claro); font-family: var(--fuente-encabezado); cursor: pointer; list-style: none; box-shadow: var(--sombra-carta); }
+  .jug-leer > summary::-webkit-details-marker { display: none; }
+  .jug-leer .jug-flecha { margin-left: auto; transition: transform .2s; }
+  .jug-leer[open] .jug-flecha { transform: rotate(180deg); }
+  .jug-leer .jug-narracion { margin-top: 8px; }
   .jug-narracion { margin-top: 16px; padding: 18px; border-radius: 10px; border: 1px solid var(--pergamino-2); background: #fffaee; color: #1c1005; font-size: 1.18rem; line-height: 1.55; white-space: pre-line; box-shadow: var(--sombra-carta); }
   .jug-enigma { margin-top: 14px; text-align: center; color: var(--oro-claro); }
   .jug-decision { margin-top: 20px; }

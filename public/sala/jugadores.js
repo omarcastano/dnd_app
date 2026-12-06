@@ -66,6 +66,9 @@ function taberna() {
   if (abierta && !tabernaAntes) avisar('🍺 ¡La taberna está abierta!');
   tabernaAntes = abierta;
 }
+// La narración va plegada; se recuerda cuáles se abrieron para que cada actualización no las cierre
+const narracionAbierta = new Set();
+document.addEventListener('toggle', (ev) => { const k = ev.target.dataset?.leer; if (k !== undefined) (ev.target.open ? narracionAbierta.add(k) : narracionAbierta.delete(k)); }, true);
 function historia() {
   const v = estado?.vista;
   if (!v) return poner('jug-historia', `${invitacionTaberna()}<p class="jug-espera">${estado ? 'El máster todavía no ha iniciado la partida.' : 'Entrando en la taberna…'}</p>`);
@@ -77,7 +80,7 @@ function historia() {
     ${v.personajes?.length ? `<ul class="jug-bestias jug-personajes">${v.personajes.map(personajeJug).join('')}</ul>` : ''}
     ${roboJug(v.robo)}
     ${v.bestias.length ? `<ul class="jug-bestias">${v.bestias.map(bestia).join('')}</ul>` : ''}
-    ${v.narracion ? `<p class="jug-narracion">${esc(v.narracion)}</p>` : ''}
+    ${v.narracion ? `<details class="jug-leer"${narracionAbierta.has(v.narracion.slice(0, 60)) ? ' open' : ''} data-leer="${esc(v.narracion.slice(0, 60))}"><summary><i class="fa-solid fa-scroll"></i> Lo que ocurre <i class="jug-flecha fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p class="jug-narracion">${esc(v.narracion)}</p></details>` : ''}
     ${botonEnigma(v.enigma)}
     ${genteHtml(v.enTaberna)}
     ${decisionJug(v.pregunta, v.opciones)}
