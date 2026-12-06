@@ -202,7 +202,7 @@
       "trato": {
         "via": "Los dados",
         "tirada": false,
-        "descripcion": "Un héroe apuesta 1 moneda (máximo, una vez) y tira 1d20: 20 gana el triple; 11-19, el doble; 2-10 la pierde; 1, pierde todas sus monedas."
+        "descripcion": "Un héroe apuesta 1 moneda (máximo, una vez) y tira 1d20: 20 gana el triple; 15-19, el doble; 2-14 la pierde; 1, Fortunato le limpia todas sus monedas."
       },
       "ataques": [
         {
