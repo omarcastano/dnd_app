@@ -13,10 +13,16 @@ let datos = null; // se carga una vez
 const cargar = () => (datos ??= Promise.all([leerJson('../../pnj/pnj.json'), leerJson('../../enemigos/enemigos.json')]).then(([pnj, enemigos]) => ({
   d: { niveles: enemigos.niveles, reglas: pnj.reglas, pnj: pnj.pnj },
   // Los de siempre y, en algunos momentos, quien la narración sienta allí (`taberna_extra`: visita → ids)
-  presentesEn: (l) => [...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? [])].map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
+  // `taberna_si`: quien solo está si el grupo pasó por una escena (Fortunato, preso en un barril del capítulo I, hasta que lo liberan)
+  presentesEn: (l) => [...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? [])].filter((id) => cumple(pnj.taberna_si?.[id])).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
 })));
 
 const zonas = new Set();
+// ¿Pasó este grupo por la escena que pide? Se mira el recorrido guardado de ese capítulo
+const cumple = (c) => {
+  if (!c) return true;
+  try { return JSON.parse(guardado.leer(`taberna:mapas:${c.campana}:${c.capitulo}:aventura${delGrupo()}`))?.pasos?.some((p) => p.e === c.escena) ?? false; } catch { return false; }
+};
 const peleas = new Map(); // prefijo → lo que va pintando la ficha de combate
 let repetirVisita = false;
 

@@ -62,6 +62,9 @@
     "isolda-la-mesera",
     "fortunato-el-trilero"
   ],
+  "taberna_si": {
+    "fortunato-el-trilero": { "campana": "el-aliento-helado", "capitulo": 1, "escena": "prisionero.libre", "por_que": "Está atrapado en un barril en el capítulo I: solo aparece en la taberna si lo liberan" }
+  },
   "taberna_extra": {
     "el-aliento-helado:0": ["marena-la-viajera"],
     "el-aliento-helado:6": ["tormund"]
