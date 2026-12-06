@@ -17,14 +17,23 @@ Mientras se revisa el contenido, los audios se generan con la voz rápida de bor
 todos con la voz narradora (VoxCPM2) en su misma ruta y vacía la lista. Generar un audio con VoxCPM2 lo quita también de la lista.
 
 ## Estándar de voz
-El motor por defecto es **VoxCPM2** (`--motor voxcpm`), que **clona siempre la misma voz narradora**, para que todas las
-narraciones suenen igual. Su referencia está en `narracion/voz/`:
-- `narradora.wav` — audio de referencia (grabación propia de unos 24 s; la narradora anterior se guarda en `voz/anterior/`).
+La narradora es **VoxCPM2** clonando **siempre la misma voz**, servido por **nano-vllm en Docker** (`narracion/nano-vllm/docker-compose.yml`),
+que genera en lotes de 8 (en una RTX 4070 SUPER, unas 25 veces tiempo real). La referencia está en `narracion/voz/`:
+- `narradora.wav` — audio de referencia (grabación propia de unos 24 s).
 - `narradora.txt` — el texto exacto que dice ese audio.
 
-Para cambiar de narradora se sustituyen esos dos archivos (≈10-15 s de audio limpio y su transcripción) y se regeneran los audios.
-La primera ejecución descarga el modelo `openbmb/VoxCPM2` (varios GB, en la caché de Hugging Face) y necesita GPU NVIDIA.
-Regenerar con esta voz produce un clon de la narradora, casi idéntico pero no byte a byte.
+Para cambiar de voz se sustituyen esos dos archivos (audio limpio y su transcripción) y se regeneran los audios.
+`generar_audio.py` arranca el servidor, genera y lo apaga (libera la GPU). Si ya estaba encendido, lo deja encendido.
+Si un audio sale con una duración imposible para su texto, lo repite con otra semilla y, si sigue raro, avisa.
+La GPU debe estar libre (ComfyUI apagado): el servidor usa unos 10 GB.
+
+### Requisitos del equipo (una sola vez)
+1. Docker y tu usuario en el grupo `docker`: `sudo usermod -aG docker $USER` y volver a iniciar sesión.
+2. `nvidia-container-toolkit`, configurado con `sudo nvidia-ctk runtime configure --runtime=docker && sudo systemctl restart docker`
+   (instalación: documentación oficial de NVIDIA Container Toolkit).
+3. El primer arranque descarga la imagen (~4,7 GB comprimida) y el modelo (~4,7 GB, en `~/ia/voxcpm-docker/hf`).
+
+No hace falta compilar nada (ni CUDA Toolkit ni `flash-attn` en el equipo).
 
 El audio se guarda en `public/personajes/clases/<clase>/narraciones/<id>.mp3` y el script añade al JSON de la carta
 `"narracion": "narraciones/<id>.mp3"` (ruta relativa a la clase, justo tras `descripcion`). `app/datos.js` la resuelve y
@@ -38,4 +47,5 @@ Con `--motor edge` (edge-tts, sin GPU): `--acento` (es-CO, es-MX, es-ES), `--voz
 ## Dependencias
 Van **solo** en el `pyproject.toml` de la raíz del proyecto (gestionado con `uv`, entorno `.venv/`); no hay `requirements.txt`
 ni instalaciones globales. Las mismas dependencias sirven para las imágenes (ComfyUI) y las voces; ver "Dependencias de Python"
-en `CLAUDE.md`. Las voces habladas de PNJ y humanoides siguen usando Qwen3-TTS VoiceDesign.
+en `CLAUDE.md`. Las voces habladas de PNJ y humanoides siguen usando Qwen3-TTS VoiceDesign (grupo `voces`). La narradora no es una
+dependencia de Python: corre en Docker.

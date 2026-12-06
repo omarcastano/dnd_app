@@ -25,8 +25,8 @@ imagenes = [
   "PyOpenGL>=3.1.8", "comfy-angle",
   "numpy>=1.25.0", "transformers>=4.50.3", "tokenizers>=0.13.3", "safetensors>=0.4.2", "scipy", "Pillow>=10.1.0",
 ]
-# Voces expresivas open source (pruebas de narración). Chatterbox se descartó: exige torch 2.6 y choca con ComfyUI
-voces = ["qwen-tts", "voxcpm"]
+# Voces de PNJ y humanoides (Qwen3-TTS VoiceDesign). La narradora corre en Docker: narracion/nano-vllm/
+voces = ["qwen-tts"]
 # Pruebas visuales de la app (make probar): Playwright usa el Chrome del sistema
 pruebas = ["playwright"]
 

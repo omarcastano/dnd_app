@@ -1103,7 +1103,7 @@ Llegan desde: `aceite`, `almacen-registro-despues`, `emboscada`, `sushi-probado`
 Llegan desde: `aceite`, `almacen-registro-despues`, `barca-deshielo`, `barca-libre`
 
 **Narración** (leer en voz alta):
-> En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso, y de una dragona blanca que canta cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.
+> En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso con alas grises, un barco que respira y que gime cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.
 
 **Para el máster:** Ganan 1 comida. Pista para el capítulo II: el mástil del barco grande es el camino al acantilado. Primera mención de la nave de hueso y del Hechicero.
 
@@ -1322,7 +1322,7 @@ Llegan desde: `casa`, `mesa-tormund`
 Llegan desde: `aceite`, `almacen-registro-despues`, `barca-libre`, `emboscada`, `sushi-probado`, `sushi`
 
 **Narración** (leer en voz alta):
-> En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso, y de una dragona blanca que canta cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.
+> En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso con alas grises, un barco que respira y que gime cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.
 
 **Para el máster:** Ganan 1 comida. Pista para el capítulo II: el mástil del barco grande es el camino al acantilado. Primera mención de la nave de hueso y del Hechicero.
 

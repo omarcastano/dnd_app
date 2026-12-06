@@ -6,7 +6,7 @@
 
 **Objetivo:** Cruzar la nave de hueso de la popa a la proa, frustrar el conjuro del Hechicero Demoníaco y liberar a Velgrima de su cadena.
 
-**Cómo es el mapa:** La nave de hueso vista desde arriba, en pleno vuelo: la popa abajo, la proa arriba. A los lados se abren dos grandes alas de hueso y piel gris; fuera de la cubierta solo hay vacío. POPA (abajo): una cubierta lisa con barriles, sacos y una gran caja de tablas cruzadas (esquina derecha) pegados a la barandilla de hueso del fondo. Dos escaleras suben a la cubierta central, una a la izquierda y otra a la derecha de un tubo de hierro negro; en medio no se puede subir. CENTRO: un largo pasillo de tablas separadas va de abajo arriba; a cada costado hay una plataforma con dos ballestas grandes (una baja y otra alta) que apuntan hacia fuera, y entre las dos, un cofre. Arriba del pasillo, un segundo tubo negro sobre un armazón de madera (el cañón del enigma). PROA (arriba): dos escaleras, izquierda y derecha, separadas por una barandilla de hueso, suben a la cubierta de proa, con la gran calavera de hueso, tres bultos bajo ella, dos colmillos curvos a los lados y un hueso largo que sale hacia delante, por donde corre la cadena de la dragona. El cofre de proa está a la derecha de la calavera. El tubo negro de popa se alza entre las dos escaleras. En la gran articulación de huesos del ala derecha, a un paso de la borda, tenía su nido el Pajarón.
+**Cómo es el mapa:** La nave de hueso es la dragona Velgrima, con una cubierta de barco clavada sobre el lomo, vista desde arriba en pleno vuelo: la popa (hacia la cola) abajo, la proa (hacia la cabeza) arriba. A los lados se abren sus dos grandes alas de hueso y piel gris; fuera de la cubierta solo hay vacío. POPA (abajo): una cubierta lisa con barriles, sacos y una gran caja de tablas cruzadas (esquina derecha) pegados a la barandilla de hueso del fondo. Dos escaleras suben a la cubierta central, una a la izquierda y otra a la derecha de un tubo de hierro negro; en medio no se puede subir. CENTRO: un largo pasillo de tablas separadas va de abajo arriba; a cada costado hay una plataforma con dos ballestas grandes (una baja y otra alta) que apuntan hacia fuera, y entre las dos, un cofre. Arriba del pasillo, un segundo tubo negro sobre un armazón de madera (el cañón del enigma). PROA (arriba): dos escaleras, izquierda y derecha, separadas por una barandilla de hueso, suben a la cubierta de proa, con la gran calavera de hueso, tres bultos bajo ella, dos colmillos curvos a los lados y un hueso largo que sale hacia delante, por donde corre la cadena de la dragona. El cofre de proa está a la derecha de la calavera. El tubo negro de popa se alza entre las dos escaleras. En la gran articulación de huesos del ala derecha, a un paso de la borda, tenía su nido el Pajarón.
 
 **Escena inicial:** `llegada` · **Escenas:** 24 · **Combates:** 14 escenas de combate (cada camino pasa por 4)
 
@@ -23,13 +23,13 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 | `estruendo` | `canon-revienta` | El cañón reventó: arriba los esperan |
 | `proa` | `sube-izq`, `sube-izq-avisados`, `sube-der`, `sube-der-avisados` | — |
 | `libre` | `cadena-baculo`, `cadena-manos` | Velgrima está libre |
-| `escama` | `cadena-manos` | Llevan la escama blanca de Velgrima |
+| `escama` | `cadena-manos` | Llevan la escama gris de Velgrima |
 | `pista-cementerio` | `disparo`, `mirada` | El Hechicero huyó al cementerio de la colina |
 
 ## Personajes
 
 - **El Hechicero Demoníaco** (villano): El amo de la Hermandad del Hueso. En la proa de su nave sostiene el hechizo de la cadena y va llenando el orbe de su báculo con el aliento de la dragona. Aquí no se le combate: se queda peleando su Guerrero del Inframundo y él huye volando hacia el cementerio. *Cómo interpretarlo:* Pausado y cortés, como un maestro ante alumnos torpes; la voz le sale como del fondo de un pozo. «Llegáis a tiempo de verlo». *Qué sabe:* Nunca quiso a la dragona como montura: quería su aliento para abrir de par en par la puerta de su mundo.
-- **Velgrima** (víctima): La dragona blanca. Vuela delante de la nave, atada por una cadena de hielo azul. *Cómo interpretarlo:* No habla: rugidos, resoplidos de escarcha y un ojo enorme que lo entiende todo. *Qué sabe:* Nada que pueda contar.
+- **Velgrima** (víctima): La dragona de hueso y alas grises sobre la que va montada la cubierta: ella es la nave. La sujeta una cadena de hielo azul enroscada en el largo cuerno de su cabeza. *Cómo interpretarlo:* No habla: rugidos que hacen temblar las tablas, resoplidos de escarcha y dos luces azules en las cuencas de la calavera que lo entienden todo. *Qué sabe:* Nada que pueda contar.
 - **Las guardianas de popa** (Lamia Dorada o Dama de Cristal): Vigilan las dos escaleras de popa; el grupo se enfrenta solo a la de la escalera que elija. *Cómo interpretarlo:* La Lamia sisea y se burla; la Dama no dice nada, solo cruje. *Qué sabe:* Nada que cuente.
 - **La tripulación del centro** (Golem de Piedra y Pajarón Coloso): El montón de piedras que se pone en pie si alguien pisa el pasillo, y el ave que patrulla desde el cielo. *Cómo interpretarlo:* El golem avanza sin ruido de voz; el pajarón grazna hasta aturdir. *Qué sabe:* Nada que cuente.
 - **Los guardianes de proa** (Soldado Cañonero o Paquidermo Acorazado): Detrás de la pared de hielo, uno en cada escalera. *Cómo interpretarlo:* El soldado gruñe órdenes; el paquidermo barrita. *Qué sabe:* Nada que cuente.
@@ -275,7 +275,7 @@ flowchart TD
 Llegan desde: — (inicio)
 
 **Narración** (leer en voz alta):
-> Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. Habéis venido a soltar a Velgrima, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un siseo lento; en lo alto de la derecha destella algo como cristal. A vuestro alrededor hay sacos, varios barriles y una caja de tablas cruzadas en la esquina derecha. Nadie os ha visto. Todavía.
+> Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. A los lados no hay velas, sino dos alas enormes de hueso y piel gris que baten solas: la nave es Velgrima, la dragona, con una cubierta de tablas clavada sobre el lomo. Habéis venido a soltarla, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un siseo lento; en lo alto de la derecha destella algo como cristal. A vuestro alrededor hay sacos, varios barriles y una caja de tablas cruzadas en la esquina derecha. Nadie os ha visto. Todavía.
 
 **Para el máster:** Objetivo: llegar a la proa y liberar a Velgrima. Se sube por la escalera izquierda o por la derecha (una de las dos, con combate). En la popa hay cosas que registrar antes. Mientras no hagan ruido, el guardián de la escalera no los espera.
 
@@ -737,7 +737,7 @@ Llegan desde: `sube-der-avisados`, `sube-der`, `sube-izq-avisados`, `sube-izq`
 Llegan desde: `disparo`, `mirada`
 
 **Narración** (leer en voz alta):
-> Metéis el báculo caído entre dos eslabones de hielo y hacéis palanca todos a una. La madera cruje, la cadena cruje más. Con un estallido, el eslabón salta y el báculo se parte en dos. La cadena entera se desmorona en una lluvia de escarcha azul, desde la proa hasta el cuello de la dragona. Velgrima está libre. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua. La nave empieza a perder altura: lo que no saquéis antes de que toque tierra se quedará a bordo. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero.
+> Metéis el báculo caído entre dos eslabones de hielo y hacéis palanca todos a una. La madera cruje, la cadena cruje más. Con un estallido, el eslabón salta y el báculo se parte en dos. La cadena entera se desmorona en una lluvia de escarcha azul, desde el cuerno hasta la nuca de la dragona. Velgrima está libre. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua. Velgrima, agotada, empieza a perder altura: lo que no saquéis antes de que se pose se quedará en la cubierta. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -763,9 +763,9 @@ Llegan desde: `disparo`, `mirada`
 Llegan desde: `disparo`, `mirada`
 
 **Narración** (leer en voz alta):
-> Agarráis la cadena con las manos y tiráis todos a la vez. El hielo azul muerde la piel y sube por los brazos, pero no soltáis. Vuestro calor abre una grieta, y la grieta corre hasta el cuello de la dragona. La cadena revienta. Velgrima ruge, libre, y deja caer sobre vosotros una escama blanca, tibia como un pan recién hecho. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua. La nave empieza a perder altura: lo que no saquéis antes de que toque tierra se quedará a bordo. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero.
+> Agarráis la cadena con las manos y tiráis todos a la vez. El hielo azul muerde la piel y sube por los brazos, pero no soltáis. Vuestro calor abre una grieta, y la grieta corre hasta la nuca de la dragona. La cadena revienta. Velgrima ruge, libre, y de su nuca se desprende una escama gris, grande como un plato y tibia como un pan recién hecho. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua. Velgrima, agotada, empieza a perder altura: lo que no saquéis antes de que se pose se quedará en la cubierta. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero.
 
-**Para el máster:** Cada héroe que tire pierde 1 de vida por la quemadura del hielo. El grupo guarda la escama blanca de Velgrima (apuntadlo: sirve en la batalla final del capítulo V).
+**Para el máster:** Cada héroe que tire pierde 1 de vida por la quemadura del hielo. El grupo guarda la escama gris de Velgrima (apuntadlo: sirve en la batalla final del capítulo V).
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -809,7 +809,7 @@ Llegan desde: `brujo-cadena` (sigue), `brujo-frente` (sigue)
 Llegan desde: `huida`
 
 **Narración** (leer en voz alta):
-> Flechas, dagas, conjuros: todo vuela tras él. Casi nada llega. Un último proyectil le rasga la túnica antes de que se pierda entre las nubes, y algo cae rebotando en las tablas. Es una pluma de piedra blanca, tallada con mucho cuidado, del tamaño de un brazo: el trozo de un ala. En toda la costa solo hay una estatua con alas así, la que vigila la plaza del viejo cementerio de la colina. A vuestra espalda, la cadena de la dragona cruje, floja por primera vez: ya no la sostiene ningún hechizo, solo su propio hielo, que humea de frío y seguro que quema. Velgrima tuerce el cuello y os mira con un ojo enorme, esperando. A vuestros pies sigue el báculo abandonado, largo y recio.
+> Flechas, dagas, conjuros: todo vuela tras él. Casi nada llega. Un último proyectil le rasga la túnica antes de que se pierda entre las nubes, y algo cae rebotando en las tablas. Es una pluma de piedra blanca, tallada con mucho cuidado, del tamaño de un brazo: el trozo de un ala. En toda la costa solo hay una estatua con alas así, la que vigila la plaza del viejo cementerio de la colina. A vuestra espalda, la cadena de la dragona cruje, floja por primera vez: ya no la sostiene ningún hechizo, solo su propio hielo, que humea de frío y seguro que quema. En las cuencas de la gran calavera se encienden dos luces azules: Velgrima os mira, esperando. A vuestros pies sigue el báculo abandonado, largo y recio.
 
 **Pregunta:** ¿Cómo soltáis a Velgrima?
 
@@ -827,7 +827,7 @@ Llegan desde: `huida`
 Llegan desde: `huida`
 
 **Narración** (leer en voz alta):
-> Corréis por el hueso largo, agarrados a la cadena para no caer. El Hechicero vuela bajo las nubes hacia la costa, con el orbe brillando como una estrella azul. Le veis descender sobre una colina: hierba entre lápidas torcidas, dos caminos de piedra que se cruzan y, en el centro, una plaza redonda con una gran estatua de alas abiertas. Allí se posa. Es el viejo cementerio de la colina. A vuestra espalda, la cadena de la dragona cruje, floja por primera vez: ya no la sostiene ningún hechizo, solo su propio hielo, que humea de frío y seguro que quema. Velgrima tuerce el cuello y os mira con un ojo enorme, esperando. A vuestros pies sigue el báculo abandonado, largo y recio.
+> Corréis por el hueso largo, agarrados a la cadena para no caer. El Hechicero vuela bajo las nubes hacia la costa, con el orbe brillando como una estrella azul. Le veis descender sobre una colina: hierba entre lápidas torcidas, dos caminos de piedra que se cruzan y, en el centro, una plaza redonda con una gran estatua de alas abiertas. Allí se posa. Es el viejo cementerio de la colina. A vuestra espalda, la cadena de la dragona cruje, floja por primera vez: ya no la sostiene ningún hechizo, solo su propio hielo, que humea de frío y seguro que quema. En las cuencas de la gran calavera se encienden dos luces azules: Velgrima os mira, esperando. A vuestros pies sigue el báculo abandonado, largo y recio.
 
 **Pregunta:** ¿Cómo soltáis a Velgrima?
 
@@ -845,7 +845,7 @@ Llegan desde: `huida`
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> La nave sigue planeando, cada vez más bajo. Antes de que toque las copas de los pinos, una sombra blanca se coloca debajo y la sostiene: Velgrima os devuelve a la costa y os deja en la nieve, a la vista del humo de la taberna. Luego sube hacia las cumbres. El invierno no ha terminado: el Hechicero tiene el aliento de la dragona. Volvéis a la taberna a descansar, a comer y a comprar. El viejo cementerio de la colina os espera.
+> Velgrima sigue planeando, cada vez más bajo, pasa rozando las copas de los pinos y se posa con cuidado en la nieve de la costa, a la vista del humo de la taberna. Espera a que bajéis, se sacude hasta que las tablas de la Hermandad saltan en pedazos y sube, ligera, hacia las cumbres. El invierno no ha terminado: el Hechicero tiene el aliento de la dragona. Volvéis a la taberna a descansar, a comer y a comprar. El viejo cementerio de la colina os espera.
 
 **Para el máster:** Fin del capítulo IV. De vuelta en la taberna: descanso y compras. El capítulo V es la batalla final contra el Hechicero en el cementerio.
 
@@ -1304,7 +1304,7 @@ Aparece en: `cadena-baculo`, `cadena-manos` · Condición: si `libre` · Opción
 Aparece en: `esc-izq`, `esc-izq-avisados`, `esc-der`, `esc-der-avisados`, `golem`, `golem-ballesta` · Condición: salvo `proa` · Opción: «Una cadena cruje al otro lado de la borda izquierda de popa: vamos a asomarnos» (se lee: «Una cadena cruje al otro lado de la borda izquierda de popa: ir a asomarse.») · Posición: x 42.5 %, y 82 % · Empieza en `borda`
 
 #### `borda.borda` — La cadena azul
-> Os arrastráis hasta la barandilla de hueso y miráis hacia delante. Por encima de la proa asoma un ala pálida, tan grande que tapa medio cielo: es Velgrima, la dragona blanca. Una cadena de hielo azul baja de su cuello hasta el largo hueso que sale de la proa, y la nave entera va colgada de su vuelo. Allá arriba, en la proa, bajo una gran calavera de hueso, una figura de túnica larga alza un báculo con una luz roja. Lleva una máscara de calavera con cuernos y os da la espalda. A su lado monta guardia un guerrero enorme con casco de cuernos y escudo. El trozo de hielo del faro os quema a través de la manta. Para llegar hasta él habrá que subir y cruzar la nave entera.
+> Os arrastráis hasta la barandilla de hueso y miráis hacia delante. A vuestro lado sube y baja un ala de hueso y piel gris, tan grande que tapa medio cielo. Es de Velgrima, y las tablas que pisáis van clavadas sobre su lomo. Una cadena de hielo azul se enrosca en el largo cuerno que sale de la proa, más allá de su cabeza, y la mantiene sometida. Allá arriba, en la proa, bajo una gran calavera de hueso, una figura de túnica larga alza un báculo con una luz roja. Lleva una máscara de calavera con cuernos y os da la espalda. A su lado monta guardia un guerrero enorme con casco de cuernos y escudo. El trozo de hielo del faro os quema a través de la manta. Para llegar hasta él habrá que subir y cruzar la nave entera.
 
 **Para el máster:** Es el Hechicero Demoníaco, el amo de la Hermandad. No los ha visto, y hasta la proa no hay forma de alcanzarle.
 

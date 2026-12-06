@@ -1,7 +1,14 @@
 import argparse
 import asyncio
+import base64
+import contextlib
 import json
+import os
 import re
+import subprocess
+import time
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import edge_tts
@@ -98,10 +105,13 @@ def procesar(entrada, salida, efectos):
         archivo_salida.write(procesado)
 
 
-# Motor por defecto: VoxCPM2 clonando siempre la misma voz narradora (narracion/voz/narradora.wav + narradora.txt con su texto).
-# Así todas las narraciones suenan igual. Para cambiar de voz basta sustituir esos dos archivos.
+# Motor por defecto: VoxCPM2 servido por nano-vllm en Docker (narracion/nano-vllm/), clonando siempre la misma voz
+# narradora (narracion/voz/narradora.wav + narradora.txt con su texto). Para cambiar de voz basta sustituir esos dos archivos.
 VOZ_REF = Path(__file__).parent / "voz"
-MODELO_NARRADOR = "openbmb/VoxCPM2"
+COMPOSE = Path(__file__).parent / "nano-vllm" / "docker-compose.yml"
+SERVIDOR = "http://127.0.0.1:8090"
+LOTE = 8  # peticiones simultáneas; igual a NANOVLLM_SERVERPOOL_MAX_NUM_SEQS del compose
+INTENTOS = 3  # si un audio sale con una duración imposible para su texto, se repite con otra semilla
 
 
 def con_sonido(voz, sample_rate, ruta, hueco=0.4, fundido=1.2, db=-3.0):
@@ -119,13 +129,71 @@ def con_sonido(voz, sample_rate, ruta, hueco=0.4, fundido=1.2, db=-3.0):
     return np.concatenate([efecto, np.zeros(int(hueco * sample_rate), dtype="float32"), voz])
 
 
-def generar_narrador(cartas, carpeta_salida, base, al_terminar=None):
-    """Narra con la voz de referencia usando VoxCPM2. `cartas` puede traer su propia carpeta en `_carpeta`.
-    Carga el modelo una vez y genera los textos de uno en uno."""
-    import numpy as np
-    import torch  # pesado: solo se importa con este motor
-    from voxcpm import VoxCPM
+def pedir(ruta, cuerpo=None):
+    """Petición al servidor de voz. Devuelve (bytes, cabeceras)."""
+    datos = None if cuerpo is None else json.dumps(cuerpo).encode()
+    peticion = urllib.request.Request(SERVIDOR + ruta, datos, {"Content-Type": "application/json"})
+    with urllib.request.urlopen(peticion, timeout=600) as respuesta:
+        return respuesta.read(), respuesta.headers
 
+
+def servidor_listo():
+    try:
+        pedir("/ready")
+        return True
+    except OSError:
+        return False
+
+
+@contextlib.contextmanager
+def servidor_voz():
+    """Deja el servidor en marcha; si lo arrancó esta función, lo apaga al terminar (libera la GPU)."""
+    if servidor_listo():
+        yield
+        return
+    for carpeta in ("cache", "hf"):  # si las crea Docker quedan como root
+        (Path.home() / "ia" / "voxcpm-docker" / carpeta).mkdir(parents=True, exist_ok=True)
+    entorno = {**os.environ, "VOZ_UID": str(os.getuid()), "VOZ_GID": str(os.getgid())}
+    compose = ["docker", "compose", "-f", str(COMPOSE)]
+    print("Arrancando el servidor de voz (nano-vllm en Docker)…", flush=True)
+    try:
+        subprocess.run([*compose, "up", "-d"], env=entorno, check=True)
+        limite = time.time() + 900  # la primera vez descarga imagen y modelo
+        while not servidor_listo():
+            estado = subprocess.run([*compose, "ps", "-a", "--format", "{{.State}}"], env=entorno, capture_output=True, text=True).stdout
+            if "exited" in estado or time.time() > limite:
+                subprocess.run([*compose, "logs", "--tail", "30"], env=entorno)
+                raise SystemExit("El servidor de voz no arrancó. ¿La GPU está libre (ComfyUI apagado)? Ver el registro de arriba.")
+            time.sleep(3)
+        yield
+    finally:
+        subprocess.run([*compose, "down"], env=entorno)
+
+
+def sintetizar(texto, referencia):
+    """Audio (float32 mono) y frecuencia de un texto. Repite con otra semilla si la duración no cuadra con el texto."""
+    import numpy as np
+
+    minimo, maximo = len(texto) / 30, len(texto) / 6 + 5  # segundos razonables
+    mejor = None
+    for intento in range(INTENTOS):
+        datos, cabeceras = pedir("/generate", {"target_text": texto, "cfg_value": 2.0, "seed": 1234 + intento,
+                                               "response_format": "pcm", **referencia})
+        frecuencia = int(cabeceras["X-Audio-Sample-Rate"])
+        onda = np.frombuffer(datos, dtype="<i2").astype("float32") / 32768
+        segundos = len(onda) / frecuencia
+        desvio = max(minimo - segundos, segundos - maximo, 0)
+        if mejor is None or desvio < mejor[0]:
+            mejor = (desvio, onda, frecuencia)
+        if desvio == 0:
+            break
+    if mejor[0] or not len(mejor[1]):
+        print(f"OJO, duración rara (escúchalo): «{texto[:60]}…»", flush=True)
+    return mejor[1], mejor[2]
+
+
+def generar_narrador(cartas, carpeta_salida, base, al_terminar=None):
+    """Narra con la voz de referencia en lotes de LOTE. `cartas` puede traer su propia carpeta en `_carpeta`."""
     trabajos = []
     for carta in cartas:
         texto = texto_de(carta)
@@ -133,26 +201,42 @@ def generar_narrador(cartas, carpeta_salida, base, al_terminar=None):
             trabajos.append((carta, Path(carta.get("_carpeta", carpeta_salida)), texto))
     if not trabajos:
         return
-    modelo = VoxCPM.from_pretrained(MODELO_NARRADOR, load_denoiser=False, optimize=True)
-    sample_rate = modelo.tts_model.sample_rate
-    referencia = str(VOZ_REF / "narradora.wav")
-    transcripcion = (VOZ_REF / "narradora.txt").read_text(encoding="utf-8").strip()
-    for carta, carpeta, texto in trabajos:
-        torch.manual_seed(1234)
-        onda = modelo.generate(
-            text=texto, prompt_wav_path=referencia, prompt_text=transcripcion, reference_wav_path=referencia,
-            cfg_value=2.0, inference_timesteps=10,
-        )
-        carpeta.mkdir(parents=True, exist_ok=True)
-        ruta = carpeta / f"{carta['id']}.mp3"
-        voz = np.asarray(onda, dtype="float32").reshape(-1)
-        if carta.get("sonido"):  # ruta relativa a la carpeta del JSON
-            voz = con_sonido(voz, sample_rate, base / carta["sonido"])
-        with AudioFile(str(ruta), "w", sample_rate, 1, quality="128 kbps") as salida_audio:
-            salida_audio.write(voz.reshape(1, -1))
-        print(f"Generado: {ruta}", flush=True)
-        if al_terminar:
-            al_terminar([ruta])
+    with servidor_voz():
+        wav = base64.b64encode((VOZ_REF / "narradora.wav").read_bytes()).decode()
+        latentes = json.loads(pedir("/encode_latents", {"wav_base64": wav, "wav_format": "wav"})[0])["prompt_latents_base64"]
+        referencia = {
+            "prompt_latents_base64": latentes,
+            "prompt_text": (VOZ_REF / "narradora.txt").read_text(encoding="utf-8").strip(),
+            "ref_audio_latents_base64": latentes,
+        }
+
+        def narrar(trabajo):
+            carta, carpeta, texto = trabajo
+            voz, sample_rate = sintetizar(texto, referencia)
+            carpeta.mkdir(parents=True, exist_ok=True)
+            ruta = carpeta / f"{carta['id']}.mp3"
+            if carta.get("sonido"):  # ruta relativa a la carpeta del JSON
+                voz = con_sonido(voz, sample_rate, base / carta["sonido"])
+            temporal = ruta.with_name(f"{ruta.stem}.parcial.mp3")  # nunca deja un mp3 a medias en su sitio
+            with AudioFile(str(temporal), "w", sample_rate, 1, quality="128 kbps") as salida_audio:
+                salida_audio.write(voz.reshape(1, -1))
+            temporal.replace(ruta)
+            return ruta
+
+        fallos = 0
+        with ThreadPoolExecutor(LOTE) as hilos:
+            for futuro in as_completed([hilos.submit(narrar, t) for t in trabajos]):
+                try:
+                    ruta = futuro.result()
+                except Exception as error:  # los demás siguen; el fallido queda pendiente
+                    fallos += 1
+                    print(f"FALLÓ un audio: {error}", flush=True)
+                    continue
+                print(f"Generado: {ruta}", flush=True)
+                if al_terminar:  # en el hilo principal: la lista de pendientes no se pisa
+                    al_terminar([ruta])
+        if fallos:
+            raise SystemExit(f"{fallos} audios sin generar; vuelve a ejecutar el comando.")
 
 
 async def generar(cartas, voz, estilo, carpeta_salida):
