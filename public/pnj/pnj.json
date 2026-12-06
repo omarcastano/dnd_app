@@ -3,7 +3,7 @@
     "niveles": "Vida, daño, botín y robo del Pícaro salen de la tabla `niveles` de ../enemigos/enemigos.json: un PNJ de nivel N pelea como una bestia de nivel N.",
     "d20": "Si pelea, el PNJ tira un d20 en su turno como las bestias: 1-4 falla; 5-15 golpe básico; 16+ golpe fuerte. Su golpe fuerte no tiene habilidad: lo especial es su reacción.",
     "reaccion": "Una vez por combate, cuando ocurre lo que dice su reacción (algo que hace el grupo), el PNJ reacciona al momento, fuera de su turno.",
-    "trato": "Antes o durante el combate un jugador puede intentar el trato de la carta. Si pide tirada, tira un d20 y lo consigue con la cifra de su nivel o más; si no (contar un chiste, invitarle a una ronda…), decide el máster según lo bien que lo haga el grupo. Si falla, ese PNJ no acepta más tratos en este encuentro. El trato da algo concreto (comida, bebida, un descuento, dejar de pelear), nunca rumores ni secretos.",
+    "trato": "Un jugador puede intentar el trato de la carta cuando haya ocasión (también en plena pelea). Si pide tirada, tira un d20 y lo consigue con la cifra de su nivel o más; si no (contar un chiste, invitarle a una ronda…), decide el máster según lo bien que lo haga el grupo. Si falla, ese PNJ no acepta más tratos en este encuentro. El trato da algo concreto (comida, bebida, un descuento, una ventaja para el siguiente combate), nunca rumores ni secretos.",
     "trato_cd": {
       "1": 10,
       "2": 11,
@@ -63,11 +63,20 @@
     "fortunato-el-trilero"
   ],
   "taberna_si": {
-    "fortunato-el-trilero": { "campana": "el-aliento-helado", "capitulo": 1, "escena": "prisionero.libre", "por_que": "Está atrapado en un barril en el capítulo I: solo aparece en la taberna si lo liberan" }
+    "fortunato-el-trilero": {
+      "campana": "el-aliento-helado",
+      "capitulo": 1,
+      "escena": "prisionero.libre",
+      "por_que": "Está atrapado en un barril en el capítulo I: solo aparece en la taberna si lo liberan"
+    }
   },
   "taberna_extra": {
-    "el-aliento-helado:0": ["marena-la-viajera"],
-    "el-aliento-helado:6": ["tormund"]
+    "el-aliento-helado:0": [
+      "marena-la-viajera"
+    ],
+    "el-aliento-helado:6": [
+      "tormund"
+    ]
   },
   "pnj": [
     {
@@ -85,7 +94,7 @@
       },
       "trato": {
         "via": "Persuasión o 2 monedas",
-        "descripcion": "Si se le convence o se le paga una ronda, deja de pelear y saca vino de la casa: cada jugador recupera 1 de vida."
+        "descripcion": "Se le paga una ronda (2 monedas) o se le convence: saca el vino especiado de la casa y cada jugador recupera 2 de vida."
       },
       "ataques": [
         {
@@ -120,7 +129,7 @@
       },
       "trato": {
         "via": "Persuasión: alabar su pan",
-        "descripcion": "Si se le gana el orgullo, baja el rodillo y sirve pan caliente recién salido del horno: cada jugador recupera 1 de vida."
+        "descripcion": "Si se le gana el orgullo, sirve pan caliente recién horneado: cada jugador recupera 1 de vida y el grupo se lleva una hogaza para el camino (1 comida que cura 2)."
       },
       "ataques": [
         {
@@ -156,7 +165,7 @@
       "trato": {
         "via": "Contarle un chiste",
         "tirada": false,
-        "descripcion": "Si el chiste la hace reír (decide el máster), deja de pelear y trae de la cocina un cuenco de estofado: el grupo gana 1 comida que cura 2."
+        "descripcion": "Si el chiste la hace reír (decide el máster), trae de la cocina un cuenco de estofado: el grupo gana 1 comida que cura 3."
       },
       "ataques": [
         {
@@ -192,7 +201,7 @@
       "trato": {
         "via": "Los dados",
         "tirada": false,
-        "descripcion": "Un héroe apuesta 1 moneda (máximo, una vez) y tira 1d20: 20 gana el triple; 11-19, el doble; 2-10 la pierde; 1, todas sus monedas. Si gana, no pelea."
+        "descripcion": "Un héroe apuesta 1 moneda (máximo, una vez) y tira 1d20: 20 gana el triple; 11-19, el doble; 2-10 la pierde; 1, pierde todas sus monedas."
       },
       "ataques": [
         {
@@ -232,7 +241,7 @@
       },
       "trato": {
         "via": "Reto de beber",
-        "descripcion": "Un jugador le aguanta jarra a jarra. Si gana, deja de pelear y le regala su cantimplora de cerveza: 1 bebida que cura 3."
+        "descripcion": "Un jugador le aguanta jarra a jarra. Si gana, ella le regala su cantimplora de cerveza enana: 1 bebida que cura 3, y quien bebió suma +1 a su primera tirada del próximo combate."
       },
       "ataques": [
         {
@@ -268,7 +277,7 @@
       "trato": {
         "via": "Cantar con ella",
         "tirada": false,
-        "descripcion": "Si un jugador canta el estribillo con ella (decide el máster), deja de pelear: cada jugador tiene +1 en su primera tirada del próximo combate."
+        "descripcion": "Si un jugador canta el estribillo con ella (decide el máster), toca para el grupo su canción de camino: cada jugador tiene +1 en su primera tirada del próximo combate."
       },
       "ataques": [
         {
@@ -304,7 +313,7 @@
       "trato": {
         "via": "Recitarle unos versos",
         "tirada": false,
-        "descripcion": "Si un jugador le recita una rima inventada que le guste (decide el máster), deja de pelear: cada jugador recupera 1 de vida."
+        "descripcion": "Si un jugador le recita una rima inventada que le guste (decide el máster), le dedica una balada que cura: cada jugador recupera 2 de vida."
       },
       "ataques": [
         {
@@ -339,7 +348,7 @@
       },
       "trato": {
         "via": "Destreza: atar un nudo",
-        "descripcion": "Si el nudo aguanta, deja de pelear y regala su anzuelo de la suerte: quien lo lleve repite una tirada, una sola vez."
+        "descripcion": "Si el nudo aguanta, le regala su anzuelo de la suerte: quien lo lleve repite una tirada, una sola vez."
       },
       "ataques": [
         {
@@ -375,7 +384,7 @@
       "trato": {
         "via": "Acertar su adivinanza",
         "tirada": false,
-        "descripcion": "Si el grupo acierta a la primera la adivinanza del máster, deja de pelear y regala su queso: 1 comida que cura 3."
+        "descripcion": "Si el grupo acierta a la primera la adivinanza del máster, el trol le deja pasar sin pagar peaje y le regala su queso: 1 comida que cura 3."
       },
       "ataques": [
         {
@@ -410,7 +419,7 @@
       },
       "trato": {
         "via": "Acrobacias: bailar a su son",
-        "descripcion": "Si el jugador baila sin perder el paso, deja de pelear y regala pan de viaje: 1 comida que cura 2."
+        "descripcion": "Si el jugador baila sin perder el paso, el flautista le regala pan de viaje (1 comida que cura 2) y toca una melodía animada: cada jugador recupera 1 de vida."
       },
       "ataques": [
         {
@@ -445,7 +454,7 @@
       },
       "trato": {
         "via": "Medicina: calmar su susto",
-        "descripcion": "Si se le calma, se rinde y regala su cuchillo: quien lo lleve hace +1 de daño en su primer ataque del próximo combate."
+        "descripcion": "Si se le calma, le regala su cuchillo: quien lo lleve hace +1 de daño en su primer ataque del próximo combate."
       },
       "ataques": [
         {
@@ -486,7 +495,7 @@
       "trato": {
         "via": "Trueque: darle 1 comida",
         "tirada": false,
-        "descripcion": "Si se le da 1 comida, deja de pelear y regala su brújula: su dueño suma +2 a la iniciativa del próximo combate."
+        "descripcion": "Si se le da 1 comida, le regala su brújula: su dueño suma +2 a la iniciativa del próximo combate."
       },
       "ataques": [
         {
@@ -522,7 +531,7 @@
       "trato": {
         "via": "Adivinar la mano",
         "tirada": false,
-        "descripcion": "Un jugador elige mano (el máster decide en secreto). Si acierta, deja de pelear y le da una manzana: comida que cura 2."
+        "descripcion": "Un jugador elige mano (el máster decide en secreto). Si acierta, la niña le da su manzana más grande: 1 comida que cura 3."
       },
       "ataques": [
         {
@@ -562,7 +571,7 @@
       },
       "trato": {
         "via": "Engaño: fingirse enfermo",
-        "descripcion": "Si se lo cree, deja de pelear y receta un tónico: 1 bebida que cura 2 y quita veneno o miedo."
+        "descripcion": "Si se lo cree, le receta un tónico: 1 bebida que cura 2 y quita veneno o miedo."
       },
       "ataques": [
         {
@@ -597,7 +606,7 @@
       },
       "trato": {
         "via": "Intimidación",
-        "descripcion": "Si se asusta, deja de pelear y hace precio de amigo: 1 moneda menos en la siguiente compra al tabernero."
+        "descripcion": "Si se asusta, le hace precio de amigo: las 2 siguientes compras al tabernero cuestan 1 moneda menos cada una."
       },
       "ataques": [
         {
@@ -638,7 +647,7 @@
       },
       "trato": {
         "via": "Aguantar su guindilla",
-        "descripcion": "Si aguanta sin llorar, deja de pelear y llena la fiambrera: 1 guiso que cura 4."
+        "descripcion": "Si aguanta sin llorar, le llena la fiambrera: 1 guiso que cura 4."
       },
       "ataques": [
         {
@@ -673,7 +682,7 @@
       },
       "trato": {
         "via": "Inteligencia: completar su mapa",
-        "descripcion": "Si le ayudan con el mapa, deja de pelear y saca de su mochila 1 dado de la tienda."
+        "descripcion": "Si le ayudan a completar el mapa, le paga con 1 dado d4 de la tienda a elección del grupo (ataque, destreza o sanación)."
       },
       "ataques": [
         {
@@ -748,7 +757,7 @@
       },
       "trato": {
         "via": "Atletismo: darle al fuelle",
-        "descripcion": "Si aguanta el fuelle, deja de pelear y afila un arma: +1 de daño en todo el próximo combate."
+        "descripcion": "Si aguanta el fuelle, le afila un arma: +1 de daño en todo el próximo combate."
       },
       "ataques": [
         {
@@ -820,7 +829,7 @@
       "trato": {
         "via": "Echarle un pulso de verdad",
         "tirada": false,
-        "descripcion": "Si un jugador le gana el pulso al máster, deja de pelear y le enseña a encajar: −2 al primer golpe recibido."
+        "descripcion": "Si un jugador le gana el pulso al máster, le enseña a encajar: −2 al primer golpe recibido."
       },
       "ataques": [
         {
@@ -855,7 +864,7 @@
       },
       "trato": {
         "via": "Arcanos: leer su runa",
-        "descripcion": "Si la lee bien, deja de pelear y encanta una armadura: reduce 1 más en el próximo combate."
+        "descripcion": "Si la lee bien, le encanta una armadura: reduce 1 más en el próximo combate."
       },
       "ataques": [
         {
@@ -962,7 +971,7 @@
       },
       "trato": {
         "via": "Percepción: hallar su ron escondido",
-        "descripcion": "Si lo encuentra, deja de pelear, brinda y le paga 2 monedas de oro pirata."
+        "descripcion": "Si lo encuentra, brinda con él y le paga 3 monedas de oro pirata."
       },
       "ataques": [
         {
@@ -997,7 +1006,7 @@
       },
       "trato": {
         "via": "Etiqueta: saludo regio",
-        "descripcion": "Si lo hace bien, deja de pelear y regala su broche: su dueño no sufre miedo en el próximo combate."
+        "descripcion": "Si lo hace bien, le regala su broche: su dueño no sufre miedo en el próximo combate."
       },
       "ataques": [
         {
@@ -1068,7 +1077,7 @@
       },
       "trato": {
         "via": "Perspicacia: leer su mirada",
-        "descripcion": "Si acierta, deja de pelear y le da una daga envenenada: +2 al primer golpe del próximo combate."
+        "descripcion": "Si acierta, le da una daga envenenada: +2 al primer golpe del próximo combate."
       },
       "ataques": [
         {
@@ -1103,7 +1112,7 @@
       },
       "trato": {
         "via": "Constitución: aguantar su golpe",
-        "descripcion": "Si aguanta, deja de pelear y le da su cinto: si cae a 0 en el próximo combate, queda con 1 de vida."
+        "descripcion": "Si aguanta, le da su cinto: si cae a 0 en el próximo combate, queda con 1 de vida."
       },
       "ataques": [
         {
@@ -1210,7 +1219,7 @@
       },
       "trato": {
         "via": "Sabiduría: leer sus runas",
-        "descripcion": "Si las lee bien, deja de pelear y bendice al grupo: cada jugador recupera 2 de vida."
+        "descripcion": "Si las lee bien, bendice al grupo: cada jugador recupera 4 de vida."
       },
       "ataques": [
         {

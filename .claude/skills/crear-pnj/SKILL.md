@@ -21,7 +21,7 @@ Esta skill es hermana de `crear-enemigo`: **léela para todo lo que aquí se rem
      - **Con tirada** (por defecto): `via` = Persuasión, Soborno, Intimidación, Engaño, Halagar su oficio («Persuasión: alabar su pan»)… Un jugador tira un d20 y lo logra con la cifra de su nivel o más (`reglas.trato_cd`: N1 10, N2 11, N3 12, N4 13, N5 14, N6 16, N7 18; la carta la pinta sola, **no la escribas en el texto**). Si además hay que pagar, el precio va en `via` («Persuasión o 2 monedas»). Esta mecánica gusta: mantenla.
      - **Sin tirada** (`"tirada": false`): algo que **hacen de verdad los jugadores en la mesa** y juzga el máster: contar un chiste que le haga reír, cantarle una canción, invitarle a una ronda, darle una comida de su inventario, ganarle un pulso o una partida de dados, recitarle un brindis, traerle algo concreto. La carta no muestra d20 y `descripcion` dice qué hay que hacer y qué da.
      - Si falla, ya no acepta más tratos en ese encuentro.
-     - **Qué da (regla del usuario)**: **algo concreto y de su oficio**, nunca rumores, «lo que oyó anoche», información secreta ni pistas ambiguas. Ejemplos: el tabernero invita a una cerveza o sirve pan caliente (cada jugador recupera 1 de vida), el panadero regala una hogaza (1 comida de la tienda que cura 2), el herrero afila un arma (+1 de daño en el siguiente combate), el mercader hace descuento (1 moneda menos en la siguiente compra), el guardia deja pasar y deja de pelear. Premios pequeños: no rompas la economía de monedas ni la vida (como mucho 1 de vida por jugador o 1 objeto barato).
+     - **Qué da (regla del usuario)**: **algo concreto y de su oficio**, nunca rumores, «lo que oyó anoche», información secreta ni pistas ambiguas. Ejemplos: el tabernero invita a una cerveza o sirve pan caliente (cada jugador recupera 1 de vida), el panadero regala una hogaza (1 comida de la tienda que cura 2), el herrero afila un arma (+1 de daño en el siguiente combate), el mercader hace descuento (1 moneda menos en la siguiente compra), el guardia les escolta y para el primer golpe del próximo combate. Premios con peso para su nivel (nada flojo) pero sin romper la economía de monedas: hasta 2 de vida por jugador en niveles bajos, más en los altos, o 1 objeto útil.
 - **El panel de combate es idéntico al de las bestias (regla del usuario)**: jugadores, vida, reiniciar, botín y robo. **Nada propio del PNJ en el panel**: ni avisos de moral/«Duda»/rendición, ni lo que dice, ni botones extra. Lo que pasa con el trato o si se rinde lo gestiona el máster con lo que pone el dorso de la carta. Si se te ocurre otra mecánica, va en el dorso, no en el panel, y pregunta antes.
 - Botín al llegar a 0 y robo del Pícaro: igual que las bestias (sec. 1b y 1c de `crear-enemigo`). Pon siempre `robo.texto` (dónde lo lleva: «Del delantal le cuelga la bolsa con la recaudación del día») y ajusta `robo.objetos` si tiene sentido (un mendigo lleva poco; un mercader, el del nivel o más).
 - N6-N7: igual que en `crear-enemigo`, avisa de que son cifras de jefe antes de crear uno.
@@ -66,7 +66,7 @@ El usuario dicta; **nunca esperes ni pidas una foto** (regla del usuario: las fo
   "saludo": "¡Bienvenidos a mi taberna! ¿Una jarra? ¿Pan caliente? Aquí se paga antes de beber, y quien no compra, a la calle.",
   "ultimas_palabras": "¡Mi jarra… mi taberna… quién servirá mañana!",
   "reaccion": { "nombre": "¡Aquí no se pelea!", "descripcion": "La primera vez que un jugador falla un ataque contra ella, le estampa la jarra: ese jugador recibe 2 de daño que la armadura no reduce." },
-  "trato": { "via": "Persuasión o 3 monedas", "descripcion": "Si se la convence (o se le paga la cuenta), deja de pelear e invita a una jarra: cada jugador recupera 1 de vida." },
+  "trato": { "via": "Persuasión o 3 monedas", "descripcion": "Si se la convence (o se le paga la cuenta), invita a una jarra: cada jugador recupera 2 de vida." },
   "ataques": [
     { "golpe": "basico", "nombre": "Jarrazo", "subtitulo": "Ataque básico" },
     { "golpe": "fuerte", "nombre": "Cucharón al rojo", "subtitulo": "Ataque fuerte" }
@@ -75,7 +75,7 @@ El usuario dicta; **nunca esperes ni pidas una foto** (regla del usuario: las fo
   "sonido": "sonidos/berta-la-tabernera-voz.wav", "sonido_muerte": "sonidos/berta-la-tabernera-muerte.mp3"
 }
 ```
-Trato sin tirada: `"trato": { "via": "Contarle un chiste", "tirada": false, "descripcion": "Si el chiste la hace reír (decide el máster), suelta la jarra y regala una tarta de la cocina (cura 2)." }`.
+Trato sin tirada: `"trato": { "via": "Contarle un chiste", "tirada": false, "descripcion": "Si el chiste la hace reír (decide el máster), trae una tarta de la cocina (cura 2)." }`.
 No escribas `narracion` a mano. Valida: `python3 -c "import json;json.load(open('public/pnj/pnj.json'))"`. Las reglas generales (`reglas` del JSON: d20, reacción, trato, `trato_cd`) se tocan solo si el usuario lo pide.
 
 ## 4. Voz y narración
@@ -97,6 +97,8 @@ Por cada PNJ: nombre, oficio, nivel con su vida (4/5/6) y daño (de `mostrar_tab
 ## Dónde vive el código (por si hay que tocarlo)
 - `public/pnj/pnj.js` (carta) + `public/tienda/partes/pnj.html` + `tienda/js/secciones/pnj.js` (registro en `main.js`).
 - Motor común con el Bestiario: `public/personajes/app/combate.js` (lista, vida 4/5/6, botín, robo). Estilos: `tienda/css/bestiario.css` acotado a `:where(#tab-bestiario, #tab-pnj)`; lo propio de PNJ lleva prefijo `pnj-`.
+
+**El trato nunca dice «deja de pelear» ni «se rinde»** (regla del usuario): es un intercambio con sentido para ese personaje (el prestamista presta, el trilero apuesta, la herrera afila un arma…), no el final de una pelea, y su recompensa es concreta y de peso para su nivel (nada flojo: comida que cura, una bebida, un dado, +1 de daño o de tirada en el próximo combate…). **Si cambias un trato, hay que regenerar la narración del PNJ**: la carta lee descripción, reacción y trato (`make audio ARGS="public/pnj/pnj.json --id <id>"`).
 
 ## Audio de robo (obligatorio)
 A todos los PNJ se les puede robar. Genera la opción hablada del nuevo: añade `{"id": "robar-<id>", "descripcion": "Intentar robarle a <nombre>."}` a `narracion/pendiente-robo.json` y corre `make audio-borrador ARGS="narracion/pendiente-robo.json --salida public/pnj/narraciones/robo"` (con `--id robar-<id>` para solo ese). Si el PNJ roba menos o más que su nivel, no hace falta nada: el botín sale de `reglas.robo_objetos`.
