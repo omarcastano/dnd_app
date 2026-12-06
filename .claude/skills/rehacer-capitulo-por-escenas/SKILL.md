@@ -104,7 +104,7 @@ Después:
 
   Código: `montarMesa` en `mapas.js`, que usa `montarFicha` de `personajes/app/combate.js` y `cartaEnemigo` de `enemigos/carta.js` (el mismo motor y la misma carta que el Bestiario). No hay que tocarlo al rehacer un capítulo; compruébalo en el paso 9: `recorrer.py` imprime «mesa de combate: […]» en cada combate.
 - Nivel de las bestias según el mapa: Mapa 1 = 1-2, Mapa 2 = 2-3, Mapa 3 = 3-4, Mapa 4 = 4-5. Reutiliza las bestias que ya tenía el capítulo en `pasos[].combate` siempre que cuadren.
-- **Capítulo IV:** después de los 4 combates va el **jefe final**: el villano de la campaña (`villano.bestia`; la Hidra Quíntuple, de nivel 7, en «La Guarida de la Hidra»). El formato por escenas **todavía no tiene jefe**, así que hay que añadirlo en el código:
+- **Capítulo IV:** después de los 4 combates va el **jefe final**: el villano de la campaña (`villano.bestia`). El formato por escenas **todavía no tiene jefe**, así que hay que añadirlo en el código:
   - marcar `"jefe": true` dentro del `combate` de la escena;
   - en `mapas.js`, que el contador `combatesHechos(...)/4` no cuente al jefe y muestre una corona cuando el jefe esté vencido;
   - que el icono y el tipo de la escena sean `jefe` (como `tipoPaso`);
