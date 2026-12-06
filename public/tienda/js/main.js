@@ -3,7 +3,7 @@ import { initAmbiente } from "./nucleo/ambiente.js";
 import { initNavegacion } from "./nucleo/navegacion.js?v=6";
 import { initTienda } from "./secciones/tienda.js";
 import { initCofres } from "./secciones/cofres.js?v=2";
-import { initAdmin } from "./secciones/admin.js?v=4";
+import { initAdmin } from "./secciones/admin.js?v=5";
 import { initHeroes } from "./secciones/heroes.js?v=8";
 import { initBestiario } from "./secciones/bestiario.js?v=7";
 import { initPnj } from "./secciones/pnj.js?v=5";
