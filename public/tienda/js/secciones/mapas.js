@@ -7,7 +7,7 @@ import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnig
 import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=5';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=4';
 import { atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=2';
-import { montarTaberna, olvidarVisita } from '../../../personajes/app/taberna-pnj.js?v=5';
+import { montarTaberna, olvidarVisita } from '../../../personajes/app/taberna-pnj.js?v=6';
 import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
@@ -19,7 +19,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=88';
+const V = '?v=89';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -464,6 +464,8 @@ export async function initMapas() {
   // ----- Aventura -----
   // Cada grupo de la mesa en vivo lleva su propio avance (el principal, y sin mesa, usa las claves de siempre)
   const delGrupo = () => (hayMaster() && grupoActivo() !== PRINCIPAL ? `@${grupoActivo()}` : '');
+  const claveTaberna = () => `${claveAventura()}:taberna`;
+  const enTabernaCap = () => campana !== null && pagina > 0 && pagina < ultima(campanas[campana]) && leerGuardado(claveTaberna()) === true;
   const claveAventura = () => `taberna:mapas:${campanas[campana]?.id ?? campana}:${pagina}:aventura${delGrupo()}`;
   const estadoAventura = (e) => {
     const g = leerGuardado(claveAventura());
@@ -654,7 +656,7 @@ export async function initMapas() {
       enigma: !antesDelCombate && s.enigma ? enigmaJugadores(s.enigma) : null,
       fin: Boolean(s.fin),
       // La Taberna de los jugadores se abre sola al acabar el capítulo
-      taberna: Boolean(s.fin) && !antesDelCombate,
+      taberna: false, // la taberna de los jugadores se abre en su propia página del libro, no en el mapa
       visita: visitaDe(),
       botin: e.eventos ? { monedas: botin.monedas, meta: MONEDAS_EVENTOS[pagina - 1], cofres: botin.cofres.size, total: e.cofres.length } : null,
     };
@@ -662,6 +664,7 @@ export async function initMapas() {
   // Prólogo y epílogo: los jugadores ven el texto que se lee en voz alta (nada de villano ni ruta)
   const paginaSuelta = () => {
     const c = campanas[campana];
+    if (c && enTabernaCap()) return { campana: c, titulo: 'La taberna', texto: resumenTaberna() };
     if (!c || (pagina !== 0 && pagina !== ultima(c))) return null;
     return { campana: c, titulo: pagina === 0 ? 'Prólogo' : 'Epílogo', texto: pagina === 0 ? c.introduccion : c.epilogo };
   };
@@ -779,20 +782,18 @@ export async function initMapas() {
         </div>`;
     } else {
       const decision = s.fin && e.solo_jefe
-        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-flag-checkered"></i> <b>Fin de la campaña.</b></p>${HUECO_TABERNA}
+        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-flag-checkered"></i> <b>Fin de la campaña.</b></p>
             <button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al epílogo</button></div>`
         : s.fin && e.eventos
         ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> en este mapa habéis sacado <b>${botin.monedas}</b> monedas de eventos y <b>${botin.cofres.size} de ${e.cofres.length}</b> cofres. Aquí no se regala nada: lo que no encontrasteis se queda atrás. Los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
-            ${HUECO_TABERNA}
-            ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>` : ''}</div>`
+            ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-av-taberna><i class="fa-solid fa-beer-mug-empty"></i> Ir a la taberna</button>` : ''}</div>`
         : s.vuelve
         ? (robo ? decisionRobo(robo) : botonVolver)
         : robo?.reg && robo.reg.estado !== 'logrado' // tirando o pillados: nada más hasta resolverlo
         ? roboHtml(datosRobo, robo.q, robo.reg, () => botonPeleaFin)
         : s.fin
         ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> el equipo recibe ${MONEDAS_EVENTOS[pagina - 1] ?? 0} monedas de eventos (al que menos tiene), ${cofresDelMapa(e) ? 'abre los cofres del mapa que le queden sin abrir' : 'abre los 4 cofres'}, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
-            ${HUECO_TABERNA}
-            ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>` : ''}</div>`
+            ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-av-taberna><i class="fa-solid fa-beer-mug-empty"></i> Ir a la taberna</button>` : ''}</div>`
         : s.sigue
           ? `<button type="button" class="aventura-ganado" data-av-sigue>${e.escenas[s.sigue]?.combate ? '<i class="fa-solid fa-khanda"></i> ¡Al combate!' : '<i class="fa-solid fa-arrow-right"></i> Continuar'}</button>`
           : `${robo?.reg ? roboHtml(datosRobo, robo.q, robo.reg, () => '') : ''}
@@ -857,7 +858,9 @@ export async function initMapas() {
     }).join('')}</ol></details>`;
 
   // Cada momento del libro es su propia visita a la taberna
-  const visitaDe = () => `${campanas[campana]?.id ?? campana}:${pagina}`;
+  // La taberna de después de cada capítulo es su propia página (sin mapa ni escenas): cada una es una visita aparte
+  const baseVisita = () => `${campanas[campana]?.id ?? campana}:${pagina}`;
+  const visitaDe = () => `${baseVisita()}${enTabernaCap() ? ':taberna' : ''}`;
   const abrirTaberna = () => { const hueco = zonaLibro.querySelector('[data-taberna-pnj]'); if (hueco) montarTaberna(hueco, visitaDe()); };
 
   let direccion = 'adelante';
@@ -918,7 +921,7 @@ export async function initMapas() {
       if (i === st.pasos.length - 1) return true;
       st.pasos = st.pasos.slice(0, i + 1); st.pasos.at(-1).o = null; st.fase = e.escenas[st.pasos.at(-1).e].combate ? 1 : 0;
       direccion = 'atras';
-    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidar(claveRobos()); olvidarMesa(); olvidarVisita(visitaDe()); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
+    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidar(claveRobos()); olvidar(claveTaberna()); olvidarMesa(); olvidarVisita(baseVisita()); olvidarVisita(`${baseVisita()}:taberna`); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
     else return false;
     guardarAventura(st);
     dibujarAventura();
@@ -949,6 +952,19 @@ export async function initMapas() {
       <img src="${img(e.mapa)}" alt="" loading="lazy"><span><small>${c.final ? 'Gran final' : `Capítulo ${ROMANOS[i]}`} · ${esc(mapaDe[e.mapa]?.nombre)}</small><b>${esc(e.titulo)}</b>
       ${c.final ? '<span class="nivel nivel-7">Nivel 7</span>' : e.solo_jefe ? `<span class="nivel nivel-${NIVEL_BESTIA[c.villano?.bestia] ?? 6}">Batalla final</span>` : `<span class="nivel nivel-${i + 1}">Nivel ${i + 1}–${i + 2}</span>`}</span></button></li>`).join('')}</ol></section>`;
 
+  const resumenTaberna = () => {
+    const e = escenarioActual();
+    if (!e?.escenas) return '';
+    const b = botinMapa(e, estadoAventura(e));
+    return e.eventos
+      ? `De vuelta en la taberna. En este mapa habéis sacado ${b.monedas} monedas de eventos y ${b.cofres.size} de ${e.cofres.length} cofres. Aquí no se regala nada. Los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.`
+      : 'De vuelta en la taberna. Los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.';
+  };
+  const paginaTaberna = (c, i) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina"><i class="fa-solid fa-beer-mug-empty"></i> La taberna</h3>
+    <p class="capitulo-num">Después del capítulo ${ROMANOS[i]} · ${esc(c.escenarios[i].titulo)}</p><div data-en-vivo>${paginaEnVivo()}</div>
+    <p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> ${esc(resumenTaberna())}</p>${HUECO_TABERNA}
+    <div class="aventura-fin"><button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>
+      <button type="button" class="aventura-boton" data-av-sin-taberna><i class="fa-solid fa-arrow-left"></i> Volver al capítulo</button></div></section>`;
   const epilogo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Epílogo</h3><div data-en-vivo>${paginaEnVivo()}</div>${lectura(c.epilogo, c.audio_epilogo)}${HUECO_TABERNA}</section>`;
 
   const etiquetaPagina = (c, i) => (i === 0 ? 'Prólogo' : i === ultima(c) ? 'Epílogo' : c.final ? 'Gran final' : `Capítulo ${ROMANOS[i - 1]}`);
@@ -956,7 +972,7 @@ export async function initMapas() {
   function dibujarLibro() {
     if (campana === null) { zonaLibro.innerHTML = portada(); return; }
     const c = campanas[campana];
-    const cuerpo = pagina === 0 ? prologo(c) : pagina === ultima(c) ? epilogo(c) : capitulo(c, pagina - 1);
+    const cuerpo = pagina === 0 ? prologo(c) : pagina === ultima(c) ? epilogo(c) : enTabernaCap() ? paginaTaberna(c, pagina - 1) : capitulo(c, pagina - 1);
     zonaLibro.innerHTML = `<article class="libro">
       <header class="libro-cabecera"><button type="button" class="libro-volver" data-cerrar-campana><i class="fa-solid fa-arrow-left"></i> Todas las campañas</button>
         <h2>${esc(c.nombre)}</h2><p>${esc(c.gancho)}</p>${indice(c)}</header>
@@ -966,7 +982,7 @@ export async function initMapas() {
         <span>${etiquetaPagina(c, pagina)}</span>
         <button type="button" data-pagina="${pagina + 1}"${pagina === ultima(c) ? ' disabled' : ''}>${pagina < ultima(c) ? etiquetaPagina(c, pagina + 1) : ''} ›</button>
       </footer></article>`;
-    if (pagina > 0 && pagina < ultima(c)) ajustarRutas(zonaLibro, c.escenarios[pagina - 1].plano?.ruta);
+    if (pagina > 0 && pagina < ultima(c) && !enTabernaCap()) ajustarRutas(zonaLibro, c.escenarios[pagina - 1].plano?.ruta);
     direccion = 'adelante';
     dibujarAventura();
     programarPublicacion();
@@ -1184,7 +1200,7 @@ export async function initMapas() {
     raiz.querySelectorAll('.mapas-vista').forEach((s) => { s.hidden = s.dataset.vista !== v; });
     if (v === 'campanas') abrirTaberna();
   };
-  const irA = (ci, p) => { campana = ci; pagina = p; dibujarLibro(); mostrarVista('campanas'); zonaLibro.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  const irA = (ci, p) => { if (campana !== null) olvidar(claveTaberna()); campana = ci; pagina = p; dibujarLibro(); mostrarVista('campanas'); zonaLibro.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
 
   raiz.addEventListener('click', (ev) => {
     if (atenderNarracion(ev)) return;
@@ -1198,6 +1214,11 @@ export async function initMapas() {
     if (b.dataset.verMapa) return verMapa(b.dataset.verMapa);
     if (b.dataset.verPaso !== undefined) return verPlano(capaDe(b.dataset.verPaso), b.dataset.verRef);
     if (b.dataset.enigma) return abrirEnigma(b.dataset.enigma, Number(b.dataset.enigmaPaso), b.dataset.enigmaEscena);
+    if (b.dataset.avTaberna !== undefined || b.dataset.avSinTaberna !== undefined) {
+      if (b.dataset.avTaberna !== undefined) guardar(claveTaberna(), true); else olvidar(claveTaberna());
+      dibujarLibro();
+      return zonaLibro.scrollIntoView({ behavior: sinMovimiento() ? 'auto' : 'smooth', block: 'start' });
+    }
     if (atenderAventura(b)) return;
     if (b.dataset.irPaso !== undefined) return irAPaso(Number(b.dataset.irPaso));
     const capa = atenderEleccion(b);

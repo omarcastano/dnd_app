@@ -30,7 +30,8 @@ const clave = (l) => `taberna:tienda:robos:${l}${delGrupo()}`;
 const prefijo = (id, l) => `taberna:tienda:pelea:${l}${delGrupo()}:${id}`;
 const estado = (l) => { let g = null; try { g = JSON.parse(guardado.leer(clave(l))); } catch {} return { hablando: g?.hablando ?? null, robos: g?.robos ?? {} }; };
 const guardar = (l, st) => guardado.escribir(clave(l), st && JSON.stringify(st));
-const actual = (presentes, l) => { const st = estado(l); const q = presentes.find((x) => x.id === st.hablando); return { st, q, reg: q && st.robos[q.id] }; };
+// Solo cuenta quien tiene un intento abierto: un «hablando» suelto (de una versión anterior) no bloquea a nadie
+const actual = (presentes, l) => { const st = estado(l); const q0 = presentes.find((x) => x.id === st.hablando); const reg = q0 && st.robos[q0.id]; return { st, q: reg ? q0 : undefined, reg }; };
 
 function vistaDe({ d, presentesEn }, l) {
   const presentes = presentesEn(l);
