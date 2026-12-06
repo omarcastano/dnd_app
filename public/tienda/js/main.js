@@ -7,7 +7,7 @@ import { initAdmin } from "./secciones/admin.js?v=4";
 import { initHeroes } from "./secciones/heroes.js?v=8";
 import { initBestiario } from "./secciones/bestiario.js?v=6";
 import { initPnj } from "./secciones/pnj.js?v=4";
-import { initMapas } from "./secciones/mapas.js?v=96";
+import { initMapas } from "./secciones/mapas.js?v=97";
 import { initTablas } from "./secciones/tablas.js";
 import { initSala } from "./secciones/sala.js?v=5";
 import { initMenu } from "./puzzles/menu.js?v=5";

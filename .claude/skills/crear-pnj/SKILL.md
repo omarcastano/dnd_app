@@ -5,7 +5,7 @@ description: Crea un PNJ (personaje no jugador: tabernero, guardia, contrabandis
 
 # Crear un PNJ (pestaña «PNJ»)
 
-> **GPU: cada modelo se carga una sola vez.** Si hay varios personajes, trabaja por fases: primero TODAS las imágenes en un solo `generar_imagen.py --lote` (ComfyUI mantiene Qwen-Image cargado), luego `parar_comfyui.sh` una vez, luego TODOS los audios en una sola ejecución (la narración va en batch, `LOTE_QWEN` en `narracion/generar_audio.py`). Nunca alternar imagen → audio por personaje.
+> **GPU: cada modelo se carga una sola vez.** Si hay varios personajes, trabaja por fases: primero TODAS las imágenes en un solo `generar_imagen.py --lote` (ComfyUI mantiene Qwen-Image cargado), luego `parar_comfyui.sh` una vez, luego TODOS los audios en una sola ejecución (una sola carga del modelo en `narracion/generar_audio.py`). Nunca alternar imagen → audio por personaje.
 
 El usuario **dicta** los PNJ: una descripción libre (quién es, oficio, carácter, aspecto) y, a veces, nivel y nombre. **Manténlo sencillo**: con lo que dicte, propón todo lo que falte de forma coherente y avanza sin preguntar; pregunta solo si falta el nivel y no se deduce (un pinche de cocina es N1, un capitán veterano N4-N5). Si dicta varios seguidos, créalos todos en tanda (imágenes en un solo lote, voces en otra), no uno a uno.
 

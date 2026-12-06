@@ -17,7 +17,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=76';
+const V = '?v=84';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -360,7 +360,7 @@ export async function initMapas() {
     <li><i class="fa-solid fa-dragon"></i><b>Jefe final</b><span><span class="nivel nivel-7">Nivel 7</span></span></li>
     <li><i class="fa-solid fa-khanda"></i><b>Combates</b><span>${c.escenarios[0].pasos.filter((p) => p.combate).length}, el último contra la Hidra</span></li></ul>`;
   const NIVEL_BESTIA = Object.fromEntries(bestiario.enemigos.map((b) => [b.id, b.nivel]));
-  // Capítulo IV con combate «antefinal» (`antefinal: true`): el villano escapa y se le combate en un capítulo posterior
+  // Capítulo IV con combate «antefinal» (`antefinal: true`): el último gran combate antes de que el villano escape; se le combate en un capítulo posterior
   const antefinalDe = (e) => Object.values(e?.escenas ?? {}).find((s) => s.combate?.antefinal)?.combate;
   const fichaAntefinal = (a) => `<li class="ficha-jefe"><i class="fa-solid fa-crown"></i><b>Combate antefinal</b><span>${a.enemigos.map((n) => `${esc(n)} <span class="nivel nivel-${bestiario.enemigos.find((b) => b.nombre === n)?.nivel ?? 6}">Nivel ${bestiario.enemigos.find((b) => b.nombre === n)?.nivel ?? 6}</span>`).join(' + ')}</span></li>`;
   const cofresDelMapa = (e) => (e?.cofres ?? []).some((c) => c.del_mapa);

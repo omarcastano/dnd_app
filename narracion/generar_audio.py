@@ -1,7 +1,14 @@
 import argparse
 import asyncio
+import base64
+import contextlib
 import json
+import os
 import re
+import subprocess
+import time
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import edge_tts
@@ -98,10 +105,13 @@ def procesar(entrada, salida, efectos):
         archivo_salida.write(procesado)
 
 
-# Motor por defecto: Qwen3-TTS clonando siempre la misma narradora (narracion/voz/narradora.wav + narradora.txt con su texto).
-# Así todas las narraciones suenan con la misma voz. Para cambiar de narradora basta sustituir esos dos archivos.
+# Motor por defecto: VoxCPM2 servido por nano-vllm en Docker (narracion/nano-vllm/), clonando siempre la misma voz
+# narradora (narracion/voz/narradora.wav + narradora.txt con su texto). Para cambiar de voz basta sustituir esos dos archivos.
 VOZ_REF = Path(__file__).parent / "voz"
-MODELO_QWEN = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+COMPOSE = Path(__file__).parent / "nano-vllm" / "docker-compose.yml"
+SERVIDOR = "http://127.0.0.1:8090"
+LOTE = 8  # peticiones simultáneas; igual a NANOVLLM_SERVERPOOL_MAX_NUM_SEQS del compose
+INTENTOS = 3  # si un audio sale con una duración imposible para su texto, se repite con otra semilla
 
 
 def con_sonido(voz, sample_rate, ruta, hueco=0.4, fundido=1.2, db=-3.0):
@@ -119,16 +129,71 @@ def con_sonido(voz, sample_rate, ruta, hueco=0.4, fundido=1.2, db=-3.0):
     return np.concatenate([efecto, np.zeros(int(hueco * sample_rate), dtype="float32"), voz])
 
 
-LOTE_QWEN = 8  # textos por batch en la GPU (Qwen3-TTS acepta listas)
+def pedir(ruta, cuerpo=None):
+    """Petición al servidor de voz. Devuelve (bytes, cabeceras)."""
+    datos = None if cuerpo is None else json.dumps(cuerpo).encode()
+    peticion = urllib.request.Request(SERVIDOR + ruta, datos, {"Content-Type": "application/json"})
+    with urllib.request.urlopen(peticion, timeout=600) as respuesta:
+        return respuesta.read(), respuesta.headers
 
 
-def generar_qwen(cartas, carpeta_salida, base, al_terminar_lote=None):
-    """Narra con la narradora de Qwen3-TTS. `cartas` puede traer su propia carpeta en `_carpeta`.
-    Carga el modelo una vez y genera en lotes de LOTE_QWEN textos de longitud parecida."""
+def servidor_listo():
+    try:
+        pedir("/ready")
+        return True
+    except OSError:
+        return False
+
+
+@contextlib.contextmanager
+def servidor_voz():
+    """Deja el servidor en marcha; si lo arrancó esta función, lo apaga al terminar (libera la GPU)."""
+    if servidor_listo():
+        yield
+        return
+    for carpeta in ("cache", "hf"):  # si las crea Docker quedan como root
+        (Path.home() / "ia" / "voxcpm-docker" / carpeta).mkdir(parents=True, exist_ok=True)
+    entorno = {**os.environ, "VOZ_UID": str(os.getuid()), "VOZ_GID": str(os.getgid())}
+    compose = ["docker", "compose", "-f", str(COMPOSE)]
+    print("Arrancando el servidor de voz (nano-vllm en Docker)…", flush=True)
+    try:
+        subprocess.run([*compose, "up", "-d"], env=entorno, check=True)
+        limite = time.time() + 900  # la primera vez descarga imagen y modelo
+        while not servidor_listo():
+            estado = subprocess.run([*compose, "ps", "-a", "--format", "{{.State}}"], env=entorno, capture_output=True, text=True).stdout
+            if "exited" in estado or time.time() > limite:
+                subprocess.run([*compose, "logs", "--tail", "30"], env=entorno)
+                raise SystemExit("El servidor de voz no arrancó. ¿La GPU está libre (ComfyUI apagado)? Ver el registro de arriba.")
+            time.sleep(3)
+        yield
+    finally:
+        subprocess.run([*compose, "down"], env=entorno)
+
+
+def sintetizar(texto, referencia):
+    """Audio (float32 mono) y frecuencia de un texto. Repite con otra semilla si la duración no cuadra con el texto."""
     import numpy as np
-    import torch  # pesado: solo se importa con este motor
-    from qwen_tts import Qwen3TTSModel
 
+    minimo, maximo = len(texto) / 30, len(texto) / 6 + 5  # segundos razonables
+    mejor = None
+    for intento in range(INTENTOS):
+        datos, cabeceras = pedir("/generate", {"target_text": texto, "cfg_value": 2.0, "seed": 1234 + intento,
+                                               "response_format": "pcm", **referencia})
+        frecuencia = int(cabeceras["X-Audio-Sample-Rate"])
+        onda = np.frombuffer(datos, dtype="<i2").astype("float32") / 32768
+        segundos = len(onda) / frecuencia
+        desvio = max(minimo - segundos, segundos - maximo, 0)
+        if mejor is None or desvio < mejor[0]:
+            mejor = (desvio, onda, frecuencia)
+        if desvio == 0:
+            break
+    if mejor[0] or not len(mejor[1]):
+        print(f"OJO, duración rara (escúchalo): «{texto[:60]}…»", flush=True)
+    return mejor[1], mejor[2]
+
+
+def generar_narrador(cartas, carpeta_salida, base, al_terminar=None):
+    """Narra con la voz de referencia en lotes de LOTE. `cartas` puede traer su propia carpeta en `_carpeta`."""
     trabajos = []
     for carta in cartas:
         texto = texto_de(carta)
@@ -136,40 +201,42 @@ def generar_qwen(cartas, carpeta_salida, base, al_terminar_lote=None):
             trabajos.append((carta, Path(carta.get("_carpeta", carpeta_salida)), texto))
     if not trabajos:
         return
-    trabajos.sort(key=lambda t: len(t[2]))  # longitudes parecidas = menos relleno en el batch
-    modelo = Qwen3TTSModel.from_pretrained(MODELO_QWEN, device_map="cuda:0", dtype=torch.bfloat16)
-    referencia = modelo.create_voice_clone_prompt(
-        ref_audio=str(VOZ_REF / "narradora.wav"), ref_text=(VOZ_REF / "narradora.txt").read_text(encoding="utf-8").strip()
-    )
-    i, tam = 0, LOTE_QWEN
-    while i < len(trabajos):
-        lote = trabajos[i : i + tam]
-        torch.manual_seed(1234)
-        try:
-            ondas, sample_rate = modelo.generate_voice_clone(
-                text=[t for _, _, t in lote], language=["Spanish"] * len(lote), voice_clone_prompt=referencia * len(lote)
-            )
-        except torch.OutOfMemoryError:
-            if tam == 1:
-                raise
-            torch.cuda.empty_cache()
-            tam = max(1, tam // 2)  # textos largos: lote más pequeño
-            print(f"Sin memoria: lotes de {tam}", flush=True)
-            continue
-        i += len(lote)
-        rutas = []
-        for (carta, carpeta, _), onda in zip(lote, ondas):
+    with servidor_voz():
+        wav = base64.b64encode((VOZ_REF / "narradora.wav").read_bytes()).decode()
+        latentes = json.loads(pedir("/encode_latents", {"wav_base64": wav, "wav_format": "wav"})[0])["prompt_latents_base64"]
+        referencia = {
+            "prompt_latents_base64": latentes,
+            "prompt_text": (VOZ_REF / "narradora.txt").read_text(encoding="utf-8").strip(),
+            "ref_audio_latents_base64": latentes,
+        }
+
+        def narrar(trabajo):
+            carta, carpeta, texto = trabajo
+            voz, sample_rate = sintetizar(texto, referencia)
             carpeta.mkdir(parents=True, exist_ok=True)
             ruta = carpeta / f"{carta['id']}.mp3"
-            voz = np.asarray(onda, dtype="float32").reshape(-1)
             if carta.get("sonido"):  # ruta relativa a la carpeta del JSON
                 voz = con_sonido(voz, sample_rate, base / carta["sonido"])
-            with AudioFile(str(ruta), "w", sample_rate, 1, quality="128 kbps") as salida_audio:
+            temporal = ruta.with_name(f"{ruta.stem}.parcial.mp3")  # nunca deja un mp3 a medias en su sitio
+            with AudioFile(str(temporal), "w", sample_rate, 1, quality="128 kbps") as salida_audio:
                 salida_audio.write(voz.reshape(1, -1))
-            rutas.append(ruta)
-            print(f"Generado: {ruta}", flush=True)
-        if al_terminar_lote:
-            al_terminar_lote(rutas)
+            temporal.replace(ruta)
+            return ruta
+
+        fallos = 0
+        with ThreadPoolExecutor(LOTE) as hilos:
+            for futuro in as_completed([hilos.submit(narrar, t) for t in trabajos]):
+                try:
+                    ruta = futuro.result()
+                except Exception as error:  # los demás siguen; el fallido queda pendiente
+                    fallos += 1
+                    print(f"FALLÓ un audio: {error}", flush=True)
+                    continue
+                print(f"Generado: {ruta}", flush=True)
+                if al_terminar:  # en el hilo principal: la lista de pendientes no se pisa
+                    al_terminar([ruta])
+        if fallos:
+            raise SystemExit(f"{fallos} audios sin generar; vuelve a ejecutar el comando.")
 
 
 async def generar(cartas, voz, estilo, carpeta_salida):
@@ -193,7 +260,7 @@ async def generar(cartas, voz, estilo, carpeta_salida):
 
 # ---------- Borradores: voz rápida para probar, y lista de lo que falta pasar a la narradora definitiva ----------
 PENDIENTES = Path(__file__).parent / "pendientes-voz-final.json"
-VOZ_BORRADOR = "es-ES-ElviraNeural"  # edge-tts: rápida (≈1 s por audio), solo para revisar; la definitiva es Qwen3-TTS
+VOZ_BORRADOR = "es-ES-ElviraNeural"  # edge-tts: rápida (≈1 s por audio), solo para revisar; la definitiva es VoxCPM2
 
 
 def leer_pendientes():
@@ -228,7 +295,7 @@ def quitar_pendientes(rutas):
 
 
 def generar_final():
-    """Regenera con Qwen3-TTS (la narradora) todos los borradores pendientes y los quita de la lista."""
+    """Regenera con la voz narradora (VoxCPM2) todos los borradores pendientes y los quita de la lista."""
     lista = leer_pendientes()
     if not lista:
         print("No hay audios pendientes de voz final.")
@@ -239,22 +306,22 @@ def generar_final():
         if p.get("sonido"):
             carta["sonido"] = p["sonido"]
         cartas.append(carta)
-    print(f"Voz final para {len(lista)} audios (lotes de {LOTE_QWEN})…", flush=True)
-    generar_qwen(cartas, Path("."), Path("."), al_terminar_lote=quitar_pendientes)  # se puede retomar
+    print(f"Voz final para {len(lista)} audios …", flush=True)
+    generar_narrador(cartas, Path("."), Path("."), al_terminar=quitar_pendientes)  # se puede retomar
     print(f"Quedan pendientes: {len(leer_pendientes())}")
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Genera narraciones (mp3) de las cartas con Qwen3-TTS (voz clonada de narracion/voz/) o edge-tts.")
+    parser = argparse.ArgumentParser(description="Genera narraciones (mp3) de las cartas con VoxCPM2 (voz clonada de narracion/voz/) o edge-tts.")
     parser.add_argument("archivo", type=Path, nargs="?", help="JSON con una lista 'cartas' (clases), 'mapas' o 'enemigos' (public/enemigos/enemigos.json) o 'pnj' (public/pnj/pnj.json)")
     parser.add_argument("--id", help="ID de la carta a narrar (por defecto, todas)")
-    parser.add_argument("--motor", choices=["qwen", "edge"], default="qwen", help="qwen (por defecto): voz clonada de la narradora; edge: edge-tts")
+    parser.add_argument("--motor", choices=["voxcpm", "edge"], default="voxcpm", help="voxcpm (por defecto): voz clonada de narracion/voz/; edge: edge-tts")
     parser.add_argument("--acento", choices=VOCES, default="es-CO", help="Solo motor edge")
     parser.add_argument("--voz", help="Solo motor edge. Voz exacta de edge-tts (sustituye a --acento), p. ej. es-ES-ElviraNeural")
     parser.add_argument("--estilo", choices=ESTILOS, default="epico", help="Solo motor edge")
     parser.add_argument("--salida", type=Path, help="Carpeta de salida (por defecto, narraciones/ junto al JSON)")
     parser.add_argument("--borrador", action="store_true", help=f"Voz rápida de prueba ({VOZ_BORRADOR}); anota cada audio en narracion/{PENDIENTES.name}")
-    parser.add_argument("--final", action="store_true", help="Regenera con la narradora (Qwen3-TTS) todos los borradores pendientes")
+    parser.add_argument("--final", action="store_true", help="Regenera con la voz narradora (VoxCPM2) todos los borradores pendientes")
     args = parser.parse_args()
 
     if args.final:
@@ -272,8 +339,8 @@ def main():
     if args.borrador:
         asyncio.run(generar(cartas, VOZ_BORRADOR, "normal", salida))
         anotar_borradores(cartas, salida, args.archivo.parent)
-    elif args.motor == "qwen":
-        generar_qwen(cartas, salida, args.archivo.parent)
+    elif args.motor == "voxcpm":
+        generar_narrador(cartas, salida, args.archivo.parent)
         quitar_pendientes([salida / f"{c['id']}.mp3" for c in cartas])
     else:
         asyncio.run(generar(cartas, args.voz or VOCES[args.acento], args.estilo, salida))

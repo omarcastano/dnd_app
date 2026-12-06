@@ -21,7 +21,7 @@ audio:
 audio-borrador:
 	$(PY) narracion/generar_audio.py --borrador $(ARGS)
 
-# Cuando el usuario da el visto bueno: pasa todos los borradores pendientes a la narradora (Qwen3-TTS)
+# Cuando el usuario da el visto bueno: pasa todos los borradores pendientes a la voz narradora (VoxCPM2)
 audio-final:
 	$(PY) narracion/generar_audio.py --final
 

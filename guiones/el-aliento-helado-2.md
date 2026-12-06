@@ -26,7 +26,7 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 
 ## Personajes
 
-- **Tormund** (víctima): Viejo pescador de la costa norte; de joven cuidó este faro. El Hechicero Demoníaco se lo llevó de la cala por un portal y lo tiene encadenado a la gran rueda de la llama para que la haga girar. *Cómo interpretarlo:* Voz ronca y tiritona; agarra a los héroes del brazo y habla atropellado. En cuanto entra en calor le vuelve el humor de viejo marino. *Qué sabe:* El de la máscara de calavera es un Hechicero Demoníaco, amo de la Hermandad del Hueso: encadenó a la dragona Velgrima con hielo azul y usa la luz del faro para traerla cada noche a la costa y robarle el aliento, que guarda en su báculo. En el valle de las estribaciones hay un cristal del mismo hielo que esa cadena: por él el Hechicero manda sus órdenes a la Hermandad, escritas en runas numeradas (donde un número se repite en una hilera, una runa miente). Al este del valle carga su nave de hueso.
+- **Tormund** (víctima): Viejo pescador de la costa norte; de joven cuidó este faro. El Hechicero Demoníaco se lo llevó de la cala por un portal y lo tiene encadenado a la gran rueda de la llama para que la haga girar. *Cómo interpretarlo:* Voz ronca y tiritona; agarra a los héroes del brazo y habla atropellado. En cuanto entra en calor le vuelve el humor de viejo marino. *Qué sabe:* El de la máscara de calavera es un Hechicero Demoníaco, amo de la Hermandad del Hueso: encadenó a la dragona Velgrima con hielo azul y usa la luz del faro para traerla cada noche a la costa y robarle el aliento, que guarda en su báculo. En el valle de las estribaciones hay un cristal del mismo hielo que esa cadena: por él el Hechicero manda sus órdenes a la Hermandad, escritas en runas numeradas (donde un número se repite en una hilera, una runa miente). Al este del valle carga su nave de hueso, que no es otra cosa que la propia dragona con una cubierta de tablas encima.
 - **El gato** (enemigo): Gato Hachero, cargador de la Hermandad del Hueso en el barco partido: descargaba el aceite que traía el trovador y lo subía por el mástil hasta el acantilado. *Cómo interpretarlo:* Maúlla y ronronea, charlatán y fanfarrón; toma el farol rojo de la barca por el del trovador y suelta la lengua con quien crea de los suyos. *Qué sabe:* Cómo funciona el faro: los dos hermanos de la cocina suben el aceite a la torre, la de la guadaña obliga al viejo pescador a alimentar la llama, y una bestia guarda la escalera.
 - **La calavera** (enemigo): Calavera Ardiente que hace de farol del muelle de la Hermandad: su fuego de muerto es de los pocos que la niebla helada no apaga, y guiaba al trovador hasta el barco partido. *Cómo interpretarlo:* No habla: chilla y chisporrotea. *Qué sabe:* Nada que cuente.
 - **El engendro** (enemigo): Engendro del Abismo, perro guardián de la Parca al pie de la escalera de madera. *Cómo interpretarlo:* No habla: silba al respirar y olfatea. Deja pasar a quien huela a hueso (los amuletos de la Hermandad). *Qué sabe:* Nada que cuente.
@@ -34,7 +34,7 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 - **El hermano de la armadura negra** (enemigo): Humano Corrompido, el que manda en la casa del faro. Lleva la llave de los grilletes de Tormund; bajo el yelmo tiene la cara gris de venas azules. *Cómo interpretarlo:* Habla poco, con la voz hueca dentro del yelmo. *Qué sabe:* Que el señor de la calavera quiere vivo al viejo mientras la llama arda.
 - **La Parca** (enemigo): Guardiana de la llama azul que el Hechicero dejó en el faro. *Cómo interpretarlo:* Voz seca y hueca, lenta y solemne; no se aparta de la llama si no la obligan. *Qué sabe:* Que su señor necesita la luz para traer a la dragona hasta la costa.
 - **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No se le ve: al apagarse la llama solo se oye su carcajada seca y hueca. *Qué sabe:* Desde que se apaga el faro, sabe quiénes son los héroes.
-- **Velgrima** (víctima): Dragona blanca de los glaciares, encadenada con hielo azul a la voluntad del Hechicero. *Cómo interpretarlo:* Solo se oye su rugido lejano cuando se apaga la llama (y se la ve a lo lejos desde lo alto del faro). *Qué sabe:* El grabado de la rueda muestra a una figura con máscara de calavera que la sujeta con una cadena al cuello.
+- **Velgrima** (víctima): Vieja dragona de hueso y alas grises de los glaciares, encadenada con hielo azul a la voluntad del Hechicero. La Hermandad quiere montarle una cubierta sobre el lomo y usarla como nave. *Cómo interpretarlo:* Solo se oye su rugido lejano cuando se apaga la llama (y se la ve a lo lejos desde lo alto del faro). *Qué sabe:* El grabado de la rueda muestra a una figura con máscara de calavera que la sujeta con una cadena al cuello.
 - **Barbanegra** (PNJ): Corsario dueño del barco partido. La Hermandad lo echó a la roca grande del norte para cargar el aceite en su barco; no se mueve de allí sin su venganza. *Cómo interpretarlo:* Vozarrón, teatral, orgulloso de su lengua. Respeta a quien le contesta con gracia. *Qué sabe:* Hace unas noches vio un círculo negro en lo alto del faro, y desde entonces oye toser a un viejo.
 - **Rufo** (PNJ): Zorro contrabandista que subió a vender queso a la casa y, aprovechando el jaleo, huye con tres bolsas del hermano de la armadura negra. *Cómo interpretarlo:* Susurra deprisa, mira por encima del hombro y regatea hasta corriendo. *Qué sabe:* El de la armadura negra marca sus bolsas con carteles y pone trampas en las falsas.
 - **Ramiro** (PNJ): Cocinero del barco partido, traído a guisar para los hermanos. Al empezar la pelea se metió en un saco de harina y no se fía de nadie. *Cómo interpretarlo:* Muy deprisa, con el cucharón en alto. Adora los trabalenguas. *Qué sabe:* Grom escondía sus ahorros en el saco de la harina.
@@ -1134,9 +1134,9 @@ Llegan desde: `runas`
 Llegan desde: `runas`
 
 **Narración** (leer en voz alta):
-> La última runa se apaga. La llama azul se encoge y muere, y el trozo de hielo cae de la rueda, tan frío que humea. Lo envolvéis en una manta. Sobre la caja, el hielo del mapa se derrite y deja ver un valle, un riachuelo, un cristal azul y un camino que sale por el este. Despegáis el mapa de la Hermandad y os lo guardáis. «El de la máscara de calavera es un hechicero de otro mundo», dice Tormund. «Tiene atada a la dragona con hielo azul y, con esta llama, la traía cada noche a la costa para sacarle el aliento y guardarlo en su báculo. A mí me trajo porque de joven cuidé este faro y sé mover la rueda». El viejo tose, toma aire y pone el dedo sobre el mapa. «Sin faro ya no puede llamarla: tendrá que llevársela atada a su nave de hueso, y la están cargando al este de este valle. Sus órdenes llegan por el cristal que veis aquí, en runas con números: si un número se repite en una hilera, una runa miente». Desde las montañas llega un rugido, y tras él una carcajada seca.
+> La última runa se apaga. La llama azul se encoge y muere, y el trozo de hielo cae de la rueda, tan frío que humea. Lo envolvéis en una manta. Sobre la caja, el hielo del mapa se derrite y deja ver un valle, un riachuelo, un cristal azul y un camino que sale por el este. Despegáis el mapa de la Hermandad y os lo guardáis. «El de la máscara de calavera es un hechicero de otro mundo», dice Tormund. «Tiene atada a la dragona con hielo azul y, con esta llama, la traía cada noche a la costa para sacarle el aliento y guardarlo en su báculo. A mí me trajo porque de joven cuidé este faro y sé mover la rueda». El viejo tose, toma aire y pone el dedo sobre el mapa. «Sin faro ya no puede llamarla: tendrá que montarse en ella. Le han clavado una cubierta sobre el lomo, como a un barco, y esa nave de hueso la cargan al este de este valle. Sus órdenes llegan por el cristal que veis aquí, en runas con números: si un número se repite en una hilera, una runa miente». Desde las montañas llega un rugido, y tras él una carcajada seca.
 
-**Para el máster:** El Hechicero se lo llevó porque de joven cuidó este faro y sabe hacer girar la rueda. Lo que sabe: el de la máscara de calavera es un Hechicero Demoníaco, amo de la Hermandad del Hueso: encadenó a la dragona Velgrima con hielo azul y usaba la luz del faro para traerla cada noche a la costa y robarle el aliento, que guarda en el orbe de su báculo. Sin faro, se la llevará atada a su nave. En el valle de las estribaciones hay un cristal del mismo hielo que esa cadena: por él el Hechicero manda sus órdenes a la Hermandad, escritas en runas numeradas (donde un número se repite en una hilera, una runa miente). Al este del valle carga su nave de hueso. El Hechicero ya sabe quiénes son.
+**Para el máster:** El Hechicero se lo llevó porque de joven cuidó este faro y sabe hacer girar la rueda. Lo que sabe: el de la máscara de calavera es un Hechicero Demoníaco, amo de la Hermandad del Hueso: encadenó a la dragona Velgrima con hielo azul y usaba la luz del faro para traerla cada noche a la costa y robarle el aliento, que guarda en el orbe de su báculo. Sin faro, se la llevará montado en ella: la dragona, con una cubierta sobre el lomo, es su nave de hueso. En el valle de las estribaciones hay un cristal del mismo hielo que esa cadena: por él el Hechicero manda sus órdenes a la Hermandad, escritas en runas numeradas (donde un número se repite en una hilera, una runa miente). Al este del valle carga su nave de hueso, que no es otra cosa que la propia dragona con una cubierta de tablas encima. El Hechicero ya sabe quiénes son.
 
 **Pregunta:** La llama azul se ha apagado. ¿Qué hacéis?
 
@@ -1155,9 +1155,9 @@ Llegan desde: `runas`
 Llegan desde: `ofrenda-runas` (sigue)
 
 **Narración** (leer en voz alta):
-> Con la última gota se apaga la última runa. Os escuece la palma, pero la llama muere y el trozo de hielo cae de la rueda. Lo envolvéis en una manta. Sobre la caja, el hielo del mapa se derrite y deja ver un valle, un riachuelo, un cristal azul y un camino que sale por el este. Despegáis el mapa de la Hermandad y os lo guardáis. «El de la máscara de calavera es un hechicero de otro mundo», dice Tormund. «Tiene atada a la dragona con hielo azul y, con esta llama, la traía cada noche a la costa para sacarle el aliento y guardarlo en su báculo. A mí me trajo porque de joven cuidé este faro y sé mover la rueda». El viejo tose, toma aire y pone el dedo sobre el mapa. «Sin faro ya no puede llamarla: tendrá que llevársela atada a su nave de hueso, y la están cargando al este de este valle. Sus órdenes llegan por el cristal que veis aquí, en runas con números: si un número se repite en una hilera, una runa miente». Desde las montañas llega un rugido, y tras él una carcajada seca.
+> Con la última gota se apaga la última runa. Os escuece la palma, pero la llama muere y el trozo de hielo cae de la rueda. Lo envolvéis en una manta. Sobre la caja, el hielo del mapa se derrite y deja ver un valle, un riachuelo, un cristal azul y un camino que sale por el este. Despegáis el mapa de la Hermandad y os lo guardáis. «El de la máscara de calavera es un hechicero de otro mundo», dice Tormund. «Tiene atada a la dragona con hielo azul y, con esta llama, la traía cada noche a la costa para sacarle el aliento y guardarlo en su báculo. A mí me trajo porque de joven cuidé este faro y sé mover la rueda». El viejo tose, toma aire y pone el dedo sobre el mapa. «Sin faro ya no puede llamarla: tendrá que montarse en ella. Le han clavado una cubierta sobre el lomo, como a un barco, y esa nave de hueso la cargan al este de este valle. Sus órdenes llegan por el cristal que veis aquí, en runas con números: si un número se repite en una hilera, una runa miente». Desde las montañas llega un rugido, y tras él una carcajada seca.
 
-**Para el máster:** El Hechicero se lo llevó porque de joven cuidó este faro y sabe hacer girar la rueda. Lo que sabe: el de la máscara de calavera es un Hechicero Demoníaco, amo de la Hermandad del Hueso: encadenó a la dragona Velgrima con hielo azul y usaba la luz del faro para traerla cada noche a la costa y robarle el aliento, que guarda en el orbe de su báculo. Sin faro, se la llevará atada a su nave. En el valle de las estribaciones hay un cristal del mismo hielo que esa cadena: por él el Hechicero manda sus órdenes a la Hermandad, escritas en runas numeradas (donde un número se repite en una hilera, una runa miente). Al este del valle carga su nave de hueso. El Hechicero ya sabe quiénes son.
+**Para el máster:** El Hechicero se lo llevó porque de joven cuidó este faro y sabe hacer girar la rueda. Lo que sabe: el de la máscara de calavera es un Hechicero Demoníaco, amo de la Hermandad del Hueso: encadenó a la dragona Velgrima con hielo azul y usaba la luz del faro para traerla cada noche a la costa y robarle el aliento, que guarda en el orbe de su báculo. Sin faro, se la llevará montado en ella: la dragona, con una cubierta sobre el lomo, es su nave de hueso. En el valle de las estribaciones hay un cristal del mismo hielo que esa cadena: por él el Hechicero manda sus órdenes a la Hermandad, escritas en runas numeradas (donde un número se repite en una hilera, una runa miente). Al este del valle carga su nave de hueso, que no es otra cosa que la propia dragona con una cubierta de tablas encima. El Hechicero ya sabe quiénes son.
 
 **Pregunta:** La llama azul se ha apagado. ¿Qué hacéis?
 
@@ -1176,9 +1176,9 @@ Llegan desde: `ofrenda-runas` (sigue)
 Llegan desde: `grabado`, `llama-apagada`, `llama-sangre`, `mirador`
 
 **Narración** (leer en voz alta):
-> Os agacháis junto al pie de la gran rueda, ahora a oscuras. En el hierro hay un grabado reciente, rayado con saña: una figura de túnica larga y máscara de calavera con cuernos que sostiene un báculo en una mano y, en la otra, una cadena atada al cuello de un dragón. Debajo, alguien ha tallado una nave con costillas de hueso. Es la misma calavera con cuernos de la llave de hierro que llevaba el de la armadura negra. El viejo la mira y escupe al suelo: «Ese. Ese es el que me trajo».
+> Os agacháis junto al pie de la gran rueda, ahora a oscuras. En el hierro hay un grabado reciente, rayado con saña: una figura de túnica larga y máscara de calavera con cuernos que sostiene un báculo en una mano y, en la otra, una cadena atada al cuello de un dragón. Debajo, alguien ha vuelto a tallar al dragón: es todo costillas, con las alas abiertas y una cubierta de barco atada sobre el lomo. Es la misma calavera con cuernos de la llave de hierro que llevaba el de la armadura negra. El viejo la mira y escupe al suelo: «Ese. Ese es el que me trajo».
 
-**Para el máster:** Si en el capítulo I encontraron la moneda helada, es la misma calavera. Pista del villano: el Hechicero sujeta a Velgrima con una cadena de hielo y viaja en una nave de hueso (capítulos III y IV).
+**Para el máster:** Si en el capítulo I encontraron la moneda helada, es la misma calavera. Pista del villano: el Hechicero sujeta a Velgrima con una cadena de hielo y quiere usarla como nave de hueso (capítulos III y IV).
 
 **Pregunta:** La llama azul se ha apagado. ¿Qué hacéis?
 
@@ -1197,7 +1197,7 @@ Llegan desde: `grabado`, `llama-apagada`, `llama-sangre`, `mirador`
 Llegan desde: `grabado`, `llama-apagada`, `llama-sangre`, `mirador`
 
 **Narración** (leer en voz alta):
-> Os asomáis por encima del muro que rodea lo alto del faro. El viento helado os empuja la cara. Sin la luz azul, la niebla del mar empieza a deshacerse en jirones, y por primera vez veis la costa entera, con el humo de las chimeneas del pueblo a lo lejos. Tierra adentro, al pie de las montañas, algo brilla entre los pinos con un resplandor frío y azul, justo donde el mapa dibuja el cristal. Y más arriba, sobre el glaciar, se mueve una forma blanca enorme, con una figura pequeña y oscura en pie sobre su cuello y una luz roja en la mano.
+> Os asomáis por encima del muro que rodea lo alto del faro. El viento helado os empuja la cara. Sin la luz azul, la niebla del mar empieza a deshacerse en jirones, y por primera vez veis la costa entera, con el humo de las chimeneas del pueblo a lo lejos. Tierra adentro, al pie de las montañas, algo brilla entre los pinos con un resplandor frío y azul, justo donde el mapa dibuja el cristal. Y más arriba, sobre el glaciar, se mueve una forma enorme del color del hueso viejo, con alas grises y una figura pequeña y oscura en pie sobre su cuello y una luz roja en la mano.
 
 **Para el máster:** Ven el brillo del cristal de las estribaciones (capítulo III) y, a lo lejos, a Velgrima con el Hechicero encima.
 
@@ -1218,7 +1218,9 @@ Llegan desde: `grabado`, `llama-apagada`, `llama-sangre`, `mirador`
 Llegan desde: `grabado`, `llama-apagada`, `llama-sangre`, `mirador`
 
 **Narración** (leer en voz alta):
-> Bajáis del faro con Tormund apoyado en vuestros hombros y el trozo de hielo envuelto en su manta. Deshacéis el camino: las escaleras de la torre, la casa, la escalera de madera, el camino del sur, la cornisa de musgo, la roca alargada y el puente de palos, pasando al viejo de mano en mano. La barca os espera donde la dejasteis. Remáis de vuelta sin niebla: el mar está gris y tranquilo, y a vuestra espalda el faro se queda a oscuras por primera vez en muchas noches. Lleváis al viejo a la taberna, donde le dan sopa caliente y a vosotros vino. Mañana seguiréis el mapa de la Hermandad hacia las estribaciones: hay que alcanzar esa nave antes de que se lleve a la dragona.
+> Bajáis del faro con Tormund apoyado en vuestros hombros y el trozo de hielo envuelto en su manta. Deshacéis el camino: las escaleras de la torre, la casa, la escalera de madera, el camino del sur, la cornisa de musgo, la roca alargada y el puente de palos, pasando al viejo de mano en mano. La barca os espera donde la dejasteis. Remáis de vuelta sin niebla: el mar está gris y tranquilo, y a vuestra espalda el faro se queda a oscuras por primera vez en muchas noches. Lleváis al viejo a la taberna, donde le dan sopa caliente y a vosotros vino. Mañana seguiréis el mapa de la Hermandad hacia las estribaciones: hay que alcanzar a la dragona antes de que levante el vuelo convertida en nave.
+
+**Para el máster:** Si en el mapa I pidieron prestado a Zorvan, cobra al volver a la taberna: el doble de lo prestado. Si no pagan, los precios suben un 100 % lo que resta de la partida.
 
 **Fin del capítulo** (la carta añade la vuelta a la taberna: monedas de eventos, cofres, compras).
 
@@ -1254,43 +1256,43 @@ Llegan desde: `mastil`
 
 Cuelgan de las escenas que indican como una opción más y al acabar devuelven al grupo a esa escena.
 
-### 🗯️ `corsario` — El duelo del capitán
+### 🗯️ `corsario` — Las patrañas del capitán
 
-Aparece en: `pecio-combate`, `bodega-tras`, `mastil`, `roca` · Condición: si `muelle` · Opción: «Alguien grita insultos desde la roca grande del norte: vamos en la barca a ver quién es» (se lee: «Alguien grita insultos desde la roca grande del norte: ir en la barca a ver quién es.») · Posición: x 72 %, y 5 % · Empieza en `arrimar`
+Aparece en: `pecio-combate`, `bodega-tras`, `mastil`, `roca` · Condición: si `muelle` · Opción: «Alguien cuenta hazañas a gritos desde la roca grande del norte: vamos en la barca a ver quién es» (se lee: «Alguien cuenta hazañas a gritos desde la roca grande del norte: ir en la barca a ver quién es.») · Posición: x 72 %, y 5 % · Empieza en `arrimar`
 
 #### `corsario.arrimar` — El capitán sin barco (PNJ: barbanegra-el-corsario)
-> Arrimáis la barca a la roca. Un hombre de barba negra larguísima está sentado a horcajadas sobre un cofre, lanzando burlas a gritos contra las dos mitades del barco. «Era mío. Los del hueso me echaron a mi propia roca para meter su aceite. Mi tripulación se ganaba el pan con la lengua. ¿Queréis lo que guardo? Dejadme mudo».
+> Arrimáis la barca a la roca. Un hombre de barba negra larguísima está sentado a horcajadas sobre un cofre, contando sus hazañas a gritos a las dos mitades del barco. «Era mío. Los del hueso me echaron a mi propia roca para meter su aceite. ¿Queréis lo que guardo? Os cuento tres hazañas. Decidme cuáles son verdad y cuáles patraña».
 
-**Para el máster:** Duelo de burlas: el máster lanza tres, como un viejo marino; un jugador contesta cada una. Sin tiradas: si dos de las tres respuestas hacen reír a la mesa, gana. Ideas: «Peleas como una red vieja, llena de agujeros», «He visto remos con más cabeza que tú», «Hueles a bodega cerrada». Nada de groserías.
+**Para el máster:** Verdad o patraña: el capitán cuenta tres hazañas y el grupo decide cada una. Sin tiradas: con dos aciertos o más ganan.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Uno de nosotros acepta el duelo de burlas | `duelo` | siempre | Un jugador contra el máster, tres burlas. |
+| Aceptamos el reto: verdad o patraña | `duelo` | siempre | El grupo contra el máster: tres hazañas. |
 | Le dejamos gritando y volvemos a la barca | `apartarse` | siempre |  |
 
 #### `corsario.apartarse` — Otro día
-> Empujáis la roca con el remo. El capitán se pone de pie sobre el cofre y os despide con un catálogo entero de ofensas marineras, muy bien ordenadas. «¡Huid, huid, lengua de trapo! Aquí estaré cuando se os ocurra algo que contestar». Volvéis por donde habéis venido.
+> Empujáis la roca con el remo. El capitán se pone de pie sobre el cofre y os grita que os vais a perder las mejores hazañas de todos los mares. «¡Huid, huid, marineros de charco! Aquí estaré cuando os pique la curiosidad». Volvéis por donde habéis venido.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-#### `corsario.duelo` — Tres burlas
-> El capitán se remanga, se planta con las piernas abiertas sobre la roca mojada y se aclara la garganta. Mira a vuestro campeón de arriba abajo, buscando por dónde empezar. Las olas parecen callarse para escuchar. La primera burla sale disparada como una piedra, y detrás ya vienen las otras dos.
+#### `corsario.duelo` — Verdad o patraña
+> El capitán se acomoda sobre el cofre, se atusa la barba y levanta un dedo. «Primera: pasé tres días sobre un témpano en mitad del mar y no me morí de sed, porque me bebí el propio témpano». Levanta otro. «Segunda: yo fui hijo único, y esta cicatriz de la oreja me la hizo mi hermano de un mordisco». Y un tercero. «Tercera: llevé mi barco hacia donde nacía el viento, de cara a él, sin tocar un solo remo». Cruza los brazos. «¿Verdad o patraña?».
 
-**Para el máster:** Lanzad las tres burlas. Gana quien consiga dos respuestas que hagan reír a la mesa.
+**Para el máster:** Respuestas: 1) VERDAD: el hielo viejo del mar suelta la sal y se puede beber. 2) PATRAÑA: si era hijo único no tenía hermano. 3) VERDAD: un velero avanza contra el viento haciendo zigzag. El grupo responde las tres antes de que digáis las soluciones. Ganan con dos aciertos o más.
 
-**Pregunta:** ¿Quién ha ganado el duelo?
+**Pregunta:** ¿Cuántas habéis acertado?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Le hemos dejado sin palabras | `libre` | siempre |  |
-| Nos ha dejado sin palabras | `derrota` | siempre |  |
+| Hemos acertado dos o las tres | `libre` | siempre |  |
+| Hemos acertado una o ninguna | `derrota` | siempre |  |
 
 #### `corsario.derrota` — Remojón de cortesía
-> El capitán remata con una burla tan redonda que vuestro campeón se queda con la boca abierta. Para celebrarlo, le planta una bota en el pecho y lo manda al agua helada. Luego se sienta otra vez sobre su cofre, muy satisfecho. «Con algo de comer en el estómago, quizá me sienta generoso».
+> El capitán suelta una carcajada y os explica, una por una, en qué os ha pillado. Para celebrarlo, le planta una bota en el pecho a quien tiene más cerca y lo manda al agua helada. Luego se sienta otra vez sobre su cofre, muy satisfecho. «Con algo de comer en el estómago, quizá me sienta generoso».
 
-**Para el máster:** Quien hizo el duelo pierde 1 de vida.
+**Para el máster:** El héroe más cercano al capitán pierde 1 de vida.
 
 **Pregunta:** ¿Qué hacéis?
 
@@ -1518,9 +1520,9 @@ Aparece en: `torre`, `llama-apagada`, `llama-sangre`, `grabado`, `mirador` · Co
 **Sigue →** `candado-sujeto`
 
 #### `torno.candado` — El candado de letras
-> La cadena del cofre está enrollada en el torno y cerrada con un candado de tres anillas con letras. En una tablilla clavada al torno hay unas letras pintadas con brea: «Mi marca está en el candado de mi almacén y en la llave que lo abre, para que nadie dude de quién son. Escribidla y el cofre es vuestro. Errad, y el torno os cobrará». Las anillas giran duras, heladas.
+> La cadena del cofre está enrollada en el torno y cerrada con un candado de tres anillas con letras. En una tablilla clavada al torno hay unas palabras pintadas con brea: «Mi marca está en el candado de mi almacén y en la llave que lo abre, para que nadie dude de quién son. Nombradla con una sola palabra, una letra en cada anilla, y el cofre es vuestro. Errad, y el torno os cobrará». Las anillas giran duras, heladas.
 
-**Para el máster:** Respuesta (no la digáis): el pez, el sello de Tormund (lo vieron en el candado y la llave del almacén, capítulo I). La mesa dice una sola palabra, sin pistas; si preguntan a Tormund, solo dice: «Lo habéis tenido en las manos».
+**Para el máster:** Respuesta (no la digáis): PEZ, el sello de Tormund (lo vieron en el candado y la llave del almacén, capítulo I). La mesa dice una sola palabra, sin pistas; si preguntan a Tormund, solo dice: «Lo habéis tenido en las manos».
 
 **Pregunta:** Decid en voz alta vuestra palabra. ¿Habéis acertado?
 
@@ -1561,9 +1563,9 @@ Aparece en: `torre`, `llama-apagada`, `llama-sangre`, `grabado`, `mirador` · Co
 ↩ **Vuelve** a la escena de la que salieron.
 
 #### `torno.candado-sujeto` — El candado de letras, con la manivela sujeta
-> La cadena del cofre está enrollada en el torno y cerrada con un candado de tres anillas con letras. En una tablilla clavada al torno hay unas letras pintadas con brea: «Mi marca está en el candado de mi almacén y en la llave que lo abre, para que nadie dude de quién son. Escribidla y el cofre es vuestro. Errad, y el torno os cobrará». Vuestras manos aguantan la manivela: tenéis dos intentos.
+> La cadena del cofre está enrollada en el torno y cerrada con un candado de tres anillas con letras. En una tablilla clavada al torno hay unas palabras pintadas con brea: «Mi marca está en el candado de mi almacén y en la llave que lo abre, para que nadie dude de quién son. Nombradla con una sola palabra, una letra en cada anilla, y el cofre es vuestro. Errad, y el torno os cobrará». Vuestras manos aguantan la manivela: tenéis dos intentos.
 
-**Para el máster:** Respuesta (no la digáis): el pez, el sello de Tormund. Primer intento: la mesa dice una sola palabra, sin pistas.
+**Para el máster:** Respuesta (no la digáis): PEZ, el sello de Tormund. Primer intento: la mesa dice una sola palabra, sin pistas.
 
 **Pregunta:** Decid en voz alta vuestra palabra. ¿Habéis acertado?
 
@@ -1575,7 +1577,7 @@ Aparece en: `torre`, `llama-apagada`, `llama-sangre`, `grabado`, `mirador` · Co
 #### `torno.candado-segundo` — El segundo intento
 > El candado no cede. La manivela da un tirón furioso, pero vuestras manos la aguantan, temblando. Las anillas siguen ahí, heladas, esperando otra palabra. No podréis sujetarla mucho más: es el último intento.
 
-**Para el máster:** Respuesta (no la digáis): el pez. Último intento; si fallan, la manivela se suelta.
+**Para el máster:** Respuesta (no la digáis): PEZ. Último intento; si fallan, la manivela se suelta.
 
 **Pregunta:** Decid en voz alta vuestra palabra. ¿Habéis acertado?
 

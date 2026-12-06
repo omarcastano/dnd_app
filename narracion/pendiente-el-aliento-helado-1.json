@@ -1,200 +1,48 @@
 {
  "mapas": [
   {
-   "id": "el-aliento-helado-1-escena-llegada",
-   "descripcion": "Dejáis atrás el pueblo y bajáis por el sendero de arena que serpentea entre las rocas, con la nieve hasta las rodillas. Al caer la tarde se abre ante vosotros la cala de Tormund. A la derecha, al otro lado de un canal de agua azul que rompe en espuma, se alza su casa de piedra; un puente de tablas la une con la playa y la puerta abierta golpea con el viento. Arriba a la izquierda, sobre una lengua de arena, el gran almacén de madera, con su grúa cubierta de colmillos de hielo asomando por detrás. Entre las rendijas de sus tablas parpadea una lucecita roja, aunque Tormund lleva tres días sin volver. Más a la izquierda, al final de la pasarela ancha del oeste, se mece una barca de remos: la única de la cala, y el faro del cabo solo se alcanza por mar. Mar adentro, un muro de niebla blanca y espesa se traga el horizonte. Y a vuestra izquierda, junto a un baúl cubierto de nieve, una maraña de arbustos cruje sin que sople el viento. Nadie responde a vuestras llamadas."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-puente-casa",
-   "descripcion": "Cruzáis la playa hacia la derecha y pisáis el puente de tablas que salva el canal. La madera gime bajo vuestras botas y la espuma blanca rompe contra los postes. Ya veis, al otro lado, la puerta abierta de la casa golpeando contra el muro, cuando un aullido os eriza la nuca. No viene de la casa: viene de atrás. Sobre la arena que acabáis de dejar, unas siluetas flacas con el lomo erizado de hielo os cierran el paso. Nadie entra en esa casa con una manada mordiéndole los talones."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-candado-golpes",
-   "descripcion": "Uno sujeta la cadena y otro descarga el pomo de un arma sobre el candado, una vez, otra, otra más. Saltan chispas, pero el hierro ni se mella. El estruendo rueda por toda la cala como un trueno. Dentro, la risita se convierte en carcajada. Y desde abajo, desde la arena, os responde otra cosa: un gruñido largo. A pocos pasos de la puerta os esperan unos ojos amarillos y unos lomos erizados de hielo."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-espiar",
-   "descripcion": "Trepáis con cuidado al puesto de pescado, entre las redes azules, y asomáis la cara por las rendijas anchas que quedan bajo el alero. Dentro hay toneles nuevos, marcados con un hueso pintado, que no son de Tormund. Al fondo, una figurilla verde del tamaño de un gato, iluminada de rojo, sopla un brasero, y sobre las cajas, algo grande, verde y húmedo acaricia una ballesta. Justo debajo de vosotros, en una mesa larga pegada a la pared, hay un plato de comida que no sabéis reconocer. Ninguno os ha visto. En la pared del fondo hay una puerta trasera, atrancada con un tablón: da al muelle de la grúa, al otro lado del almacén. Por ahí entran y salen."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-rodear-almacen",
-   "descripcion": "Rodeáis el almacén por la orilla oeste de la lengua de arena, pasando bajo el cobertizo de los barriles. Allí abajo, amarrada en la orilla, se mece la barca de Tormund, con un farol apagado en la proa. Subís al muelle de tablas de la parte de atrás, donde la grúa se alza cubierta de colmillos de hielo entre rollos de cuerda. La puerta trasera está atrancada por dentro: empujáis y el tablón ni se mueve, y al otro lado oís la risita aguda, que sigue a lo suyo. Al volver por la orilla, unas sombras flacas os esperan sobre la arena, junto a la pasarela: son lobos, y han olido vuestro rastro."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-romper-hielo",
-   "descripcion": "Sacáis la piedra de chispa y os agacháis junto al farol de proa. Saltan chispas, prende una llamita... y la niebla que sube del agua la apaga como un soplo. Otra vez. Y otra. Este frío no es natural: se come el fuego. Cuando levantáis la vista, ya es tarde: al otro extremo de la pasarela, unas siluetas flacas con espinas de hielo en el lomo os cierran la vuelta a la playa."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-lobos",
-   "descripcion": "Son flacos, con las costillas marcadas bajo un pelaje pardo cubierto de escarcha, y del lomo les brotan espinas de hielo que tintinean al moverse. No cazan por hambre: huyen de algo que los ha echado de las montañas, y vosotros estáis en su camino. Gruñen, se separan y empiezan a rodearos, buscando al que se quede atrás. Desenvainad: la escarcha no os dejará buen apoyo."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-lobos-despues",
-   "descripcion": "El último lobo se desploma y la cala vuelve a quedarse en silencio. Al mirarlos de cerca veis que tienen las patas en carne viva, como si hubieran corrido días enteros sin parar. Algo los echó de las montañas. Sus huellas vuelven a la maraña de arbustos: allí tenían la guarida, y ahora nadie la vigila. Hacia el otro lado, más allá del cobertizo del almacén, asoma una punta de arena con matas heladas, y entre ellas brilla el hierro de un pico de cavar. Ahora solo se oyen el viento, el mar contra los postes y la puerta de la casa de Tormund, que sigue golpeando, abierta."
-  },
-  {
-   "id": "el-aliento-helado-1-opcion-se-ve-un-pico-que-brilla-en-la-punta-de-arena-detras-del-almacen-ir-a-verlo",
-   "descripcion": "Se ve un pico que brilla en la punta de arena, detrás del almacén: ir a verlo."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-rastro",
-   "descripcion": "Sin la manada, apartáis las ramas y os metéis hasta el fondo de la maraña. Aquí tenían la guarida: nieve aplastada, huesos de pescado y, enganchado en una rama, un gorro de lana rígido de escarcha. Es de Tormund; lleva bordado un pececito. A un paso, la nieve está derretida en un gran círculo negro que apesta a azufre, y dentro quedan las marcas de unas botas puntiagudas y el rastro de unos talones arrastrados. Fuera del círculo no hay ninguna otra huella. Quien se llevó al pescador no se fue andando."
-  },
-  {
-   "id": "el-aliento-helado-1-paso-3",
-   "descripcion": "La tarántula cae entre sus propios hilos y la casa queda en silencio. De un clavo junto a la cama, envuelto en telaraña, descolgáis el cinturón de Tormund. En el llavero falta la llave grande, marcada con un pez como su sello: la de su almacén. Recobráis el aliento en la habitación del viejo, junto a la cama de la manta azul. Al otro lado de la puerta, en la sala, la mesa redonda sigue con el taburete volcado y un montón de papeles encima, como si alguien se hubiera levantado a toda prisa."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-cuaderno",
-   "descripcion": "Os sentáis a la mesa redonda con el cuaderno abierto entre todos. La última página está llena de letras sin sentido, escritas con prisa y apretando tanto que la pluma rasgó el papel. En la tapa hay un dial de madera con dos anillos de letras. Tormund no os lo puso fácil, pero os dejó una ayuda: la palabra que más le obsesionaba en sus últimos días: el faro."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-llave-silencio",
-   "descripcion": "Leéis la nota de Tormund: «Los de hueso guardan aceite para el faro en mi almacén. La llave duerme en la chimenea; que no la encuentren». Os acercáis a la chimenea apagada, metéis la mano entre la ceniza fría y tocáis hierro: una llave grande con un pez grabado, el sello de Tormund: la del candado de su almacén. Al cerrar el cuaderno se desliza de entre sus hojas una moneda helada, tan fría que quema, con una calavera de pequeños cuernos grabada. La sacáis sin hacer el menor ruido; fuera solo se oye el mar. Por la puerta de atrás de la casa, al otro lado del patio de tierra, veis una roca alta que se asoma al canal: desde arriba se tiene que ver la espalda del almacén."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-registro-en-vano",
-   "descripcion": "Dejáis el cuaderno sobre la mesa redonda y os lanzáis a por la casa. Volcáis los cajones de la encimera, rajáis el colchón de la cama de la manta azul y levantáis las tablas sueltas del suelo. Nada. Ni rastro de la llave. El estrépito ha resonado por toda la cala, y al asomaros a la ventana veis que la lucecita roja del almacén se ha apagado. Jadeando entre el destrozo, volvéis la vista al cuaderno, que sigue abierto sobre la mesa. Tormund escondió la llave y solo lo dijo en esa página. No queda otra: hay que descifrarla."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-llave-tras-destrozo",
-   "descripcion": "Leéis la nota: los de hueso guardan aceite para el faro en el almacén, y la llave duerme en la chimenea. La chimenea: el único rincón de la casa que no habíais tocado. Metéis la mano entre la ceniza fría y tocáis hierro: una llave grande con un pez grabado: la del candado del almacén de Tormund. Entre las hojas del cuaderno aparece además una moneda helada con una calavera de pequeños cuernos grabada. Por la puerta de atrás de la casa, al otro lado del patio de tierra, veis una roca alta que se asoma al canal: desde arriba se tiene que ver la espalda del almacén."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-ofrenda-sangre",
-   "descripcion": "Los intentos se agotan y la página sigue siendo un revoltijo de letras. Alguien cierra el cuaderno con rabia y entonces lo veis: en el reverso de la tapa, junto al dial, hay una inscripción rayada con prisa bajo una costra de escarcha azul. «Lo que la cabeza no abre, la sangre lo abre». Tormund no se fiaba ni de su propia clave: dejó otra forma de abrir la página, para quien estuviera dispuesto a pagarla. No queda otro camino: hay que hacer una ofrenda de sangre. Sacáis un cuchillo, lo pasáis por la palma y dejáis caer las gotas sobre la página."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-pagina-de-sangre",
-   "descripcion": "La sangre no se escurre: se hunde en el papel como en arena seca. La escarcha azul se deshace, las letras tiemblan, se arrastran por la página y se ordenan solas, hasta que podéis leer la nota de Tormund: los de hueso guardan aceite para el faro en el almacén, y la llave duerme en la chimenea. Corréis a la chimenea apagada, metéis la mano entre la ceniza fría y tocáis hierro: una llave grande con un pez grabado: la del candado del almacén de Tormund. Entre las hojas aparece además una moneda helada con una calavera de pequeños cuernos grabada. Os escuece la palma, pero la tenéis. Por la puerta de atrás de la casa, al otro lado del patio de tierra, veis una roca alta que se asoma al canal: desde arriba se tiene que ver la espalda del almacén."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-barca-con-llave",
-   "descripcion": "Cruzáis la playa y la pasarela ancha del oeste hasta su extremo, donde la barca de Tormund está amarrada contra la orilla de la lengua de arena. No tiene candado ni cadena: la llave no sirve aquí. Tiene los remos dentro, huele a aceite y las cuerdas del amarre son nuevas. En la nieve hay huellas de pezuña, no de bota, que van y vienen entre la barca y el almacén: alguien la está usando. En la proa cuelga un farol de hierro, apagado y negro de hollín rojizo, y mar adentro la niebla es tan espesa que no se ve la punta de un remo. Al volveros, veis un hilo de humo rojizo que sale del tejado del almacén sin que el viento lo tuerza. La niebla lo envuelve y no consigue deshacerlo: lo que arde ahí dentro puede con ella."
-  },
-  {
-   "id": "el-aliento-helado-1-paso-3-op-3",
-   "descripcion": "Os reunís ante la chimenea de Tormund y la encendéis con lo poco que queda en la leñera. En las brasas calentáis la sopa helada de los cuencos de la encimera y la repartís: el calor os devuelve los dedos y el ánimo. Pero el humo sube recto por la chimenea de piedra, y cualquiera que mire desde el almacén sabrá que estáis aquí."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-brasas-fallidas",
-   "descripcion": "En la chimenea de Tormund aviváis el fuego hasta que el humo sube espeso sobre la cala: desde el almacén tienen que verlo. Llenáis un caldero de hierro con las mejores brasas. Salís con él envuelto en mantas, cruzáis el puente y corréis por la playa hasta la barca. Pero en cuanto acercáis las brasas al farol de proa, la niebla que sube del agua las envuelve y se apagan, una tras otra, hasta quedar en ceniza gris y fría. Esta niebla no es natural: se come el fuego. Al otro lado, del tejado del almacén sube un hilo de humo rojo que ni el viento tuerce ni la niebla apaga. Ese es el fuego que necesitáis."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-vigilar",
-   "descripcion": "Vais a la parte de atrás de la casa de Tormund, cruzáis el patio de tierra y trepáis a la roca alta que cuelga sobre el canal. Desde allí arriba se ve toda la cala: el canal azul, la playa y, por detrás del almacén, el muelle de la grúa. Os tumbáis en la nieve y esperáis. Pasa un buen rato. Entonces se abre una puerta en la trasera del almacén y sale al muelle una figurilla verde del tamaño de un gato, con un brasero humeante entre las manos. Sacude las cenizas al agua, mira a un lado y a otro, se ríe sola y vuelve a meterse dentro… sin atrancar la puerta. Esa puerta ha quedado abierta para quien llegue por la orilla."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-almacen-puerta",
-   "descripcion": "Subís el escalón de la puerta principal del almacén. La llave de Tormund gira en el candado del pez, que cede con un chasquido sordo. Empujáis la puerta un palmo y os asomáis. Las cajas del viejo están reventadas y sus redes, apartadas en un rincón para dejar sitio a una hilera de toneles nuevos marcados con un hueso pintado. Al fondo, junto a la puerta trasera, una figurilla verde del tamaño de un gato sopla un brasero mientras mordisquea una raspa de pescado: un diablillo flaco y hambriento. Sobre las cajas del centro, una rana enorme y verde dormita abrazada a una ballesta. Ninguno mira hacia la puerta."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-almacen-frente",
-   "descripcion": "Decidís entrar de frente, sin rodeos. Abrís la puerta de una patada y avanzáis entre las cajas reventadas con las armas por delante. El olor a pescado podrido y a brasa os llega antes que la luz. El golpe retumba y, en cuanto asoma el primero de vosotros, la rana enorme ya dispara desde lo alto de las cajas. Junto al brasero, el diablillo suelta una risita aguda y agarra su brasero con las manos desnudas. Ya no hay marcha atrás: el almacén entero se os echa encima."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-almacen-grua",
-   "descripcion": "Cruzáis la arena y rodeáis el almacén por la orilla oeste, pegados a la madera del cobertizo de los barriles, mientras el agua helada os lame las botas. Subís al muelle de atrás, donde el esqueleto de la grúa se alza cubierto de colmillos de hielo. Las tablas heladas resbalan y contenéis el aliento a cada paso. La puerta trasera sigue sin atrancar. La empujáis un dedo y veis, a un palmo, la espalda del diablillo soplando su brasero y, más allá, la rana dormitando sobre las cajas. Ninguno se ha girado. Es ahora o nunca."
-  },
-  {
-   "id": "el-aliento-helado-1-paso-4-op-3",
-   "descripcion": "Bajáis un poco las armas y le tendéis pan al diablillo. Os mira con desconfianza, pero el hambre puede más: corre hasta vosotros y lo devora a dentelladas, soltando migas y chispas. Con la boca llena os cuenta que él solo cuida el fuego, que el músico de las pezuñas viene cada noche al caer la niebla, desde que el viejo no está: carga el aceite en la barca del viejo, enciende el farol con sus brasas y cruza la niebla hasta el faro, cantando canciones sobre un señor con cara de calavera. Abrís la boca para preguntar más, pero un croar furioso os corta: desde lo alto de las cajas, la rana, harta de tanta charla, levanta su ballesta."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-almacen-registro",
-   "descripcion": "Revolvéis el almacén a toda prisa. Los toneles nuevos están llenos de un aceite espeso que huele a pescado y a algo más, dulce y frío; todos llevan el mismo hueso pintado. Bajo las redes de Tormund, donde el diablillo no supo buscar, encontráis pan duro y pescado seco, y, colgado de un clavo, el chubasquero del viejo, con el hombro quemado en un cerco negro que apesta a azufre. Fuera, la niebla empieza a subir del mar."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-barca-deshielo",
-   "descripcion": "Cargáis el brasero del diablillo hasta la barca y metéis unas brasas en el farol de proa. Prende una llama roja, quieta, que la niebla no consigue apagar. Entonces la niebla se espesa de golpe, y por la pasarela ancha llegan unas notas de laúd. Un sátiro avanza sobre las tablas con un lobo espinoso a su lado, como un perro. Lleva al cuello un amuleto de hueso. Se detiene al veros en su barca y sonríe con dientes afilados: canta que cada noche cruza la niebla con ese aceite para el señor de la calavera, que allá arriba, en el faro, el viejo pescador ya empuja la rueda de la llama, que su señor le prometió una corona de escarcha, y que esa barca y ese fuego son suyos."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-emboscada",
-   "descripcion": "Tapáis el brasero con un caldero volcado para que su resplandor no os delate, os escondéis entre las cajas y los toneles y esperáis con las armas en la mano. La niebla entra por las rendijas como leche derramada. Entonces llegan unas notas de laúd, cada vez más cerca, y unos cascos sobre el escalón de la entrada. Un sátiro con un amuleto de hueso al cuello asoma por la puerta principal, con un lobo espinoso pegado a las piernas, canturreando sobre un señor con cara de calavera que le prometió una corona de escarcha, y sobre un viejo pescador que allá en el faro empuja una rueda sin descanso. No mira a los lados: viene a por su aceite, para cargarlo en la barca del viejo como cada noche."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-emboscada-despues",
-   "descripcion": "El sátiro cae sobre sus propios toneles y el laúd rueda por el suelo. El lobo huye aullando hacia la playa. Al cuello del trovador cuelga un amuleto de hueso tallado con la forma de un faro y una llama azul; está helado y late débilmente, como un corazón. Os lo guardáis. Bajo el caldero, el brasero del diablillo sigue ardiendo, esperando."
-  },
-  {
    "id": "el-aliento-helado-1-escena-zurron",
-   "descripcion": "En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso, y de una dragona blanca que canta cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies."
+   "descripcion": "En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso con alas grises, un barco que respira y que gime cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies."
   },
   {
-   "id": "el-aliento-helado-1-escena-fin",
-   "descripcion": "Antes de iros, aseguráis la barca de Tormund con doble nudo, con el farol de proa ardiendo rojo entre la niebla, y os quedáis un momento mirando al norte. Sobre el acantilado del cabo, una luz azulada parpadea entre la niebla, donde debería arder fuego amarillo. El amuleto del sátiro tiembla en la bolsa cada vez que la luz late. Allí, como cantaba el trovador, tienen a Tormund. Volvéis a la taberna a calentaros los huesos y comprar lo necesario, porque mañana remaréis hacia el faro."
+   "id": "el-aliento-helado-1-escena-prisionero-barril",
+   "descripcion": "Seguís los golpes hasta un barril con la tapa clavada. Por el agujero del tapón asoma un ojo. Dentro está Fortunato, un trilero de camino, que acaba de escupir la mordaza. Esta tarde pidió lumbre en el almacén, retó al diablillo a los dados y le ganó tres veces seguidas. El diablillo no sabe perder: pensaban mandarlo al faro en la barca, como un tonel más. Ofrece una moneda por salir."
   },
   {
-   "id": "el-aliento-helado-1-escena-almacen-puerta-esperados",
-   "descripcion": "Subís el escalón de la puerta principal del almacén. La llave de Tormund gira en el candado del pez, que cede con un chasquido. Dentro no se oye nada. Empujáis la puerta un palmo: el brasero del fondo está tapado con una tapa de hierro y apenas deja escapar un hilo de luz roja sobre los toneles marcados con un hueso. Entonces una voz chillona canturrea: «¡Ya están aquí, ya están aquí!». Desde lo alto de las cajas, una rana enorme y verde os apunta a la rendija con la ballesta tensada, y a su lado el que canturrea, un diablillo flaco, da saltitos mientras roe una raspa pelada y mira vuestras bolsas con cara de hambre. Sabían que veníais y llevan un buen rato esperándoos."
+   "id": "el-aliento-helado-1-escena-prisionero-libre",
+   "descripcion": "Salta la tapa y sale un enano de piel verde, entumecido, abrazado a una chistera aplastada. El diablillo le quitó la bolsa, pero no miró en el forro del sombrero. De allí saca la moneda prometida. Antes de soltarla hace rodar un dado de veinte caras sobre un barril y os mira. «Necesito saber si la suerte todavía me quiere. ¿Os la jugáis?»."
   },
   {
-   "id": "el-aliento-helado-1-escena-mesa-tormund",
-   "descripcion": "Cruzáis a la sala, enderezáis el taburete y apartáis los papeles de la mesa redonda. Debajo, húmedo y arrugado, está el cuaderno de Tormund. Las primeras hojas hablan de noches sin estrellas, de una sombra enorme que cruzó la luna rumbo al faro del cabo y de unos encapuchados que le alquilaron el almacén pagando con monedas heladas. La última frase que se entiende dice: «He escondido la llave». Lo que sigue es un revoltijo de letras: Tormund lo escribió en clave, por miedo a que alguien lo leyera."
+   "id": "el-aliento-helado-1-escena-prisionero-cobro",
+   "descripcion": "Alargáis la mano sin mirar el dado. Fortunato suspira, os pone la moneda en la palma y guarda sus trastos. «Gente seria. Qué pena». Se cala la chistera y echa a andar hacia el sendero del sur, jurando que no vuelve a pedir lumbre donde huela a azufre."
   },
   {
-   "id": "el-aliento-helado-1-escena-arcon-tapa",
-   "descripcion": "Os arrodilláis junto al baúl. Tiene hachazos en los costados: alguien intentó reventarlo y desistió. En la tapa, bajo un pez como el sello de Tormund, el viejo grabó a cuchillo: «Cuanto más me quitas, más grande soy. Hazme, y seré tu puerta». No hay ojo de llave. Al apoyar la mano, algo chasquea dentro del cerrojo de hierro, como un muelle que espera."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-arcon-hueco",
-   "descripcion": "Eso es: un agujero. Cuanta más arena se quita, más grande es, y esa será la puerta. Caváis con puñales y dedos hasta meter el brazo bajo el baúl y ahí está: la tabla del fondo, suelta, sujeta solo por la escarcha. La empujáis hacia arriba sin rozar el cerrojo, y el contenido cae a vuestras manos. El viejo pescador sabía guardar lo suyo, pero vosotros habéis sabido leerle."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-arcon-limpio",
-   "descripcion": "Frotáis y rascáis hasta dejar la madera limpia. El baúl queda precioso y exactamente igual de cerrado. Los dedos se os quedan tiesos, y quien más ha rascado apenas puede doblarlos. Bajo la escarcha, junto a la frase, aparece algo que no se veía: el viejo grabó también una pala pequeñita. El muelle del cerrojo sigue esperando."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-arcon-dejarlo",
-   "descripcion": "Os sacudís la nieve de las rodillas y dejáis el baúl donde está, junto al sendero, con su cerrojo helado y su frase en la tapa. Pesa demasiado para llevárselo, así que no se va a mover de ahí. Podéis probar suerte más tarde. Volvéis sobre vuestros pasos."
+   "id": "el-aliento-helado-1-escena-prisionero-doble",
+   "descripcion": "Fortunato sopla el dado, lo frota contra el chaleco y cierra un ojo. Piensa un momento y suelta su número. «Ahora elegid otro, y que ruede. El que quede más cerca se lleva la moneda»."
   },
   {
    "id": "el-aliento-helado-1-escena-prisionero-doble-gana",
-   "descripcion": "Señaláis un vaso y lo levanta él mismo: ahí está la bolita. Fortunato la mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge los vasos antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy»."
+   "descripcion": "El dado se detiene más cerca de vuestro número. Fortunato lo mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge el dado antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy»."
   },
   {
    "id": "el-aliento-helado-1-escena-prisionero-doble-pierde",
-   "descripcion": "Señaláis un vaso. Vacío. La bolita aparece bajo otro, que juraríais que ni había tocado. Fortunato besa su moneda y la devuelve al forro. «Pues sí que me obedecen». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur."
+   "descripcion": "El dado se detiene más cerca del número de Fortunato. El enano besa su moneda y la devuelve al forro. «Pues sí que me quiere». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur."
+  },
+  {
+   "id": "el-aliento-helado-1-escena-prisionero-mangas",
+   "descripcion": "Con la moneda ya a buen recaudo, el enano hace rodar el dado con una gracia endiablada. No miráis el número: miráis sus muñecas, el borde de las mangas, el hueco entre los dedos. Él habla sin parar, se queja del frío, os pregunta por la familia. Quiere que apartéis la vista un solo instante."
   },
   {
    "id": "el-aliento-helado-1-escena-prisionero-pillado",
-   "descripcion": "Le atrapáis la muñeca a medio camino de vuestra bolsa. De la manga caen la bolita y un trozo de pan que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con dos monedas más y se escabulle hacia el sendero del sur."
+   "descripcion": "Le atrapáis la muñeca a medio camino de vuestra bolsa. De la manga caen un segundo dado, cargado, y un trozo de pan que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con dos monedas más y se escabulle hacia el sendero del sur."
   },
   {
    "id": "el-aliento-helado-1-escena-prisionero-burlados",
-   "descripcion": "Veis cada vaso, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su bolsa y falta comida. Al menos la moneda del rescate sigue en su sitio."
+   "descripcion": "Veis cada tirada, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su bolsa y falta comida. Al menos la moneda del rescate sigue en su sitio."
   },
   {
-   "id": "el-aliento-helado-1-escena-cofre-grua-tajo",
-   "descripcion": "Un tajo y la soga restalla. El cofre cae como una piedra, revienta contra un poste del muelle y la tapa se entreabre. Antes de que se hunda, lo engancháis por la red desde las tablas y lo izáis sin mojaros. Por la rendija ya se ha ido al agua parte de lo que guardaba, y la moneda de las mallas con ello."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-marena-despierto",
-   "descripcion": "Cuando Marena abre un ojo, vuestro centinela sigue en pie, con escarcha en las cejas. Ella se estira, comprueba la mochila hebilla por hebilla y, satisfecha, os lanza dos monedas. «Hacía tiempo que no dormía sin sobresaltos». Se marcha por la pasarela curva."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-tobias-sollozo",
-   "descripcion": "Empujáis la puerta de la despensa. Entre los sacos hay un muchacho flaco, con delantal manchado y un cuchillo en cada mano. El carnicero lo mandó esta mañana a comprarle carne salada a Tormund. Huyó de los lobos, se coló en la casa, vio unas patas en las vigas y se encerró aquí. No sabe que la tarántula ha muerto, y os apunta temblando. Para no pensar en las patas intenta repetir el recado del carnicero, pero entre hipo e hipo se atasca siempre a la mitad."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-tobias-calma",
-   "descripcion": "Os sentáis en el suelo, lejos de sus cuchillos. Tobías os mira por encima de los sacos y suelta de corrido: «Carne salada, dos cebollas, un saco de sal, tres velas, un hueso para el caldo y un ovillo de cordel». Se tapa la cara. «Ahora decídmelo vosotros, entero y en orden, que yo me pierdo»."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-tobias-panico",
-   "descripcion": "Tobías niega con la cabeza. Hace un puchero, grita que así no era el recado, que el carnicero lo va a despellejar, y reparte tajos al aire con los ojos cerrados; uno encuentra un brazo. Después se encoge otra vez detrás de los sacos, hipando. Entre sollozo y sollozo murmura que lleva sin comer desde que se metió ahí dentro."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-dibujo-pasarela",
-   "descripcion": "Cruzáis el puente y la playa hasta la pasarela ancha. Os tumbáis y metéis el brazo bajo las tablas, tanteando entre postes. Una ola sube de golpe, empapa hasta el hombro a quien buscaba y casi se lo lleva. Aquí el agua no para quieta ni un momento, y debajo no hay más que algas heladas."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-dibujo-grua",
-   "descripcion": "Rodeáis el almacén por la orilla oeste hasta el muelle de la grúa y uno se descuelga entre las tablas. La corriente golpea los postes, la espuma le cala hasta la cintura y la madera helada le araña las manos. Ahí abajo no hay caja, ni pez grabado, ni nada que Tormund quisiera guardar."
-  },
-  {
-   "id": "el-aliento-helado-1-escena-dibujo-hielo",
-   "descripcion": "Llegáis al embarcadero pequeño, que se mete unos pasos en la laguna helada y se acaba sin alcanzar la otra orilla. Os tumbáis en la última tabla y limpiáis la escarcha: ahí abajo, atrapada en el hielo, hay una caja con un pez grabado. Rompéis el hielo a golpes, hundís el brazo en el agua helada y tiráis. Junto al hueco queda otra cosa: una moneda negra de escarcha."
+   "id": "el-aliento-helado-1-escena-dibujo-marcas",
+   "descripcion": "Acercáis la cara a la cabecera de la cama de la manta azul. Lo que parecían arañazos son un pez diminuto y unas palabras grabadas con paciencia: «Lo mío no lo guardo en casa. Sigue las tablas que entran en el agua y se acaban sin llevar a ningún sitio. Allí no hay olas ni espuma, porque el agua duerme bajo el hielo. Busca donde termina la última tabla». Tormund escondía algo fuera de casa."
   }
  ]
 }

@@ -5,7 +5,7 @@ description: Crea un enemigo (bestia) para el Bestiario de La Taberna a partir d
 
 # Crear un enemigo (Bestiario)
 
-> **GPU: cada modelo se carga una sola vez.** Si hay varios personajes, trabaja por fases: primero TODAS las imágenes en un solo `generar_imagen.py --lote` (ComfyUI mantiene Qwen-Image cargado), luego `parar_comfyui.sh` una vez, luego TODOS los audios en una sola ejecución (la narración va en batch, `LOTE_QWEN` en `narracion/generar_audio.py`). Nunca alternar imagen → audio por personaje.
+> **GPU: cada modelo se carga una sola vez.** Si hay varios personajes, trabaja por fases: primero TODAS las imágenes en un solo `generar_imagen.py --lote` (ComfyUI mantiene Qwen-Image cargado), luego `parar_comfyui.sh` una vez, luego TODOS los audios en una sola ejecución (una sola carga del modelo en `narracion/generar_audio.py`). Nunca alternar imagen → audio por personaje.
 
 Entradas del usuario: **nivel** (1-7), **nombre** y **descripción** de la criatura (aspecto, rasgos, colores, armas). **Nunca esperes ni pidas una foto** (regla del usuario: las fotos de figuras daban imágenes poco fieles); la imagen sale siempre de la descripción. Si falta algo, pregúntalo; si deja libertad (tipo, habilidad, descripción), propón todo coherente y avanza.
 
@@ -81,7 +81,7 @@ Lee `public/enemigos/enemigos.json` (enemigos ya hechos: **no repitas nombres de
 
 > **Generador: Qwen-Image 2512** (`generar_imagen.py`, modelo por defecto; fp8 + Lightning 4 pasos, ~30 s por imagen, ~10 GB de VRAM). El usuario lo eligió por su calidad («demasiado bueno»; con él se rehicieron todas las bestias el 2026-11-28). SDXL y Z-Image están descartados. Gemini vía Antigravity solo si el usuario lo pide (`--modelo gemini`). **Qwen no tiene prompt negativo**: describe solo lo que debe salir («no X» hace que salga X). Cambiar la semilla apenas cambia la imagen: para variar, cambia el prompt.
 
-Orden: **1) imágenes, 2) sonidos de la bestia (4b), 3) narración (5)**. Imágenes (ComfyUI) y narración (Qwen3-TTS) usan la GPU de 12 GB y nunca van a la vez (ver `crear-personaje` sec. 0); los sonidos son archivos libres y no usan GPU. Usa el scratchpad para todo lo temporal.
+Orden: **1) imágenes, 2) sonidos de la bestia (4b), 3) narración (5)**. Imágenes (ComfyUI) y narración (VoxCPM2) usan la GPU de 12 GB y nunca van a la vez (ver `crear-personaje` sec. 0); los sonidos son archivos libres y no usan GPU. Usa el scratchpad para todo lo temporal.
 1. No hace falta arrancar nada: `generar_imagen.py` arranca ComfyUI si no responde (`asegurar_comfyui.sh`). **Si faltan los modelos de Qwen-Image (código 2): pídele permiso al usuario (descarga de ~30 GB) y reejecuta `asegurar_comfyui.sh --instalar`.** Otros códigos: lee el mensaje y `~/ia/comfyui.log`.
 2. **Lee la descripción del usuario** y saca los rasgos distintivos (p. ej. la cresta de espinas del lobo): describe **esos rasgos en el prompt**. Si la descripción deja algo abierto, complétalo con criterio coherente con la criatura.
 3. Genera **1-3 candidatos** con `generar_imagen.py --lote` (tipo `retrato`, 907×1117): siempre txt2img (sin `referencia`). Para un segundo candidato, **cambia el prompt** (otra composición o más detalle del rasgo), no la semilla. Prompt en inglés y muy concreto: criatura + rasgos con número exacto (cabezas, brazos) y **dónde** está cada uno (p. ej. «its belly is split into a huge mouth») + armas descritas por su forma + entorno oscuro. Quédate con la primera que cumpla.
@@ -126,7 +126,7 @@ Cada enemigo lleva **dos sonidos propios** (bestias: ruido de su criatura; human
 4. **No puedes escuchar audio**: deja 4-6 candidatos con su ruta completa (la de cada archivo) y pide al usuario que elija; mientras tanto pon uno de forma provisional y dilo. Copia los elegidos a `public/enemigos/sonidos/<id>-<sonido>.wav` y `<id>-muerte.mp3` y escribe `sonido` y `sonido_muerte` en el JSON.
 5. Los sonidos ya no usan la GPU: no hace falta apagar nada para ellos. Si cambias el `sonido` inicial, **regenera la narración** (borra su mp3 y relanza `make audio`).
 
-## 5. Narración (Qwen3-TTS, voz clonada de `narracion/voz/`)
+## 5. Narración (VoxCPM2, voz clonada de `narracion/voz/`)
 Solo con ComfyUI apagado. `bash .claude/skills/crear-personaje/scripts/asegurar_voz.sh` (código 2 → pide permiso, `--instalar`; 3 falta la voz de referencia; 4 poca VRAM → `parar_comfyui.sh`). Luego:
 ```bash
 make audio ARGS="public/enemigos/enemigos.json --id <id>"

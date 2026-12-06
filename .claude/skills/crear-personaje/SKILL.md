@@ -5,7 +5,7 @@ description: Crea una clase de personaje completa para el juego de D&D de La Tab
 
 # Crear una clase de personaje
 
-> **GPU: cada modelo se carga una sola vez.** Si hay varios personajes, trabaja por fases: primero TODAS las imágenes en un solo `generar_imagen.py --lote` (ComfyUI mantiene Qwen-Image cargado), luego `parar_comfyui.sh` una vez, luego TODOS los audios en una sola ejecución (la narración va en batch, `LOTE_QWEN` en `narracion/generar_audio.py`). Nunca alternar imagen → audio por personaje.
+> **GPU: cada modelo se carga una sola vez.** Si hay varios personajes, trabaja por fases: primero TODAS las imágenes en un solo `generar_imagen.py --lote` (ComfyUI mantiene Qwen-Image cargado), luego `parar_comfyui.sh` una vez, luego TODOS los audios en una sola ejecución (una sola carga del modelo en `narracion/generar_audio.py`). Nunca alternar imagen → audio por personaje.
 
 Hay **dos clases de referencia** ya iteradas (más las demás clases existentes, que se revisan en la sección 0b); léelas siempre (JSON, `efectos.js`/`efectos.css` y mira sus imágenes con Read) antes de crear nada y úsalas como contexto:
 - **Druida** (`public/personajes/clases/druida/`): plantilla base de **2 poderes + 2 dones** (18 imágenes).
@@ -22,20 +22,20 @@ Toda clase nueva replica su estructura, cantidad de cartas y convención de imá
 No des la clase por terminada sin sus 2 narraciones: una carta de personaje sin audio es una clase incompleta.
 
 ## 0. Entorno y modelos locales (imágenes y audio)
-**Dependencias de Python: un único `pyproject.toml` en la raíz del repo** (+ `uv.lock`), con `uv` y un solo `.venv/` (`make setup` = `uv sync --all-groups`). Nunca `pip install` global, `requirements.txt` sueltos ni otro `.toml` (tampoco en `~/ia`). **Sin forzar versiones**: nada de `override-dependencies` ni pins artificiales; si hay que añadir un paquete, prueba `uv lock` en una copia y descártalo si no resuelve de forma natural (Chatterbox se descartó así: exige `torch 2.6` y ComfyUI usa `2.11`). Grupos: base (`edge-tts`, `pedalboard`), `imagenes` (ComfyUI) y `voces` (`qwen-tts`).
+**Dependencias de Python: un único `pyproject.toml` en la raíz del repo** (+ `uv.lock`), con `uv` y un solo `.venv/` (`make setup` = `uv sync --all-groups`). Nunca `pip install` global, `requirements.txt` sueltos ni otro `.toml` (tampoco en `~/ia`). **Sin forzar versiones**: nada de `override-dependencies` ni pins artificiales; si hay que añadir un paquete, prueba `uv lock` en una copia y descártalo si no resuelve de forma natural (Chatterbox se descartó así: exige `torch 2.6` y ComfyUI usa `2.11`). Grupos: base (`edge-tts`, `pedalboard`), `imagenes` (ComfyUI) y `voces` (`qwen-tts`; la narradora corre en Docker).
 
 | | Imágenes | Audio (narración) |
 |---|---|---|
-| Modelo | Stable Diffusion XL Base 1.0 en ComfyUI v0.46.0 | Qwen3-TTS 1.7B Base (clona una voz) |
-| Dónde vive | código y checkpoint (~7 GB) en `~/ia/ComfyUI`; servidor en `http://127.0.0.1:8188` | pesos (~4,3 GB) en la caché de Hugging Face (`~/.cache/huggingface`); voz de referencia en `narracion/voz/` (en el repo) |
+| Modelo | Stable Diffusion XL Base 1.0 en ComfyUI v0.46.0 | VoxCPM2 sobre nano-vllm en Docker (clona una voz) |
+| Dónde vive | código y checkpoint (~7 GB) en `~/ia/ComfyUI`; servidor en `http://127.0.0.1:8188` | imagen de Docker + pesos (~4,7 GB) en `~/ia/voxcpm-docker/`; voz de referencia en `narracion/voz/` (en el repo) |
 | Asegurar el despliegue | `bash .claude/skills/crear-personaje/scripts/asegurar_comfyui.sh` | `bash .claude/skills/crear-personaje/scripts/asegurar_voz.sh` |
 | Si falta algo | sale con código 2 → **pregunta al usuario** (descargas grandes) y reejecuta con `--instalar` | igual: código 2 → pregunta y `--instalar` |
 | Generar | `scripts/generar_imagen.py` (sección 3) | `make audio ARGS="..."` (sección 3b) |
 
 Protocolo (para imágenes y audio): **antes de generar, ejecuta el script `asegurar_*` correspondiente**; es idempotente (si ya está listo no hace nada). Scripts de `scripts/`: `asegurar_comfyui.sh`, `parar_comfyui.sh` y `asegurar_voz.sh`. Códigos de `asegurar_comfyui.sh`: 0 listo, 2 falta algo instalable, 3 faltan `git`/`uv`, 4-6 falló el clonado/entorno/descarga, 7 no respondió a tiempo. De `asegurar_voz.sh`: 0 listo, 2 falta algo instalable, 3 falta la voz de referencia (`narracion/voz/narradora.wav` + `.txt`, la aporta el repo; no se instala), 4 poca VRAM libre, 5 falló la instalación. Ante un fallo lee el mensaje y el log (`~/ia/comfyui.log`) y corrige la causa; no te saltes la generación ni cambies de modelo ni uses servicios externos.
-- **Imágenes y audio nunca a la vez (GPU de 12 GB)**: ComfyUI es un servidor que **mantiene Qwen-Image cargado en la GPU mientras esté encendido** (~10-11 GB en uso); el audio es un proceso que carga Qwen3-TTS (~6 GB), genera y termina (libera la GPU solo). Por eso: primero la etapa de imágenes completa, luego `bash .claude/skills/crear-personaje/scripts/parar_comfyui.sh` (apaga ComfyUI, espera a que la GPU quede libre y muestra la VRAM; idempotente), luego la etapa de audio. `asegurar_voz.sh` se niega a seguir (código 4) si hay menos de ~6 GB libres, y te dice que ejecutes `parar_comfyui.sh`. Si necesitas más imágenes después de los audios, vuelve a ejecutar `asegurar_comfyui.sh` (el audio ya habrá terminado y liberado la GPU). Usa siempre estos scripts para apagar ComfyUI: no uses `pkill -f` con el nombre del proceso (puede matar tu propia shell).
+- **Imágenes y audio nunca a la vez (GPU de 12 GB)**: ComfyUI es un servidor que **mantiene Qwen-Image cargado en la GPU mientras esté encendido** (~10-11 GB en uso); el audio es un proceso que arranca el servidor VoxCPM2 (~10 GB), genera y termina (libera la GPU solo). Por eso: primero la etapa de imágenes completa, luego `bash .claude/skills/crear-personaje/scripts/parar_comfyui.sh` (apaga ComfyUI, espera a que la GPU quede libre y muestra la VRAM; idempotente), luego la etapa de audio. `asegurar_voz.sh` se niega a seguir (código 4) si hay menos de ~10 GB libres, y te dice que ejecutes `parar_comfyui.sh`. Si necesitas más imágenes después de los audios, vuelve a ejecutar `asegurar_comfyui.sh` (el audio ya habrá terminado y liberado la GPU). Usa siempre estos scripts para apagar ComfyUI: no uses `pkill -f` con el nombre del proceso (puede matar tu propia shell).
 - El primer arranque de ComfyUI tras `make setup` puede tardar varios minutos; `asegurar_comfyui.sh` espera hasta 3 min (código 7 = no respondió a tiempo, pero puede seguir cargando: reejecuta el script). `generar_imagen.py` usa siempre el puerto 8188: no cambies `PUERTO`.
-- Avisos que **no** son errores: ComfyUI "PYTORCH CUDA VERSION BELOW 13.0" (se usa cu128 a propósito por el driver) y Qwen3-TTS "SoX could not be found" / "flash-attn is not installed".
+- Avisos que **no** son errores: ComfyUI "PYTORCH CUDA VERSION BELOW 13.0" (se usa cu128 a propósito por el driver).
 - Esta skill cubre **imagen y audio**; no hay ningún modelo de vídeo desplegado.
 
 ## 0b. Revisar las clases existentes (obligatorio, antes de diseñar)
@@ -178,7 +178,7 @@ python3 .claude/skills/crear-personaje/scripts/generar_imagen.py --tipo retrato 
 make audio ARGS="public/personajes/clases/<clase>/<clase>.json --id <id-carta>"
 ```
    Escribe `clases/<clase>/narraciones/<id>.mp3` y añade `narracion` al JSON justo tras `descripcion` (no lo edites a mano). Cada audio dura ~12-17 s; la primera llamada tarda más por la carga del modelo.
-4. **La voz es un estándar ya aprobado**: el motor por defecto (Qwen3-TTS) **clona siempre la misma narradora** de `narracion/voz/` (mujer cálida, voz de cuento de fantasía), así todas las clases suenan igual. **No cambies de voz, motor (`--motor edge`) ni uses VoiceDesign** salvo que el usuario lo pida expresamente; si pide otra voz, se sustituyen `narradora.wav` y `narradora.txt` (ver `narracion/README.md`) y se regeneran todas.
+4. **La voz es un estándar ya aprobado**: el motor por defecto (VoxCPM2) **clona siempre la misma voz narradora** de `narracion/voz/`, así todas las clases suenan igual. **No cambies de voz, motor (`--motor edge`) ni uses VoiceDesign** salvo que el usuario lo pida expresamente; si pide otra voz, se sustituyen `narradora.wav` y `narradora.txt` (ver `narracion/README.md`) y se regeneran todas.
 5. Comprueba que el mp3 existe, que `narracion` quedó en el JSON y que el medallón aparece en el frente de la carta (`make catalogo`, o una captura con Chrome headless). Si cambias después la `descripcion`, regenera ese audio. No puedes escuchar el audio: dilo al usuario y pídele que lo escuche.
 
 ## 4. Efectos (`efectos.js`, `efectos.css`) y registro

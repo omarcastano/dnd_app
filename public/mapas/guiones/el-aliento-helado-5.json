@@ -20,7 +20,7 @@
     {
       "nombre": "Velgrima",
       "rol": "aliada",
-      "quien": "La dragona blanca, ya libre. Solo acude si la llaman con su escama; al final viene por su aliento.",
+      "quien": "La dragona de hueso, ya libre. Solo acude si la llaman con su escama; al final viene por su aliento.",
       "como_interpretarlo": "Rugidos y resoplidos de escarcha.",
       "que_sabe": "Nada que pueda contar."
     }
@@ -62,7 +62,7 @@
       "x": 47.5,
       "y": 92,
       "narracion": "Subís a la colina al caer la noche y, al cruzar la entrada del sur, la nieve se acaba: aquí la hierba está verde y la tierra quema. El camino de piedra sube entre lápidas torcidas hasta una plaza redonda donde se cruza con otro camino. En el centro, bajo la gran estatua de alas abiertas, el Hechicero Demoníaco, apoyado en un báculo nuevo, alza el orbe lleno de aliento azul, y el aire empieza a rasgarse a su alrededor. A un lado se levanta una criatura de corteza y musgo. Al otro, un coloso de roca. La puerta de su mundo se está abriendo.",
-      "master": "Batalla final: el Hechicero Demoníaco (nivel 6) con dos esbirros de nivel 5. Antes de leer las opciones, preguntad si guardan la escama blanca de Velgrima (capítulo IV).",
+      "master": "Batalla final: el Hechicero Demoníaco (nivel 6) con dos esbirros de nivel 5. Antes de leer las opciones, preguntad si guardan la escama gris de Velgrima (capítulo IV).",
       "pregunta": "¿Cómo empezáis la última batalla?",
       "opciones": [
         {
@@ -80,11 +80,11 @@
           "audio": "narraciones/el-aliento-helado-5-opcion-rodear-agachados-entre-las-lapidas-de-la-izquierda.mp3"
         },
         {
-          "opcion": "Alzamos al cielo la escama blanca de Velgrima",
-          "lectura": "Alzar al cielo la escama blanca de Velgrima.",
+          "opcion": "Alzamos al cielo la escama gris de Velgrima",
+          "lectura": "Alzar al cielo la escama gris de Velgrima.",
           "va_a": "batalla-escama",
           "nota": "SOLO si la consiguieron en el capítulo IV. Los héroes actúan primero.",
-          "audio": "narraciones/el-aliento-helado-5-opcion-alzar-al-cielo-la-escama-blanca-de-velgrima.mp3"
+          "audio": "narraciones/el-aliento-helado-5-opcion-alzar-al-cielo-la-escama-gris-de-velgrima.mp3"
         }
       ],
       "audio": "narraciones/el-aliento-helado-5-escena-llegada.mp3",
@@ -106,7 +106,7 @@
         "nota": "Combate normal.",
         "despliegue": "El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la izquierda y el Golem en el camino, al otro lado de la plaza."
       },
-      "despues": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.",
+      "despues": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.",
       "master": "BATALLA FINAL de la campaña.",
       "pregunta": "¿Qué hacéis con el orbe?",
       "opciones": "el-orbe",
@@ -130,7 +130,7 @@
         "nota": "Quien falló la tirada empieza tumbado; el resto de héroes actúa primero.",
         "despliegue": "El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la derecha y el Golem en el camino, al otro lado de la plaza."
       },
-      "despues": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.",
+      "despues": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.",
       "master": "BATALLA FINAL de la campaña.",
       "pregunta": "¿Qué hacéis con el orbe?",
       "opciones": "el-orbe",
@@ -143,7 +143,7 @@
       "lugar": "El camino sur, ante la plaza",
       "x": 47.5,
       "y": 76,
-      "narracion": "Alzáis la escama blanca. Está tibia, y brilla. Un rugido responde desde las cumbres y una sombra enorme pasa sobre las tumbas: Velgrima. Su resoplido cubre de escarcha la plaza entera y el Hechicero retrocede, cegado, maldiciendo. La dragona remonta el vuelo. El resto es cosa vuestra.",
+      "narracion": "Alzáis la escama gris. Está tibia, y brilla. Un rugido responde desde las cumbres y una sombra enorme pasa sobre las tumbas: Velgrima. Su resoplido cubre de escarcha la plaza entera y el Hechicero retrocede, cegado, maldiciendo. La dragona remonta el vuelo. El resto es cosa vuestra.",
       "combate": {
         "enemigos": [
           "Hechicero Demoníaco",
@@ -154,7 +154,7 @@
         "nota": "Los héroes actúan primero.",
         "despliegue": "El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la izquierda y el Golem en el camino, al otro lado de la plaza."
       },
-      "despues": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.",
+      "despues": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.",
       "master": "BATALLA FINAL de la campaña.",
       "pregunta": "¿Qué hacéis con el orbe?",
       "opciones": "el-orbe",
@@ -167,7 +167,7 @@
       "lugar": "La plaza de la estatua",
       "x": 50,
       "y": 55,
-      "narracion": "Estrelláis el orbe contra el pedestal de la estatua. Estalla en mil esquirlas y el aliento azul sube en un remolino hacia lo alto, donde la dragona blanca lo recibe con las fauces abiertas. El viento deja de oler a hierro. Por primera vez en muchos meses, empieza a caer una lluvia tibia.",
+      "narracion": "Estrelláis el orbe contra el pedestal de la estatua. Estalla en mil esquirlas y el aliento azul sube en un remolino hacia lo alto, donde la dragona de hueso lo recibe con las fauces abiertas. El viento deja de oler a hierro. Por primera vez en muchos meses, empieza a caer una lluvia tibia.",
       "fin": true,
       "audio": "narraciones/el-aliento-helado-5-escena-orbe-roto.mp3"
     },

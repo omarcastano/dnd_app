@@ -1,3 +1,299 @@
 {
- "pendientes": []
+ "pendientes": [
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-zurron.mp3",
+   "id": "el-aliento-helado-1-escena-zurron",
+   "texto": "En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso con alas grises, un barco que respira y que gime cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-fin.mp3",
+   "id": "el-aliento-helado-2-escena-fin",
+   "texto": "Bajáis del faro con Tormund apoyado en vuestros hombros y el trozo de hielo envuelto en su manta. Deshacéis el camino: las escaleras de la torre, la casa, la escalera de madera, el camino del sur, la cornisa de musgo, la roca alargada y el puente de palos, pasando al viejo de mano en mano. La barca os espera donde la dejasteis. Remáis de vuelta sin niebla: el mar está gris y tranquilo, y a vuestra espalda el faro se queda a oscuras por primera vez en muchas noches. Lleváis al viejo a la taberna, donde le dan sopa caliente y a vosotros vino. Mañana seguiréis el mapa de la Hermandad hacia las estribaciones: hay que alcanzar a la dragona antes de que levante el vuelo convertida en nave."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-grabado.mp3",
+   "id": "el-aliento-helado-2-escena-grabado",
+   "texto": "Os agacháis junto al pie de la gran rueda, ahora a oscuras. En el hierro hay un grabado reciente, rayado con saña: una figura de túnica larga y máscara de calavera con cuernos que sostiene un báculo en una mano y, en la otra, una cadena atada al cuello de un dragón. Debajo, alguien ha vuelto a tallar al dragón: es todo costillas, con las alas abiertas y una cubierta de barco atada sobre el lomo. Es la misma calavera con cuernos de la llave de hierro que llevaba el de la armadura negra. El viejo la mira y escupe al suelo: «Ese. Ese es el que me trajo»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-llama-apagada.mp3",
+   "id": "el-aliento-helado-2-escena-llama-apagada",
+   "texto": "La última runa se apaga. La llama azul se encoge y muere, y el trozo de hielo cae de la rueda, tan frío que humea. Lo envolvéis en una manta. Sobre la caja, el hielo del mapa se derrite y deja ver un valle, un riachuelo, un cristal azul y un camino que sale por el este. Despegáis el mapa de la Hermandad y os lo guardáis. «El de la máscara de calavera es un hechicero de otro mundo», dice Tormund. «Tiene atada a la dragona con hielo azul y, con esta llama, la traía cada noche a la costa para sacarle el aliento y guardarlo en su báculo. A mí me trajo porque de joven cuidé este faro y sé mover la rueda». El viejo tose, toma aire y pone el dedo sobre el mapa. «Sin faro ya no puede llamarla: tendrá que montarse en ella. Le han clavado una cubierta sobre el lomo, como a un barco, y esa nave de hueso la cargan al este de este valle. Sus órdenes llegan por el cristal que veis aquí, en runas con números: si un número se repite en una hilera, una runa miente». Desde las montañas llega un rugido, y tras él una carcajada seca."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-llama-sangre.mp3",
+   "id": "el-aliento-helado-2-escena-llama-sangre",
+   "texto": "Con la última gota se apaga la última runa. Os escuece la palma, pero la llama muere y el trozo de hielo cae de la rueda. Lo envolvéis en una manta. Sobre la caja, el hielo del mapa se derrite y deja ver un valle, un riachuelo, un cristal azul y un camino que sale por el este. Despegáis el mapa de la Hermandad y os lo guardáis. «El de la máscara de calavera es un hechicero de otro mundo», dice Tormund. «Tiene atada a la dragona con hielo azul y, con esta llama, la traía cada noche a la costa para sacarle el aliento y guardarlo en su báculo. A mí me trajo porque de joven cuidé este faro y sé mover la rueda». El viejo tose, toma aire y pone el dedo sobre el mapa. «Sin faro ya no puede llamarla: tendrá que montarse en ella. Le han clavado una cubierta sobre el lomo, como a un barco, y esa nave de hueso la cargan al este de este valle. Sus órdenes llegan por el cristal que veis aquí, en runas con números: si un número se repite en una hilera, una runa miente». Desde las montañas llega un rugido, y tras él una carcajada seca."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-mirador.mp3",
+   "id": "el-aliento-helado-2-escena-mirador",
+   "texto": "Os asomáis por encima del muro que rodea lo alto del faro. El viento helado os empuja la cara. Sin la luz azul, la niebla del mar empieza a deshacerse en jirones, y por primera vez veis la costa entera, con el humo de las chimeneas del pueblo a lo lejos. Tierra adentro, al pie de las montañas, algo brilla entre los pinos con un resplandor frío y azul, justo donde el mapa dibuja el cristal. Y más arriba, sobre el glaciar, se mueve una forma enorme del color del hueso viejo, con alas grises y una figura pequeña y oscura en pie sobre su cuello y una luz roja en la mano."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cristal-resuelto.mp3",
+   "id": "el-aliento-helado-3-escena-cristal-resuelto",
+   "texto": "La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. En la proa de esa nave viva hay un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos». El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-fragua.mp3",
+   "id": "el-aliento-helado-3-escena-herrera-fragua",
+   "texto": "Junto a un trineo humea una fragua, y una enana de delantal de cuero golpea con una piedra a falta de martillo. «Me contrataron para forjar los anclajes de una cubierta de barco. Cuando supe que iban sobre el lomo de la dragona encadenada, me largué». Os mira de reojo. «Veo cómo miráis ese cofre de ahí arriba. Pagué caro fiarme de caras nuevas, así que, si queréis tratos conmigo, contadme algo vuestro, algo que pasó de verdad. Y que no falten tres cosas: el nombre de alguien, un lugar y algo que perdisteis»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-borda.mp3",
+   "id": "el-aliento-helado-4-escena-borda",
+   "texto": "Os arrastráis hasta la barandilla de hueso y miráis hacia delante. A vuestro lado sube y baja un ala de hueso y piel gris, tan grande que tapa medio cielo. Es de Velgrima, y las tablas que pisáis van clavadas sobre su lomo. Una cadena de hielo azul se enrosca en el largo cuerno que sale de la proa, más allá de su cabeza, y la mantiene sometida. Allá arriba, en la proa, bajo una gran calavera de hueso, una figura de túnica larga alza un báculo con una luz roja. Lleva una máscara de calavera con cuernos y os da la espalda. A su lado monta guardia un guerrero enorme con casco de cuernos y escudo. El trozo de hielo del faro os quema a través de la manta. Para llegar hasta él habrá que subir y cruzar la nave entera."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-cadena-baculo.mp3",
+   "id": "el-aliento-helado-4-escena-cadena-baculo",
+   "texto": "Metéis el báculo caído entre dos eslabones de hielo y hacéis palanca todos a una. La madera cruje, la cadena cruje más. Con un estallido, el eslabón salta y el báculo se parte en dos. La cadena entera se desmorona en una lluvia de escarcha azul, desde el cuerno hasta la nuca de la dragona. Velgrima está libre. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua. Velgrima, agotada, empieza a perder altura: lo que no saquéis antes de que se pose se quedará en la cubierta. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-cadena-manos.mp3",
+   "id": "el-aliento-helado-4-escena-cadena-manos",
+   "texto": "Agarráis la cadena con las manos y tiráis todos a la vez. El hielo azul muerde la piel y sube por los brazos, pero no soltáis. Vuestro calor abre una grieta, y la grieta corre hasta la nuca de la dragona. La cadena revienta. Velgrima ruge, libre, y de su nuca se desprende una escama gris, grande como un plato y tibia como un pan recién hecho. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua. Velgrima, agotada, empieza a perder altura: lo que no saquéis antes de que se pose se quedará en la cubierta. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-disparo.mp3",
+   "id": "el-aliento-helado-4-escena-disparo",
+   "texto": "Flechas, dagas, conjuros: todo vuela tras él. Casi nada llega. Un último proyectil le rasga la túnica antes de que se pierda entre las nubes, y algo cae rebotando en las tablas. Es una pluma de piedra blanca, tallada con mucho cuidado, del tamaño de un brazo: el trozo de un ala. En toda la costa solo hay una estatua con alas así, la que vigila la plaza del viejo cementerio de la colina. A vuestra espalda, la cadena de la dragona cruje, floja por primera vez: ya no la sostiene ningún hechizo, solo su propio hielo, que humea de frío y seguro que quema. En las cuencas de la gran calavera se encienden dos luces azules: Velgrima os mira, esperando. A vuestros pies sigue el báculo abandonado, largo y recio."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-fin.mp3",
+   "id": "el-aliento-helado-4-escena-fin",
+   "texto": "Velgrima sigue planeando, cada vez más bajo, pasa rozando las copas de los pinos y se posa con cuidado en la nieve de la costa, a la vista del humo de la taberna. Espera a que bajéis, se sacude hasta que las tablas de la Hermandad saltan en pedazos y sube, ligera, hacia las cumbres. El invierno no ha terminado: el Hechicero tiene el aliento de la dragona. Volvéis a la taberna a descansar, a comer y a comprar. El viejo cementerio de la colina os espera."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-huida.mp3",
+   "id": "el-aliento-helado-4-escena-huida",
+   "texto": "El Hechicero arranca el orbe del báculo y arroja el palo a las tablas, como quien tira una herramienta gastada. «¿Creíais que quería a la dragona? Quería su aliento. Y ya lo tengo. Con él abriré de par en par la puerta de mi mundo.» Su túnica se hincha sin que sople el viento, sus pies dejan la cubierta y sale volando por encima de la gran calavera, con el orbe apretado contra el pecho."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-llegada.mp3",
+   "id": "el-aliento-helado-4-escena-llegada",
+   "texto": "Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. A los lados no hay velas, sino dos alas enormes de hueso y piel gris que baten solas: la nave es Velgrima, la dragona, con una cubierta de tablas clavada sobre el lomo. Habéis venido a soltarla, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un siseo lento; en lo alto de la derecha destella algo como cristal. A vuestro alrededor hay sacos, varios barriles y una caja de tablas cruzadas en la esquina derecha. Nadie os ha visto. Todavía."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-mirada.mp3",
+   "id": "el-aliento-helado-4-escena-mirada",
+   "texto": "Corréis por el hueso largo, agarrados a la cadena para no caer. El Hechicero vuela bajo las nubes hacia la costa, con el orbe brillando como una estrella azul. Le veis descender sobre una colina: hierba entre lápidas torcidas, dos caminos de piedra que se cruzan y, en el centro, una plaza redonda con una gran estatua de alas abiertas. Allí se posa. Es el viejo cementerio de la colina. A vuestra espalda, la cadena de la dragona cruje, floja por primera vez: ya no la sostiene ningún hechizo, solo su propio hielo, que humea de frío y seguro que quema. En las cuencas de la gran calavera se encienden dos luces azules: Velgrima os mira, esperando. A vuestros pies sigue el báculo abandonado, largo y recio."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-proa.mp3",
+   "id": "el-aliento-helado-4-escena-proa",
+   "texto": "A la derecha de la gran calavera, medio oculto entre las costillas de hueso, está el cofre del Hechicero: negro, con la calavera con cuernos grabada en la tapa. Ya no hay hechizo que lo cierre. Y bajo el morro de la calavera hay tres bultos de cuero: pan especiado, miel en un tarro y fruta envuelta en nieve. El amo de la nave comía como un rey."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-der-avisados-despues.mp3",
+   "id": "el-aliento-helado-4-escena-sube-der-avisados-despues",
+   "texto": "El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-der-avisados.mp3",
+   "id": "el-aliento-helado-4-escena-sube-der-avisados",
+   "texto": "Subís por la escalera de la derecha, aún con la ropa humeando. Arriba os cierra el paso un guerrero con cabeza de elefante, hermano del que guardaba el riachuelo, con la maza ya levantada por encima de los colmillos. Ha oído la explosión. Barrita y la descarga contra los peldaños."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-der-despues.mp3",
+   "id": "el-aliento-helado-4-escena-sube-der-despues",
+   "texto": "El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-der.mp3",
+   "id": "el-aliento-helado-4-escena-sube-der",
+   "texto": "Subís por la escalera de la derecha entre jirones de humo. Un guerrero con cabeza de elefante, hermano del que guardaba el riachuelo, se frota los ojos con la mano libre y estornuda con la trompa. Para cuando consigue enfocaros, ya tiene vuestras armas encima."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-izq-avisados-despues.mp3",
+   "id": "el-aliento-helado-4-escena-sube-izq-avisados-despues",
+   "texto": "El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-izq-avisados.mp3",
+   "id": "el-aliento-helado-4-escena-sube-izq-avisados",
+   "texto": "Subís por la escalera de la izquierda, aún con la ropa humeando. Arriba, plantado con las piernas abiertas, un soldado enorme con armadura de hierro os apunta con un cañón de mano. La explosión le ha dado tiempo de sobra para cargar. Acerca la mecha."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-izq-despues.mp3",
+   "id": "el-aliento-helado-4-escena-sube-izq-despues",
+   "texto": "El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-izq.mp3",
+   "id": "el-aliento-helado-4-escena-sube-izq",
+   "texto": "Subís por la escalera de la izquierda entre jirones de humo. Un soldado enorme, con armadura de hierro de los pies a la cabeza, sacude el casco intentando quitarse el zumbido de los oídos. Cuando os ve, ya estáis a su lado. Levanta como puede su cañón de mano."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-abrir-el-barril-alto-de-aros-de-cuerda.mp3",
+   "id": "el-aliento-helado-4-opcion-abrir-el-barril-alto-de-aros-de-cuerda",
+   "texto": "Abrir el barril alto de aros de cuerda."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-abrir-el-barril-de-la-tapa-remendada.mp3",
+   "id": "el-aliento-helado-4-opcion-abrir-el-barril-de-la-tapa-remendada",
+   "texto": "Abrir el barril de la tapa remendada."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-acabar-con-su-vida-y-quedarse-la-bolsa-de-monedas.mp3",
+   "id": "el-aliento-helado-4-opcion-acabar-con-su-vida-y-quedarse-la-bolsa-de-monedas",
+   "texto": "Acabar con su vida y quedarse la bolsa de monedas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-bajo-la-gran-calavera-de-proa-asoman-un-cofre-negro-y-tres-bultos-de-cuero-ir-a-ver-que-gu.mp3",
+   "id": "el-aliento-helado-4-opcion-bajo-la-gran-calavera-de-proa-asoman-un-cofre-negro-y-tres-bultos-de-cuero-ir-a-ver-que-gu",
+   "texto": "Bajo la gran calavera de proa asoman un cofre negro y tres bultos de cuero: ir a ver qué guardaba el amo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-bajo-la-gran-calavera-de-proa-asoman-un-cofre-negro-y-tres-bultos-de-cuero-ir-a-ver-que-guard.mp3",
+   "id": "el-aliento-helado-4-opcion-bajo-la-gran-calavera-de-proa-asoman-un-cofre-negro-y-tres-bultos-de-cuero-ir-a-ver-que-guard",
+   "texto": "Bajo la gran calavera de proa asoman un cofre negro y tres bultos de cuero: ir a ver qué guardaba el amo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-coger-la-comida-y-volver-a-lo-vuestro.mp3",
+   "id": "el-aliento-helado-4-opcion-coger-la-comida-y-volver-a-lo-vuestro",
+   "texto": "Coger la comida y volver a lo vuestro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-correr-por-el-hueso-largo-de-la-proa-para-ver-hacia-donde-vuela.mp3",
+   "id": "el-aliento-helado-4-opcion-correr-por-el-hueso-largo-de-la-proa-para-ver-hacia-donde-vuela",
+   "texto": "Correr por el hueso largo de la proa para ver hacia dónde vuela."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-dejar-la-caja-clavada-de-momento.mp3",
+   "id": "el-aliento-helado-4-opcion-dejar-la-caja-clavada-de-momento",
+   "texto": "Dejar la caja clavada de momento."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-dejarla-colgando-por-ahora.mp3",
+   "id": "el-aliento-helado-4-opcion-dejarla-colgando-por-ahora",
+   "texto": "Dejarla colgando, por ahora."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-dispararle-flechas-dagas-y-conjuros-antes-de-que-se-pierda-entre-las-nubes.mp3",
+   "id": "el-aliento-helado-4-opcion-dispararle-flechas-dagas-y-conjuros-antes-de-que-se-pierda-entre-las-nubes",
+   "texto": "Dispararle flechas, dagas y conjuros antes de que se pierda entre las nubes."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-en-la-esquina-derecha-de-popa-hay-una-caja-clavada-con-dos-tablas-en-cruz-ir-a-ver-que-gua.mp3",
+   "id": "el-aliento-helado-4-opcion-en-la-esquina-derecha-de-popa-hay-una-caja-clavada-con-dos-tablas-en-cruz-ir-a-ver-que-gua",
+   "texto": "En la esquina derecha de popa hay una caja clavada con dos tablas en cruz: ir a ver qué guarda."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-en-la-esquina-derecha-de-popa-hay-una-caja-clavada-con-dos-tablas-en-cruz-ir-a-ver-que-guarda.mp3",
+   "id": "el-aliento-helado-4-opcion-en-la-esquina-derecha-de-popa-hay-una-caja-clavada-con-dos-tablas-en-cruz-ir-a-ver-que-guarda",
+   "texto": "En la esquina derecha de popa hay una caja clavada con dos tablas en cruz: ir a ver qué guarda."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-forzar-el-tonel-tumbado-de-las-dos-bandas-de-hierro.mp3",
+   "id": "el-aliento-helado-4-opcion-forzar-el-tonel-tumbado-de-las-dos-bandas-de-hierro",
+   "texto": "Forzar el tonel tumbado de las dos bandas de hierro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-hay-un-cofre-atado-entre-las-dos-ballestas-del-costado-derecho-donde-pega-el-viento-ir-a-p.mp3",
+   "id": "el-aliento-helado-4-opcion-hay-un-cofre-atado-entre-las-dos-ballestas-del-costado-derecho-donde-pega-el-viento-ir-a-p",
+   "texto": "Hay un cofre atado entre las dos ballestas del costado derecho, donde pega el viento: ir a por él."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-hay-un-cofre-atado-entre-las-dos-ballestas-del-costado-derecho-donde-pega-el-viento-ir-a-por-.mp3",
+   "id": "el-aliento-helado-4-opcion-hay-un-cofre-atado-entre-las-dos-ballestas-del-costado-derecho-donde-pega-el-viento-ir-a-por-",
+   "texto": "Hay un cofre atado entre las dos ballestas del costado derecho, donde pega el viento: ir a por él."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-hay-un-cofre-atado-entre-las-dos-ballestas-del-costado-izquierdo-ir-a-por-el.mp3",
+   "id": "el-aliento-helado-4-opcion-hay-un-cofre-atado-entre-las-dos-ballestas-del-costado-izquierdo-ir-a-por-el",
+   "texto": "Hay un cofre atado entre las dos ballestas del costado izquierdo: ir a por él."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-hay-unos-sacos-amontonados-entre-los-barriles-de-popa-ir-a-registrarlos.mp3",
+   "id": "el-aliento-helado-4-opcion-hay-unos-sacos-amontonados-entre-los-barriles-de-popa-ir-a-registrarlos",
+   "texto": "Hay unos sacos amontonados entre los barriles de popa: ir a registrarlos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-la-elfa-que-salvasteis-os-hace-una-sena-desde-su-lona-junto-a-la-ballesta-alta-ir-a-ver-qu.mp3",
+   "id": "el-aliento-helado-4-opcion-la-elfa-que-salvasteis-os-hace-una-sena-desde-su-lona-junto-a-la-ballesta-alta-ir-a-ver-qu",
+   "texto": "La elfa que salvasteis os hace una seña desde su lona, junto a la ballesta alta: ir a ver qué quiere."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-quedarse-quietos-hasta-el-proximo-bandazo-para-oir-que-llevan-los-barriles.mp3",
+   "id": "el-aliento-helado-4-opcion-quedarse-quietos-hasta-el-proximo-bandazo-para-oir-que-llevan-los-barriles",
+   "texto": "Quedarse quietos hasta el próximo bandazo, para oír qué llevan los barriles."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-soltarla-y-salvarle-la-vida.mp3",
+   "id": "el-aliento-helado-4-opcion-soltarla-y-salvarle-la-vida",
+   "texto": "Soltarla y salvarle la vida."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-una-cadena-cruje-al-otro-lado-de-la-borda-izquierda-de-popa-ir-a-asomarse.mp3",
+   "id": "el-aliento-helado-4-opcion-una-cadena-cruje-al-otro-lado-de-la-borda-izquierda-de-popa-ir-a-asomarse",
+   "texto": "Una cadena cruje al otro lado de la borda izquierda de popa: ir a asomarse."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-una-elfa-cuelga-de-la-borda-enganchada-en-la-ballesta-alta-de-la-izquierda-con-una-bolsa-d.mp3",
+   "id": "el-aliento-helado-4-opcion-una-elfa-cuelga-de-la-borda-enganchada-en-la-ballesta-alta-de-la-izquierda-con-una-bolsa-d",
+   "texto": "Una elfa cuelga de la borda, enganchada en la ballesta alta de la izquierda, con una bolsa de monedas al cinto: acercarse a ella."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-pregunta-que-barril-abris-ahora.mp3",
+   "id": "el-aliento-helado-4-pregunta-que-barril-abris-ahora",
+   "texto": "¿Qué barril abrís ahora?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-pregunta-que-barril-abris.mp3",
+   "id": "el-aliento-helado-4-pregunta-que-barril-abris",
+   "texto": "¿Qué barril abrís?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-pregunta-que-haceis-mientras-se-aleja-volando.mp3",
+   "id": "el-aliento-helado-4-pregunta-que-haceis-mientras-se-aleja-volando",
+   "texto": "¿Qué hacéis mientras se aleja volando?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3",
+   "id": "el-aliento-helado-4-pregunta-que-haceis",
+   "texto": "¿Qué hacéis?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-5-escena-batalla-escama-despues.mp3",
+   "id": "el-aliento-helado-5-escena-batalla-escama-despues",
+   "texto": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-5-escena-batalla-escama.mp3",
+   "id": "el-aliento-helado-5-escena-batalla-escama",
+   "texto": "Alzáis la escama gris. Está tibia, y brilla. Un rugido responde desde las cumbres y una sombra enorme pasa sobre las tumbas: Velgrima. Su resoplido cubre de escarcha la plaza entera y el Hechicero retrocede, cegado, maldiciendo. La dragona remonta el vuelo. El resto es cosa vuestra."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-5-escena-batalla-frente-despues.mp3",
+   "id": "el-aliento-helado-5-escena-batalla-frente-despues",
+   "texto": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-5-escena-batalla-lapidas-despues.mp3",
+   "id": "el-aliento-helado-5-escena-batalla-lapidas-despues",
+   "texto": "El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-5-escena-orbe-roto.mp3",
+   "id": "el-aliento-helado-5-escena-orbe-roto",
+   "texto": "Estrelláis el orbe contra el pedestal de la estatua. Estalla en mil esquirlas y el aliento azul sube en un remolino hacia lo alto, donde la dragona de hueso lo recibe con las fauces abiertas. El viento deja de oler a hierro. Por primera vez en muchos meses, empieza a caer una lluvia tibia."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-5-opcion-alzar-al-cielo-la-escama-gris-de-velgrima.mp3",
+   "id": "el-aliento-helado-5-opcion-alzar-al-cielo-la-escama-gris-de-velgrima",
+   "texto": "Alzar al cielo la escama gris de Velgrima."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-introduccion.mp3",
+   "id": "el-aliento-helado-introduccion",
+   "texto": "Este invierno no termina. En el puerto nadie se atreve a zarpar y cada noche baja de las montañas un viento que huele a hierro. En la taberna los viejos susurran que Velgrima, la vieja dragona de hueso de los glaciares, ha despertado. Pero Marena la Viajera, que acaba de bajar de las montañas, jura otra cosa: sobre el cuello de la dragona vio de pie una figura de túnica larga y máscara de calavera con cuernos, que la guiaba con un báculo de luz roja como un pastor guía a su rebaño. Bartolo, el tabernero, deja sobre la mesa la bolsa de monedas que ha juntado el pueblo y un encargo sencillo: seguid el rastro del frío hasta quien lo manda. La última noticia llegó del viejo Tormund, el pescador de la costa norte, que dio la alarma hace tres días y no ha vuelto. El camino empieza en su casa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/vuelo-del-dragon.mp3",
+   "id": "vuelo-del-dragon",
+   "texto": "Llegáis al lomo del dragón de hueso cuando ya vuela sobre las nubes. Atada a su espalda viaja una nave de madera, con escaleras, compuertas y cubiertas estrechas, y a cada lado se extienden unas alas inmensas de hueso y piel gris que baten como velas en la tormenta. El viento ruge en vuestros oídos y el aire huele a azufre y a relámpago. Abajo solo hay vacío. Cada aleteo hace temblar la madera bajo vuestros pies. Entonces el dragón gira la cabeza, os mira con un ojo de fuego, y se lanza en picado."
+  }
+ ]
 }

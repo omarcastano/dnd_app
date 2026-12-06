@@ -39,7 +39,7 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 - **El diablillo** (enemigo): Diablillo del Fogón al servicio de la Hermandad del Hueso: guarda en el almacén el brasero de fuego de diablo, el único que la niebla helada no apaga *Cómo interpretarlo:* Risita aguda, glotón y muerto de hambre; habla con la boca llena y se cree muy listo *Qué sabe:* Cuida el fuego para el músico de las pezuñas (el trovador), que viene cada noche al caer la niebla, carga el aceite en la barca de Tormund y enciende el farol con sus brasas. Lo cuenta si le dan comida.
 - **La rana** (enemigo): Rana Ballestera, guardia de la Hermandad del Hueso que vigila los toneles de aceite del almacén *Cómo interpretarlo:* No habla: dormita sobre las cajas y dispara antes de preguntar; croa cuando se enfada *Qué sabe:* Nada que cuente: solo obedece al trovador.
 - **Fortunato el Trilero** (PNJ): Enano trilero de camino, prisionero en un barril del cobertizo por ganarle tres veces al diablillo *Cómo interpretarlo:* Zalamero incluso con la tapa clavada; cumple lo prometido, pero no resiste la tentación de jugar *Qué sabe:* Que el diablillo y la rana pensaban mandarlo al faro en la barca, con el aceite.
-- **Marena la Viajera** (PNJ): Exploradora de la taberna que vino por las peñas a pagarle a Tormund un pasaje por mar *Cómo interpretarlo:* Seca y justa: cumple los tratos y no aguanta el regateo *Qué sabe:* Sobre el cuello de la dragona vio una figura de túnica larga y máscara de calavera con cuernos.
+- **Zorvan el Cantinero** (PNJ): Cantinero que vino a cobrarle a Tormund unas rondas fiadas y presta dinero al doble *Cómo interpretarlo:* Suave y amable al ofrecer, muy preciso con las cuentas *Qué sabe:* Tormund le debe unas rondas y no ha vuelto a pagarlas.
 - **Tobías el Asustadizo** (PNJ): Mozo del carnicero que vino a comprar carne salada a Tormund y se encerró en la despensa *Cómo interpretarlo:* Tartamudea, chilla y apunta con los dos cuchillos hasta que alguien le calma *Qué sabe:* Solo que en la casa no había nadie cuando llegó y que algo enorme se movía por las vigas.
 
 ## Diagrama
@@ -1103,7 +1103,7 @@ Llegan desde: `aceite`, `almacen-registro-despues`, `emboscada`, `sushi-probado`
 Llegan desde: `aceite`, `almacen-registro-despues`, `barca-deshielo`, `barca-libre`
 
 **Narración** (leer en voz alta):
-> En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso, y de una dragona blanca que canta cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.
+> En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso con alas grises, un barco que respira y que gime cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.
 
 **Para el máster:** Ganan 1 comida. Pista para el capítulo II: el mástil del barco grande es el camino al acantilado. Primera mención de la nave de hueso y del Hechicero.
 
@@ -1322,7 +1322,7 @@ Llegan desde: `casa`, `mesa-tormund`
 Llegan desde: `aceite`, `almacen-registro-despues`, `barca-libre`, `emboscada`, `sushi-probado`, `sushi`
 
 **Narración** (leer en voz alta):
-> En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso, y de una dragona blanca que canta cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.
+> En la bolsa del sátiro hay queso de cabra, unas cuerdas de repuesto para el laúd y un papel doblado muchas veces: una partitura con letra. Habla de un señor con cara de calavera que vela de pie en lo alto de un barco de hueso con alas grises, un barco que respira y que gime cuando la cadena aprieta. En el reverso, alguien ha dibujado el cabo con su faro, y una cruz sobre el barco grande varado a sus pies.
 
 **Para el máster:** Ganan 1 comida. Pista para el capítulo II: el mástil del barco grande es el camino al acantilado. Primera mención de la nave de hueso y del Hechicero.
 
@@ -1461,9 +1461,9 @@ Aparece en: `lobos`, `rastro`, `almacen-tras-lobos` · Condición: siempre · Op
 Aparece en: `almacen-combate`, `almacen-registro`, `barca-deshielo`, `emboscada`, `barca-libre`, `zurron`, `aceite`, `zurron-almacen`, `almacen-registro-despues` · Condición: siempre · Opción: «Alguien pide ayuda desde el cobertizo de los barriles: vamos a ver quién es» (se lee: «Alguien pide ayuda desde el cobertizo de los barriles: ir a ver quién es.») · Posición: x 17 %, y 32.5 % · Empieza en `barril`
 
 #### `prisionero.barril` — El barril que habla (PNJ: fortunato-el-trilero)
-> Seguís los golpes hasta un barril con la tapa clavada. Por el agujero del tapón asoma un ojo. Dentro está Fortunato, un trilero de camino, que acaba de escupir la mordaza. Esta tarde pidió lumbre en el almacén, retó al diablillo a los tres vasos y le ganó tres veces seguidas. El diablillo no sabe perder: pensaban mandarlo al faro en la barca, como un tonel más. Ofrece una moneda por salir.
+> Seguís los golpes hasta un barril con la tapa clavada. Por el agujero del tapón asoma un ojo. Dentro está Fortunato, un trilero de camino, que acaba de escupir la mordaza. Esta tarde pidió lumbre en el almacén, retó al diablillo a los dados y le ganó tres veces seguidas. El diablillo no sabe perder: pensaban mandarlo al faro en la barca, como un tonel más. Ofrece una moneda por salir.
 
-**Para el máster:** Prisionero del diablillo y la rana. Al sacarlo paga 1 moneda de rescate y propone jugar: cobrar sin más; doble o nada (los tres vasos jugados de verdad en la mesa: 2 monedas o ninguna); o cobrar y pillarle la trampa en una partida de muestra (d20, 12 o más: 2 monedas más; 11 o menos: pierden 1 comida). Las monedas van al que menos tiene.
+**Para el máster:** Prisionero del diablillo y la rana. Al sacarlo paga 1 moneda de rescate y propone jugar: cobrar sin más; doble o nada (el número más cercano con 1d20: 2 monedas o ninguna); o cobrar y pillarle la trampa en una partida de muestra (d20, 12 o más: 2 monedas más; 11 o menos: pierden 1 comida). Las monedas van al que menos tiene.
 
 **Pregunta:** ¿Qué hacéis con el barril?
 
@@ -1473,7 +1473,7 @@ Aparece en: `almacen-combate`, `almacen-registro`, `barca-deshielo`, `emboscada`
 | Dejamos la tapa puesta de momento | `tapado` | siempre |  |
 
 #### `prisionero.libre` — El forro de la chistera
-> Salta la tapa y sale un enano de piel verde, entumecido, abrazado a una chistera aplastada. El diablillo le quitó la bolsa, pero no miró en el forro del sombrero. De allí saca la moneda prometida. Antes de soltarla mueve los dedos, planta tres vasos de cuero sobre un barril y os mira. «Necesito saber si aún me obedecen. ¿Os la jugáis?».
+> Salta la tapa y sale un enano de piel verde, entumecido, abrazado a una chistera aplastada. El diablillo le quitó la bolsa, pero no miró en el forro del sombrero. De allí saca la moneda prometida. Antes de soltarla hace rodar un dado de veinte caras sobre un barril y os mira. «Necesito saber si la suerte todavía me quiere. ¿Os la jugáis?».
 
 **Para el máster:** Elegid antes de que el enano entregue la moneda.
 
@@ -1482,44 +1482,44 @@ Aparece en: `almacen-combate`, `almacen-registro`, `barca-deshielo`, `emboscada`
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
 | Cogemos la moneda del rescate y no jugamos | `cobro` | siempre |  |
-| Doble o nada: jugamos a los tres vasos en la mesa; si acertamos, dos monedas; si fallamos, ninguna | `doble` | siempre | Se juega de verdad en la mesa. |
+| Doble o nada: jugamos al número más cercano; si ganamos, dos monedas; si perdemos, ninguna | `doble` | siempre | Un héroe juega contra Fortunato con 1d20. |
 | Cobramos y le dejamos jugar de muestra: si le pillamos la trampa paga dos monedas más; si no, puede quitarnos algo | `mangas` | siempre | La moneda ya es vuestra. Un héroe tira 1d20. |
 
 #### `prisionero.cobro` — Cuentas claras (+1 monedas)
-> Alargáis la mano sin mirar los vasos. Fortunato suspira, os pone la moneda en la palma y guarda sus trastos. «Gente seria. Qué pena». Se cala la chistera y echa a andar hacia el sendero del sur, jurando que no vuelve a pedir lumbre donde huela a azufre.
+> Alargáis la mano sin mirar el dado. Fortunato suspira, os pone la moneda en la palma y guarda sus trastos. «Gente seria. Qué pena». Se cala la chistera y echa a andar hacia el sendero del sur, jurando que no vuelve a pedir lumbre donde huela a azufre.
 
 **Para el máster:** Ganan 1 moneda (al que menos tiene).
 
 ↩ **Vuelve** a la escena de la que salieron.
 
 #### `prisionero.doble` — Doble o nada
-> Fortunato enseña la bolita, la tapa y empieza a cruzar los vasos sobre el barril. Al principio los dedos van torpes, azules de frío. Luego entran en calor y ya no hay quien los siga: izquierda, centro, derecha, una vuelta en el aire. Se detiene con las manos abiertas. «Uno de los tres».
+> Fortunato sopla el dado, lo frota contra el chaleco y cierra un ojo. Piensa un momento y suelta su número. «Ahora elegid otro, y que ruede. El que quede más cerca se lleva la moneda».
 
-**Para el máster:** Jugadlo de verdad: tres vasos y una miga de pan bajo uno. El máster los cruza a la vista unos diez segundos, sin trampas, y la mesa señala uno. Un solo intento. Si no hay vasos a mano: d20, 11 o más acierta.
+**Para el máster:** Tú eres Fortunato: di tu número (1 a 20). Un héroe elige otro distinto. Tirad 1d20: gana quien quede más cerca. Si quedan a la misma distancia, se tira otra vez.
 
-**Pregunta:** ¿Habéis señalado el vaso bueno?
+**Pregunta:** ¿Quién ha quedado más cerca?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Hemos acertado el vaso | `doble-gana` | siempre |  |
-| Hemos fallado el vaso | `doble-pierde` | siempre |  |
+| Hemos quedado más cerca | `doble-gana` | siempre |  |
+| Fortunato ha quedado más cerca | `doble-pierde` | siempre |  |
 
 #### `prisionero.doble-gana` — La banca paga (+2 monedas)
-> Señaláis un vaso y lo levanta él mismo: ahí está la bolita. Fortunato la mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge los vasos antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy».
+> El dado se detiene más cerca de vuestro número. Fortunato lo mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge el dado antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy».
 
 **Para el máster:** Ganan 2 monedas (al que menos tiene).
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-#### `prisionero.doble-pierde` — Vaso vacío
-> Señaláis un vaso. Vacío. La bolita aparece bajo otro, que juraríais que ni había tocado. Fortunato besa su moneda y la devuelve al forro. «Pues sí que me obedecen». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur.
+#### `prisionero.doble-pierde` — La suerte del enano
+> El dado se detiene más cerca del número de Fortunato. El enano besa su moneda y la devuelve al forro. «Pues sí que me quiere». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur.
 
 **Para el máster:** No ganan nada.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
 #### `prisionero.mangas` — Ojos en las mangas
-> Con la moneda ya a buen recaudo, el enano cruza los vasos con una gracia endiablada. No miráis la bolita: miráis sus muñecas, el borde de las mangas, el hueco entre los dedos. Él habla sin parar, se queja del frío, os pregunta por la familia. Quiere que apartéis la vista un solo instante.
+> Con la moneda ya a buen recaudo, el enano hace rodar el dado con una gracia endiablada. No miráis el número: miráis sus muñecas, el borde de las mangas, el hueco entre los dedos. Él habla sin parar, se queja del frío, os pregunta por la familia. Quiere que apartéis la vista un solo instante.
 
 **Para el máster:** Un héroe tira 1d20: 12 o más le pilla.
 
@@ -1530,15 +1530,15 @@ Aparece en: `almacen-combate`, `almacen-registro`, `barca-deshielo`, `emboscada`
 | Sacamos 12 o más | `pillado` | siempre |  |
 | Sacamos 11 o menos | `burlados` | siempre |  |
 
-#### `prisionero.pillado` — La bolita en la manga (+3 monedas)
-> Le atrapáis la muñeca a medio camino de vuestra bolsa. De la manga caen la bolita y un trozo de pan que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con dos monedas más y se escabulle hacia el sendero del sur.
+#### `prisionero.pillado` — El dado en la manga (+3 monedas)
+> Le atrapáis la muñeca a medio camino de vuestra bolsa. De la manga caen un segundo dado, cargado, y un trozo de pan que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con dos monedas más y se escabulle hacia el sendero del sur.
 
 **Para el máster:** En total ganan 3 monedas (la del rescate y dos más), al que menos tiene.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
 #### `prisionero.burlados` — Salvado y desagradecido (+1 monedas)
-> Veis cada vaso, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su bolsa y falta comida. Al menos la moneda del rescate sigue en su sitio.
+> Veis cada tirada, cada dedo, cada giro, y no encontráis nada raro. Fortunato hace una reverencia, os desea suerte y se marcha deprisa hacia el sendero del sur. Cuando ya es un punto entre la nieve, alguien palpa su bolsa y falta comida. Al menos la moneda del rescate sigue en su sitio.
 
 **Para el máster:** Ganan 1 moneda y pierden 1 comida (si no tienen, solo ganan la moneda).
 
@@ -1604,68 +1604,75 @@ Aparece en: `almacen-combate`, `almacen-registro`, `barca-deshielo`, `emboscada`
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-### 🤝 `marena` — La viajera sin pasaje
+### 💰 `zorvan` — El prestamista de la puerta trasera
 
-Aparece en: `llave-silencio`, `llave-tras-destrozo`, `pagina-de-sangre`, `chimenea`, `vigilar` · Condición: siempre · Opción: «Alguien llama a la puerta trasera de la casa: vamos a ver quién es» (se lee: «Alguien llama a la puerta trasera de la casa: ir a ver quién es.») · Posición: x 86 %, y 19 % · Empieza en `mochila`
+Aparece en: `llave-silencio`, `llave-tras-destrozo`, `pagina-de-sangre`, `chimenea`, `vigilar` · Condición: siempre · Opción: «Tintinean monedas al otro lado de la puerta trasera: vamos a ver quién es» (se lee: «Tintinean monedas al otro lado de la puerta trasera: ir a ver quién es.») · Posición: x 86 %, y 19 % · Empieza en `cofrecito`
 
-#### `marena.mochila` — Una cara conocida (PNJ: marena-la-viajera)
-> En el patio está Marena, la viajera de la taberna. Huye de lo que vio en las montañas y vino por las peñas a pagarle a Tormund un pasaje en su barca. Vio telarañas en la casa y no se atrevió a entrar. Perdió las provisiones por el camino. Le quedan unas monedas, una brújula vieja y mucho sueño.
+#### `zorvan.cofrecito` — Cuentas pendientes (PNJ: zorvan-el-cantinero)
+> En el patio, sentado sobre un cofrecito, está Zorvan, un cantinero de piel roja y cuernos de cabra que saca brillo a una copa. Venía a cobrarle a Tormund unas cuantas rondas fiadas. «El viejo no está y yo no camino en balde. ¿Os hace falta dinero? Presto hasta cinco monedas. Por cada una me devolvéis dos, cuando volváis a la taberna después de vuestro próximo viaje. Y al que no paga, todo le sale al doble».
 
-**Para el máster:** Tres tratos (uno solo). Trueque: 1 comida por su brújula (+2 a la iniciativa del próximo combate). Riesgo: montar guardia mientras duerme (d20, 11 o más: 2 monedas; 10 o menos: quien vigila pierde 1 de vida por el frío). Noticia: si vieron el gorro de Tormund en los arbustos, contarle que no va a volver (1 moneda).
+**Para el máster:** Un solo préstamo para todo el equipo, de 1 a 5 monedas. Devuelven el doble al volver a la taberna tras el mapa II. Si no pagan, los precios de la taberna suben un 100 % lo que resta de la partida.
 
-**Pregunta:** ¿Qué tratáis con ella?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Le cambiamos una ración de comida por su brújula, que según ella señala el peligro | `brujula` | siempre | Gastan 1 comida. |
-| Nos ofrecemos a montar guardia mientras duerme, a cambio de dos monedas | `guardia` | siempre | Sin gastar comida. Un héroe tira 1d20. |
-| Le contamos lo del gorro de Tormund y el círculo quemado, a cambio de una moneda | `noticia` | si `rastro` | Sin gastar comida ni tirar. |
-| No hacemos tratos ahora y la dejamos descansar | `luego` | siempre |  |
-
-#### `marena.brujula` — La brújula vieja (marca `brujula-marena`)
-> Marena acaricia la brújula antes de soltarla. La tapa está abollada y la aguja tiembla, pero siempre acaba señalando hacia donde viene el peligro, o eso asegura ella. Coge la comida, se echa la mochila al hombro y baja por la pasarela curva. «Cuidadla. Me ha sacado de peores sitios que este».
-
-**Para el máster:** Gastan 1 comida. Quien lleve la brújula suma +2 a la iniciativa del próximo combate.
-
-↩ **Vuelve** a la escena de la que salieron.
-
-#### `marena.guardia` — La guardia
-> Marena se tumba con la espada sobre el pecho y se duerme al instante. Os repartís el patio: uno vigila la pasarela curva, otro las peñas. El frío se mete por las botas y el rumor del mar invita a cerrar los ojos. Ella solo paga si al despertar encuentra a alguien despierto.
-
-**Para el máster:** Un héroe tira 1d20: 11 o más aguanta.
-
-**Pregunta:** ¿Qué sale en el dado?
+**Pregunta:** ¿Le pedís dinero a Zorvan?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Sacamos 11 o más | `despierto` | siempre |  |
-| Sacamos 10 o menos | `dormido` | siempre |  |
+| Le pedimos un préstamo | `cuanto` | siempre |  |
+| De momento no queremos deudas | `luego` | siempre |  |
 
-#### `marena.despierto` — Un centinela de fiar (+2 monedas)
-> Cuando Marena abre un ojo, vuestro centinela sigue en pie, con escarcha en las cejas. Ella se estira, comprueba la mochila hebilla por hebilla y, satisfecha, os lanza dos monedas. «Hacía tiempo que no dormía sin sobresaltos». Se marcha por la pasarela curva.
+#### `zorvan.cuanto` — La libreta
+> Zorvan deja la copa, abre el cofrecito y saca una libreta mugrienta. Moja la pluma con la lengua y la deja suspendida sobre la página en blanco. «Pensadlo bien. Lo que apunto aquí no se borra».
 
-**Para el máster:** Ganan 2 monedas (al que menos tiene).
+**Pregunta:** ¿Cuántas monedas le pedís?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Pedimos una moneda y devolveremos dos | `prestamo-1` | siempre |  |
+| Pedimos dos monedas y devolveremos cuatro | `prestamo-2` | siempre |  |
+| Pedimos tres monedas y devolveremos seis | `prestamo-3` | siempre |  |
+| Pedimos cuatro monedas y devolveremos ocho | `prestamo-4` | siempre |  |
+| Pedimos cinco monedas y devolveremos diez | `prestamo-5` | siempre |  |
+| Mejor no firmamos nada | `luego` | siempre |  |
+
+#### `zorvan.prestamo-1` — Préstamo de una (+1 monedas; marca `deuda-zorvan`)
+> Zorvan cuenta una moneda sobre la tapa del cofrecito, muy despacio, y apunta dos en la libreta. «Dos me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.
+
+**Para el máster:** Ganan 1 moneda (al que menos tiene). Apuntad la deuda: 2 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-#### `marena.dormido` — Centinela dormido
-> La punta de una bota sacude a vuestro centinela, que ronca sentado en la tierra, tieso de frío y con escarcha en las pestañas. Marena ya tiene la mochila al hombro. «Por esa guardia no pago ni las gracias», dice, y se marcha por la pasarela curva meneando la cabeza.
+#### `zorvan.prestamo-2` — Préstamo de dos (+2 monedas; marca `deuda-zorvan`)
+> Zorvan cuenta dos monedas sobre la tapa del cofrecito, muy despacio, y apunta cuatro en la libreta. «Cuatro me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.
 
-**Para el máster:** Quien vigilaba pierde 1 de vida. No hay paga.
+**Para el máster:** Ganan 2 monedas (al que menos tiene). Apuntad la deuda: 4 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-#### `marena.luego` — Que descanse
-> La dejáis frotándose los pies sobre la mochila. Marena os dice adiós con dos dedos, sin levantarse: todavía le quedan fuerzas para un rato de descanso antes de reanudar el camino, y sus tratos siguen sobre la mesa. Volvéis sobre vuestros pasos.
+#### `zorvan.prestamo-3` — Préstamo de tres (+3 monedas; marca `deuda-zorvan`)
+> Zorvan cuenta tres monedas sobre la tapa del cofrecito, muy despacio, y apunta seis en la libreta. «Seis me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.
+
+**Para el máster:** Ganan 3 monedas (al que menos tiene). Apuntad la deuda: 6 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `zorvan.prestamo-4` — Préstamo de cuatro (+4 monedas; marca `deuda-zorvan`)
+> Zorvan cuenta cuatro monedas sobre la tapa del cofrecito, muy despacio, y apunta ocho en la libreta. «Ocho me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.
+
+**Para el máster:** Ganan 4 monedas (al que menos tiene). Apuntad la deuda: 8 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `zorvan.prestamo-5` — Préstamo de cinco (+5 monedas; marca `deuda-zorvan`)
+> Zorvan cuenta cinco monedas sobre la tapa del cofrecito, muy despacio, y apunta diez en la libreta. «Diez me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.
+
+**Para el máster:** Ganan 5 monedas (al que menos tiene). Apuntad la deuda: 10 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.
+
+↩ **Vuelve** a la escena de la que salieron.
+
+#### `zorvan.luego` — La oferta sigue en pie
+> Zorvan se encoge de hombros y vuelve a sacar brillo a su copa. «El patio es cómodo y no tengo prisa. Cuando os apriete la bolsa, ya sabéis dónde estoy». Volvéis sobre vuestros pasos.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
-
-#### `marena.noticia` — El barquero no vuelve (+1 monedas)
-> Le habláis del gorro con el pez bordado, de la nieve derretida en un círculo negro y de los talones arrastrados. Marena no pregunta nada más: aprieta los labios y mira al cielo. De la bolsa del pasaje saca una moneda. «Me habéis ahorrado esperar a un hombre que no vuelve». Se carga la mochila y baja por la pasarela curva.
-
-**Para el máster:** Ganan 1 moneda (al que menos tiene).
-
-↩ **Vuelve** a la escena de la que salieron.
 
 ### 🔪 `tobias` — El mozo de la despensa
 
@@ -1756,9 +1763,9 @@ Aparece en: `casa`, `mesa-tormund`, `habitacion`, `llave-silencio`, `llave-tras-
 Aparece en: `casa`, `mesa-tormund`, `habitacion`, `llave-silencio`, `llave-tras-destrozo`, `pagina-de-sangre`, `chimenea` · Condición: siempre · Opción: «La cabecera de la cama de Tormund tiene unos arañazos raros: los miramos de cerca» (se lee: «La cabecera de la cama de Tormund tiene unos arañazos raros: mirarlos de cerca.») · Posición: x 83.5 %, y 72 % · Empieza en `marcas`
 
 #### `dibujo.marcas` — Letras en la cabecera
-> Acercáis la cara a la cabecera de la cama de la manta azul. Lo que parecían arañazos son un pez diminuto y dos líneas grabadas con paciencia: «Lo mío duerme donde las tablas salen de la orilla y no llegan a ninguna parte, sobre un agua que no corre». Debajo, tres rayas y una cruz. Tormund guardaba algo fuera de casa.
+> Acercáis la cara a la cabecera de la cama de la manta azul. Lo que parecían arañazos son un pez diminuto y unas palabras grabadas con paciencia: «Lo mío no lo guardo en casa. Sigue las tablas que entran en el agua y se acaban sin llevar a ningún sitio. Allí no hay olas ni espuma, porque el agua duerme bajo el hielo. Busca donde termina la última tabla». Tormund escondía algo fuera de casa.
 
-**Para el máster:** Acertijo: es el embarcadero pequeño que entra en la laguna helada, junto al sendero (no llega a la otra orilla y el agua está quieta, congelada).
+**Para el máster:** Acertijo: es el embarcadero pequeño de abajo, junto al sendero: entra unos pasos en la laguna helada y se acaba. La caja está bajo el hielo, en la punta. No es el baúl grande de al lado.
 
 **Pregunta:** ¿Dónde buscáis?
 

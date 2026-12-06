@@ -1,20 +1,20 @@
 {
   "_acerca": "Guion del capítulo IV de «El Aliento Helado» («El vuelo del dragón»). FUENTE ÚNICA de la historia: la app lo carga (campo `guion` en public/mapas/campanas.json) y lo mezcla con la ficha (mapa, título, plano). Esquema, reglas y flujo de trabajo: guiones/LEEME.md. Vista legible generada (no editar): guiones/el-aliento-helado-4.md (make guiones).",
-  "objetivo": "Cruzar la nave de hueso de la popa a la proa, plantar cara al Hechicero Demoníaco y liberar a Velgrima de su cadena.",
-  "geografia": "La nave de hueso vista desde arriba, en pleno vuelo: la popa abajo, la proa arriba. A los lados se abren dos grandes alas de hueso y piel gris; fuera de la cubierta solo hay vacío. POPA (abajo): una cubierta lisa con barriles, sacos y una gran caja de tablas cruzadas (esquina derecha) pegados a la barandilla de hueso del fondo. Dos escaleras suben a la cubierta central, una a la izquierda y otra a la derecha de un tubo de hierro negro; en medio no se puede subir. CENTRO: un largo pasillo de tablas separadas va de abajo arriba; a cada costado hay una plataforma con dos ballestas grandes (una baja y otra alta) que apuntan hacia fuera, y entre las dos, un cofre. Arriba del pasillo, un segundo tubo negro sobre un armazón de madera (el cañón del enigma). PROA (arriba): dos escaleras, izquierda y derecha, separadas por una barandilla de hueso, suben a la cubierta de proa, con la gran calavera de hueso, tres bultos bajo ella, dos colmillos curvos a los lados y un hueso largo que sale hacia delante, por donde corre la cadena de la dragona. El cofre de proa está a la derecha de la calavera. El tubo negro de popa se alza entre las dos escaleras. En la gran articulación de huesos del ala derecha, a un paso de la borda, tenía su nido el Pajarón.",
+  "objetivo": "Cruzar la nave de hueso de la popa a la proa, frustrar el conjuro del Hechicero Demoníaco y liberar a Velgrima de su cadena.",
+  "geografia": "La nave de hueso es la dragona Velgrima, con una cubierta de barco clavada sobre el lomo, vista desde arriba en pleno vuelo: la popa (hacia la cola) abajo, la proa (hacia la cabeza) arriba. A los lados se abren sus dos grandes alas de hueso y piel gris; fuera de la cubierta solo hay vacío. POPA (abajo): una cubierta lisa con barriles, sacos y una gran caja de tablas cruzadas (esquina derecha) pegados a la barandilla de hueso del fondo. Dos escaleras suben a la cubierta central, una a la izquierda y otra a la derecha de un tubo de hierro negro; en medio no se puede subir. CENTRO: un largo pasillo de tablas separadas va de abajo arriba; a cada costado hay una plataforma con dos ballestas grandes (una baja y otra alta) que apuntan hacia fuera, y entre las dos, un cofre. Arriba del pasillo, un segundo tubo negro sobre un armazón de madera (el cañón del enigma). PROA (arriba): dos escaleras, izquierda y derecha, separadas por una barandilla de hueso, suben a la cubierta de proa, con la gran calavera de hueso, tres bultos bajo ella, dos colmillos curvos a los lados y un hueso largo que sale hacia delante, por donde corre la cadena de la dragona. El cofre de proa está a la derecha de la calavera. El tubo negro de popa se alza entre las dos escaleras. En la gran articulación de huesos del ala derecha, a un paso de la borda, tenía su nido el Pajarón.",
   "personajes": [
     {
       "nombre": "El Hechicero Demoníaco",
       "rol": "villano",
-      "quien": "El amo de la Hermandad del Hueso. En la proa de su nave sostiene el hechizo de la cadena y va llenando el orbe de su báculo con el aliento de la dragona.",
+      "quien": "El amo de la Hermandad del Hueso. En la proa de su nave sostiene el hechizo de la cadena y va llenando el orbe de su báculo con el aliento de la dragona. Aquí no se le combate: se queda peleando su Guerrero del Inframundo y él huye volando hacia el cementerio.",
       "como_interpretarlo": "Pausado y cortés, como un maestro ante alumnos torpes; la voz le sale como del fondo de un pozo. «Llegáis a tiempo de verlo».",
       "que_sabe": "Nunca quiso a la dragona como montura: quería su aliento para abrir de par en par la puerta de su mundo."
     },
     {
       "nombre": "Velgrima",
       "rol": "víctima",
-      "quien": "La dragona blanca. Vuela delante de la nave, atada por una cadena de hielo azul.",
-      "como_interpretarlo": "No habla: rugidos, resoplidos de escarcha y un ojo enorme que lo entiende todo.",
+      "quien": "La dragona de hueso y alas grises sobre la que va montada la cubierta: ella es la nave. La sujeta una cadena de hielo azul enroscada en el largo cuerno de su cabeza.",
+      "como_interpretarlo": "No habla: rugidos que hacen temblar las tablas, resoplidos de escarcha y dos luces azules en las cuencas de la calavera que lo entienden todo.",
       "que_sabe": "Nada que pueda contar."
     },
     {
@@ -48,9 +48,9 @@
     {
       "nombre": "Lady Elanor",
       "rol": "PNJ",
-      "quien": "Noble élfica de la casa que vela el sueño de Velgrima. Subió a escondidas para calmar a la dragona con su canto y se oculta bajo una lona junto a la ballesta alta de la izquierda.",
-      "como_interpretarlo": "Altiva y delicada; le ofende el regateo y la conmueve un verso sincero.",
-      "que_sabe": "La nana calma a la dragona, pero le faltan dos versos."
+      "quien": "Noble élfica que se coló en la nave de hueso por su cuenta. Está herida y enganchada por la capa en el torno de la ballesta alta de la izquierda, medio fuera de la borda, con una bolsa de monedas al cinto.",
+      "como_interpretarlo": "Altiva y desagradable incluso colgando del vacío: no suplica, no promete y no da las gracias.",
+      "que_sabe": "Su casa no deja deudas, pero no piensa decirlo hasta saber que va a sobrevivir."
     },
     {
       "nombre": "El Encapuchado",
@@ -58,6 +58,13 @@
       "quien": "Un desconocido que robaba parte de la paga del Hechicero: escondió un hatillo en el tubo de popa y, al pillarle, lo colgaron bajo el hueso largo de la proa.",
       "como_interpretarlo": "Voz baja y amable, nunca enseña la cara. Tiene una mano casi libre y una daga.",
       "que_sabe": "Dónde guarda el resto de lo que robó. No dice su nombre."
+    },
+    {
+      "nombre": "El guardián del Hechicero",
+      "rol": "Guerrero del Inframundo",
+      "quien": "La mano derecha del Hechicero: armadura de calavera, casco con cuernos, capa, un escudo enorme y una maza gigante. Se queda peleando para que su amo escape.",
+      "como_interpretarlo": "Parco y leal; planta el escudo en las tablas y solo dice «De aquí no pasáis».",
+      "que_sabe": "Nada que cuente."
     }
   ],
   "puntos": [
@@ -107,7 +114,7 @@
       "x": 51,
       "y": 23.5,
       "tipo": "antefinal",
-      "texto": "Combate antefinal: Hechicero Demoníaco"
+      "texto": "Combate antefinal: Guerrero del Inframundo"
     },
     {
       "x": 57,
@@ -122,7 +129,7 @@
       "y": 88,
       "nivel": 4,
       "del_mapa": true,
-      "texto": "Cofre oculto: en la popa, disfrazado de barril tumbado",
+      "texto": "Cofre oculto: en la popa, es el tonel de las bandas de hierro (hay que pararse a escuchar los barriles)",
       "id": "popa",
       "visible": false
     },
@@ -177,7 +184,7 @@
       "icono": "dragon"
     },
     "escama": {
-      "texto": "Llevan la escama blanca de Velgrima",
+      "texto": "Llevan la escama gris de Velgrima",
       "icono": "gem"
     },
     "pista-cementerio": {
@@ -188,63 +195,26 @@
       "texto": "Oro maldito: quien lo cogió tiene 2 menos de vida máxima",
       "icono": "skull"
     },
-    "maldicion-rota": {
-      "texto": "Lady Elanor rompió la maldición del oro: se recupera la vida máxima",
-      "icono": "wand-magic-sparkles"
-    },
-    "broche-estelar": {
-      "texto": "Broche de Lady Elanor: quien lo lleve no sufre miedo en el próximo combate",
-      "icono": "star"
-    },
     "oro-tubo": {
       "texto": "Encontraron el hatillo escondido en el tubo de popa",
       "icono": "sack-dollar"
+    },
+    "elfa-muerta": {
+      "texto": "Mataron a la elfa colgada y se quedaron su bolsa",
+      "icono": "skull"
+    },
+    "elfa-salvada": {
+      "texto": "Salvaron a la elfa: les debe una (no se lo digas)",
+      "icono": "hand-holding-heart"
+    },
+    "pechera-elanor": {
+      "texto": "Pechera de Lady Elanor (reduce 5): apuntadla a quien la lleve",
+      "icono": "shield-halved"
     }
   },
   "opciones_comunes": {
     "barco": {
       "opciones": [
-        {
-          "opcion": "Nos asomamos a la borda izquierda de popa para ver quién guía la nave",
-          "lectura": "Asomarse a la borda izquierda de popa para ver quién guía la nave.",
-          "va_a": "borda",
-          "nota": "Información: ven a la dragona, la cadena y al Hechicero.",
-          "salvo": [
-            "borda",
-            "arriba"
-          ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-asomarse-a-la-borda-izquierda-de-popa-para-ver-quien-guia-la-nave.mp3"
-        },
-        {
-          "opcion": "Miramos de cerca el barril tumbado y alargado, el de las dos bandas de hierro",
-          "lectura": "Mirar de cerca el barril tumbado y alargado, el de las dos bandas de hierro.",
-          "va_a": "cofre-popa",
-          "nota": "Cofre oculto, nivel 4.",
-          "salvo": [
-            "cofre-popa"
-          ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-mirar-de-cerca-el-barril-tumbado-y-alargado-el-de-las-dos-bandas-de-hierro.mp3"
-        },
-        {
-          "opcion": "Vamos a registrar los sacos amontonados entre los barriles de popa",
-          "lectura": "Registrar los sacos amontonados entre los barriles de popa.",
-          "va_a": "sacos-popa",
-          "nota": "El grupo gana 1 comida.",
-          "salvo": [
-            "sacos-popa"
-          ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-registrar-los-sacos-amontonados-entre-los-barriles-de-popa.mp3"
-        },
-        {
-          "opcion": "Vamos a abrir la caja de tablas cruzadas de la esquina derecha de popa",
-          "lectura": "Abrir la caja de tablas cruzadas de la esquina derecha de popa.",
-          "va_a": "caja",
-          "nota": "Hasta 2 monedas; según cómo la abran, riesgo de herida, ruido o monedas perdidas.",
-          "salvo": [
-            "caja"
-          ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-abrir-la-caja-de-tablas-cruzadas-de-la-esquina-derecha-de-popa.mp3"
-        },
         {
           "opcion": "Subimos por la escalera izquierda del tubo negro, hacia el siseo",
           "lectura": "Subir por la escalera izquierda del tubo negro, hacia el siseo.",
@@ -320,32 +290,6 @@
           "audio": "narraciones/el-aliento-helado-4-opcion-disparar-antes-al-monton-con-la-ballesta-baja-de-la-izquierda-aunque-quien-dispare-tarde-e.mp3"
         },
         {
-          "opcion": "Vamos al cofre atado entre las dos ballestas del costado izquierdo",
-          "lectura": "Ir al cofre atado entre las dos ballestas del costado izquierdo.",
-          "va_a": "cofre-izq",
-          "nota": "Cofre a la vista, nivel 4. La cerradura puede quitar 1 de vida.",
-          "si": [
-            "pasillo-libre"
-          ],
-          "salvo": [
-            "cofre-izq"
-          ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-ir-al-cofre-atado-entre-las-dos-ballestas-del-costado-izquierdo.mp3"
-        },
-        {
-          "opcion": "Vamos al cofre atado entre las dos ballestas del costado derecho, donde pega el viento",
-          "lectura": "Ir al cofre atado entre las dos ballestas del costado derecho, donde pega el viento.",
-          "va_a": "cofre-der",
-          "nota": "Cofre a la vista, nivel 5. El viento puede quitar 1 de vida.",
-          "si": [
-            "pasillo-libre"
-          ],
-          "salvo": [
-            "cofre-der"
-          ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-ir-al-cofre-atado-entre-las-dos-ballestas-del-costado-derecho-donde-pega-el-viento.mp3"
-        },
-        {
           "opcion": "Avanzamos todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas",
           "lectura": "Avanzar todos juntos por el pasillo, bajo la sombra, para recibirla con todas las armas.",
           "va_a": "pajaro",
@@ -383,32 +327,6 @@
             "canon"
           ],
           "audio": "narraciones/el-aliento-helado-4-opcion-ir-al-tubo-negro-del-armazon-de-madera-delante-de-las-escaleras-heladas.mp3"
-        },
-        {
-          "opcion": "Abrimos el cofre negro que asoma a la derecha de la gran calavera de proa",
-          "lectura": "Abrir el cofre negro que asoma a la derecha de la gran calavera de proa.",
-          "va_a": "cofre-proa",
-          "nota": "Cofre oculto, nivel 5.",
-          "si": [
-            "libre"
-          ],
-          "salvo": [
-            "cofre-proa"
-          ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-abrir-el-cofre-negro-que-asoma-a-la-derecha-de-la-gran-calavera-de-proa.mp3"
-        },
-        {
-          "opcion": "Registramos los tres bultos de cuero que hay bajo la gran calavera de proa",
-          "lectura": "Registrar los tres bultos de cuero que hay bajo la gran calavera de proa.",
-          "va_a": "sacos-proa",
-          "nota": "El grupo gana 1 comida.",
-          "si": [
-            "libre"
-          ],
-          "salvo": [
-            "sacos-proa"
-          ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-registrar-los-tres-bultos-de-cuero-que-hay-bajo-la-gran-calavera-de-proa.mp3"
         },
         {
           "opcion": "Dejamos de registrar la nave y esperamos a que baje para volver a la taberna",
@@ -501,7 +419,7 @@
       "lugar": "La popa, junto a los barriles",
       "x": 50,
       "y": 84,
-      "narracion": "Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. Habéis venido a soltar a Velgrima, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un siseo lento; en lo alto de la derecha destella algo como cristal. A vuestro alrededor hay sacos, una caja de tablas cruzadas en la esquina derecha y un barril tumbado, largo, con dos bandas de hierro, distinto a los demás. Nadie os ha visto. Todavía.",
+      "narracion": "Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. A los lados no hay velas, sino dos alas enormes de hueso y piel gris que baten solas: la nave es Velgrima, la dragona, con una cubierta de tablas clavada sobre el lomo. Habéis venido a soltarla, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un siseo lento; en lo alto de la derecha destella algo como cristal. A vuestro alrededor hay sacos, varios barriles y una caja de tablas cruzadas en la esquina derecha. Nadie os ha visto. Todavía.",
       "master": "Objetivo: llegar a la proa y liberar a Velgrima. Se sube por la escalera izquierda o por la derecha (una de las dos, con combate). En la popa hay cosas que registrar antes. Mientras no hagan ruido, el guardián de la escalera no los espera.",
       "pregunta": "¿Qué hacéis?",
       "opciones": [
@@ -511,148 +429,6 @@
       ],
       "audio": "narraciones/el-aliento-helado-4-escena-llegada.mp3",
       "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
-    },
-    "borda": {
-      "titulo": "La cadena azul",
-      "lugar": "La borda izquierda de la popa",
-      "x": 42.5,
-      "y": 82,
-      "narracion": "Os arrastráis hasta la barandilla de hueso y miráis hacia delante. Por encima de la proa asoma un ala pálida, tan grande que tapa medio cielo: es Velgrima, la dragona blanca. Una cadena de hielo azul baja de su cuello hasta el largo hueso que sale de la proa, y la nave entera va colgada de su vuelo. Allá arriba, en la proa, bajo una gran calavera de hueso, una figura de túnica larga alza un báculo con una luz roja. Lleva una máscara de calavera con cuernos y os da la espalda. El trozo de hielo del faro os quema a través de la manta. Para llegar hasta él habrá que subir y cruzar la nave entera.",
-      "master": "Es el Hechicero Demoníaco, el amo de la Hermandad. No los ha visto, y hasta la proa no hay forma de alcanzarle.",
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-borda.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3"
-    },
-    "cofre-popa": {
-      "titulo": "El cofre disfrazado",
-      "lugar": "La popa, entre los barriles",
-      "x": 46.5,
-      "y": 88,
-      "narracion": "Os agacháis junto al barril tumbado de las dos bandas de hierro. Al tocarlo suena a hueco y pesado a la vez: no es un barril, es un cofre disfrazado. Uno de vosotros encuentra el pestillo bajo una de las bandas y la tapa se levanta con un quejido que se pierde en el viento. Alguien de la tripulación guardaba aquí lo que no quería compartir.",
-      "master": "Cofre oculto: abridlo ahora en la pestaña Cofres, el 4 («Gris extra grande»).",
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-cofre-popa.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3",
-      "cofre": "popa"
-    },
-    "sacos-popa": {
-      "titulo": "Los sacos de la despensa",
-      "lugar": "La popa, junto a los sacos",
-      "x": 53,
-      "y": 88,
-      "narracion": "Desatáis los sacos amontonados junto al barril pequeño. Alguien en esta nave tiene buen apetito: aparecen tiras de carne seca, un queso duro como una piedra y un puñado de higos. Guardáis lo mejor y dejáis el resto bien atado.",
-      "master": "El grupo gana 1 comida.",
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-sacos-popa.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3"
-    },
-    "caja": {
-      "titulo": "La caja de las tablas cruzadas",
-      "lugar": "La popa, esquina derecha",
-      "x": 56.5,
-      "y": 87,
-      "narracion": "La gran caja de la esquina está clavada a conciencia, con dos tablas en cruz sobre la tapa. Por una grieta asoma el aro de un barril pequeño, y cuando la nave se inclina se oye dentro un tintineo inconfundible: monedas. Podéis sacar los clavos uno a uno, con paciencia y los dedos helados, o reventar las tablas de un buen golpe: mucho más rápido y mucho más ruidoso.",
-      "pregunta": "¿Cómo abrís la caja?",
-      "opciones": [
-        {
-          "opcion": "Sacamos los clavos uno a uno, despacio y sin ruido",
-          "lectura": "Sacar los clavos uno a uno, despacio y sin ruido.",
-          "va_a": "caja-cuidado",
-          "nota": "Sin ruido y sin perder monedas. Quien lo haga tira d20: con 8 o menos pierde 2 de vida. Ganan 2 monedas.",
-          "audio": "narraciones/el-aliento-helado-4-opcion-sacar-los-clavos-uno-a-uno-despacio-y-sin-ruido.mp3"
-        },
-        {
-          "opcion": "Reventamos las tablas de un golpe, aunque se oiga",
-          "lectura": "Reventar las tablas de un golpe, aunque se oiga.",
-          "va_a": "caja-golpe",
-          "nota": "Nadie se hiere y ganan 2 monedas, pero el estruendo alerta: el guardián de la escalera los espera.",
-          "salvo": [
-            "arriba"
-          ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-reventar-las-tablas-de-un-golpe-aunque-se-oiga.mp3"
-        },
-        {
-          "opcion": "Reventamos las tablas de un golpe, sin herirnos, aunque se escapen monedas",
-          "lectura": "Reventar las tablas de un golpe, sin heriros, aunque se escapen monedas.",
-          "va_a": "caja-golpe-tarde",
-          "nota": "Nadie se hiere, pero solo recogen 1 moneda.",
-          "si": [
-            "arriba"
-          ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-reventar-las-tablas-de-un-golpe-sin-heriros-aunque-se-escapen-monedas.mp3"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-caja.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-como-abris-la-caja.mp3"
-    },
-    "caja-golpe-tarde": {
-      "titulo": "Tablas rotas",
-      "lugar": "La popa, esquina derecha",
-      "x": 57.5,
-      "y": 85,
-      "narracion": "El golpe parte las tablas en dos y el barril pequeño estalla contra la cubierta, soltando monedas con la calavera con cuernos. La nave se inclina y casi todas se escapan por la borda. Solo atrapáis una de un manotazo.",
-      "master": "El grupo gana 1 moneda; las demás se van por la borda.",
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-caja-golpe-tarde.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3",
-      "monedas": 1
-    },
-    "caja-cuidado": {
-      "titulo": "El barril de monedas",
-      "lugar": "La popa, esquina derecha",
-      "x": 58,
-      "y": 86,
-      "narracion": "Clavo a clavo, la tapa cede sin una sola queja. Dentro de la caja va un barril pequeño, y dentro del barril, monedas con la calavera con cuernos grabada, tan frías que se pegan a los dedos. Las envolvéis en un trapo para que no tintineen. No se os escapa ni una.",
-      "master": "El grupo gana 2 monedas. Quien sacó los clavos tira d20: con 8 o menos pierde 2 de vida por una astilla.",
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-caja-cuidado.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3",
-      "monedas": 2
-    },
-    "caja-golpe": {
-      "titulo": "El estruendo",
-      "lugar": "La popa, esquina derecha",
-      "x": 57.5,
-      "y": 85,
-      "narracion": "El golpe parte las tablas en dos y el barril pequeño rueda por la cubierta, soltando monedas con la calavera con cuernos. Las recogéis a manotazos. El ruido ha sido tremendo, mucho más fuerte que el viento. Si queda alguien despierto en esta nave, os ha oído.",
-      "master": "El grupo gana 2 monedas. El guardián de la escalera los espera.",
-      "marca": [
-        "ruido"
-      ],
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-caja-golpe.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3",
-      "monedas": 2
     },
     "esc-izq": {
       "titulo": "La guardiana dorada",
@@ -816,40 +592,6 @@
       "audio_despues": "narraciones/el-aliento-helado-4-escena-golem-ballesta-despues.mp3",
       "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3"
     },
-    "cofre-izq": {
-      "titulo": "El cofre de la izquierda",
-      "lugar": "Plataforma izquierda, entre las ballestas",
-      "x": 42.4,
-      "y": 51.7,
-      "narracion": "El cofre se veía a las claras desde el pasillo, pequeño y macizo, entre las dos ballestas de la izquierda. Llegar hasta él es lo fácil. Está atado a las tablas con tendones secos, duros como alambre, y los cortáis uno a uno, vigilando que el viento no os arranque de la cubierta. Al forzar la cerradura con la punta de una daga, algo chasquea dentro del hierro: una aguja busca los dedos.",
-      "master": "Quien fuerza la cerradura tira un d20: con 10 o menos, la aguja le quita 1 de vida. Cofre a la vista: abridlo ahora en la pestaña Cofres, el 4 («Gris extra grande»).",
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-cofre-izq.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3",
-      "cofre": "izquierda"
-    },
-    "cofre-der": {
-      "titulo": "El cofre al viento",
-      "lugar": "Plataforma derecha, entre las ballestas",
-      "x": 58.6,
-      "y": 52,
-      "narracion": "La plataforma de la derecha recibe todo el viento de costado. El ala de hueso sube y baja a un palmo de la borda, y cada golpe de aire amenaza con arrancaros los pies del suelo. El cofre está ahí, amarrado entre las dos ballestas, forrado de hierro. Quien llega hasta él lo hace agarrándose a lo que puede.",
-      "master": "Quien vaya a por el cofre tira un d20: con 10 o menos, el viento lo estrella contra la ballesta y pierde 1 de vida. Cofre a la vista: abridlo ahora en la pestaña Cofres, el 5 («Café grande»).",
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-cofre-der.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3",
-      "cofre": "derecha"
-    },
     "pajaro": {
       "titulo": "Plumas rojas",
       "lugar": "El pasillo central, parte alta",
@@ -981,7 +723,7 @@
         "nota": "Está aturdido por el cañonazo: los héroes actúan primero.",
         "despliegue": "El Soldado en lo alto de la escalera izquierda; los héroes junto al cañón grande."
       },
-      "despues": "El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda.",
+      "despues": "El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.",
       "marca": [
         "proa"
       ],
@@ -1004,7 +746,7 @@
         "nota": "Os esperaba: el Soldado actúa primero.",
         "despliegue": "El Soldado en lo alto de la escalera izquierda; los héroes junto al cañón grande."
       },
-      "despues": "El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda.",
+      "despues": "El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.",
       "marca": [
         "proa"
       ],
@@ -1027,7 +769,7 @@
         "nota": "Está aturdido por el cañonazo: los héroes actúan primero.",
         "despliegue": "El Paquidermo en lo alto de la escalera derecha; los héroes junto al cañón grande."
       },
-      "despues": "El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda.",
+      "despues": "El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.",
       "marca": [
         "proa"
       ],
@@ -1050,7 +792,7 @@
         "nota": "Os esperaba: el Paquidermo actúa primero.",
         "despliegue": "El Paquidermo en lo alto de la escalera derecha; los héroes junto al cañón grande."
       },
-      "despues": "El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda.",
+      "despues": "El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.",
       "marca": [
         "proa"
       ],
@@ -1061,177 +803,144 @@
       "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-como-vais-a-por-el-hechicero.mp3"
     },
     "brujo-frente": {
-      "titulo": "El señor de la calavera",
+      "titulo": "El Guerrero del Inframundo",
       "lugar": "La proa, bajo la gran calavera",
       "x": 51,
       "y": 23.5,
-      "narracion": "Cargáis de frente. El Hechicero se vuelve sin prisa y, tras la máscara de calavera, se encienden dos puntos rojos. «Llegáis a tiempo de verlo», dice, con una voz que parece salir del fondo de un pozo. El báculo golpea las tablas y las sombras de la proa se alzan a su alrededor.",
+      "narracion": "Cargáis de frente. El Hechicero ladea la máscara de calavera, y tras ella se encienden dos puntos rojos. «Llegáis a tiempo de verlo», dice, con una voz que parece salir del fondo de un pozo. No deja su conjuro. El Guerrero del Inframundo da un paso, planta el escudo entre vosotros y su amo y levanta una maza gigante. «De aquí no pasáis».",
       "combate": {
         "enemigos": [
-          "Hechicero Demoníaco"
+          "Guerrero del Inframundo"
         ],
         "antefinal": true,
         "nota": "Combate normal.",
-        "despliegue": "El Hechicero bajo la calavera de proa, con la cadena a su lado; los héroes llegan por las escaleras."
+        "despliegue": "El Guerrero delante de la calavera de proa; el Hechicero detrás, bajo el hueso largo; los héroes llegan por las escaleras."
       },
-      "despues": "El Hechicero cae de rodillas y una grieta le cruza la máscara de calavera. El báculo rueda hasta vuestros pies, pero el orbe ya no está en él: ha salido despedido más allá de la proa y flota, lleno y azul, junto a la punta del hueso largo, muy lejos de vuestro alcance. La cadena de la dragona cruje, floja por primera vez. Ya no la sostiene ningún hechizo, solo su propio hielo. Velgrima tuerce el cuello y os mira con un ojo enorme, esperando. El hielo humea de frío, y agarrarlo tiene que doler. A vuestros pies, el báculo es largo y recio. La dragona acerca el hocico, como si buscara vuestro calor.",
-      "master": "Combate ANTEFINAL: primer duelo con el jefe de la campaña (nivel 6). Al llegar a 0 de vida no muere: escapará por un portal. Se le remata en el capítulo V.",
-      "pregunta": "¿Cómo soltáis a Velgrima?",
-      "opciones": "soltar",
+      "despues": "El Guerrero del Inframundo hinca la rodilla y se derrumba sobre su propio escudo. Ha aguantado lo justo. Detrás de él, el Hechicero baja el báculo: el orbe está lleno, y brilla de un azul que hace daño mirar. Ni siquiera se molesta en levantar un arma contra vosotros.",
+      "master": "Combate ANTEFINAL: Guerrero del Inframundo (nivel 6). Al Hechicero no se le puede atacar durante este combate: el Guerrero le cubre. Al caer el Guerrero, el Hechicero huye volando. Se le combate en el capítulo V.",
       "audio": "narraciones/el-aliento-helado-4-escena-brujo-frente.mp3",
       "audio_despues": "narraciones/el-aliento-helado-4-escena-brujo-frente-despues.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-como-soltais-a-velgrima.mp3"
+      "sigue": "huida"
     },
     "brujo-cadena": {
-      "titulo": "Golpe a la cadena",
+      "titulo": "El Guerrero del Inframundo",
       "lugar": "La proa, bajo la gran calavera",
       "x": 46.5,
       "y": 22,
-      "narracion": "En lugar de ir a por él, uno de vosotros descarga un golpe con todas sus fuerzas contra la cadena azul. No se rompe, pero canta como una campana y el orbe parpadea. El Hechicero pierde el hilo de su conjuro. «¡No la toquéis!», brama tras la máscara de calavera, y se revuelve, desordenado.",
+      "narracion": "En lugar de ir a por ellos, uno de vosotros descarga un golpe con todas sus fuerzas contra la cadena azul. No se rompe, pero canta como una campana y el orbe parpadea. «¡No la toquéis!», brama el Hechicero tras la máscara de calavera. Su Guerrero del Inframundo se revuelve a toda prisa, arrastrando el escudo y una maza gigante. «De aquí no pasáis».",
       "combate": {
         "enemigos": [
-          "Hechicero Demoníaco"
+          "Guerrero del Inframundo"
         ],
         "antefinal": true,
-        "nota": "Le habéis roto la concentración: los héroes actúan primero. Quien dio el golpe pierde 2 de vida por el hielo.",
-        "despliegue": "El Hechicero bajo la calavera de proa, con la cadena a su lado; los héroes llegan por las escaleras."
+        "nota": "Habéis pillado al Guerrero descolocado: los héroes actúan primero. Quien dio el golpe pierde 2 de vida por el hielo.",
+        "despliegue": "El Guerrero delante de la calavera de proa; el Hechicero detrás, bajo el hueso largo; los héroes llegan por las escaleras."
       },
-      "despues": "El Hechicero cae de rodillas y una grieta le cruza la máscara de calavera. El báculo rueda hasta vuestros pies, pero el orbe ya no está en él: ha salido despedido más allá de la proa y flota, lleno y azul, junto a la punta del hueso largo, muy lejos de vuestro alcance. La cadena de la dragona cruje, floja por primera vez. Ya no la sostiene ningún hechizo, solo su propio hielo. Velgrima tuerce el cuello y os mira con un ojo enorme, esperando. El hielo humea de frío, y agarrarlo tiene que doler. A vuestros pies, el báculo es largo y recio. La dragona acerca el hocico, como si buscara vuestro calor.",
-      "master": "Combate ANTEFINAL: primer duelo con el jefe de la campaña (nivel 6). Al llegar a 0 de vida no muere: escapará por un portal. Se le remata en el capítulo V.",
-      "pregunta": "¿Cómo soltáis a Velgrima?",
-      "opciones": "soltar",
+      "despues": "El Guerrero del Inframundo hinca la rodilla y se derrumba sobre su propio escudo. Ha aguantado lo justo. Detrás de él, el Hechicero baja el báculo: el orbe está lleno, y brilla de un azul que hace daño mirar. Ni siquiera se molesta en levantar un arma contra vosotros.",
+      "master": "Combate ANTEFINAL: Guerrero del Inframundo (nivel 6). Al Hechicero no se le puede atacar durante este combate: el Guerrero le cubre. Al caer el Guerrero, el Hechicero huye volando. Se le combate en el capítulo V.",
       "audio": "narraciones/el-aliento-helado-4-escena-brujo-cadena.mp3",
       "audio_despues": "narraciones/el-aliento-helado-4-escena-brujo-cadena-despues.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-como-soltais-a-velgrima.mp3"
+      "sigue": "huida"
     },
     "cadena-baculo": {
       "titulo": "La palanca",
       "lugar": "La proa, junto a la cadena",
       "x": 49,
       "y": 17.5,
-      "narracion": "Metéis el báculo caído entre dos eslabones de hielo y hacéis palanca todos a una. La madera cruje, la cadena cruje más. Con un estallido, el eslabón salta y el báculo se parte en dos. La cadena entera se desmorona en una lluvia de escarcha azul, desde la proa hasta el cuello de la dragona. Velgrima está libre. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua.",
+      "narracion": "Metéis el báculo caído entre dos eslabones de hielo y hacéis palanca todos a una. La madera cruje, la cadena cruje más. Con un estallido, el eslabón salta y el báculo se parte en dos. La cadena entera se desmorona en una lluvia de escarcha azul, desde el cuerno hasta la nuca de la dragona. Velgrima está libre. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua. Velgrima, agotada, empieza a perder altura: lo que no saquéis antes de que se pose se quedará en la cubierta. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero.",
       "marca": [
         "libre"
       ],
-      "sigue": "huida",
-      "audio": "narraciones/el-aliento-helado-4-escena-cadena-baculo.mp3"
+      "audio": "narraciones/el-aliento-helado-4-escena-cadena-baculo.mp3",
+      "pregunta": "¿Qué hacéis ahora?",
+      "opciones": [
+        {
+          "comunes": "barco"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3"
     },
     "cadena-manos": {
       "titulo": "Con las manos desnudas",
       "lugar": "La proa, junto a la cadena",
       "x": 52,
       "y": 17.5,
-      "narracion": "Agarráis la cadena con las manos y tiráis todos a la vez. El hielo azul muerde la piel y sube por los brazos, pero no soltáis. Vuestro calor abre una grieta, y la grieta corre hasta el cuello de la dragona. La cadena revienta. Velgrima ruge, libre, y deja caer sobre vosotros una escama blanca, tibia como un pan recién hecho. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua.",
-      "master": "Cada héroe que tire pierde 1 de vida por la quemadura del hielo. El grupo guarda la escama blanca de Velgrima (apuntadlo: sirve en la batalla final del capítulo V).",
+      "narracion": "Agarráis la cadena con las manos y tiráis todos a la vez. El hielo azul muerde la piel y sube por los brazos, pero no soltáis. Vuestro calor abre una grieta, y la grieta corre hasta la nuca de la dragona. La cadena revienta. Velgrima ruge, libre, y de su nuca se desprende una escama gris, grande como un plato y tibia como un pan recién hecho. Dentro de la manta, el trozo de hielo del faro, hermano de aquella cadena, se deshace en agua. Velgrima, agotada, empieza a perder altura: lo que no saquéis antes de que se pose se quedará en la cubierta. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero.",
+      "master": "Cada héroe que tire pierde 1 de vida por la quemadura del hielo. El grupo guarda la escama gris de Velgrima (apuntadlo: sirve en la batalla final del capítulo V).",
       "marca": [
         "libre",
         "escama"
       ],
-      "sigue": "huida",
-      "audio": "narraciones/el-aliento-helado-4-escena-cadena-manos.mp3"
+      "audio": "narraciones/el-aliento-helado-4-escena-cadena-manos.mp3",
+      "pregunta": "¿Qué hacéis ahora?",
+      "opciones": [
+        {
+          "comunes": "barco"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3"
     },
     "huida": {
-      "titulo": "El portal",
+      "titulo": "El Hechicero alza el vuelo",
       "lugar": "La proa, bajo el hueso largo",
       "x": 50,
       "y": 14,
-      "narracion": "La nave da un bandazo, abre bien sus alas de hueso y se queda planeando. Entonces el Hechicero, al que dabais por vencido, se levanta como si tiraran de él con hilos. Chasquea los dedos y el orbe lleno vuela hasta su mano. «¿Creíais que quería a la dragona? Quería su aliento. Y ya lo tengo. Con él abriré de par en par la puerta de mi mundo.» A su espalda el aire se rasga en un portal negro de bordes rojos, y él empieza a retroceder hacia dentro.",
-      "master": "El Hechicero NO se puede combatir aquí: escapa pase lo que pase. Es el jefe del capítulo final.",
-      "pregunta": "¿Qué hacéis mientras entra en el portal?",
+      "narracion": "El Hechicero arranca el orbe del báculo y arroja el palo a las tablas, como quien tira una herramienta gastada. «¿Creíais que quería a la dragona? Quería su aliento. Y ya lo tengo. Con él abriré de par en par la puerta de mi mundo.» Su túnica se hincha sin que sople el viento, sus pies dejan la cubierta y sale volando por encima de la gran calavera, con el orbe apretado contra el pecho.",
+      "master": "El Hechicero NO se combate aquí: huye volando pase lo que pase. Es el jefe del capítulo final.",
+      "pregunta": "¿Qué hacéis mientras se aleja volando?",
       "opciones": [
         {
-          "opcion": "Le disparamos flechas, dagas y conjuros antes de que cruce el portal",
-          "lectura": "Dispararle flechas, dagas y conjuros antes de que cruce el portal.",
+          "opcion": "Le disparamos flechas, dagas y conjuros antes de que se pierda entre las nubes",
+          "lectura": "Dispararle flechas, dagas y conjuros antes de que se pierda entre las nubes.",
           "va_a": "disparo",
           "nota": "No le detienen, pero le arrancan algo que da la pista del siguiente lugar.",
-          "audio": "narraciones/el-aliento-helado-4-opcion-dispararle-flechas-dagas-y-conjuros-antes-de-que-cruce-el-portal.mp3"
+          "audio": "narraciones/el-aliento-helado-4-opcion-dispararle-flechas-dagas-y-conjuros-antes-de-que-se-pierda-entre-las-nubes.mp3"
         },
         {
-          "opcion": "Corremos hasta el borde del portal para ver a qué lugar lleva",
-          "lectura": "Correr hasta el borde del portal para ver a qué lugar lleva.",
+          "opcion": "Corremos por el hueso largo de la proa para ver hacia dónde vuela",
+          "lectura": "Correr por el hueso largo de la proa para ver hacia dónde vuela.",
           "va_a": "mirada",
-          "nota": "Ven adónde lleva.",
-          "audio": "narraciones/el-aliento-helado-4-opcion-correr-hasta-el-borde-del-portal-para-ver-a-que-lugar-lleva.mp3"
+          "nota": "Ven adónde va.",
+          "audio": "narraciones/el-aliento-helado-4-opcion-correr-por-el-hueso-largo-de-la-proa-para-ver-hacia-donde-vuela.mp3"
         }
       ],
       "audio": "narraciones/el-aliento-helado-4-escena-huida.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-mientras-entra-en-el-portal.mp3"
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-mientras-se-aleja-volando.mp3"
     },
     "disparo": {
-      "titulo": "El ala de piedra",
+      "titulo": "La pluma de piedra",
       "lugar": "La proa, junto a la borda izquierda",
       "x": 45.5,
       "y": 22,
-      "narracion": "Flechas, dagas, conjuros: todo vuela tras él. Casi nada llega. Un último proyectil cruza el portal justo cuando se cierra y arranca algo del otro lado, que cae rebotando en las tablas. Es una pluma de piedra blanca, tallada con mucho cuidado, del tamaño de un brazo: el trozo de un ala. En toda la costa solo hay una estatua con alas así, la que vigila la plaza del viejo cementerio de la colina. La nave empieza a perder altura: lo que no saquéis antes de que toque tierra se quedará a bordo. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero.",
+      "narracion": "Flechas, dagas, conjuros: todo vuela tras él. Casi nada llega. Un último proyectil le rasga la túnica antes de que se pierda entre las nubes, y algo cae rebotando en las tablas. Es una pluma de piedra blanca, tallada con mucho cuidado, del tamaño de un brazo: el trozo de un ala. En toda la costa solo hay una estatua con alas así, la que vigila la plaza del viejo cementerio de la colina. A vuestra espalda, la cadena de la dragona cruje, floja por primera vez: ya no la sostiene ningún hechizo, solo su propio hielo, que humea de frío y seguro que quema. En las cuencas de la gran calavera se encienden dos luces azules: Velgrima os mira, esperando. A vuestros pies sigue el báculo abandonado, largo y recio.",
       "marca": [
         "pista-cementerio"
       ],
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
+      "pregunta": "¿Cómo soltáis a Velgrima?",
+      "opciones": "soltar",
       "audio": "narraciones/el-aliento-helado-4-escena-disparo.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3"
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-como-soltais-a-velgrima.mp3"
     },
     "mirada": {
-      "titulo": "Al otro lado del portal",
+      "titulo": "El rumbo del Hechicero",
       "lugar": "La proa, bajo el hueso largo",
-      "x": 54.5,
-      "y": 22,
-      "narracion": "Os asomáis al borde mismo del portal mientras se encoge. Al otro lado veis hierba entre lápidas torcidas, dos caminos de piedra que se cruzan y, en el centro, una plaza redonda con una gran estatua de alas abiertas. A sus pies camina el Hechicero con el orbe en la mano. Antes de cerrarse, el portal os escupe a la cara un aliento caliente que huele a azufre. Es el viejo cementerio de la colina. La nave empieza a perder altura: lo que no saquéis antes de que toque tierra se quedará a bordo. Junto a la gran calavera asoman un cofre negro y unos bultos de cuero.",
+      "x": 50,
+      "y": 14,
+      "narracion": "Corréis por el hueso largo, agarrados a la cadena para no caer. El Hechicero vuela bajo las nubes hacia la costa, con el orbe brillando como una estrella azul. Le veis descender sobre una colina: hierba entre lápidas torcidas, dos caminos de piedra que se cruzan y, en el centro, una plaza redonda con una gran estatua de alas abiertas. Allí se posa. Es el viejo cementerio de la colina. A vuestra espalda, la cadena de la dragona cruje, floja por primera vez: ya no la sostiene ningún hechizo, solo su propio hielo, que humea de frío y seguro que quema. En las cuencas de la gran calavera se encienden dos luces azules: Velgrima os mira, esperando. A vuestros pies sigue el báculo abandonado, largo y recio.",
       "marca": [
         "pista-cementerio"
       ],
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
+      "pregunta": "¿Cómo soltáis a Velgrima?",
+      "opciones": "soltar",
       "audio": "narraciones/el-aliento-helado-4-escena-mirada.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3"
-    },
-    "cofre-proa": {
-      "titulo": "El cofre de la calavera",
-      "lugar": "La proa, a la derecha de la calavera",
-      "x": 56.4,
-      "y": 21.2,
-      "narracion": "A la derecha de la gran calavera, medio oculto entre las costillas de hueso, está el cofre del Hechicero: negro, con la calavera con cuernos grabada en la tapa. Ya no hay hechizo que lo cierre. Dentro, la Hermandad guardaba lo mejor que había robado a lo largo de este invierno interminable.",
-      "master": "Cofre oculto: abridlo ahora en la pestaña Cofres, el 5 («Café grande»).",
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-cofre-proa.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3",
-      "cofre": "proa"
-    },
-    "sacos-proa": {
-      "titulo": "La despensa del Hechicero",
-      "lugar": "La proa, bajo la calavera",
-      "x": 50,
-      "y": 21.5,
-      "narracion": "Bajo el morro de la calavera hay tres bultos de cuero. El amo de la nave comía como un rey: pan especiado, miel en un tarro y fruta envuelta en nieve. Después de una tarde así, se os hace la boca agua. Lleváis lo que cabe.",
-      "master": "El grupo gana 1 comida.",
-      "pregunta": "¿Qué hacéis ahora?",
-      "opciones": [
-        {
-          "comunes": "barco"
-        }
-      ],
-      "audio": "narraciones/el-aliento-helado-4-escena-sacos-proa.mp3",
-      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3"
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-como-soltais-a-velgrima.mp3"
     },
     "fin": {
       "titulo": "De vuelta a casa",
       "lugar": "La nave de hueso, camino de la costa",
       "x": 50.2,
       "y": 79,
-      "narracion": "La nave sigue planeando, cada vez más bajo. Antes de que toque las copas de los pinos, una sombra blanca se coloca debajo y la sostiene: Velgrima os devuelve a la costa y os deja en la nieve, a la vista del humo de la taberna. Luego sube hacia las cumbres. El invierno no ha terminado: el Hechicero tiene el aliento de la dragona. Volvéis a la taberna a descansar, a comer y a comprar. El viejo cementerio de la colina os espera.",
+      "narracion": "Velgrima sigue planeando, cada vez más bajo, pasa rozando las copas de los pinos y se posa con cuidado en la nieve de la costa, a la vista del humo de la taberna. Espera a que bajéis, se sacude hasta que las tablas de la Hermandad saltan en pedazos y sube, ligera, hacia las cumbres. El invierno no ha terminado: el Hechicero tiene el aliento de la dragona. Volvéis a la taberna a descansar, a comer y a comprar. El viejo cementerio de la colina os espera.",
       "master": "Fin del capítulo IV. De vuelta en la taberna: descanso y compras. El capítulo V es la batalla final contra el Hechicero en el cementerio.",
       "fin": true,
       "audio": "narraciones/el-aliento-helado-4-escena-fin.mp3"
@@ -1241,12 +950,6 @@
     "paladin": {
       "en": [
         "llegada",
-        "borda",
-        "sacos-popa",
-        "cofre-popa",
-        "caja-cuidado",
-        "caja-golpe",
-        "caja-golpe-tarde",
         "esc-izq",
         "esc-izq-avisados",
         "esc-der",
@@ -1445,13 +1148,6 @@
     },
     "oro": {
       "en": [
-        "llegada",
-        "borda",
-        "sacos-popa",
-        "cofre-popa",
-        "caja-cuidado",
-        "caja-golpe",
-        "caja-golpe-tarde",
         "esc-izq",
         "esc-izq-avisados",
         "esc-der",
@@ -1510,7 +1206,7 @@
           "titulo": "El peso del amo",
           "lugar": "El tubo negro entre las escaleras de popa",
           "narracion": "Tiráis del paño y salen todas a la vez, un buen puñado que pesa como una piedra. Quien las sostiene nota un frío que trepa por el brazo y se le agarra al pecho. Le falta el aliento un instante. En el hierro del tubo, bajo la escarcha, alguien arañó una advertencia que ahora se lee clara: «Lo del amo, del amo es».",
-          "master": "Ganan 9 monedas. Quien cogió el paño: 2 menos de vida máxima para el resto del juego, salvo que la luz de Lady Elanor rompa la maldición.",
+          "master": "Ganan 9 monedas. Quien cogió el paño: 2 menos de vida máxima para el resto del juego.",
           "monedas": 9,
           "marca": [
             "maldito-oro",
@@ -1538,247 +1234,80 @@
     "dama": {
       "en": [
         "pajaro",
-        "pajaro-ballesta",
-        "cofre-izq",
-        "cofre-der"
+        "pajaro-ballesta"
       ],
-      "opcion": "Alguien canta bajo una lona, junto a la ballesta alta de la izquierda: la levantamos para ver quién es",
-      "lectura": "Alguien canta bajo una lona, junto a la ballesta alta de la izquierda: levantarla para ver quién es.",
-      "emoji": "🎶",
-      "titulo": "La nana de la elfa",
+      "opcion": "Una elfa cuelga de la borda, enganchada en la ballesta alta de la izquierda, con una bolsa de monedas al cinto: vamos a acercarnos",
+      "lectura": "Una elfa cuelga de la borda, enganchada en la ballesta alta de la izquierda, con una bolsa de monedas al cinto: acercarse a ella.",
+      "emoji": "🗡️",
+      "titulo": "La dama colgada",
       "x": 41.8,
       "y": 43.5,
-      "inicio": "lona",
+      "inicio": "colgada",
       "escenas": {
-        "lona": {
-          "titulo": "La nana a medias",
+        "colgada": {
+          "titulo": "La dama colgada",
           "lugar": "Ballesta alta de la izquierda",
-          "narracion": "Levantáis una punta de la lona y una daga fina os recibe. La empuña una elfa de vestido regio, escondida al pie de la ballesta. Su casa vela desde siempre el sueño de la dragona. Está componiendo la nana que la calmará, pero el frío le roba las palabras: «Escarcha en el ala, la noche se cierra…». Le faltan dos versos que rimen.",
-          "master": "Un jugador inventa dos versos que sigan «Escarcha en el ala, la noche se cierra» y rimen entre sí; el máster, que es la elfa, decide si le gustan. Sin tirada. A quien le cueste rimar: con las rimas prestadas solo completa dos versos que acaben en «tierra» y «guerra», pero el premio es de 3 monedas.",
+          "narracion": "Enganchada por la capa en el torno de la ballesta, medio cuerpo fuera de la borda, cuelga una elfa de vestido regio. Se coló en la nave por su cuenta y está herida, casi sin fuerzas. Del cinto le pende una bolsa a reventar: por la boca asoman las monedas, que tintinean con cada bandazo. Os mira desde abajo sin pizca de súplica. «No os debo nada, y nada pienso daros. Esa cuerda corta como un cuchillo: quien tire de mí lo pagará con las manos».",
+          "master": "Es Lady Elanor. Interprétala insufrible: no promete nada, no da las gracias y desprecia a quien se acerque. La bolsa lleva 6 monedas a la vista. No reveles que, si la salvan, paga al final del abordaje.",
           "pnj": [
             "lady-elanor"
           ],
           "pregunta": "¿Qué hacéis?",
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-colgada.mp3",
           "opciones": [
             {
-              "opcion": "Uno de nosotros completa la nana con dos versos",
-              "lectura": "Completar la nana con dos versos.",
-              "va_a": "versos",
-              "nota": "Un jugador inventa dos versos que rimen.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-completar-la-nana-con-dos-versos.mp3"
+              "opcion": "Acabamos con su vida y nos quedamos la bolsa de monedas",
+              "lectura": "Acabar con su vida y quedarse la bolsa de monedas.",
+              "va_a": "muerte",
+              "nota": "6 monedas ahora mismo.",
+              "audio": "narraciones/el-aliento-helado-4-opcion-acabar-con-su-vida-y-quedarse-la-bolsa-de-monedas.mp3"
             },
             {
-              "opcion": "Le pedimos que nos preste las rimas, aunque así pague menos",
-              "lectura": "Pedirle que preste las rimas, aunque así pague menos.",
-              "va_a": "prestadas",
-              "nota": "Premio: 3 monedas.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-pedirle-que-preste-las-rimas-aunque-asi-pague-menos.mp3"
+              "opcion": "La soltamos y le salvamos la vida",
+              "lectura": "Soltarla y salvarle la vida.",
+              "va_a": "salvada",
+              "nota": "Quien tire de ella pierde 2 de vida.",
+              "audio": "narraciones/el-aliento-helado-4-opcion-soltarla-y-salvarle-la-vida.mp3"
             },
             {
-              "opcion": "Le preguntamos qué paga antes de ayudar",
-              "lectura": "Preguntarle qué paga antes de ayudar.",
-              "va_a": "ofendida",
-              "audio": "narraciones/el-aliento-helado-4-opcion-preguntarle-que-paga-antes-de-ayudar.mp3"
-            },
-            {
-              "opcion": "Dejamos caer la lona, por ahora",
-              "lectura": "Dejar caer la lona, por ahora.",
+              "opcion": "La dejamos colgando, por ahora",
+              "lectura": "Dejarla colgando, por ahora.",
               "va_a": "luego",
-              "audio": "narraciones/el-aliento-helado-4-opcion-dejar-caer-la-lona-por-ahora.mp3"
+              "audio": "narraciones/el-aliento-helado-4-opcion-dejarla-colgando-por-ahora.mp3"
             }
           ],
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-lona.mp3",
           "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
         },
-        "luego": {
-          "titulo": "La lona otra vez",
+        "muerte": {
+          "titulo": "La bolsa",
           "lugar": "Ballesta alta de la izquierda",
-          "narracion": "Dejáis caer la lona con cuidado. «Esto no quedará así», dice una voz muy digna desde debajo, sin levantar el tono. La oís probar palabras en voz baja, una tras otra, sin dar con la que busca. Podéis volver cuando queráis.",
-          "vuelve": true,
-          "repetible": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-luego.mp3"
-        },
-        "ofendida": {
-          "titulo": "Desaire",
-          "lugar": "Ballesta alta de la izquierda",
-          "narracion": "La elfa levanta la barbilla. «Mi casa tiene plata, un broche que espanta el miedo y una luz que deshace maldiciones. «Se está jugando la vida de la última dragona blanca y preguntáis por el precio». Guarda la daga, se cubre hasta la nariz con la capa y deja de miraros. Lo dice todo sin decir nada más.",
-          "master": "Ya saben los premios. Solo hay trato si se disculpan y completan la nana.",
-          "pregunta": "¿Qué hacéis?",
-          "opciones": [
-            {
-              "opcion": "Nos disculpamos y le ofrecemos los dos versos",
-              "lectura": "Disculparos y ofrecerle los dos versos.",
-              "va_a": "versos",
-              "audio": "narraciones/el-aliento-helado-4-opcion-disculparos-y-ofrecerle-los-dos-versos.mp3"
-            },
-            {
-              "opcion": "Nos disculpamos y le pedimos que nos preste las rimas",
-              "lectura": "Disculparse y pedirle que preste las rimas.",
-              "va_a": "prestadas",
-              "nota": "Premio: 3 monedas.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-disculparse-y-pedirle-que-preste-las-rimas.mp3"
-            },
-            {
-              "opcion": "La dejamos con su orgullo",
-              "lectura": "Dejarla con su orgullo.",
-              "va_a": "orgullo",
-              "audio": "narraciones/el-aliento-helado-4-opcion-dejarla-con-su-orgullo.mp3"
-            }
-          ],
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-ofendida.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
-        },
-        "versos": {
-          "titulo": "Dos versos",
-          "lugar": "Ballesta alta de la izquierda",
-          "narracion": "La elfa cierra los ojos y espera. El viento ruge entre las ballestas y delante de la nave la dragona suelta un lamento largo. Vuestro poeta traga saliva, repite para sí el primer verso y busca por dónde continuar.",
-          "master": "El jugador recita sus dos versos.",
-          "pregunta": "¿Qué le parece?",
-          "opciones": [
-            {
-              "opcion": "A la elfa le han gustado",
-              "lectura": "A la elfa le han gustado.",
-              "va_a": "gratitud",
-              "audio": "narraciones/el-aliento-helado-4-opcion-a-la-elfa-le-han-gustado.mp3"
-            },
-            {
-              "opcion": "A la elfa le han dolido los oídos",
-              "lectura": "A la elfa le han dolido los oídos.",
-              "va_a": "ripio",
-              "audio": "narraciones/el-aliento-helado-4-opcion-a-la-elfa-le-han-dolido-los-oidos.mp3"
-            }
-          ],
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-versos.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-le-parece.mp3"
-        },
-        "ripio": {
-          "titulo": "Qué verso tan malo",
-          "lugar": "Ballesta alta de la izquierda",
-          "narracion": "La elfa abre un ojo. «He oído rimar mejor a los percebes». Aun así, los tararea, cambia tres palabras y frunce el ceño. La necesidad aprieta: os ofrece prestaros las rimas si lo intenta otro, con más corazón.",
-          "master": "Queda un último intento con otro jugador, ya con las rimas prestadas.",
-          "pregunta": "¿Qué hacéis?",
-          "opciones": [
-            {
-              "opcion": "Lo intenta otro de nosotros con las rimas que ella presta",
-              "lectura": "Que lo intente otro con las rimas que ella presta.",
-              "va_a": "prestadas",
-              "audio": "narraciones/el-aliento-helado-4-opcion-que-lo-intente-otro-con-las-rimas-que-ella-presta.mp3"
-            },
-            {
-              "opcion": "La dejamos con sus palabras",
-              "lectura": "Dejarla con sus palabras.",
-              "va_a": "orgullo",
-              "audio": "narraciones/el-aliento-helado-4-opcion-dejarla-con-sus-palabras.mp3"
-            }
-          ],
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-ripio.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
-        },
-        "prestadas": {
-          "titulo": "Las rimas prestadas",
-          "lugar": "Ballesta alta de la izquierda",
-          "narracion": "La elfa saca de la manga un jirón de seda con dos palabras bordadas: «tierra» y «guerra». «Son los finales que no consigo vestir. Poned delante lo que falta, con el mismo cariño con que se le canta a un niño». La dragona vuela encadenada delante de la nave, esperando.",
-          "master": "Un jugador completa dos versos que acaben en «tierra» y «guerra». El máster decide si le gustan. Un solo intento.",
-          "pregunta": "¿Qué le parece?",
-          "opciones": [
-            {
-              "opcion": "Estos sí le han gustado",
-              "lectura": "Estos sí le han gustado.",
-              "va_a": "poco",
-              "nota": "3 monedas.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-estos-si-le-han-gustado.mp3"
-            },
-            {
-              "opcion": "Tampoco le convencen",
-              "lectura": "Tampoco le convencen.",
-              "va_a": "orgullo",
-              "audio": "narraciones/el-aliento-helado-4-opcion-tampoco-le-convencen.mp3"
-            }
-          ],
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-prestadas.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-le-parece.mp3"
-        },
-        "poco": {
-          "titulo": "Algo es algo",
-          "lugar": "Ballesta alta de la izquierda",
-          "narracion": "La elfa repite los versos muy bajito y, esta vez, delante de la nave, la dragona responde con un resoplido manso. «Servirá». Os deja en la mano tres monedas de su casa, ni una más, y sigue cantando bajo la lona.",
-          "master": "Ganan 3 monedas.",
-          "monedas": 3,
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-poco.mp3"
-        },
-        "gratitud": {
-          "titulo": "La nana completa",
-          "lugar": "Ballesta alta de la izquierda",
-          "narracion": "La elfa canta la nana entera y, delante de la nave, el aleteo de la dragona se vuelve lento y manso. «Habéis puesto lo que me faltaba. Pedid una sola cosa». Os muestra la bolsita de seda, el broche de plata que le cierra la capa y las yemas de sus dedos, que brillan como estrellas.",
-          "master": "Una sola cosa. El broche: su dueño no sufre miedo en el próximo combate. La luz rompe la maldición del oro, si la tienen.",
-          "pregunta": "¿Qué hacéis?",
-          "opciones": [
-            {
-              "opcion": "Le pedimos la bolsita de la corte",
-              "lectura": "Pedir la bolsita de la corte.",
-              "va_a": "bolsa",
-              "nota": "6 monedas.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-pedir-la-bolsita-de-la-corte.mp3"
-            },
-            {
-              "opcion": "Le pedimos su broche contra el miedo",
-              "lectura": "Pedir su broche contra el miedo.",
-              "va_a": "broche",
-              "nota": "Sin monedas.",
-              "audio": "narraciones/el-aliento-helado-4-opcion-pedir-su-broche-contra-el-miedo.mp3"
-            },
-            {
-              "opcion": "Le pedimos que su luz rompa la maldición del oro",
-              "lectura": "Pedir que su luz rompa la maldición del oro.",
-              "va_a": "luz",
-              "nota": "Sin monedas. Se recupera la vida máxima.",
-              "si": [
-                "maldito-oro"
-              ],
-              "audio": "narraciones/el-aliento-helado-4-opcion-pedir-que-su-luz-rompa-la-maldicion-del-oro.mp3"
-            }
-          ],
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-gratitud.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
-        },
-        "bolsa": {
-          "titulo": "La bolsita de seda",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "La elfa os entrega la bolsita sin mirar lo que hay dentro. Son seis monedas de plata y oro, lo que su casa le dio para el camino. «Armaos bien», dice. Después se arrebuja en la capa, al abrigo de la ballesta, y vuelve a tararear muy bajo para que la dragona sepa que no está sola.",
+          "narracion": "Un solo golpe basta. Antes de que la capa se suelte, cortáis la correa del cinto y la bolsa queda en vuestra mano, pesada y tibia. «Las estrellas… me llaman… a casa…», susurra la elfa. Después la tela se rasga y el viento se la lleva. Contáis las monedas sin miraros a la cara.",
           "master": "Ganan 6 monedas.",
           "monedas": 6,
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-bolsa.mp3"
-        },
-        "broche": {
-          "titulo": "El broche de plata",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "Se desprende el broche y lo prende con sus propias manos en el pecho de uno de vosotros. La plata está tibia y el estómago deja de encogerse con cada bandazo. Ella sujeta la capa con el puño y se sienta al abrigo de la ballesta a esperar tierra firme.",
-          "master": "Elegid quién lo lleva: no sufre miedo en el próximo combate.",
           "marca": [
-            "broche-estelar"
+            "elfa-muerta"
           ],
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-broche.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-muerte.mp3"
         },
-        "luz": {
-          "titulo": "Luz de estrellas",
-          "lugar": "Junto a la ballesta alta de la izquierda",
-          "narracion": "La elfa posa dos dedos en el pecho del maldito. Una luz blanca le recorre las venas, empuja el frío hacia la mano y lo expulsa en una nube de escarcha que el viento se lleva. Quien estaba maldito respira hondo por primera vez desde el tubo. La elfa, agotada, se sienta al abrigo de la ballesta.",
-          "master": "La maldición se rompe: recupera los 2 de vida máxima. Las monedas se las quedan.",
-          "marca": [
-            "maldicion-rota"
-          ],
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-luz.mp3"
-        },
-        "orgullo": {
-          "titulo": "Cada cual a lo suyo",
+        "salvada": {
+          "titulo": "Ni las gracias",
           "lugar": "Ballesta alta de la izquierda",
-          "narracion": "Os encogéis de hombros y le devolvéis la lona. La elfa no os ruega. Mientras os alejáis la oís probar palabras, una tras otra y muy despacio, para no tener que pensar ni un instante más en vosotros.",
+          "narracion": "Uno de vosotros agarra la cuerda y tira con todas sus fuerzas. El cáñamo helado le abre las palmas, pero la elfa acaba rodando sobre las tablas. No da las gracias. Aprieta la bolsa contra el pecho, os mira las botas con asco y se esconde bajo una lona, al pie de la ballesta. «Habéis tardado», dice desde dentro. Y no dice nada más.",
+          "master": "Quien tiró de la cuerda pierde 2 de vida. No ganan nada, por ahora: no des pistas.",
+          "marca": [
+            "elfa-salvada"
+          ],
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-4-escena-dama-orgullo.mp3"
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-salvada.mp3"
+        },
+        "luego": {
+          "titulo": "Que espere",
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "Os apartáis de la borda. La capa cruje en el torno y la elfa se balancea sobre el vacío, con la bolsa tintineando al cinto. «Tomaos vuestro tiempo», dice con desprecio, aunque la voz le tiembla. Podéis volver a por ella.",
+          "repetible": true,
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-4-escena-dama-luego.mp3"
         }
       },
       "si": [
@@ -1787,15 +1316,13 @@
       "salvo": [
         "libre"
       ],
-      "audio": "narraciones/el-aliento-helado-4-opcion-alguien-canta-bajo-una-lona-junto-a-la-ballesta-alta-de-la-izquierda-levantarla-para-ver-q.mp3",
-      "resumen": "Elfa que compone una nana: inventar dos versos (premio a elegir: 6 monedas, broche contra el miedo o romper la maldición del oro) o completar rimas prestadas (3 monedas)."
+      "audio": "narraciones/el-aliento-helado-4-opcion-una-elfa-cuelga-de-la-borda-enganchada-en-la-ballesta-alta-de-la-izquierda-con-una-bolsa-d.mp3",
+      "resumen": "Elfa enganchada con 6 monedas a la vista. Matarla: 6 monedas ya. Salvarla: quien tira pierde 2 de vida y no recibe nada... hasta el final del abordaje, cuando paga 6 monedas y una pechera."
     },
     "ala": {
       "en": [
         "pajaro",
-        "pajaro-ballesta",
-        "cofre-izq",
-        "cofre-der"
+        "pajaro-ballesta"
       ],
       "opcion": "Algo brilla en un nido, en el ala derecha: vamos a por ello",
       "lectura": "Algo brilla en un nido, en el ala derecha: ir a por ello.",
@@ -2016,16 +1543,8 @@
     },
     "atado": {
       "en": [
-        "disparo",
-        "mirada",
-        "cofre-proa",
-        "sacos-proa",
-        "sacos-popa",
-        "cofre-popa",
-        "caja-cuidado",
-        "caja-golpe-tarde",
-        "cofre-izq",
-        "cofre-der"
+        "cadena-baculo",
+        "cadena-manos"
       ],
       "si": [
         "libre"
@@ -2325,6 +1844,413 @@
       },
       "audio": "narraciones/el-aliento-helado-4-opcion-alguien-pide-ayuda-desde-la-punta-de-la-proa-ir-a-ver-quien-es.mp3",
       "resumen": "Hombre atado que esconde una daga: soltarlo ya (dado: +5 o −4 monedas), mirarlo bien o pedirle prueba. Hasta 8 monedas."
+    },
+    "borda": {
+      "en": [
+        "esc-izq",
+        "esc-izq-avisados",
+        "esc-der",
+        "esc-der-avisados",
+        "golem",
+        "golem-ballesta"
+      ],
+      "salvo": [
+        "proa"
+      ],
+      "opcion": "Una cadena cruje al otro lado de la borda izquierda de popa: vamos a asomarnos",
+      "lectura": "Una cadena cruje al otro lado de la borda izquierda de popa: ir a asomarse.",
+      "emoji": "👀",
+      "titulo": "La cadena azul",
+      "x": 42.5,
+      "y": 82,
+      "inicio": "borda",
+      "escenas": {
+        "borda": {
+          "titulo": "La cadena azul",
+          "lugar": "La borda izquierda de la popa",
+          "narracion": "Os arrastráis hasta la barandilla de hueso y miráis hacia delante. A vuestro lado sube y baja un ala de hueso y piel gris, tan grande que tapa medio cielo. Es de Velgrima, y las tablas que pisáis van clavadas sobre su lomo. Una cadena de hielo azul se enrosca en el largo cuerno que sale de la proa, más allá de su cabeza, y la mantiene sometida. Allá arriba, en la proa, bajo una gran calavera de hueso, una figura de túnica larga alza un báculo con una luz roja. Lleva una máscara de calavera con cuernos y os da la espalda. A su lado monta guardia un guerrero enorme con casco de cuernos y escudo. El trozo de hielo del faro os quema a través de la manta. Para llegar hasta él habrá que subir y cruzar la nave entera.",
+          "master": "Es el Hechicero Demoníaco, el amo de la Hermandad. No los ha visto, y hasta la proa no hay forma de alcanzarle.",
+          "audio": "narraciones/el-aliento-helado-4-escena-borda.mp3",
+          "vuelve": true
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-4-opcion-una-cadena-cruje-al-otro-lado-de-la-borda-izquierda-de-popa-ir-a-asomarse.mp3",
+      "resumen": "Ven a Velgrima encadenada y al Hechicero en la proa."
+    },
+    "barriles": {
+      "en": [
+        "llegada",
+        "esc-izq",
+        "esc-izq-avisados",
+        "esc-der",
+        "esc-der-avisados",
+        "cadena-baculo",
+        "cadena-manos"
+      ],
+      "opcion": "Hay unos sacos amontonados entre los barriles de popa: vamos a registrarlos",
+      "lectura": "Hay unos sacos amontonados entre los barriles de popa: ir a registrarlos.",
+      "emoji": "🥖",
+      "titulo": "Los sacos de la despensa",
+      "x": 46.5,
+      "y": 88,
+      "inicio": "sacos",
+      "escenas": {
+        "sacos": {
+          "titulo": "Los sacos de la despensa",
+          "lugar": "La popa, entre los barriles",
+          "narracion": "Desatáis los sacos amontonados: aparecen tiras de carne seca, un queso duro como una piedra y un puñado de higos. Mientras lo guardáis, la nave da un bandazo y a vuestra espalda crujen las cuerdas que sujetan los barriles.",
+          "master": "El grupo gana 1 comida. No digáis que hay un cofre.",
+          "audio": "narraciones/el-aliento-helado-4-escena-barriles-sacos.mp3",
+          "pregunta": "¿Qué hacéis?",
+          "opciones": [
+            {
+              "opcion": "Cogemos la comida y volvemos a lo nuestro",
+              "lectura": "Coger la comida y volver a lo vuestro.",
+              "va_a": "marcharse",
+              "audio": "narraciones/el-aliento-helado-4-opcion-coger-la-comida-y-volver-a-lo-vuestro.mp3"
+            },
+            {
+              "opcion": "Nos quedamos quietos hasta el próximo bandazo, para oír qué llevan los barriles",
+              "lectura": "Quedarse quietos hasta el próximo bandazo, para oír qué llevan los barriles.",
+              "va_a": "escuchar",
+              "audio": "narraciones/el-aliento-helado-4-opcion-quedarse-quietos-hasta-el-proximo-bandazo-para-oir-que-llevan-los-barriles.mp3"
+            }
+          ],
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
+        },
+        "marcharse": {
+          "titulo": "Con la despensa llena",
+          "lugar": "La popa, entre los barriles",
+          "narracion": "Os repartís la comida, apretáis bien las correas y dejáis los barriles crujiendo a vuestra espalda. Volvéis sobre vuestros pasos.",
+          "audio": "narraciones/el-aliento-helado-4-escena-barriles-marcharse.mp3",
+          "vuelve": true
+        },
+        "escuchar": {
+          "titulo": "El bandazo",
+          "lugar": "La popa, entre los barriles",
+          "narracion": "Pegáis la oreja y esperáis. La cubierta se inclina despacio. El barril de la tapa remendada rueda un palmo y por dentro chapotea. El alto de aros de cuerda se mece, cruje y suelta un tufo a salmuera. El tumbado de las dos bandas de hierro no rueda, no se mece y no dice nada. La nave vuelve a enderezarse.",
+          "master": "El cofre es el tonel de las bandas de hierro: pesa demasiado para moverse. No deis pistas. Tienen dos intentos.",
+          "audio": "narraciones/el-aliento-helado-4-escena-barriles-escuchar.mp3",
+          "pregunta": "¿Qué barril abrís?",
+          "opciones": [
+            {
+              "opcion": "Abrimos el barril de la tapa remendada",
+              "lectura": "Abrir el barril de la tapa remendada.",
+              "va_a": "vino",
+              "audio": "narraciones/el-aliento-helado-4-opcion-abrir-el-barril-de-la-tapa-remendada.mp3"
+            },
+            {
+              "opcion": "Abrimos el barril alto de aros de cuerda",
+              "lectura": "Abrir el barril alto de aros de cuerda.",
+              "va_a": "salmuera",
+              "audio": "narraciones/el-aliento-helado-4-opcion-abrir-el-barril-alto-de-aros-de-cuerda.mp3"
+            },
+            {
+              "opcion": "Forzamos el tonel tumbado de las dos bandas de hierro",
+              "lectura": "Forzar el tonel tumbado de las dos bandas de hierro.",
+              "va_a": "cofre",
+              "audio": "narraciones/el-aliento-helado-4-opcion-forzar-el-tonel-tumbado-de-las-dos-bandas-de-hierro.mp3"
+            }
+          ],
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-barril-abris.mp3"
+        },
+        "vino": {
+          "titulo": "Solo agua rancia",
+          "lugar": "La popa, entre los barriles",
+          "narracion": "Hacéis saltar la tapa remendada. Un golpe de agua rancia y helada os empapa las botas. Nada más. Queda tiempo para probar otro antes de que alguien baje a mirar.",
+          "master": "Último intento.",
+          "audio": "narraciones/el-aliento-helado-4-escena-barriles-vino.mp3",
+          "pregunta": "¿Qué barril abrís ahora?",
+          "opciones": [
+            {
+              "opcion": "Abrimos el barril alto de aros de cuerda",
+              "lectura": "Abrir el barril alto de aros de cuerda.",
+              "va_a": "nada",
+              "audio": "narraciones/el-aliento-helado-4-opcion-abrir-el-barril-alto-de-aros-de-cuerda.mp3"
+            },
+            {
+              "opcion": "Forzamos el tonel tumbado de las dos bandas de hierro",
+              "lectura": "Forzar el tonel tumbado de las dos bandas de hierro.",
+              "va_a": "cofre",
+              "audio": "narraciones/el-aliento-helado-4-opcion-forzar-el-tonel-tumbado-de-las-dos-bandas-de-hierro.mp3"
+            }
+          ],
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-barril-abris-ahora.mp3"
+        },
+        "salmuera": {
+          "titulo": "Pescado en salmuera",
+          "lugar": "La popa, entre los barriles",
+          "narracion": "Levantáis la tapa y el olor casi os tumba: pescado en salmuera hasta el borde. Metéis el brazo hasta el codo y solo hay escamas. Queda tiempo para probar otro antes de que alguien baje a mirar.",
+          "master": "Último intento.",
+          "audio": "narraciones/el-aliento-helado-4-escena-barriles-salmuera.mp3",
+          "pregunta": "¿Qué barril abrís ahora?",
+          "opciones": [
+            {
+              "opcion": "Abrimos el barril de la tapa remendada",
+              "lectura": "Abrir el barril de la tapa remendada.",
+              "va_a": "nada",
+              "audio": "narraciones/el-aliento-helado-4-opcion-abrir-el-barril-de-la-tapa-remendada.mp3"
+            },
+            {
+              "opcion": "Forzamos el tonel tumbado de las dos bandas de hierro",
+              "lectura": "Forzar el tonel tumbado de las dos bandas de hierro.",
+              "va_a": "cofre",
+              "audio": "narraciones/el-aliento-helado-4-opcion-forzar-el-tonel-tumbado-de-las-dos-bandas-de-hierro.mp3"
+            }
+          ],
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-barril-abris-ahora.mp3"
+        },
+        "nada": {
+          "titulo": "Ni rastro",
+          "lugar": "La popa, entre los barriles",
+          "narracion": "Otra tapa fuera y otro barril de despensa. El ruido de la madera ha sido demasiado y no os atrevéis a seguir. Fuera lo que fuera lo que guardaba la tripulación, ahí se queda.",
+          "master": "Pierden este cofre.",
+          "audio": "narraciones/el-aliento-helado-4-escena-barriles-nada.mp3",
+          "vuelve": true
+        },
+        "cofre": {
+          "titulo": "El cofre disfrazado",
+          "lugar": "La popa, entre los barriles",
+          "narracion": "Tiráis del tonel y no se mueve: pesa como una piedra de molino. No es un tonel, es un cofre disfrazado. Palpando bajo una de las bandas aparece un pestillo, y la tapa se levanta con un quejido que se pierde en el viento. Alguien de la tripulación guardaba aquí lo que no quería compartir.",
+          "master": "Cofre oculto: abridlo ahora en la pestaña Cofres, el 4 («Gris extra grande»).",
+          "cofre": "popa",
+          "audio": "narraciones/el-aliento-helado-4-escena-barriles-cofre.mp3",
+          "vuelve": true
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-4-opcion-hay-unos-sacos-amontonados-entre-los-barriles-de-popa-ir-a-registrarlos.mp3",
+      "resumen": "Sacos con 1 comida. Si se paran a escuchar los barriles pueden dar con el cofre oculto (4): es el que no se mueve; dos intentos."
+    },
+    "caja": {
+      "en": [
+        "llegada",
+        "esc-izq",
+        "esc-izq-avisados",
+        "esc-der",
+        "esc-der-avisados"
+      ],
+      "opcion": "En la esquina derecha de popa hay una caja clavada con dos tablas en cruz: vamos a ver qué guarda",
+      "lectura": "En la esquina derecha de popa hay una caja clavada con dos tablas en cruz: ir a ver qué guarda.",
+      "emoji": "🪙",
+      "titulo": "La caja de las tablas cruzadas",
+      "x": 56.5,
+      "y": 87,
+      "inicio": "mirar",
+      "escenas": {
+        "mirar": {
+          "titulo": "La caja de las tablas cruzadas",
+          "lugar": "La popa, esquina derecha",
+          "narracion": "La gran caja de la esquina está clavada a conciencia, con dos tablas en cruz sobre la tapa. Por una grieta asoma el aro de un barril pequeño, y cuando la nave se inclina se oye dentro un tintineo inconfundible: monedas. Podéis sacar los clavos uno a uno, con paciencia y los dedos helados, o reventar las tablas de un buen golpe: mucho más rápido y mucho más ruidoso.",
+          "pregunta": "¿Cómo abrís la caja?",
+          "opciones": [
+            {
+              "opcion": "Sacamos los clavos uno a uno, despacio y sin ruido",
+              "lectura": "Sacar los clavos uno a uno, despacio y sin ruido.",
+              "va_a": "cuidado",
+              "nota": "Sin ruido y sin perder monedas. Quien lo haga tira d20: con 8 o menos pierde 2 de vida. Ganan 2 monedas.",
+              "audio": "narraciones/el-aliento-helado-4-opcion-sacar-los-clavos-uno-a-uno-despacio-y-sin-ruido.mp3"
+            },
+            {
+              "opcion": "Reventamos las tablas de un golpe, aunque se oiga",
+              "lectura": "Reventar las tablas de un golpe, aunque se oiga.",
+              "va_a": "golpe",
+              "nota": "Nadie se hiere y ganan 2 monedas, pero el estruendo alerta: el guardián de la escalera los espera.",
+              "salvo": [
+                "arriba"
+              ],
+              "audio": "narraciones/el-aliento-helado-4-opcion-reventar-las-tablas-de-un-golpe-aunque-se-oiga.mp3"
+            },
+            {
+              "opcion": "Reventamos las tablas de un golpe, sin herirnos, aunque se escapen monedas",
+              "lectura": "Reventar las tablas de un golpe, sin heriros, aunque se escapen monedas.",
+              "va_a": "golpe-tarde",
+              "nota": "Nadie se hiere, pero solo recogen 1 moneda.",
+              "si": [
+                "arriba"
+              ],
+              "audio": "narraciones/el-aliento-helado-4-opcion-reventar-las-tablas-de-un-golpe-sin-heriros-aunque-se-escapen-monedas.mp3"
+            },
+            {
+              "opcion": "Dejamos la caja clavada de momento",
+              "lectura": "Dejar la caja clavada de momento.",
+              "va_a": "dejada",
+              "audio": "narraciones/el-aliento-helado-4-opcion-dejar-la-caja-clavada-de-momento.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-4-escena-caja.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-como-abris-la-caja.mp3"
+        },
+        "cuidado": {
+          "titulo": "El barril de monedas",
+          "lugar": "La popa, esquina derecha",
+          "narracion": "Clavo a clavo, la tapa cede sin una sola queja. Dentro de la caja va un barril pequeño, y dentro del barril, monedas con la calavera con cuernos grabada, tan frías que se pegan a los dedos. Las envolvéis en un trapo para que no tintineen. No se os escapa ni una.",
+          "master": "El grupo gana 2 monedas. Quien sacó los clavos tira d20: con 8 o menos pierde 2 de vida por una astilla.",
+          "audio": "narraciones/el-aliento-helado-4-escena-caja-cuidado.mp3",
+          "monedas": 2,
+          "vuelve": true
+        },
+        "golpe": {
+          "titulo": "El estruendo",
+          "lugar": "La popa, esquina derecha",
+          "narracion": "El golpe parte las tablas en dos y el barril pequeño rueda por la cubierta, soltando monedas con la calavera con cuernos. Las recogéis a manotazos. El ruido ha sido tremendo, mucho más fuerte que el viento. Si queda alguien despierto en esta nave, os ha oído.",
+          "master": "El grupo gana 2 monedas. El guardián de la escalera los espera.",
+          "marca": [
+            "ruido"
+          ],
+          "audio": "narraciones/el-aliento-helado-4-escena-caja-golpe.mp3",
+          "monedas": 2,
+          "vuelve": true
+        },
+        "golpe-tarde": {
+          "titulo": "Tablas rotas",
+          "lugar": "La popa, esquina derecha",
+          "narracion": "El golpe parte las tablas en dos y el barril pequeño estalla contra la cubierta, soltando monedas con la calavera con cuernos. La nave se inclina y casi todas se escapan por la borda. Solo atrapáis una de un manotazo.",
+          "master": "El grupo gana 1 moneda; las demás se van por la borda.",
+          "audio": "narraciones/el-aliento-helado-4-escena-caja-golpe-tarde.mp3",
+          "monedas": 1,
+          "vuelve": true
+        },
+        "dejada": {
+          "titulo": "La caja puede esperar",
+          "lugar": "La popa, esquina derecha",
+          "narracion": "Soltáis los clavos y dejáis la caja como estaba, con sus dos tablas en cruz. Dentro, algo vuelve a tintinear cuando la nave se inclina. Siempre podéis volver a por ello. Volvéis sobre vuestros pasos.",
+          "vuelve": true,
+          "repetible": true,
+          "audio": "narraciones/el-aliento-helado-4-escena-caja-dejada.mp3"
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-4-opcion-en-la-esquina-derecha-de-popa-hay-una-caja-clavada-con-dos-tablas-en-cruz-ir-a-ver-que-gua.mp3",
+      "resumen": "Caja con monedas: abrirla despacio o a golpes (el ruido alerta a la guardia). Da 1 o 2 monedas."
+    },
+    "cofre-izq": {
+      "en": [
+        "golem",
+        "golem-ballesta",
+        "pajaro",
+        "pajaro-ballesta",
+        "cadena-baculo",
+        "cadena-manos"
+      ],
+      "si": [
+        "pasillo-libre"
+      ],
+      "opcion": "Hay un cofre atado entre las dos ballestas del costado izquierdo: vamos a por él",
+      "lectura": "Hay un cofre atado entre las dos ballestas del costado izquierdo: ir a por él.",
+      "emoji": "🧰",
+      "titulo": "El cofre de la izquierda",
+      "x": 42.4,
+      "y": 51.7,
+      "inicio": "cofre-izq",
+      "escenas": {
+        "cofre-izq": {
+          "titulo": "El cofre de la izquierda",
+          "lugar": "Plataforma izquierda, entre las ballestas",
+          "narracion": "El cofre se veía a las claras desde el pasillo, pequeño y macizo, entre las dos ballestas de la izquierda. Llegar hasta él es lo fácil. Está atado a las tablas con tendones secos, duros como alambre, y los cortáis uno a uno, vigilando que el viento no os arranque de la cubierta. Al forzar la cerradura con la punta de una daga, algo chasquea dentro del hierro: una aguja busca los dedos.",
+          "master": "Quien fuerza la cerradura tira un d20: con 10 o menos, la aguja le quita 1 de vida. Cofre a la vista: abridlo ahora en la pestaña Cofres, el 4 («Gris extra grande»).",
+          "audio": "narraciones/el-aliento-helado-4-escena-cofre-izq.mp3",
+          "cofre": "izquierda",
+          "vuelve": true
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-4-opcion-hay-un-cofre-atado-entre-las-dos-ballestas-del-costado-izquierdo-ir-a-por-el.mp3",
+      "resumen": "Cofre a la vista (4); cerradura con aguja."
+    },
+    "cofre-der": {
+      "en": [
+        "golem",
+        "golem-ballesta",
+        "pajaro",
+        "pajaro-ballesta",
+        "cadena-baculo",
+        "cadena-manos"
+      ],
+      "si": [
+        "pasillo-libre"
+      ],
+      "opcion": "Hay un cofre atado entre las dos ballestas del costado derecho, donde pega el viento: vamos a por él",
+      "lectura": "Hay un cofre atado entre las dos ballestas del costado derecho, donde pega el viento: ir a por él.",
+      "emoji": "🌬️",
+      "titulo": "El cofre al viento",
+      "x": 58.6,
+      "y": 52,
+      "inicio": "cofre-der",
+      "escenas": {
+        "cofre-der": {
+          "titulo": "El cofre al viento",
+          "lugar": "Plataforma derecha, entre las ballestas",
+          "narracion": "La plataforma de la derecha recibe todo el viento de costado. El ala de hueso sube y baja a un palmo de la borda, y cada golpe de aire amenaza con arrancaros los pies del suelo. El cofre está ahí, amarrado entre las dos ballestas, forrado de hierro. Quien llega hasta él lo hace agarrándose a lo que puede.",
+          "master": "Quien vaya a por el cofre tira un d20: con 10 o menos, el viento lo estrella contra la ballesta y pierde 1 de vida. Cofre a la vista: abridlo ahora en la pestaña Cofres, el 5 («Café grande»).",
+          "audio": "narraciones/el-aliento-helado-4-escena-cofre-der.mp3",
+          "cofre": "derecha",
+          "vuelve": true
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-4-opcion-hay-un-cofre-atado-entre-las-dos-ballestas-del-costado-derecho-donde-pega-el-viento-ir-a-p.mp3",
+      "resumen": "Cofre a la vista (5); el viento puede golpear."
+    },
+    "proa": {
+      "en": [
+        "cadena-baculo",
+        "cadena-manos"
+      ],
+      "si": [
+        "libre"
+      ],
+      "opcion": "Bajo la gran calavera de proa asoman un cofre negro y tres bultos de cuero: vamos a ver qué guardaba el amo",
+      "lectura": "Bajo la gran calavera de proa asoman un cofre negro y tres bultos de cuero: ir a ver qué guardaba el amo.",
+      "emoji": "💀",
+      "titulo": "El botín del Hechicero",
+      "x": 56.4,
+      "y": 21.2,
+      "inicio": "proa",
+      "escenas": {
+        "proa": {
+          "titulo": "El botín del Hechicero",
+          "lugar": "La proa, bajo la calavera",
+          "narracion": "A la derecha de la gran calavera, medio oculto entre las costillas de hueso, está el cofre del Hechicero: negro, con la calavera con cuernos grabada en la tapa. Ya no hay hechizo que lo cierre. Y bajo el morro de la calavera hay tres bultos de cuero: pan especiado, miel en un tarro y fruta envuelta en nieve. El amo de la nave comía como un rey.",
+          "master": "El grupo gana 1 comida. Cofre oculto: abridlo ahora en la pestaña Cofres, el 5 («Café grande»).",
+          "cofre": "proa",
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-4-escena-proa.mp3"
+        }
+      },
+      "audio": "narraciones/el-aliento-helado-4-opcion-bajo-la-gran-calavera-de-proa-asoman-un-cofre-negro-y-tres-bultos-de-cuero-ir-a-ver-que-gu.mp3",
+      "resumen": "El cofre del Hechicero (5) y 1 comida."
+    },
+    "deuda-elanor": {
+      "en": [
+        "cadena-baculo",
+        "cadena-manos"
+      ],
+      "si": [
+        "elfa-salvada"
+      ],
+      "opcion": "La elfa que salvasteis os hace una seña desde su lona, junto a la ballesta alta: vamos a ver qué quiere",
+      "lectura": "La elfa que salvasteis os hace una seña desde su lona, junto a la ballesta alta: ir a ver qué quiere.",
+      "emoji": "🛡️",
+      "titulo": "La deuda de la elfa",
+      "x": 41.8,
+      "y": 43.5,
+      "inicio": "pago",
+      "audio": "narraciones/el-aliento-helado-4-opcion-la-elfa-que-salvasteis-os-hace-una-sena-desde-su-lona-junto-a-la-ballesta-alta-ir-a-ver-qu.mp3",
+      "resumen": "Solo si salvaron a la elfa: paga 6 monedas y una pechera. No bajéis de la nave sin ir.",
+      "escenas": {
+        "pago": {
+          "titulo": "Mi casa no deja deudas",
+          "lugar": "Ballesta alta de la izquierda",
+          "narracion": "La elfa sale de la lona, pálida pero erguida. «Quise ver si había alguien en esta nave capaz de sangrar por quien no le promete nada. Mi casa no deja deudas». Os lanza a los pies la bolsa de monedas, entera. Luego arrastra de debajo de la lona un fardo que ocultaba bajo su cuerpo y lo desata: una pechera, bruñida como la luna. «Para el de las manos rotas, o para quien más la necesite».",
+          "master": "Ganan 6 monedas y una pechera (armadura, reduce 5). La reparten como quieran; solo una armadura por héroe.",
+          "pnj": [
+            "lady-elanor"
+          ],
+          "monedas": 6,
+          "marca": [
+            "pechera-elanor"
+          ],
+          "vuelve": true,
+          "audio": "narraciones/el-aliento-helado-4-escena-deuda-elanor-pago.mp3"
+        }
+      }
     }
   }
 }

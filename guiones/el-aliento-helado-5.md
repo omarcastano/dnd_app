@@ -21,7 +21,7 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 
 - **El Hechicero Demoníaco** (jefe final): El amo de la Hermandad del Hueso. Abre al pie de la estatua la puerta de su mundo con el aliento de la dragona. *Cómo interpretarlo:* Pausado y cortés hasta que le hieren; la voz le sale como del fondo de un pozo. *Qué sabe:* Que si le quitan el orbe, la puerta se cierra y lo arrastra con ella.
 - **Los dos esbirros** (Wendigo del Musgo y Golem de Piedra): Criaturas que el Hechicero ha levantado de la tierra y las piedras del cementerio. *Cómo interpretarlo:* No hablan: crujen y avanzan. *Qué sabe:* Nada que cuente.
-- **Velgrima** (aliada): La dragona blanca, ya libre. Solo acude si la llaman con su escama; al final viene por su aliento. *Cómo interpretarlo:* Rugidos y resoplidos de escarcha. *Qué sabe:* Nada que pueda contar.
+- **Velgrima** (aliada): La dragona de hueso, ya libre. Solo acude si la llaman con su escama; al final viene por su aliento. *Cómo interpretarlo:* Rugidos y resoplidos de escarcha. *Qué sabe:* Nada que pueda contar.
 
 ## Diagrama
 
@@ -37,7 +37,7 @@ flowchart TD
   orbe_velgrima((" De vuelta a su dueña "))
   llegada -->|"Subimos de frente por el camino de piedr"| batalla_frente
   llegada -->|"Rodeamos agachados entre las lápidas de "| batalla_lapidas
-  llegada -->|"Alzamos al cielo la escama blanca de Vel"| batalla_escama
+  llegada -->|"Alzamos al cielo la escama gris de Velgr"| batalla_escama
   batalla_frente -->|"Rompemos el orbe contra la estatua"| orbe_roto
   batalla_frente -->|"Se lo ofrecemos a la dragona"| orbe_velgrima
   batalla_lapidas -->|"Rompemos el orbe contra la estatua"| orbe_roto
@@ -74,7 +74,7 @@ Llegan desde: — (inicio)
 **Narración** (leer en voz alta):
 > Subís a la colina al caer la noche y, al cruzar la entrada del sur, la nieve se acaba: aquí la hierba está verde y la tierra quema. El camino de piedra sube entre lápidas torcidas hasta una plaza redonda donde se cruza con otro camino. En el centro, bajo la gran estatua de alas abiertas, el Hechicero Demoníaco, apoyado en un báculo nuevo, alza el orbe lleno de aliento azul, y el aire empieza a rasgarse a su alrededor. A un lado se levanta una criatura de corteza y musgo. Al otro, un coloso de roca. La puerta de su mundo se está abriendo.
 
-**Para el máster:** Batalla final: el Hechicero Demoníaco (nivel 6) con dos esbirros de nivel 5. Antes de leer las opciones, preguntad si guardan la escama blanca de Velgrima (capítulo IV).
+**Para el máster:** Batalla final: el Hechicero Demoníaco (nivel 6) con dos esbirros de nivel 5. Antes de leer las opciones, preguntad si guardan la escama gris de Velgrima (capítulo IV).
 
 **Pregunta:** ¿Cómo empezáis la última batalla?
 
@@ -82,7 +82,7 @@ Llegan desde: — (inicio)
 |---|---|---|---|---|---|
 | 1 | Subimos de frente por el camino de piedra, hacia la estatua | Subir de frente por el camino de piedra, hacia la estatua. | `batalla-frente` | siempre | Combate normal. |
 | 2 | Rodeamos agachados entre las lápidas de la izquierda | Rodear agachados entre las lápidas de la izquierda. | `batalla-lapidas` | siempre | Cada héroe tira d20; con 8 o menos tropieza y empieza tumbado; el resto actúa primero. |
-| 3 | Alzamos al cielo la escama blanca de Velgrima | Alzar al cielo la escama blanca de Velgrima. | `batalla-escama` | siempre | SOLO si la consiguieron en el capítulo IV. Los héroes actúan primero. |
+| 3 | Alzamos al cielo la escama gris de Velgrima | Alzar al cielo la escama gris de Velgrima. | `batalla-escama` | siempre | SOLO si la consiguieron en el capítulo IV. Los héroes actúan primero. |
 
 ### `batalla-frente` — De frente
 
@@ -98,7 +98,7 @@ Llegan desde: `llegada`
 **Combate:** Hechicero Demoníaco + Wendigo del Musgo + Golem de Piedra. Combate normal. *Despliegue:* El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la izquierda y el Golem en el camino, al otro lado de la plaza.
 
 **Tras el combate:**
-> El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
+> El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
 
 **Pregunta:** ¿Qué hacéis con el orbe?
 
@@ -123,7 +123,7 @@ Llegan desde: `llegada`
 **Combate:** Hechicero Demoníaco + Wendigo del Musgo + Golem de Piedra. Quien falló la tirada empieza tumbado; el resto de héroes actúa primero. *Despliegue:* El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la derecha y el Golem en el camino, al otro lado de la plaza.
 
 **Tras el combate:**
-> El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
+> El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
 
 **Pregunta:** ¿Qué hacéis con el orbe?
 
@@ -141,14 +141,14 @@ Llegan desde: `llegada`
 Llegan desde: `llegada`
 
 **Narración** (leer en voz alta):
-> Alzáis la escama blanca. Está tibia, y brilla. Un rugido responde desde las cumbres y una sombra enorme pasa sobre las tumbas: Velgrima. Su resoplido cubre de escarcha la plaza entera y el Hechicero retrocede, cegado, maldiciendo. La dragona remonta el vuelo. El resto es cosa vuestra.
+> Alzáis la escama gris. Está tibia, y brilla. Un rugido responde desde las cumbres y una sombra enorme pasa sobre las tumbas: Velgrima. Su resoplido cubre de escarcha la plaza entera y el Hechicero retrocede, cegado, maldiciendo. La dragona remonta el vuelo. El resto es cosa vuestra.
 
 **Para el máster:** BATALLA FINAL de la campaña.
 
 **Combate:** Hechicero Demoníaco + Wendigo del Musgo + Golem de Piedra. Los héroes actúan primero. *Despliegue:* El Hechicero en la plaza, al pie de la estatua; el Wendigo entre las lápidas de la izquierda y el Golem en el camino, al otro lado de la plaza.
 
 **Tras el combate:**
-> El Hechicero cae de rodillas al pie de la estatua. Esta vez no hay portal que lo salve: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
+> El Hechicero cae de rodillas al pie de la estatua. Esta vez no puede salir volando: la puerta de su mundo se cierra con un trueno y se lo traga, y sobre la piedra solo quedan su túnica vacía y la máscara de calavera partida. Los esbirros se desmoronan en un montón de ramas y rocas. El orbe rueda hasta vuestros pies, todavía lleno del aliento azul de la dragona. Desde lo alto llega un aleteo enorme.
 
 **Pregunta:** ¿Qué hacéis con el orbe?
 
@@ -166,7 +166,7 @@ Llegan desde: `llegada`
 Llegan desde: `batalla-escama`, `batalla-frente`, `batalla-lapidas`
 
 **Narración** (leer en voz alta):
-> Estrelláis el orbe contra el pedestal de la estatua. Estalla en mil esquirlas y el aliento azul sube en un remolino hacia lo alto, donde la dragona blanca lo recibe con las fauces abiertas. El viento deja de oler a hierro. Por primera vez en muchos meses, empieza a caer una lluvia tibia.
+> Estrelláis el orbe contra el pedestal de la estatua. Estalla en mil esquirlas y el aliento azul sube en un remolino hacia lo alto, donde la dragona de hueso lo recibe con las fauces abiertas. El viento deja de oler a hierro. Por primera vez en muchos meses, empieza a caer una lluvia tibia.
 
 **Fin del capítulo** (la carta añade la vuelta a la taberna: monedas de eventos, cofres, compras).
 
