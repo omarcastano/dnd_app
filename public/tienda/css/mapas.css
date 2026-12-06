@@ -606,6 +606,7 @@
   .aventura-combate { background: rgba(154, 42, 34, .1); border: 1px solid rgba(154, 42, 34, .4); }
   .aventura-enigma { background: rgba(106, 61, 154, .1); border: 1px solid rgba(106, 61, 154, .4); }
   .aventura-combate p, .aventura-enigma p { margin: 3px 0; font-size: .9rem; }
+  .aventura-robar { margin-top: 8px; }
   .aventura-mesa-aviso { font-style: italic; opacity: .85; }
   /* Mesa de combate: una ficha del Bestiario por bestia (panel de vida, botín, robo y carta que se voltea), debajo del mapa y la carta */
   .mapas-mesa { margin-top: 14px; padding: 12px 12px 18px; border-radius: 10px; font-family: Georgia, serif; line-height: normal; color: #fff;

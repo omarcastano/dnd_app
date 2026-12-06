@@ -43,13 +43,11 @@ const roboJug = (r) => (r ? `<div class="jug-robo jug-robo-${esc(r.estado)}"><h3
   <p>${r.estado === 'tirando' ? `Quien roba tira un d20: necesita ${r.cifra} o más (suma sus dados de destreza).` : esc(r.texto)}</p>${r.objetos.map(objeto).join('')}</div>` : '');
 const personajeJug = (q) => `<li><img src="${url(q.imagen)}" alt="${esc(q.nombre)}"><div><b>${esc(q.nombre)}</b><small>${esc(q.oficio)} · Nivel ${q.nivel}</small></div></li>`;
 const decisionJug = (pregunta, opciones) => (opciones.length ? `<div class="jug-decision"><h2>${esc(pregunta)}</h2><ol>${opciones.map((o) => `<li><span>${esc(o.letra)}</span>${esc(o.texto)}</li>`).join('')}</ol><p>Decídanlo y díganselo al máster.</p></div>` : '');
-// En la Taberna: quién está, con quién hablan, el intento de robo y la pelea si les pillan
-function gente() {
-  const t = estado?.vista?.enTaberna;
-  poner('taberna-pnj', t ? `<div class="jug-gente"><h3>Quién está en la taberna</h3><ul class="jug-bestias jug-personajes">${t.personajes.map(personajeJug).join('')}</ul>
-    ${decisionJug(`Estáis hablando con ${t.hablando}. ¿Qué hacéis?`, t.opciones)}${roboJug(t.robo)}
-    ${t.pelea ? `<ul class="jug-bestias">${bestia(t.pelea)}</ul>` : ''}</div>` : '');
-}
+// Quién está en la taberna, con quién hablan, el intento de robo y la pelea si les pillan (en Historia y en su Taberna)
+const genteHtml = (t) => (t ? `<div class="jug-gente"><h3>Quién está en la taberna</h3><ul class="jug-bestias jug-personajes">${t.personajes.map(personajeJug).join('')}</ul>
+  ${decisionJug(`Estáis hablando con ${t.hablando}. ¿Qué hacéis?`, t.opciones)}${roboJug(t.robo)}
+  ${t.pelea ? `<ul class="jug-bestias">${bestia(t.pelea)}</ul>` : ''}</div>` : '');
+const gente = () => poner('taberna-pnj', genteHtml(estado?.vista?.enTaberna));
 const marca = (q, clase) => `<span class="${clase}" style="left:${q.x}%;top:${q.y}%"></span>`;
 // Letras donde las puso el mapa del máster; las que se apartaron llevan una línea hasta su sitio real
 const letrasMapa = (letras) => {
@@ -76,10 +74,11 @@ function historia() {
     <div class="tab-subtitle"><h2>${esc(v.titulo)}</h2></div><p class="jug-lugar">${esc(v.lugar)}</p>
     ${v.mapa ? `<div class="jug-mapa"><img src="${url(v.mapa)}" alt="Mapa">${v.huellas.map((q) => marca(q, 'jug-huella')).join('')}${v.aqui ? marca(v.aqui, 'jug-aqui') : ''}${letrasMapa(v.letras ?? [])}</div>` : ''}
     ${v.personajes?.length ? `<ul class="jug-bestias jug-personajes">${v.personajes.map(personajeJug).join('')}</ul>` : ''}
+    ${roboJug(v.robo)}
     ${v.bestias.length ? `<ul class="jug-bestias">${v.bestias.map(bestia).join('')}</ul>` : ''}
     ${v.narracion ? `<p class="jug-narracion">${esc(v.narracion)}</p>` : ''}
     ${botonEnigma(v.enigma)}
-    ${roboJug(v.robo)}
+    ${genteHtml(v.enTaberna)}
     ${decisionJug(v.pregunta, v.opciones)}
     ${v.fin ? '<p class="jug-enigma">🏁 Fin del capítulo</p>' : ''}`);
 }

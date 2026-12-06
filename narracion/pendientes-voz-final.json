@@ -6,6 +6,36 @@
    "texto": "Dejarlo en paz y seguir a lo vuestro."
   },
   {
+   "ruta": "public/pnj/narraciones/robo/hablar-bartolo-el-tabernero.mp3",
+   "id": "hablar-bartolo-el-tabernero",
+   "texto": "Estáis hablando con Bartolo el Tabernero. ¿Qué hacéis?"
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/hablar-fortunato-el-trilero.mp3",
+   "id": "hablar-fortunato-el-trilero",
+   "texto": "Estáis hablando con Fortunato el Trilero. ¿Qué hacéis?"
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/hablar-isolda-la-mesera.mp3",
+   "id": "hablar-isolda-la-mesera",
+   "texto": "Estáis hablando con Isolda la Mesera. ¿Qué hacéis?"
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/hablar-marena-la-viajera.mp3",
+   "id": "hablar-marena-la-viajera",
+   "texto": "Estáis hablando con Marena la Viajera. ¿Qué hacéis?"
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/hablar-tormund.mp3",
+   "id": "hablar-tormund",
+   "texto": "Estáis hablando con Tormund. ¿Qué hacéis?"
+  },
+  {
+   "ruta": "public/pnj/narraciones/robo/hablar-zorvan-el-cantinero.mp3",
+   "id": "hablar-zorvan-el-cantinero",
+   "texto": "Estáis hablando con Zorvan el Cantinero. ¿Qué hacéis?"
+  },
+  {
    "ruta": "public/pnj/narraciones/robo/logrado.mp3",
    "id": "logrado",
    "texto": "Lo habéis conseguido sin que se dé cuenta."

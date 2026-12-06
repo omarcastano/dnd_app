@@ -1,7 +1,8 @@
 /* Robar a un PNJ: lo comparten la pestaña Taberna (quién está, opciones) y el libro de campañas (panel del intento y pelea) */
 :where(#tab-shop, #tab-mapas, .mapas-zona) {
-  .robo-pnj-taberna { margin-bottom: 16px; }
+  .robo-pnj-taberna { margin: 14px 0 16px; padding: 12px; border: 1px solid var(--oro-oscuro); border-radius: 10px; background: var(--noche); line-height: 1.35; }
   .robo-pnj-taberna > h3 { font-family: var(--fuente-encabezado); color: var(--oro-claro); text-align: center; font-size: 1.05rem; margin-bottom: 10px; }
+  .robo-pnj-gente li { margin: 0; }
   .robo-pnj-gente { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; padding: 0; margin: 0; }
   .robo-pnj-persona { display: flex; flex-direction: column; align-items: center; gap: 3px; width: 100%; height: 100%; padding: 10px 6px; border: 1px solid var(--oro-oscuro); border-radius: 10px; background: var(--madera-2); color: var(--texto-tenue); font: inherit; text-align: center; cursor: pointer; }
   .robo-pnj-persona img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: top; border: 2px solid var(--oro-oscuro); }

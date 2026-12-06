@@ -1601,7 +1601,8 @@
           "narracion": "Empujáis la roca con el remo. El capitán se pone de pie sobre el cofre y os grita que os vais a perder las mejores hazañas de todos los mares. «¡Huid, huid, marineros de charco! Aquí estaré cuando os pique la curiosidad». Volvéis por donde habéis venido.",
           "vuelve": true,
           "repetible": true,
-          "audio": "narraciones/el-aliento-helado-2-escena-corsario-apartarse.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-corsario-apartarse.mp3",
+          "sin_robo": true
         },
         "duelo": {
           "titulo": "Verdad o patraña",
@@ -1696,7 +1697,8 @@
             }
           ],
           "audio": "narraciones/el-aliento-helado-2-escena-corsario-buscar.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-dice-el-dado.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-2-pregunta-que-dice-el-dado.mp3",
+          "sin_robo": true
         },
         "ron": {
           "titulo": "Plata de capitán",
@@ -1713,7 +1715,8 @@
           "narracion": "La tabla en la que os apoyáis se da la vuelta y quien buscaba acaba en el agua helada. De la botella, ni rastro. A lo lejos, el capitán os grita que hasta para ahogaros sois torpes. Subís al compañero a la barca, tiritando, y volvéis por donde habéis venido.",
           "master": "Quien buscaba pierde 1 de vida. No hay monedas.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-2-escena-corsario-chapuzon.mp3"
+          "audio": "narraciones/el-aliento-helado-2-escena-corsario-chapuzon.mp3",
+          "sin_robo": true
         },
         "adios": {
           "titulo": "Hasta la vista",

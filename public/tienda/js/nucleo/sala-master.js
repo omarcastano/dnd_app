@@ -9,7 +9,7 @@ export const PRINCIPAL = 'mesa';
 // La sala solo existe donde corre el Worker (Cloudflare o `make sala`); en GitHub Pages o `make run` no se muestra nada
 export const salaDisponible = () => location.hostname.endsWith('.workers.dev') || location.port === '8787' || Boolean(guardado.leer('taberna:sala:forzar'));
 
-let conexion = null, ultimaVista, enviada = null, enTaberna = null;
+let conexion = null, ultimaVista, enviada = null, enTaberna = null, fuenteTaberna = null;
 const estado = { clave: guardado.leer(CLAVE), grupo: guardado.leer(GRUPO) ?? PRINCIPAL, grupos: [], personas: [], cerrado: false, conectada: false, heroes: [], mirando: 0, error: '' };
 const oyentes = new Set();
 const avisar = () => oyentes.forEach((f) => f(estado));
@@ -17,6 +17,7 @@ export function suscribirSala(f) { oyentes.add(f); f(estado); }
 
 const enviarVista = () => {
   if (ultimaVista === undefined) return;
+  if (fuenteTaberna) enTaberna = fuenteTaberna(ultimaVista?.visita);
   const m = { t: 'vista', grupo: estado.grupo, vista: ultimaVista?.taberna ? { ...ultimaVista, enTaberna } : ultimaVista };
   const texto = JSON.stringify(m);
   if (texto !== enviada && conexion?.enviar(m)) enviada = texto;
@@ -38,6 +39,8 @@ export function entrarComoMaster(clave) {
     alEstado: (m) => {
       adoptarGrupo(m.grupo);
       Object.assign(estado, { grupos: m.grupos, personas: m.personas, heroes: m.heroes, cerrado: m.cerrado, mirando: m.mirando, error: '' });
+      // Tras recargar, se retoma lo que ya veían para poder seguir actualizando su taberna
+      if (ultimaVista === undefined && m.vista) { const { enTaberna: antes, ...vista } = m.vista; ultimaVista = vista; enTaberna ??= antes ?? null; }
       enviarVista(); avisar();
     },
     alConexion: (v) => { estado.conectada = v; if (!v) enviada = null; avisar(); },
@@ -68,4 +71,6 @@ export const capituloEnMesa = () => guardado.leer(claveCapitulo());
 export const ponerEnMesa = (id) => { guardado.escribir(claveCapitulo(), id); if (!id) publicarVista(null); avisar(); };
 export function publicarVista(vista) { ultimaVista = vista; enviarVista(); }
 // Quién está en la taberna y lo que pasa con ellos (pestaña Taberna): se añade a la vista cuando los jugadores la tienen abierta
-export function publicarEnTaberna(datos) { enTaberna = datos; enviarVista(); }
+// `fuente(visita)` devuelve la taberna del momento que ven (el prólogo, el fin de tal capítulo…), no la que el máster hojea
+export function publicarEnTaberna(fuente) { fuenteTaberna = fuente; enviarVista(); }
+export const visitaEnVivo = () => ultimaVista?.visita ?? null;

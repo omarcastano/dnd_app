@@ -22,8 +22,8 @@ export const cifraRobo = (d, q) => d.reglas.robo_cd[q.nivel];
 const nivelDe = (d, q) => d.niveles.find((n) => n.nivel === q.nivel);
 
 // Pregunta y opciones para leer en voz alta (audios seguidos)
-export const lecturaRobo = (pregunta, opciones) => `<div class="robo-pnj-lectura">
-  <div><span><i class="fa-solid fa-signs-post"></i> Leer en voz alta</span>${MEDALLON(opciones.map(([, a]) => audioRobo(a)).join('|'))}</div>
+export const lecturaRobo = (pregunta, opciones, audioPregunta) => `<div class="robo-pnj-lectura">
+  <div><span><i class="fa-solid fa-signs-post"></i> Leer en voz alta</span>${MEDALLON([audioPregunta, ...opciones.map(([, a]) => a)].filter(Boolean).map(audioRobo).join('|'))}</div>
   <p>${esc(pregunta)}</p><ol>${opciones.map(([t], i) => `<li><b>${'ABCD'[i]}.</b> ${esc(t)}.</li>`).join('')}</ol></div>`;
 
 /** Aplica un botón del panel (data-robo) y devuelve el registro nuevo; null = se echaron atrás */

@@ -796,7 +796,8 @@
           "narracion": "Nadie quiere ponerse delante de esa maza. Bajáis por las rocas tan despacio como habéis subido, mientras arriba vuelan las tablas de otro barril. Cuando se canse, quizá se pueda hablar con él.",
           "vuelve": true,
           "repetible": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-campamento-bajar.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-campamento-bajar.mp3",
+          "sin_robo": true
         }
       },
       "audio": "narraciones/el-aliento-helado-3-opcion-suenan-mazazos-en-lo-alto-del-acantilado-del-oeste-trepar-a-ver-quien-es.mp3",
@@ -954,7 +955,8 @@
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-goblin-trampilla.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-como-abris-la-trampilla.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-como-abris-la-trampilla.mp3",
+          "sin_robo": true
         },
         "tiron": {
           "titulo": "A tirones",
@@ -979,7 +981,8 @@
             }
           ],
           "audio": "narraciones/el-aliento-helado-3-escena-goblin-tiron.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-cuanto-saca-quien-tira.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-cuanto-saca-quien-tira.mp3",
+          "sin_robo": true
         },
         "abierta": {
           "titulo": "La bodega",
@@ -990,7 +993,8 @@
           "vuelve": true,
           "x": 80,
           "y": 35,
-          "audio": "narraciones/el-aliento-helado-3-escena-goblin-abierta.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-goblin-abierta.mp3",
+          "sin_robo": true
         },
         "hundida": {
           "titulo": "¡Crac!",
@@ -1001,7 +1005,8 @@
           "vuelve": true,
           "x": 80,
           "y": 35,
-          "audio": "narraciones/el-aliento-helado-3-escena-goblin-hundida.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-goblin-hundida.mp3",
+          "sin_robo": true
         },
         "bebida": {
           "titulo": "Un trago para el hielo",
@@ -1012,7 +1017,8 @@
           "vuelve": true,
           "x": 80,
           "y": 35,
-          "audio": "narraciones/el-aliento-helado-3-escena-goblin-bebida.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-goblin-bebida.mp3",
+          "sin_robo": true
         },
         "cerrada": {
           "titulo": "Se queda cerrada",
@@ -1022,7 +1028,8 @@
           "vuelve": true,
           "x": 80,
           "y": 35,
-          "audio": "narraciones/el-aliento-helado-3-escena-goblin-cerrada.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-goblin-cerrada.mp3",
+          "sin_robo": true
         },
         "adios": {
           "titulo": "Cuaderno cerrado",
@@ -1030,7 +1037,8 @@
           "narracion": "El goblin se encoge de hombros, cierra el libro de un golpe y se hunde todavía más detrás de su mochila. Su secreto se queda con él, bien guardado. Os marcháis con la duda dándoos vueltas en la cabeza y sin saber qué fue lo que vio.",
           "master": "No hay más trato.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-goblin-adios.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-goblin-adios.mp3",
+          "sin_robo": true
         },
         "luego": {
           "titulo": "Otro rato",
@@ -1038,7 +1046,8 @@
           "narracion": "Os alejáis sin hacer ruido. El goblin os mira por encima de los anteojos, apunta «cobardes o con prisa» y vuelve a encogerse detrás de la mochila. De ahí no piensa moverse mientras no sepa que el camino es seguro.",
           "vuelve": true,
           "repetible": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-goblin-luego.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-goblin-luego.mp3",
+          "sin_robo": true
         }
       },
       "audio": "narraciones/el-aliento-helado-3-opcion-alguien-tose-escondido-mas-alla-de-los-dos-pinos-ir-a-ver-quien-es.mp3",
@@ -1370,7 +1379,8 @@
           "narracion": "«Aquí estaré hasta que arregle el patín del trineo», dice la enana, y vuelve a golpear con la piedra, maldiciendo cada vez. El cofre continúa allá arriba, bien a la vista. Los golpes os acompañan un buen rato mientras os alejáis.",
           "vuelve": true,
           "repetible": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-herrera-luego.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-herrera-luego.mp3",
+          "sin_robo": true
         }
       },
       "audio": "narraciones/el-aliento-helado-3-opcion-suenan-golpes-y-maldiciones-al-pie-de-la-pena-del-suroeste-ir-a-ver-quien-es.mp3",
@@ -1718,7 +1728,8 @@
           "master": "Ganan 4 monedas (al que menos tiene).",
           "monedas": 4,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-arquera-bolsa.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-arquera-bolsa.mp3",
+          "sin_robo": true
         },
         "media": {
           "titulo": "La bolsa revienta",
@@ -1727,14 +1738,16 @@
           "master": "Ganan 2 monedas (al que menos tiene). Quien escarbaba pierde 1 de vida por el frío.",
           "monedas": 2,
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-arquera-media.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-arquera-media.mp3",
+          "sin_robo": true
         },
         "bastante": {
           "titulo": "Con el cofre basta",
           "lugar": "Roca redonda del sudeste",
           "narracion": "Cargáis el cofre y la dejáis probando el pie contra la roca. La arquera se ajusta la capa, comprueba que el vendaje aguanta y empieza a cojear hacia la costa. No da las gracias, pero tampoco os apunta con nada, que en ella ya es mucho.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-arquera-bastante.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-arquera-bastante.mp3",
+          "sin_robo": true
         },
         "arrebato": {
           "titulo": "Por las bravas",
@@ -1751,7 +1764,8 @@
           "narracion": "Os despedís desde lejos. La arquera no contesta: abraza el cofre, se tapa con la capa y vuelve a vigilar el paso, a la espera de alguien con más corazón o con menos prisa. Cuando miráis atrás, sigue exactamente igual de quieta.",
           "master": "No hay cofre.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-arquera-marcha.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-arquera-marcha.mp3",
+          "sin_robo": true
         },
         "luego": {
           "titulo": "A distancia",
@@ -1759,7 +1773,8 @@
           "narracion": "Retrocedéis despacio. La arquera os sigue con la mirada y con el arco hasta que ponéis distancia de por medio, y luego deja caer la cabeza sobre la piedra. Con ese pie y ese cofre, está claro que no va a irse a ninguna parte.",
           "vuelve": true,
           "repetible": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-arquera-luego.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-arquera-luego.mp3",
+          "sin_robo": true
         }
       },
       "audio": "narraciones/el-aliento-helado-3-opcion-un-arco-tembloroso-asoma-en-la-roca-redonda-del-sudeste-acercarse-a-ver-quien-es.mp3",

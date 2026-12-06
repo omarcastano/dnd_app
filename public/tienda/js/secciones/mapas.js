@@ -6,8 +6,9 @@ import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
 import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=7';
 import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=5';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=4';
-import { atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=1';
-import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=5';
+import { atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=2';
+import { montarTaberna, olvidarVisita } from '../../../personajes/app/taberna-pnj.js?v=4';
+import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
 const INTENTOS = {};
@@ -18,7 +19,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=86';
+const V = '?v=88';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -27,6 +28,8 @@ const audio = (ruta) => (ruta ? MEDALLON(new URL(ruta + V, RAIZ).href) : '');
 const leer = (archivo) => fetch(new URL(archivo + V, RAIZ)).then((r) => r.json());
 
 const LETRAS = 'ABCDEFGHIJKLMN';
+// En el prólogo, el final de cada capítulo y el epílogo: quién está en la taberna y cómo robarles, sin salir del libro
+const HUECO_TABERNA = '<div data-taberna-pnj></div>';
 const enEl = (o) => o && Number.isFinite(o.x) && Number.isFinite(o.y);
 const pos = (o) => `left:${o.x}%;top:${o.y}%`;
 const corto = (t, n = 26) => { const s = String(t ?? ''); return s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s; };
@@ -546,9 +549,10 @@ export async function initMapas() {
     });
   };
   // ----- Robar a un PNJ -----
-  // Solo al acabar un encuentro (escena `vuelve`, salvo `sin_robo`): el PNJ sigue ahí y el grupo ya ha tratado con él. La
-  // opción sale junto a «Volver a lo vuestro» y desaparece al irse. Un intento por PNJ y capítulo. Registro: id → { estado,
-  // objetos, sid, paso } (en qué paso del recorrido fue, para que «Atrás» y otra ruta lo dejen sin efecto en pantalla)
+  // Durante todo su encuentro: en cada escena con decisión sale como una opción más (la siguiente letra) y en la del final
+  // (`vuelve`), junto a «Volver a lo vuestro»; nunca en `sin_robo` (no está a su alcance) ni fuera del encuentro, así no
+  // queda colgada para siempre. Un intento por PNJ y capítulo. Registro: id → { estado, objetos, sid, paso } (en qué paso
+  // del recorrido fue, para que «Atrás» y otra ruta lo dejen sin efecto en pantalla)
   const claveRobos = () => `${claveAventura()}:robos`;
   const robos = () => leerGuardado(claveRobos()) ?? {};
   const pillados = (st) => new Set(Object.entries(robos()).filter(([, r]) => r.estado === 'pillado' && st.pasos[r.paso]?.e === r.sid).map(([id]) => id));
@@ -557,20 +561,26 @@ export async function initMapas() {
     const paso = st.pasos.length - 1;
     const sid = st.pasos[paso].e;
     const s = e.escenas[sid];
-    const q = s.vuelve && !s.sin_robo && datosRobo.reglas && bestiario.niveles ? pnjDe(e, s) : null;
+    const q = s.evento && !s.sin_robo && !s.sigue && !s.combate && !s.enigma && datosRobo.reglas && bestiario.niveles ? pnjDe(e, s) : null;
     if (!q) return null;
-    const reg = robos()[q.id];
-    return reg && (reg.sid !== sid || reg.paso !== paso) ? null : { q, reg, sid, paso };
+    let reg = robos()[q.id];
+    const deOtroPaso = reg && (reg.sid !== sid || reg.paso !== paso);
+    if (deOtroPaso && reg.estado === 'tirando') reg = undefined; // se fueron sin tirar el dado: no cuenta como intento
+    else if (deOtroPaso) return null;
+    return { q, reg, sid, paso };
   };
   const prefijoPelea = (r) => `${prefijoMesa()}:robo-${r.q.id}`;
+  const botonPeleaFin = '<button type="button" class="aventura-ganado" data-av-regresar><i class="fa-solid fa-flag-checkered"></i> Pelea terminada: volver a lo vuestro</button>';
   const botonVolver = '<button type="button" class="aventura-ganado" data-av-regresar><i class="fa-solid fa-rotate-left"></i> Volver a lo vuestro</button>';
+  const botonRobar = (r, letra) => `<button type="button" class="aventura-opcion aventura-extra" data-av-robar data-av-ref="${letra}"><span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>🤏 ${esc(opcionRobar(r.q))}</b><small>Tirada de d20 en la mesa. Si le pillan, hay pelea.</small></span></button>`;
+  const opcionLectura = (r, letra) => [{ lectura: `${opcionRobar(r.q)}.`, audio: `../pnj/narraciones/robo/robar-${r.q.id}.mp3`, especial: true }, letra];
   const decisionRobo = (r) => {
-    if (r.reg) return roboHtml(datosRobo, r.q, r.reg, () => botonVolver);
+    if (r.reg) return roboHtml(datosRobo, r.q, r.reg, (x) => (x === 'pillado' ? botonPeleaFin : botonVolver));
     const volver = TEXTOS_ROBO.volver.replace(/\.$/, '');
-    return `${lecturaRobo(TEXTOS_ROBO.pregunta, [[volver, 'volver'], [opcionRobar(r.q), `robar-${r.q.id}`]])}
+    return `${lecturaRobo(TEXTOS_ROBO.pregunta, [[volver, 'volver'], [opcionRobar(r.q), `robar-${r.q.id}`]], 'pregunta')}
       <div class="aventura-opciones">
         <button type="button" class="aventura-opcion" data-av-regresar data-av-ref="A"><span class="aventura-letra">A</span><span class="aventura-texto"><b>${esc(volver)}</b></span></button>
-        <button type="button" class="aventura-opcion aventura-extra" data-av-robar data-av-ref="B"><span class="aventura-letra">B</span><span class="aventura-texto"><b>🤏 ${esc(opcionRobar(r.q))}</b><small>Tirada de d20 en la mesa. Si le pillan, hay pelea.</small></span></button></div>`;
+        ${botonRobar(r, 'B')}</div>`;
   };
 
   // ----- Mesa en vivo: lo que ven los jugadores del capítulo marcado (nunca notas del máster, ni lo que aún no ha pasado) -----
@@ -605,9 +615,9 @@ export async function initMapas() {
     const botin = botinMapa(e, st);
     const conOpciones = !antesDelCombate && !s.sigue && !s.fin && !s.vuelve;
     const punto = (q) => (enEl(q) ? { x: q.x, y: q.y } : null);
-    const ofrecidas = conOpciones ? [...visibles, ...extras] : [];
     const r = roboDe(e, st);
-    const opcionesRobo = r && !r.reg ? [{ letra: 'A', texto: TEXTOS_ROBO.volver.replace(/\.$/, '') }, { letra: 'B', texto: opcionRobar(r.q) }] : null;
+    const enRobo = Boolean(r?.reg && r.reg.estado !== 'logrado'); // tirando o pillados: no hay otra cosa que decidir
+    const ofrecidas = conOpciones && !enRobo ? [...visibles, ...extras] : [];
     // Letras sobre el mapa: copia exacta de dónde quedaron en el mapa del máster (con la línea hasta su sitio si se
     // apartaron). Mientras ese mapa aún no se ha medido (imagen cargando) se reparten con `hueco`
     const medidas = zonaLibro.querySelector('.aventura-mapa .plano-lienzo')?.letrasPuestas ?? [];
@@ -622,14 +632,15 @@ export async function initMapas() {
     const presentes = s.pnj ?? (s.evento ? e.escenas[`${s.evento}.${e.eventos[s.evento].inicio}`]?.pnj : null) ?? [];
     return {
       letras,
-      personajes: presentes.map((id) => listaPnj.find((x) => x.id === id)).filter(Boolean)
+      personajes: presentes.filter((id) => !(r?.reg?.estado === 'pillado' && id === r.q.id)).map((id) => listaPnj.find((x) => x.id === id)).filter(Boolean)
         .map((q) => ({ nombre: q.nombre, oficio: q.oficio, nivel: q.nivel, imagen: `pnj/imagenes/${q.id}.webp` })),
       capitulo: e.titulo, titulo: s.titulo, lugar: s.lugar,
       narracion: antesDelCombate ? s.narracion : regreso ? 'Estáis de vuelta aquí.' : s.combate ? s.despues : s.narracion,
       mapa: `mapas/imagenes/${e.mapa}.webp${V}`,
       aqui: punto(s), huellas: st.pasos.slice(0, -1).map((p) => punto(e.escenas[p.e])).filter(Boolean),
-      pregunta: opcionesRobo ? TEXTOS_ROBO.pregunta : conOpciones ? pregunta : null,
-      opciones: opcionesRobo ?? ofrecidas.map(([o, letra]) => ({ letra, texto: o.opcion })),
+      pregunta: r && !r.reg && s.vuelve ? TEXTOS_ROBO.pregunta : conOpciones && !enRobo ? pregunta : null,
+      opciones: [...(r && !r.reg && s.vuelve ? [{ letra: 'A', texto: TEXTOS_ROBO.volver.replace(/\.$/, '') }] : ofrecidas.map(([o, letra]) => ({ letra, texto: o.opcion }))),
+        ...(r && !r.reg ? [{ letra: s.vuelve ? 'B' : LETRAS[ofrecidas.length], texto: opcionRobar(r.q) }] : [])],
       robo: r?.reg ? vistaRobo(datosRobo, r.q, r.reg) : null,
       // Durante el combate y justo después de ganarlo (para que sigan viendo el botín): vida, botín al caer y, si ya se
       // develó con «Ver qué lleva», lo que carga cada bestia
@@ -644,6 +655,7 @@ export async function initMapas() {
       fin: Boolean(s.fin),
       // La Taberna de los jugadores se abre sola al acabar el capítulo
       taberna: Boolean(s.fin) && !antesDelCombate,
+      visita: visitaDe(),
       botin: e.eventos ? { monedas: botin.monedas, meta: MONEDAS_EVENTOS[pagina - 1], cofres: botin.cofres.size, total: e.cofres.length } : null,
     };
   };
@@ -657,7 +669,7 @@ export async function initMapas() {
     if (!hayMaster() || campana === null || capituloEnMesa() !== claveAventura()) return;
     const suelta = paginaSuelta();
     const e = escenarioActual();
-    if (suelta) publicarVista({ capitulo: suelta.campana.nombre, titulo: suelta.titulo, lugar: suelta.campana.gancho, narracion: suelta.texto, mapa: null, aqui: null, huellas: [], pregunta: null, opciones: [], bestias: [], enigma: null, fin: false, taberna: true, botin: null });
+    if (suelta) publicarVista({ capitulo: suelta.campana.nombre, titulo: suelta.titulo, lugar: suelta.campana.gancho, narracion: suelta.texto, mapa: null, aqui: null, huellas: [], pregunta: null, opciones: [], bestias: [], enigma: null, fin: false, taberna: true, visita: visitaDe(), botin: null });
     else if (e?.escenas && zonaLibro.querySelector('[data-aventura]')) publicarVista(vistaJugadores(e));
   };
   let publicacion = null;
@@ -742,6 +754,9 @@ export async function initMapas() {
 
   const aventuraHtml = (e) => {
     const { st, sid, s, antesDelCombate, pregunta, visibles, extras, estados, marcas } = vistaAventura(e);
+    const robo = roboDe(e, st);
+    const letraRobo = LETRAS[visibles.length + extras.length];
+    const ofrecerRobo = Boolean(robo && !robo.reg && !s.vuelve);
     const botin = botinMapa(e, st);
     const regreso = st.pasos.at(-1).regreso;
     const prev = st.pasos.at(-2);
@@ -764,23 +779,29 @@ export async function initMapas() {
         </div>`;
     } else {
       const decision = s.fin && e.solo_jefe
-        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-flag-checkered"></i> <b>Fin de la campaña.</b></p>
+        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-flag-checkered"></i> <b>Fin de la campaña.</b></p>${HUECO_TABERNA}
             <button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al epílogo</button></div>`
         : s.fin && e.eventos
         ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> en este mapa habéis sacado <b>${botin.monedas}</b> monedas de eventos y <b>${botin.cofres.size} de ${e.cofres.length}</b> cofres. Aquí no se regala nada: lo que no encontrasteis se queda atrás. Los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
+            ${HUECO_TABERNA}
             ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>` : ''}</div>`
         : s.vuelve
-        ? (roboDe(e, st) ? decisionRobo(roboDe(e, st)) : botonVolver)
+        ? (robo ? decisionRobo(robo) : botonVolver)
+        : robo?.reg && robo.reg.estado !== 'logrado' // tirando o pillados: nada más hasta resolverlo
+        ? roboHtml(datosRobo, robo.q, robo.reg, () => botonPeleaFin)
         : s.fin
         ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> el equipo recibe ${MONEDAS_EVENTOS[pagina - 1] ?? 0} monedas de eventos (al que menos tiene), ${cofresDelMapa(e) ? 'abre los cofres del mapa que le queden sin abrir' : 'abre los 4 cofres'}, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
+            ${HUECO_TABERNA}
             ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>` : ''}</div>`
         : s.sigue
           ? `<button type="button" class="aventura-ganado" data-av-sigue>${e.escenas[s.sigue]?.combate ? '<i class="fa-solid fa-khanda"></i> ¡Al combate!' : '<i class="fa-solid fa-arrow-right"></i> Continuar'}</button>`
-          : `${lecturaDecision(e, s, pregunta, [...visibles, ...extras])}
+          : `${robo?.reg ? roboHtml(datosRobo, robo.q, robo.reg, () => '') : ''}
+            ${lecturaDecision(e, s, pregunta, [...visibles, ...extras, ...(ofrecerRobo ? [opcionLectura(robo, letraRobo)] : [])])}
             <div class="aventura-opciones">${visibles.filter(([o]) => !o.especial).map(([o, letra, i]) => `<button type="button" class="aventura-opcion" data-av-opcion="${i}" data-av-ref="${letra}">
               <span class="aventura-letra">${letra}</span><span class="aventura-texto"><b>${esc(o.opcion)}</b>${o.nota ? `<small>${esc(o.nota)}</small>` : ''}</span></button>`).join('')}</div>
             ${extrasHtml([...visibles.filter(([o]) => o.especial), ...extras.filter(([o]) => !o.recordado)], 'star', 'Además, si queréis')}
-            ${extrasHtml(extras.filter(([o]) => o.recordado), 'clock-rotate-left', 'Lugares que dejasteis pendientes (podéis volver)')}`;
+            ${extrasHtml(extras.filter(([o]) => o.recordado), 'clock-rotate-left', 'Lugares que dejasteis pendientes (podéis volver)')}
+            ${ofrecerRobo ? `<div class="aventura-opciones aventura-robar">${botonRobar(robo, letraRobo)}</div>` : ''}`;
       cuerpo = `${regreso ? `<p class="aventura-tras"><i class="fa-solid fa-rotate-left"></i> Estáis de vuelta aquí. ¿Qué hacéis ahora?</p>`
         : s.combate ? `<p class="aventura-tras"><i class="fa-solid fa-trophy"></i> Tras el combate</p>${lectura(s.despues, s.audio_despues)}${nota(s.master_despues)}`
         : `${lectura(s.narracion, s.audio)}${pnjHtml(s)}${botinHtml(e, s)}${nota(s.master)}`}
@@ -810,7 +831,7 @@ export async function initMapas() {
         </article>
       </div>
       ${antesDelCombate ? mesaHtml(s) : ''}
-      ${roboDe(e, st)?.reg?.estado === 'pillado' ? '<div data-robo-pelea></div>' : ''}`;
+      ${robo?.reg?.estado === 'pillado' ? '<div data-robo-pelea></div>' : ''}`;
   };
 
   // Personajes del juego que aparecen en una escena (`pnj`: ids de pnj/pnj.json): solo el retrato; su saludo de la pestaña PNJ
@@ -835,6 +856,10 @@ export async function initMapas() {
       return `<li><b><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(s)]}"></i> ${s.evento ? `${esc(e.eventos[s.evento].emoji ?? '')} ` : ''}${esc(s.titulo)}</b> <small>(${esc(s.lugar)})</small>${s.combate ? ` — <i>${s.combate.enemigos.map(esc).join(' + ')}</i>` : ''}<br><small>${esc(destinos)}</small></li>`;
     }).join('')}</ol></details>`;
 
+  // Cada momento del libro es su propia visita a la taberna
+  const visitaDe = () => `${campanas[campana]?.id ?? campana}:${pagina}`;
+  const abrirTaberna = () => { const hueco = zonaLibro.querySelector('[data-taberna-pnj]'); if (hueco) montarTaberna(hueco, visitaDe()); };
+
   let direccion = 'adelante';
   const dibujarAventura = () => {
     const e = escenarioActual();
@@ -843,6 +868,7 @@ export async function initMapas() {
     caja.innerHTML = aventuraHtml(e);
     const { sid, s } = vistaAventura(e);
     montarMesa(caja, sid, s);
+    abrirTaberna();
     const r = roboDe(e, estadoAventura(e));
     if (r?.reg?.estado === 'pillado') montarPelea(caja.querySelector('[data-robo-pelea]'), datosRobo, r.q, { prefijo: prefijoPelea(r), alPintar: (v) => { vidasBestias.set(prefijoPelea(r), v); programarPublicacion(); } });
     vigilarLetras(caja);
@@ -892,7 +918,7 @@ export async function initMapas() {
       if (i === st.pasos.length - 1) return true;
       st.pasos = st.pasos.slice(0, i + 1); st.pasos.at(-1).o = null; st.fase = e.escenas[st.pasos.at(-1).e].combate ? 1 : 0;
       direccion = 'atras';
-    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidar(claveRobos()); olvidarMesa(); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
+    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidar(claveRobos()); olvidarMesa(); olvidarVisita(visitaDe()); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
     else return false;
     guardarAventura(st);
     dibujarAventura();
@@ -916,13 +942,14 @@ export async function initMapas() {
   };
 
   const prologo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Prólogo</h3><div data-en-vivo>${paginaEnVivo()}</div>${lectura(c.introduccion, c.audio_introduccion)}
+    ${HUECO_TABERNA}
     ${c.villano ? `<div class="libro-villano"><i class="fa-solid fa-skull"></i><div><small>Jefe final${NIVEL_BESTIA[c.villano.bestia] ? ` · nivel ${NIVEL_BESTIA[c.villano.bestia]}` : ''}</small><b>${esc(c.villano.nombre)}</b><p>${esc(c.villano.descripcion)}</p></div></div>` : ''}
     ${c.villano?.lugarteniente ? `<div class="libro-villano libro-lugarteniente"><i class="fa-solid fa-crown"></i><div><small>En las sombras · nivel 6</small><b>${esc(c.villano.lugarteniente.nombre)}</b><p>${esc(c.villano.lugarteniente.descripcion)}</p></div></div>` : ''}
     <h4>La ruta</h4><ol class="libro-ruta">${c.escenarios.map((e, i) => `<li><button type="button" data-pagina="${i + 1}">
       <img src="${img(e.mapa)}" alt="" loading="lazy"><span><small>${c.final ? 'Gran final' : `Capítulo ${ROMANOS[i]}`} · ${esc(mapaDe[e.mapa]?.nombre)}</small><b>${esc(e.titulo)}</b>
       ${c.final ? '<span class="nivel nivel-7">Nivel 7</span>' : e.solo_jefe ? `<span class="nivel nivel-${NIVEL_BESTIA[c.villano?.bestia] ?? 6}">Batalla final</span>` : `<span class="nivel nivel-${i + 1}">Nivel ${i + 1}–${i + 2}</span>`}</span></button></li>`).join('')}</ol></section>`;
 
-  const epilogo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Epílogo</h3><div data-en-vivo>${paginaEnVivo()}</div>${lectura(c.epilogo, c.audio_epilogo)}</section>`;
+  const epilogo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Epílogo</h3><div data-en-vivo>${paginaEnVivo()}</div>${lectura(c.epilogo, c.audio_epilogo)}${HUECO_TABERNA}</section>`;
 
   const etiquetaPagina = (c, i) => (i === 0 ? 'Prólogo' : i === ultima(c) ? 'Epílogo' : c.final ? 'Gran final' : `Capítulo ${ROMANOS[i - 1]}`);
 
@@ -943,6 +970,7 @@ export async function initMapas() {
     direccion = 'adelante';
     dibujarAventura();
     programarPublicacion();
+    abrirTaberna();
   }
 
   const modoMesa = () => `${hayMaster()}:${grupoActivo()}`;
@@ -1154,6 +1182,7 @@ export async function initMapas() {
   const mostrarVista = (v) => {
     raiz.querySelectorAll('[data-vista-mapas]').forEach((b) => b.classList.toggle('activa', b.dataset.vistaMapas === v));
     raiz.querySelectorAll('.mapas-vista').forEach((s) => { s.hidden = s.dataset.vista !== v; });
+    if (v === 'campanas') abrirTaberna();
   };
   const irA = (ci, p) => { campana = ci; pagina = p; dibujarLibro(); mostrarVista('campanas'); zonaLibro.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
 

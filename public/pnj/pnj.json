@@ -62,6 +62,10 @@
     "isolda-la-mesera",
     "fortunato-el-trilero"
   ],
+  "taberna_extra": {
+    "el-aliento-helado:0": ["marena-la-viajera"],
+    "el-aliento-helado:6": ["tormund"]
+  },
   "pnj": [
     {
       "id": "zorvan-el-cantinero",

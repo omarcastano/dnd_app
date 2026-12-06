@@ -2640,7 +2640,8 @@
             }
           ],
           "audio": "narraciones/el-aliento-helado-1-escena-prisionero-barril.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-haceis-con-el-barril.mp3"
+          "audio_pregunta": "narraciones/el-aliento-helado-1-pregunta-que-haceis-con-el-barril.mp3",
+          "sin_robo": true
         },
         "libre": {
           "titulo": "El forro de la chistera",
@@ -2680,7 +2681,8 @@
           "narracion": "Alargáis la mano sin mirar el dado. Fortunato suspira, os pone la moneda en la palma y guarda sus trastos. «Gente seria. Qué pena». Se cala la chistera y echa a andar hacia el sendero del sur, jurando que no vuelve a pedir lumbre donde huela a azufre.",
           "master": "Ganan 1 moneda (al que menos tiene).",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-cobro.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-cobro.mp3",
+          "sin_robo": true
         },
         "doble": {
           "titulo": "Doble o nada",
@@ -2712,7 +2714,8 @@
           "narracion": "El dado se detiene más cerca de vuestro número. Fortunato lo mira, os mira y rebusca otra vez en el forro de la chistera con un dolor evidente. Os entrega dos monedas, recoge el dado antes de que se os ocurra repetir y se marcha hacia el sendero del sur. «La banca siempre gana. Menos hoy».",
           "master": "Ganan 2 monedas (al que menos tiene).",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-doble-gana.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-doble-gana.mp3",
+          "sin_robo": true
         },
         "doble-pierde": {
           "titulo": "La suerte del enano",
@@ -2720,7 +2723,8 @@
           "narracion": "El dado se detiene más cerca del número de Fortunato. El enano besa su moneda y la devuelve al forro. «Pues sí que me quiere». Os da las gracias por la tapa con una reverencia y se marcha hacia el sendero del sur.",
           "master": "No ganan nada.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-doble-pierde.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-doble-pierde.mp3",
+          "sin_robo": true
         },
         "mangas": {
           "titulo": "Ojos en las mangas",
@@ -2752,7 +2756,8 @@
           "narracion": "Le atrapáis la muñeca a medio camino de vuestra bolsa. De la manga caen un segundo dado, cargado, y un trozo de pan que hace un momento era vuestro. Fortunato se pone aún más verde. «Entre gente que se salva la vida, esto no hace falta contarlo». Paga vuestro silencio con dos monedas más y se escabulle hacia el sendero del sur.",
           "master": "En total ganan 3 monedas (la del rescate y dos más), al que menos tiene.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-pillado.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-prisionero-pillado.mp3",
+          "sin_robo": true
         },
         "burlados": {
           "titulo": "Salvado y desagradecido",
@@ -2989,7 +2994,8 @@
           "narracion": "Zorvan cuenta una moneda sobre la tapa del cofrecito, muy despacio, y apunta dos en la libreta. «Dos me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.",
           "master": "Ganan 1 moneda (al que menos tiene). Apuntad la deuda: 2 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-1.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-1.mp3",
+          "sin_robo": true
         },
         "prestamo-2": {
           "titulo": "Préstamo de dos",
@@ -3001,7 +3007,8 @@
           "narracion": "Zorvan cuenta dos monedas sobre la tapa del cofrecito, muy despacio, y apunta cuatro en la libreta. «Cuatro me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.",
           "master": "Ganan 2 monedas (al que menos tiene). Apuntad la deuda: 4 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-2.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-2.mp3",
+          "sin_robo": true
         },
         "prestamo-3": {
           "titulo": "Préstamo de tres",
@@ -3013,7 +3020,8 @@
           "narracion": "Zorvan cuenta tres monedas sobre la tapa del cofrecito, muy despacio, y apunta seis en la libreta. «Seis me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.",
           "master": "Ganan 3 monedas (al que menos tiene). Apuntad la deuda: 6 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-3.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-3.mp3",
+          "sin_robo": true
         },
         "prestamo-4": {
           "titulo": "Préstamo de cuatro",
@@ -3025,7 +3033,8 @@
           "narracion": "Zorvan cuenta cuatro monedas sobre la tapa del cofrecito, muy despacio, y apunta ocho en la libreta. «Ocho me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.",
           "master": "Ganan 4 monedas (al que menos tiene). Apuntad la deuda: 8 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-4.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-4.mp3",
+          "sin_robo": true
         },
         "prestamo-5": {
           "titulo": "Préstamo de cinco",
@@ -3037,7 +3046,8 @@
           "narracion": "Zorvan cuenta cinco monedas sobre la tapa del cofrecito, muy despacio, y apunta diez en la libreta. «Diez me debéis, cuando volváis a la taberna después de vuestro próximo viaje. Yo nunca olvido una cara». Cierra el cofre y se marcha por la pasarela curva silbando.",
           "master": "Ganan 5 monedas (al que menos tiene). Apuntad la deuda: 10 monedas al volver a la taberna tras el mapa II. Si no pagan, precios de la taberna +100 % lo que resta de la partida.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-5.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-zorvan-prestamo-5.mp3",
+          "sin_robo": true
         },
         "luego": {
           "titulo": "La oferta sigue en pie",
@@ -3212,7 +3222,8 @@
           "lugar": "Despensa de la casa",
           "narracion": "Salís de la despensa y cerráis la puerta sin hacer ruido. Al otro lado, el muchacho sigue hipando entre los sacos, abrazado a sus dos cuchillos. Ni vosotros queréis otro tajo ni él quiere compañía. Ya saldrá cuando le venza el hambre.",
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-tobias-abandono.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-tobias-abandono.mp3",
+          "sin_robo": true
         },
         "cerrar": {
           "titulo": "Mejor no tocarlo",
@@ -3220,7 +3231,8 @@
           "narracion": "Entornáis la puerta de la despensa muy despacio, sin dar la espalda a los cuchillos. El sollozo baja de volumen: parece que así, sin nadie delante, el muchacho respira mejor. No piensa moverse de entre sus sacos, así que seguirá ahí si queréis intentarlo luego.",
           "vuelve": true,
           "repetible": true,
-          "audio": "narraciones/el-aliento-helado-1-escena-tobias-cerrar.mp3"
+          "audio": "narraciones/el-aliento-helado-1-escena-tobias-cerrar.mp3",
+          "sin_robo": true
         }
       },
       "audio": "narraciones/el-aliento-helado-1-opcion-alguien-solloza-en-la-despensa-de-la-casa-asomarse-a-ver-quien-es.mp3",
