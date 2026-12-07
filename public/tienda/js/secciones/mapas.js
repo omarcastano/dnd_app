@@ -19,7 +19,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=96';
+const V = '?v=97';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -380,7 +380,7 @@ export async function initMapas() {
       return `<li><button type="button" data-pagina="${i}"${marca(i === pagina && !enEntreacto)}>${esc(t)}</button></li>${extra}`;
     }).join('')}</ol>`;
   const entreactoHtml = (q) => (q ? `<h4>${esc(q.titulo)}</h4>${lectura(q.recuento, q.audio_recuento, 'La historia hasta aquí')}
-    ${q.cobro ? `${lectura(q.cobro.narracion, q.cobro.audio, 'El viaje al valle')}<p class="aventura-nota"><i class="fa-solid fa-coins"></i> ${esc(q.cobro.master)}</p>` : ''}` : '');
+    ${q.cobro ? `${lectura(q.cobro.narracion, q.cobro.audio, 'Lo que toca ahora')}<p class="aventura-nota"><i class="fa-solid fa-coins"></i> ${esc(q.cobro.master)}</p>` : ''}` : '');
 
   const fichaFinal = (c) => `<ul class="capitulo-ficha">
     <li><i class="fa-solid fa-lock"></i><b>Requisito</b><span>${esc(c.requisito ?? 'Completar las cinco campañas')}</span></li>
