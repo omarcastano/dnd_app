@@ -7,7 +7,7 @@
       "6 jugadores: 1 ataque por ronda y un segundo ataque cada 2 rondas."
     ],
     "botin": "Al derrotar a un enemigo se tira su botín según su nivel: puede no dejar nada, monedas o cualquier ítem de la tienda. Cuanto más bajo el nivel, menos probable es que deje armas o armaduras.",
-    "robo": "El Pícaro (Manos Ligeras) roba 1 o 2 objetos de los que lleve el enemigo y elige cuáles. Cada nivel define cuántos objetos lleva (puede no llevar nada); el tipo de cada objeto usa las mismas probabilidades que el botín (lo que en el botín es «nada» pasa a monedas), así que lo valioso es igual de raro y escala igual con el nivel."
+    "robo": "El Pícaro (Manos Ligeras) roba 1 o 2 objetos de los que lleve el enemigo y elige cuáles. Cada nivel define cuántos objetos lleva (puede no llevar nada). Casi siempre son monedas o comida; los dados, las armas y las armaduras son muy raros, algo menos cuanto más alto el nivel."
   },
   "niveles": [
     {
@@ -20,13 +20,13 @@
       "efecto": 2,
       "botin": {
         "pesos": {
-          "nada": 25,
+          "nada": 29,
           "monedas": 47,
-          "comida": 15,
+          "comida": 14,
           "bebida": 9,
-          "dado": 2,
-          "arma": 1,
-          "armadura": 1
+          "dado": 1,
+          "arma": 0,
+          "armadura": 0
         },
         "monedas": [
           1,
@@ -34,6 +34,7 @@
         ]
       },
       "robo": {
+        "pesos": {"monedas": 72, "comida": 18, "bebida": 9, "dado": 1, "arma": 0, "armadura": 0},
         "objetos": {
           "0": 40,
           "1": 50,
@@ -51,13 +52,13 @@
       "efecto": 2,
       "botin": {
         "pesos": {
-          "nada": 20,
+          "nada": 32,
           "monedas": 42,
-          "comida": 18,
+          "comida": 14,
           "bebida": 10,
-          "dado": 5,
-          "arma": 3,
-          "armadura": 2
+          "dado": 1,
+          "arma": 1,
+          "armadura": 0
         },
         "monedas": [
           1,
@@ -65,6 +66,7 @@
         ]
       },
       "robo": {
+        "pesos": {"monedas": 62, "comida": 26, "bebida": 10, "dado": 1, "arma": 1, "armadura": 0},
         "objetos": {
           "0": 35,
           "1": 45,
@@ -82,13 +84,13 @@
       "efecto": 2,
       "botin": {
         "pesos": {
-          "nada": 15,
+          "nada": 36,
           "monedas": 36,
-          "comida": 23,
+          "comida": 14,
           "bebida": 10,
-          "dado": 7,
-          "arma": 5,
-          "armadura": 4
+          "dado": 2,
+          "arma": 1,
+          "armadura": 1
         },
         "monedas": [
           1,
@@ -96,6 +98,7 @@
         ]
       },
       "robo": {
+        "pesos": {"monedas": 51, "comida": 35, "bebida": 10, "dado": 2, "arma": 1, "armadura": 1},
         "objetos": {
           "0": 30,
           "1": 45,
@@ -113,13 +116,13 @@
       "efecto": 2,
       "botin": {
         "pesos": {
-          "nada": 10,
+          "nada": 39,
           "monedas": 31,
-          "comida": 26,
+          "comida": 13,
           "bebida": 10,
-          "dado": 9,
-          "arma": 8,
-          "armadura": 6
+          "dado": 3,
+          "arma": 2,
+          "armadura": 2
         },
         "monedas": [
           1,
@@ -127,6 +130,7 @@
         ]
       },
       "robo": {
+        "pesos": {"monedas": 41, "comida": 42, "bebida": 10, "dado": 3, "arma": 2, "armadura": 2},
         "objetos": {
           "0": 25,
           "1": 45,
@@ -144,13 +148,13 @@
       "efecto": 2,
       "botin": {
         "pesos": {
-          "nada": 8,
+          "nada": 41,
           "monedas": 26,
-          "comida": 29,
+          "comida": 12,
           "bebida": 10,
-          "dado": 9,
-          "arma": 9,
-          "armadura": 9
+          "dado": 4,
+          "arma": 4,
+          "armadura": 3
         },
         "monedas": [
           2,
@@ -158,6 +162,7 @@
         ]
       },
       "robo": {
+        "pesos": {"monedas": 34, "comida": 45, "bebida": 10, "dado": 4, "arma": 4, "armadura": 3},
         "objetos": {
           "0": 20,
           "1": 45,
@@ -174,13 +179,13 @@
       "habilidades": 2,
       "botin": {
         "pesos": {
-          "nada": 0,
+          "nada": 38,
           "monedas": 20,
-          "comida": 36,
+          "comida": 10,
           "bebida": 8,
-          "dado": 10,
-          "arma": 13,
-          "armadura": 13
+          "dado": 8,
+          "arma": 8,
+          "armadura": 8
         },
         "monedas": [
           2,
@@ -188,6 +193,7 @@
         ]
       },
       "robo": {
+        "pesos": {"monedas": 20, "comida": 48, "bebida": 8, "dado": 8, "arma": 8, "armadura": 8},
         "objetos": {
           "1": 40,
           "2": 60
@@ -203,13 +209,13 @@
       "habilidades": 3,
       "botin": {
         "pesos": {
-          "nada": 0,
+          "nada": 40,
           "monedas": 15,
-          "comida": 38,
+          "comida": 8,
           "bebida": 7,
           "dado": 10,
-          "arma": 15,
-          "armadura": 15
+          "arma": 10,
+          "armadura": 10
         },
         "monedas": [
           3,
@@ -217,6 +223,7 @@
         ]
       },
       "robo": {
+        "pesos": {"monedas": 15, "comida": 48, "bebida": 7, "dado": 10, "arma": 10, "armadura": 10},
         "objetos": {
           "1": 20,
           "2": 80

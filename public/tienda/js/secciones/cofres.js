@@ -13,8 +13,8 @@ const COFRES = [
       [["nada"]],
       [["moneda", 1]],
       [["moneda", 1], ["comida", 2]],
-      [["moneda", 2], ["comida", 2], ["dado"]],
-      [["moneda", 2], ["comida", 2], ["bebida", 2], ["arma", 1], ["dado"]]
+      [["moneda", 2], ["comida", 2]],
+      [["moneda", 2], ["comida", 2], ["bebida", 2]]
     ]
   },
   {
@@ -39,7 +39,7 @@ const COFRES = [
       [["moneda", 1], ["comida", 1]],
       [["moneda", 2], ["comida", 1]],
       [["moneda", 2], ["comida", 2], ["bebida", 1]],
-      [["moneda", 3], ["comida", 2], ["bebida", 2], ["dado"]],
+      [["moneda", 3], ["comida", 2], ["bebida", 2]],
       [["moneda", 3], ["comida", 3], ["bebida", 3], ["arma", 1], ["dado"]]
     ]
   },
@@ -65,7 +65,7 @@ const COFRES = [
       [["moneda", 2], ["comida", 1]],
       [["moneda", 3], ["comida", 2]],
       [["moneda", 3], ["comida", 2], ["bebida", 1]],
-      [["moneda", 4], ["comida", 2], ["bebida", 1], ["dado"]],
+      [["moneda", 4], ["comida", 2], ["bebida", 1], ["arma", 1]],
       [["moneda", 4], ["comida", 3], ["bebida", 2], ["armadura", 1], ["dado"]]
     ]
   }

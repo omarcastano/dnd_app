@@ -756,8 +756,8 @@ class Partida:
     def robar(self, j, v, e):
         objetos = NIVELES[e.nivel]["robo"]["objetos"]
         n = min(v, self.rng.choices([int(k) for k in objetos], list(objetos.values()))[0])
-        pesos = dict(NIVELES[e.nivel]["botin"]["pesos"])
-        pesos["monedas"] += pesos.pop("nada")
+        pesos = dict(NIVELES[e.nivel]["robo"].get("pesos") or NIVELES[e.nivel]["botin"]["pesos"])
+        pesos["monedas"] += pesos.pop("nada", 0)
         for _ in range(n):
             cat = self.rng.choices(list(pesos), list(pesos.values()))[0]
             self.dar(cat, self.rng.randint(*NIVELES[e.nivel]["botin"]["monedas"]) if cat == "monedas" else 1, quien=j)
