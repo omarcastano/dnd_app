@@ -22,22 +22,22 @@
         "pesos": {
           "nada": 25,
           "monedas": 47,
-          "comida": 14,
+          "comida": 15,
           "bebida": 9,
           "dado": 2,
-          "arma": 2,
+          "arma": 1,
           "armadura": 1
         },
         "monedas": [
           1,
-          2
+          1
         ]
       },
       "robo": {
         "objetos": {
-          "0": 30,
-          "1": 45,
-          "2": 25
+          "0": 40,
+          "1": 50,
+          "2": 10
         }
       }
     },
@@ -53,23 +53,22 @@
         "pesos": {
           "nada": 20,
           "monedas": 42,
-          "comida": 14,
+          "comida": 18,
           "bebida": 10,
           "dado": 5,
-          "arma": 5,
-          "armadura": 4
+          "arma": 3,
+          "armadura": 2
         },
         "monedas": [
           1,
-          3
+          2
         ]
       },
       "robo": {
         "objetos": {
-          "0": 20,
-          "1": 40,
-          "2": 30,
-          "3": 10
+          "0": 35,
+          "1": 45,
+          "2": 20
         }
       }
     },
@@ -85,23 +84,22 @@
         "pesos": {
           "nada": 15,
           "monedas": 36,
-          "comida": 14,
+          "comida": 23,
           "bebida": 10,
           "dado": 7,
-          "arma": 10,
-          "armadura": 8
+          "arma": 5,
+          "armadura": 4
         },
         "monedas": [
-          2,
-          4
+          1,
+          2
         ]
       },
       "robo": {
         "objetos": {
-          "0": 15,
-          "1": 30,
-          "2": 35,
-          "3": 20
+          "0": 30,
+          "1": 45,
+          "2": 25
         }
       }
     },
@@ -117,23 +115,22 @@
         "pesos": {
           "nada": 10,
           "monedas": 31,
-          "comida": 13,
+          "comida": 26,
           "bebida": 10,
           "dado": 9,
-          "arma": 15,
-          "armadura": 12
+          "arma": 8,
+          "armadura": 6
         },
         "monedas": [
-          2,
-          5
+          1,
+          3
         ]
       },
       "robo": {
         "objetos": {
-          "0": 10,
-          "1": 25,
-          "2": 35,
-          "3": 30
+          "0": 25,
+          "1": 45,
+          "2": 30
         }
       }
     },
@@ -149,23 +146,22 @@
         "pesos": {
           "nada": 8,
           "monedas": 26,
-          "comida": 12,
+          "comida": 29,
           "bebida": 10,
           "dado": 9,
-          "arma": 18,
-          "armadura": 17
+          "arma": 9,
+          "armadura": 9
         },
         "monedas": [
-          3,
-          6
+          2,
+          3
         ]
       },
       "robo": {
         "objetos": {
-          "0": 5,
-          "1": 20,
-          "2": 35,
-          "3": 40
+          "0": 20,
+          "1": 45,
+          "2": 35
         }
       }
     },
@@ -180,23 +176,21 @@
         "pesos": {
           "nada": 0,
           "monedas": 20,
-          "comida": 10,
+          "comida": 36,
           "bebida": 8,
           "dado": 10,
-          "arma": 26,
-          "armadura": 26
+          "arma": 13,
+          "armadura": 13
         },
         "monedas": [
-          4,
-          8
+          2,
+          4
         ]
       },
       "robo": {
         "objetos": {
-          "1": 10,
-          "2": 30,
-          "3": 40,
-          "4": 20
+          "1": 40,
+          "2": 60
         }
       }
     },
@@ -211,22 +205,21 @@
         "pesos": {
           "nada": 0,
           "monedas": 15,
-          "comida": 8,
+          "comida": 38,
           "bebida": 7,
           "dado": 10,
-          "arma": 30,
-          "armadura": 30
+          "arma": 15,
+          "armadura": 15
         },
         "monedas": [
-          6,
-          10
+          3,
+          5
         ]
       },
       "robo": {
         "objetos": {
-          "2": 20,
-          "3": 40,
-          "4": 40
+          "1": 20,
+          "2": 80
         }
       }
     }
@@ -336,8 +329,7 @@
         "objetos": {
           "0": 10,
           "1": 30,
-          "2": 35,
-          "3": 25
+          "2": 60
         },
         "texto": "Entre el musgo y las raíces de su espalda quedan enredados los restos de quienes se perdieron en el bosque."
       },
@@ -518,8 +510,7 @@
         "objetos": {
           "0": 20,
           "1": 40,
-          "2": 30,
-          "3": 10
+          "2": 40
         },
         "texto": "Entre las correas de su armadura y el cinto guarda botín de sus emboscadas."
       },
@@ -556,8 +547,7 @@
         "objetos": {
           "0": 15,
           "1": 30,
-          "2": 35,
-          "3": 20
+          "2": 55
         },
         "texto": "Entre las placas de su armadura y la barba trenzada guarda lo que arrebató en la oscuridad."
       },
@@ -594,8 +584,7 @@
         "objetos": {
           "0": 15,
           "1": 30,
-          "2": 35,
-          "3": 20
+          "2": 55
         },
         "texto": "Bajo las placas de su armadura negra guarda lo que robó a sus víctimas."
       },
@@ -632,8 +621,7 @@
         "objetos": {
           "0": 15,
           "1": 30,
-          "2": 35,
-          "3": 20
+          "2": 55
         },
         "texto": "Bajo su cinturón y la falda de guerra guarda lo que arrebató a quienes aplastó."
       },
@@ -668,8 +656,7 @@
         "objetos": {
           "0": 30,
           "1": 40,
-          "2": 25,
-          "3": 5
+          "2": 30
         },
         "texto": "Entre las espinas de su lomo y bajo sus garras quedan restos de sus presas."
       },
@@ -708,8 +695,7 @@
         "objetos": {
           "0": 10,
           "1": 25,
-          "2": 35,
-          "3": 30
+          "2": 65
         },
         "texto": "Entre las placas de su armadura y los pliegues de su túnica guarda lo que arrebata a sus víctimas."
       },
@@ -746,8 +732,7 @@
         "objetos": {
           "0": 10,
           "1": 25,
-          "2": 35,
-          "3": 30
+          "2": 65
         },
         "texto": "Del cinturón cuelgan bolsitas de huesos y ofrendas que roba a sus víctimas."
       },
@@ -784,8 +769,7 @@
         "objetos": {
           "0": 10,
           "1": 25,
-          "2": 35,
-          "3": 30
+          "2": 65
         },
         "texto": "Entre sus anillos y bajo el collar de oro esconde los tesoros de quienes estranguló."
       },
@@ -822,8 +806,7 @@
         "objetos": {
           "0": 10,
           "1": 25,
-          "2": 35,
-          "3": 30
+          "2": 65
         },
         "texto": "Entre las placas de su armadura y las correas de su cinto guarda lo que arrebató a sus víctimas."
       },
@@ -858,8 +841,7 @@
         "objetos": {
           "0": 10,
           "1": 25,
-          "2": 35,
-          "3": 30
+          "2": 65
         },
         "texto": "Entre los cristales de su falda quedan atrapados los objetos de quienes cayeron ante ella."
       },
@@ -898,8 +880,7 @@
         "objetos": {
           "0": 15,
           "1": 30,
-          "2": 35,
-          "3": 20
+          "2": 55
         },
         "texto": "Entre los pliegues de su túnica y colgado del cinto lleva lo que cosechó de sus víctimas."
       },
@@ -936,8 +917,7 @@
         "objetos": {
           "0": 5,
           "1": 20,
-          "2": 35,
-          "3": 40
+          "2": 75
         },
         "texto": "Entre las grietas de su cuerpo de roca quedaron atrapados objetos de quienes intentaron derribarlo."
       },
@@ -974,8 +954,7 @@
         "objetos": {
           "0": 5,
           "1": 20,
-          "2": 35,
-          "3": 40
+          "2": 75
         },
         "texto": "En las bolsas del cinto y bajo las placas de la armadura guarda pólvora y el botín de sus campañas."
       },
@@ -1012,8 +991,7 @@
         "objetos": {
           "0": 5,
           "1": 20,
-          "2": 35,
-          "3": 40
+          "2": 75
         },
         "texto": "Entre las plumas de su barriga y en su nido de ramas guarda objetos que ha picoteado a sus víctimas."
       },
@@ -1061,9 +1039,7 @@
       "sonido_muerte": "sonidos/hidra-de-cinco-cabezas-muerte.mp3",
       "robo": {
         "objetos": {
-          "2": 20,
-          "3": 40,
-          "4": 40
+          "2": 100
         },
         "texto": "Entre las placas de su lomo y en su guarida de huesos cuelgan los tesoros de quienes intentaron cortarle el cuello."
       },
@@ -1111,9 +1087,7 @@
       "robo": {
         "objetos": {
           "1": 10,
-          "2": 30,
-          "3": 40,
-          "4": 20
+          "2": 90
         },
         "texto": "Entre las calaveras de su armadura y bajo la capa guarda los trofeos de las almas que reclamó."
       },
@@ -1153,9 +1127,7 @@
       "robo": {
         "objetos": {
           "1": 10,
-          "2": 30,
-          "3": 40,
-          "4": 20
+          "2": 90
         },
         "texto": "En los bolsillos de su túnica y colgados del báculo guarda ofrendas y talismanes de sus pactos."
       },
@@ -1195,9 +1167,7 @@
       "robo": {
         "objetos": {
           "1": 10,
-          "2": 30,
-          "3": 40,
-          "4": 20
+          "2": 90
         },
         "texto": "Dentro de las fauces de su vientre, entre los colmillos, quedan trabados los restos de todo lo que se ha tragado."
       },
@@ -1237,9 +1207,7 @@
       "robo": {
         "objetos": {
           "1": 10,
-          "2": 30,
-          "3": 40,
-          "4": 20
+          "2": 90
         },
         "texto": "Entre las grietas de su piel y colgados de la hoja dentada lleva restos de las víctimas que dejó caer."
       },
@@ -1279,9 +1247,7 @@
       "robo": {
         "objetos": {
           "1": 10,
-          "2": 30,
-          "3": 40,
-          "4": 20
+          "2": 90
         },
         "texto": "Entre las brasas de su base humean objetos de quienes se atrevieron a desafiarlo."
       },

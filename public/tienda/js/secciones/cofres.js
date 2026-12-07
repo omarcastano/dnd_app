@@ -11,10 +11,10 @@ const COFRES = [
     texto: "#2a1a0a",
     botines: [
       [["nada"]],
-      [["moneda", 2]],
-      [["moneda", 2], ["comida", 2]],
+      [["moneda", 1]],
+      [["moneda", 1], ["comida", 2]],
       [["moneda", 2], ["comida", 2], ["dado"]],
-      [["moneda", 3], ["comida", 2], ["bebida", 2], ["arma", 1], ["dado"]]
+      [["moneda", 2], ["comida", 2], ["bebida", 2], ["arma", 1], ["dado"]]
     ]
   },
   {
@@ -23,11 +23,11 @@ const COFRES = [
     fondo: ["#aab1b8", "#6a7178"],
     texto: "#1a1008",
     botines: [
+      [["comida", 1]],
       [["moneda", 1], ["comida", 1]],
-      [["moneda", 3], ["comida", 1]],
-      [["moneda", 3], ["comida", 2], ["bebida", 1]],
-      [["moneda", 4], ["comida", 2], ["bebida", 2], ["dado"]],
-      [["moneda", 5], ["comida", 3], ["bebida", 2], ["arma", 1], ["dado"]]
+      [["moneda", 2], ["comida", 1]],
+      [["moneda", 2], ["comida", 1], ["bebida", 1]],
+      [["moneda", 3], ["comida", 2], ["bebida", 1], ["dado"]]
     ]
   },
   {
@@ -36,11 +36,11 @@ const COFRES = [
     fondo: ["#8a9198", "#4f565d"],
     texto: "#f0e6d0",
     botines: [
+      [["moneda", 1], ["comida", 1]],
       [["moneda", 2], ["comida", 1]],
-      [["moneda", 4], ["comida", 1]],
-      [["moneda", 4], ["comida", 2], ["bebida", 1]],
-      [["moneda", 5], ["comida", 2], ["bebida", 2], ["dado"]],
-      [["moneda", 6], ["comida", 3], ["bebida", 3], ["arma", 1], ["dado"]]
+      [["moneda", 2], ["comida", 2], ["bebida", 1]],
+      [["moneda", 3], ["comida", 2], ["bebida", 2], ["dado"]],
+      [["moneda", 3], ["comida", 3], ["bebida", 3], ["arma", 1], ["dado"]]
     ]
   },
   {
@@ -49,11 +49,11 @@ const COFRES = [
     fondo: ["#6b7279", "#353b41"],
     texto: "#f0e6d0",
     botines: [
-      [["moneda", 3], ["comida", 1]],
-      [["moneda", 5], ["comida", 2]],
-      [["moneda", 5], ["comida", 2], ["bebida", 2]],
-      [["moneda", 6], ["comida", 3], ["bebida", 2], ["dado"]],
-      [["moneda", 7], ["comida", 3], ["bebida", 3], ["arma", 1], ["dado"]]
+      [["moneda", 1], ["comida", 1]],
+      [["moneda", 2], ["comida", 2]],
+      [["moneda", 3], ["comida", 2], ["bebida", 2]],
+      [["moneda", 3], ["comida", 3], ["bebida", 2], ["dado"]],
+      [["moneda", 4], ["comida", 3], ["bebida", 3], ["arma", 1], ["dado"]]
     ]
   },
   {
@@ -62,23 +62,33 @@ const COFRES = [
     fondo: ["#a0673a", "#5a3317"],
     texto: "#f0e6d0",
     botines: [
-      [["moneda", 4], ["comida", 2]],
-      [["moneda", 6], ["comida", 3], ["bebida", 1]],
-      [["moneda", 6], ["comida", 3], ["bebida", 2]],
-      [["moneda", 7], ["comida", 4], ["bebida", 2], ["arma", 1], ["dado"]],
-      [["moneda", 8], ["comida", 4], ["bebida", 3], ["arma", 1], ["armadura", 1], ["dado"]]
+      [["moneda", 2], ["comida", 1]],
+      [["moneda", 3], ["comida", 2]],
+      [["moneda", 3], ["comida", 2], ["bebida", 1]],
+      [["moneda", 4], ["comida", 2], ["bebida", 1], ["dado"]],
+      [["moneda", 4], ["comida", 3], ["bebida", 2], ["armadura", 1], ["dado"]]
     ]
   }
 ];
+
+// Con 5 o 6 jugadores cada cofre da una moneda más (hay más héroes que equipar)
+const EXTRA_COFRE_GRUPO_GRANDE = 1;
+const conExtra = botin => {
+  if (estado.jugadores < 5) return botin;
+  const filas = botin.filter(([tipo]) => tipo !== "nada");
+  const monedas = filas.find(([tipo]) => tipo === "moneda")?.[1] ?? 0;
+  return [["moneda", monedas + EXTRA_COFRE_GRUPO_GRANDE], ...filas.filter(([tipo]) => tipo !== "moneda")];
+};
 
 // --- Vista ---------------------------------------------------------------
 
 const TOPE = 20;
 const MAX_DADOS = 4;
 const CLAVE_DADOS = "taberna:cofres:dados";
+const CLAVE_JUGADORES = "taberna:bestiario:jugadores";
 const ROMANOS = ["I", "II", "III", "IV", "V"];
 
-const estado = { cofre: 0, dados: { 4: 0, 6: 0 }, tirando: false };
+const estado = { cofre: 0, dados: { 4: 0, 6: 0 }, jugadores: 4, tirando: false };
 
 const $ = id => document.getElementById(id);
 const tirar = caras => Math.floor(Math.random() * caras) + 1;
@@ -198,7 +208,7 @@ function pintarTabla(dist = distribucion(), filaActiva = null) {
     RANGOS_COFRE.map(([min, max], f) => `
       <tr class="${f === filaActiva ? "cofre-fila-activa" : ""}">
         <td class="roll-cell">${min === max ? min : `${min} – ${max}`}</td>
-        <td class="loot-cell">${botinHtml(cofre.botines[f])}</td>
+        <td class="loot-cell">${botinHtml(conExtra(cofre.botines[f]))}</td>
         <td class="num-cell">${porcentaje(probabilidadFila([min, max], dist))}</td>
       </tr>`)
   );
@@ -222,6 +232,12 @@ function elegirCofre(i) {
   pintarTabla();
 }
 
+// El número de jugadores es el mismo que usan el Bestiario y la mesa de combate
+function leerJugadores() {
+  try { estado.jugadores = Number(JSON.parse(localStorage.getItem(CLAVE_JUGADORES))) || 4; } catch { estado.jugadores = 4; }
+  document.querySelectorAll("[data-cofre-jugadores]").forEach(b => b.classList.toggle("activo", Number(b.dataset.cofreJugadores) === estado.jugadores));
+}
+
 // --- Tirada --------------------------------------------------------------
 
 function fichaDado(caras, valor) {
@@ -231,7 +247,7 @@ function fichaDado(caras, valor) {
 function mostrarResultado(total, detalle) {
   const final = Math.min(total, TOPE);
   const fila = RANGOS_COFRE.findIndex(([min, max]) => final >= min && final <= max);
-  const botin = COFRES[estado.cofre].botines[fila];
+  const botin = conExtra(COFRES[estado.cofre].botines[fila]);
   $("cofreGrande").classList.add("abierto");
   $("cofreBotin").innerHTML = `
     <div class="cofre-total${fila === RANGOS_COFRE.length - 1 ? " cofre-critico" : botin[0][0] === "nada" ? " cofre-pifia" : ""}">
@@ -300,12 +316,22 @@ function cargarDados() {
 
 export function initCofres() {
   cargarDados();
+  leerJugadores();
   pintarEstante();
   pintarDados();
   elegirCofre(0);
 
   const pestana = document.getElementById("tab-loot");
+  // Si se cambió en otra pestaña, se vuelve a leer al entrar
+  document.addEventListener("click", evento => { if (evento.target.closest('[data-tab]')) { leerJugadores(); pintarTabla(); } });
   pestana.addEventListener("click", evento => {
+    const grupo = evento.target.closest("[data-cofre-jugadores]");
+    if (grupo) {
+      if (estado.tirando) return;
+      localStorage.setItem(CLAVE_JUGADORES, grupo.dataset.cofreJugadores);
+      leerJugadores();
+      return elegirCofre(estado.cofre);
+    }
     const estante = evento.target.closest(".cofre-estante-boton");
     if (estante) return elegirCofre(Number(estante.dataset.chest));
     const cambio = evento.target.closest("[data-cambiar-dado]");

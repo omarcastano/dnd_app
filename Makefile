@@ -69,3 +69,7 @@ sala:
 # Publica en el Worker de pruebas dnd-app-sala (la clave se pone una vez: npx wrangler secret put CLAVE_MASTER)
 deploy-sala:
 	npx --yes wrangler@4 deploy
+
+# Monedas que se pueden sacar en cada escenario (Monte Carlo): make monedas ARGS="--sin-matar"
+monedas:
+	$(PY) simulacion/monedas.py $(ARGS)

@@ -526,3 +526,10 @@
   0% { transform: translateY(-40px) scale(0.4); opacity: 0; }
   100% { transform: none; opacity: 1; }
 }
+
+:where(#tab-loot) {
+  .cofre-grupo { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.4rem; margin-bottom: 0.9rem; }
+  .cofre-grupo button { min-width: 2.4rem; padding: 0.35rem 0.6rem; border: 1px solid var(--oro); border-radius: 8px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+  .cofre-grupo button.activo { background: var(--oro); color: #1a1008; font-weight: 700; }
+  .cofre-grupo small { flex-basis: 100%; text-align: center; opacity: 0.8; }
+}

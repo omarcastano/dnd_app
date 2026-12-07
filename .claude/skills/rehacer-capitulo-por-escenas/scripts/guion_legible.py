@@ -143,7 +143,7 @@ def generar(campana, n):
             g = s["enigma"]
             w(f"**Enigma** `{g['id']}` «{g.get('titulo', '')}». Respuesta: `{g.get('respuesta', '—')}`. Si lo resuelven: {g.get('recompensa', '')} Si fallan: {g.get('fallo', '')}\n")
         if s.get("fin"):
-            w("**Fin del capítulo** (la carta añade la vuelta a la taberna: monedas de eventos, cofres, compras).\n")
+            w("**Fin del capítulo** (la carta añade la vuelta a la taberna: resumen del botín y compras; en la taberna no se dan monedas).\n")
         elif s.get("sigue"):
             w(f"**Sigue sin elegir →** `{s['sigue']}`\n")
         else:

@@ -36,7 +36,7 @@ Lee también `CLAUDE.md` (formato de datos, reglas del juego, convenciones, prue
     - la cifra en el `master` de la escena y en la `nota` de la opción que lleva a él, para que el máster la vea antes de elegir;
     - un `salvo` con su propia escena, para que no se pueda repetir y ganar dos veces.
 
-    Las **monedas, con moderación**: 1 suelta y como mucho una o dos por capítulo, porque el balance del reparto entre mapas (`MONEDAS_EVENTOS`) ya cuenta con 5 / 10 / 15 / 30. Ejemplos de los capítulos I y II de «El Aliento Helado»:
+    Las **monedas, con moderación**: 1 suelta y como mucho una o dos por capítulo, porque la meta por mapa (`MONEDAS_EVENTOS`) es 5 / 10 / 15 / 30 y en la taberna no se dan monedas. Ejemplos de los capítulos I y II de «El Aliento Helado»:
     - la chimenea y el guiso de los hermanos (+1 de vida);
     - la bodega del aceite, la guarida del engendro y las cuentas del aceite (+1 comida);
     - el pan al diablillo (−1 comida);

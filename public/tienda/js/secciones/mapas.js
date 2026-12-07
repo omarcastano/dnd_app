@@ -19,7 +19,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=93';
+const V = '?v=94';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -390,7 +390,7 @@ export async function initMapas() {
     <li><i class="fa-solid fa-dragon"></i><b>Bestias</b><span><span class="nivel nivel-${i + 1}">Nivel ${i + 1}</span> <span class="nivel nivel-${i + 2}">Nivel ${i + 2}</span></span></li>
     <li><i class="fa-solid fa-khanda"></i><b>Combates</b><span>4 obligatorios, de 1–2 bestias</span></li>
     <li><i class="fa-solid fa-box-open"></i><b>Cofres</b><span>2 de nivel ${i + 1} + 2 de nivel ${i + 2}, ${c.escenarios[i].eventos ? '2 a la vista y 2 ocultos: solo se abren si dan con ellos en el mapa' : cofresDelMapa(c.escenarios[i]) ? 'marcados en el mapa (los que no abran, al superarlo)' : 'al superar el mapa'}</span></li>
-    <li><i class="fa-solid fa-coins"></i><b>Monedas de eventos</b><span>${c.escenarios[i].eventos ? `unas ${MONEDAS_EVENTOS[i]}, solo las que ganen en el mapa (nada se regala)` : `${MONEDAS_EVENTOS[i]} al terminar${i === 3 ? ', antes del jefe final' : ''}`}</span></li>
+    <li><i class="fa-solid fa-coins"></i><b>Monedas de eventos</b><span>${c.escenarios[i].eventos ? `unas ${MONEDAS_EVENTOS[i]}, solo las que ganen en el mapa (nada se regala)` : `unas ${MONEDAS_EVENTOS[i]}, solo las que ganen en el mapa (nada se regala)`}</span></li>
     ${antefinalDe(c.escenarios[i]) ? fichaAntefinal(antefinalDe(c.escenarios[i])) : ''}
     ${i === 3 && c.villano && !antefinalDe(c.escenarios[i]) ? `<li class="ficha-jefe"><i class="fa-solid fa-crown"></i><b>Jefe final</b><span>${esc(c.villano.nombre)} <span class="nivel nivel-${NIVEL_BESTIA[c.villano.bestia] ?? 6}">Nivel ${NIVEL_BESTIA[c.villano.bestia] ?? 6}</span></span></li>` : ''}</ul>`;
 
@@ -461,7 +461,7 @@ export async function initMapas() {
       <section class="capitulo-seccion"><h4>Llegada</h4>${lectura(e.llegada, e.audio_llegada)}${decision(e.decision_llegada, e, 'llegada')}</section>
       <section class="capitulo-seccion"><h4>Desarrollo</h4><ol class="libro-pasos">${e.pasos.map(paso).join('')}</ol></section>
       <section class="capitulo-seccion"><h4>${final || i === 3 ? 'Desenlace' : 'Cierre del capítulo'}</h4>${lectura(e.cierre, e.audio_cierre)}
-      ${!final && i < 3 ? `<p class="capitulo-taberna"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> el equipo recibe ${MONEDAS_EVENTOS[i]} monedas de eventos (al que menos tiene), abre los 4 cofres, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>` : ''}</section>`;
+      ${!final && i < 3 ? `<p class="capitulo-taberna"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> en la taberna no se dan monedas; el equipo abre los 4 cofres, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>` : ''}</section>`;
   };
 
   // ----- Aventura -----
@@ -796,7 +796,7 @@ export async function initMapas() {
         : robo?.reg && robo.reg.estado !== 'logrado' // tirando o pillados: nada más hasta resolverlo
         ? roboHtml(datosRobo, robo.q, robo.reg, () => botonPeleaFin)
         : s.fin
-        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> el equipo recibe ${MONEDAS_EVENTOS[pagina - 1] ?? 0} monedas de eventos (al que menos tiene), ${cofresDelMapa(e) ? 'abre los cofres del mapa que le queden sin abrir' : 'abre los 4 cofres'}, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
+        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna:</b> aquí no se dan monedas. El equipo ${cofresDelMapa(e) ? 'abre los cofres del mapa que le queden sin abrir' : 'abre los 4 cofres'}, los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.</p>
             ${pagina < campanas[campana].escenarios.length ? `<button type="button" class="aventura-ganado" data-av-taberna><i class="fa-solid fa-beer-mug-empty"></i> Ir a la taberna</button>` : ''}</div>`
         : s.sigue
           ? `<button type="button" class="aventura-ganado" data-av-sigue>${e.escenas[s.sigue]?.combate ? '<i class="fa-solid fa-khanda"></i> ¡Al combate!' : '<i class="fa-solid fa-arrow-right"></i> Continuar'}</button>`
