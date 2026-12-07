@@ -19,7 +19,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=95';
+const V = '?v=96';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -369,8 +369,18 @@ export async function initMapas() {
     <span class="portada-texto"><small>${c.final ? 'Gran final' : `Campaña ${i + 1}`}${c.dificultad === 'alta' ? ' · <span class="portada-dificultad">Dificultad alta</span>' : ''}</small><b>${esc(c.nombre)}</b><em>${esc(c.gancho)}</em>
     ${c.requisito ? `<span class="portada-requisito"><i class="fa-solid fa-lock"></i> ${esc(c.requisito)}</span>` : ''}<span class="portada-ruta">${c.escenarios.map((e) => esc(mapaDe[e.mapa]?.nombre)).join(' → ')}</span></span></button>`).join('')}</div>`;
 
+  // Entreactos (`entreactos` de la campaña: página del capítulo → recuento y, si lo hay, un cobro): salen arriba en la taberna
+  // que sigue a ese capítulo y tienen su propia entrada en el índice
+  const entreactoDe = (c, p) => c?.entreactos?.[p];
   const indice = (c) => `<ol class="libro-indice">${['Prólogo', ...c.escenarios.map((e, i) => `${nombreCap(c, i)}. ${e.titulo}`), 'Epílogo']
-    .map((t, i) => `<li><button type="button" data-pagina="${i}"${i === pagina ? ' class="actual" aria-current="page"' : ''}>${esc(t)}</button></li>`).join('')}</ol>`;
+    .map((t, i) => {
+      const enEntreacto = enTabernaCap() && entreactoDe(c, pagina);
+      const marca = (activo) => (activo ? ' class="actual" aria-current="page"' : '');
+      const extra = entreactoDe(c, i) ? `<li><button type="button" data-entreacto="${i}"${marca(enEntreacto && i === pagina)}>Entreacto</button></li>` : '';
+      return `<li><button type="button" data-pagina="${i}"${marca(i === pagina && !enEntreacto)}>${esc(t)}</button></li>${extra}`;
+    }).join('')}</ol>`;
+  const entreactoHtml = (q) => (q ? `<h4>${esc(q.titulo)}</h4>${lectura(q.recuento, q.audio_recuento, 'La historia hasta aquí')}
+    ${q.cobro ? `${lectura(q.cobro.narracion, q.cobro.audio, 'El viaje al valle')}<p class="aventura-nota"><i class="fa-solid fa-coins"></i> ${esc(q.cobro.master)}</p>` : ''}` : '');
 
   const fichaFinal = (c) => `<ul class="capitulo-ficha">
     <li><i class="fa-solid fa-lock"></i><b>Requisito</b><span>${esc(c.requisito ?? 'Completar las cinco campañas')}</span></li>
@@ -667,7 +677,10 @@ export async function initMapas() {
   // Prólogo y epílogo: los jugadores ven el texto que se lee en voz alta (nada de villano ni ruta)
   const paginaSuelta = () => {
     const c = campanas[campana];
-    if (c && enTabernaCap()) return { campana: c, titulo: 'La taberna', texto: resumenTaberna() };
+    if (c && enTabernaCap()) {
+      const q = entreactoDe(c, pagina);
+      return { campana: c, titulo: q?.titulo ?? 'La taberna', texto: q ? [q.recuento, q.cobro?.narracion].filter(Boolean).join(' ') : resumenTaberna() };
+    }
     if (!c || (pagina !== 0 && pagina !== ultima(c))) return null;
     return { campana: c, titulo: pagina === 0 ? 'Prólogo' : 'Epílogo', texto: pagina === 0 ? c.introduccion : c.epilogo };
   };
@@ -979,6 +992,7 @@ export async function initMapas() {
   };
   const paginaTaberna = (c, i) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina"><i class="fa-solid fa-beer-mug-empty"></i> La taberna</h3>
     <p class="capitulo-num">Después del capítulo ${ROMANOS[i]} · ${esc(c.escenarios[i].titulo)}</p><div data-en-vivo>${paginaEnVivo()}</div>
+    ${entreactoHtml(entreactoDe(c, pagina))}
     <p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> ${esc(resumenTaberna())}</p>${HUECO_TABERNA}
     <div class="aventura-fin"><button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>
       <button type="button" class="aventura-boton" data-av-sin-taberna><i class="fa-solid fa-arrow-left"></i> Volver al capítulo</button></div></section>`;
@@ -1227,6 +1241,7 @@ export async function initMapas() {
     if (b.dataset.abrirCampana) return irA(Number(b.dataset.abrirCampana), 0);
     if (b.hasAttribute('data-cerrar-campana')) { campana = null; return dibujarLibro(); }
     if (b.dataset.pagina !== undefined) return irA(campana, Number(b.dataset.pagina));
+    if (b.dataset.entreacto !== undefined) { irA(campana, Number(b.dataset.entreacto)); guardar(claveTaberna(), true); return dibujarLibro(); }
     if (b.dataset.filtro) { filtro = b.dataset.filtro; return dibujarCatalogo(); }
     if (b.dataset.verMapa) return verMapa(b.dataset.verMapa);
     if (b.dataset.verPaso !== undefined) return verPlano(capaDe(b.dataset.verPaso), b.dataset.verRef);
