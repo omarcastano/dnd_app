@@ -5,6 +5,7 @@ import { carasDeCarta, esperarImagenes, bloqueRoles, cartaCompanero } from './ca
 import { activarContador, ajustarEscala } from './carrusel.js?v=9';
 import { reproducirEfecto, temaDe, ponerAmbiente } from './efectos.js';
 import { partida } from './partida.js';
+import { MALDICION, HASTA } from './maldiciones.js';
 
 // Portada de una opción con niveles (Forma Salvaje, Sanación): retrato + nombre + descripción. Es la primera cara del volteo.
 const portada = (o, cartas = []) => `<article class="carta-p portada"><i class="esquina a"></i><i class="esquina b"></i><i class="esquina c"></i><i class="esquina d"></i>
@@ -169,6 +170,7 @@ export function iniciarSeleccion(contenedor, datos) {
         </div>
         <button type="button" class="btn-sec" data-reiniciar>Elegir de nuevo</button>
       </div>
+      <div class="heroe-maldiciones" hidden></div>
       <div class="contador"></div>
       <div class="opciones">${sel.map((o, k) => tarjetaOpcion(o, k, caras[k], false, companero(o))).join('')}</div>`;
     const h0 = miHeroe();
@@ -215,7 +217,14 @@ export function iniciarSeleccion(contenedor, datos) {
     // En vivo: si el héroe ya está en nivel 2, la carta del poder aparece girada; la vida llega de la sala
     const cartaPoder = opciones.children[1]?.querySelector('.volteo.gira');
     if (h0?.nivel === 2 && cartaPoder) nivelCompanero(cartaPoder, sel[1], caras[1][voltear(cartaPoder, caras[1])]);
-    refrescar = (h) => { vida = h.vida; tope = h.max; pintarVida(); };
+    // Maldiciones que el máster le puso en la mesa en vivo (en la mesa del máster no hay ninguna)
+    const malEl = contenedor.querySelector('.heroe-maldiciones');
+    const pintarMaldiciones = (lista = []) => {
+      malEl.hidden = !lista.length;
+      malEl.innerHTML = lista.length ? `<h4>☠ Maldiciones</h4><ul>${lista.map((x) => `<li class="heroe-maldicion-${esc(x.tipo)}"><span>${MALDICION[x.tipo]?.icono ?? '☠'}</span><div><b>${esc(MALDICION[x.tipo]?.texto(x.puntos) ?? '')}</b><small>${esc(HASTA[x.hasta] ?? '')}${x.motivo ? ` · ${esc(x.motivo)}` : ''}</small></div></li>`).join('')}</ul>` : '';
+    };
+    pintarMaldiciones(h0?.maldiciones);
+    refrescar = (h) => { vida = h.vida; tope = h.max; pintarVida(); pintarMaldiciones(h.maldiciones); };
     await esperarImagenes(opciones);
     if (desplazar) contenedor.querySelector('.contador')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); // las pestañas y el título quedan arriba; el foco es la carta
   }

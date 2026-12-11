@@ -303,12 +303,12 @@ Llegan desde: — (inicio)
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Subís agachados por la escalera de la izquierda. En los peldaños de arriba, enroscada para resguardarse del viento, dormita una mujer de larga melena con cuerpo de cobra y un collar de oro. La tabla bajo vuestros pies no cruje. Cuando abre los ojos, ya estáis encima de ella. Despliega los anillos con un siseo furioso.
+> Subís agachados por la escalera de la izquierda. En los peldaños de arriba, enroscada para resguardarse del viento, dormita una mujer de larga melena con cuerpo de cobra y un collar de oro. La tabla bajo vuestros pies no cruje. Cuando abre los ojos, ya estáis encima de ella. Despliega los anillos con un siseo furioso. Detrás de ella se desenrosca otra, con el mismo collar de oro.
 
-**Combate:** Lamia Dorada. Sorpresa: los héroes actúan primero. *Despliegue:* La Lamia en lo alto de la escalera izquierda; los héroes en los peldaños y en la popa.
+**Combate:** Lamia Dorada + Lamia Dorada. Sorpresa: los héroes actúan primero. *Despliegue:* La Lamia en lo alto de la escalera izquierda; los héroes en los peldaños y en la popa. La segunda Lamia, detrás de la primera.
 
 **Tras el combate:**
-> La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
+> La segunda mujer serpiente rueda hasta la popa. La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -334,12 +334,12 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Subís por la escalera de la izquierda, y arriba os espera una mujer de larga melena y collar de oro, alzada sobre su cuerpo de cobra. Sonríe: lleva un rato oyendo el jaleo de la popa. Antes de que lleguéis al último peldaño, su cola barre la escalera como un látigo.
+> Subís por la escalera de la izquierda, y arriba os espera una mujer de larga melena y collar de oro, alzada sobre su cuerpo de cobra. Sonríe: lleva un rato oyendo el jaleo de la popa. Antes de que lleguéis al último peldaño, su cola barre la escalera como un látigo. Detrás de ella se desenrosca otra, con el mismo collar de oro.
 
-**Combate:** Lamia Dorada. Os esperaba: la Lamia actúa primero. *Despliegue:* La Lamia en lo alto de la escalera izquierda; los héroes abajo, en los peldaños.
+**Combate:** Lamia Dorada + Lamia Dorada. Os esperaba: la Lamia actúa primero. *Despliegue:* La Lamia en lo alto de la escalera izquierda; los héroes abajo, en los peldaños. La segunda Lamia, detrás de la primera.
 
 **Tras el combate:**
-> La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
+> La segunda mujer serpiente rueda hasta la popa. La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -365,12 +365,12 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Subís agachados por la escalera de la derecha. En lo alto brota de entre las tablas una mujer cubierta de cristales dorados, inmóvil, con la cara vuelta hacia la proa, como quien se aburre en su guardia. Estáis a dos peldaños cuando la nave cruje y la mujer gira la cabeza. Demasiado tarde: ya tenéis las armas en alto.
+> Subís agachados por la escalera de la derecha. En lo alto brota de entre las tablas una mujer cubierta de cristales dorados, inmóvil, con la cara vuelta hacia la proa, como quien se aburre en su guardia. Estáis a dos peldaños cuando la nave cruje y la mujer gira la cabeza. Demasiado tarde: ya tenéis las armas en alto. A su espalda, las tablas se abren y brota una segunda hechicera de cristal.
 
-**Combate:** Dama de Cristal. Sorpresa: los héroes actúan primero. *Despliegue:* La Dama brota en lo alto de la escalera derecha; los héroes en los peldaños y en la popa.
+**Combate:** Dama de Cristal + Dama de Cristal. Sorpresa: los héroes actúan primero. *Despliegue:* La Dama brota en lo alto de la escalera derecha; los héroes en los peldaños y en la popa. La segunda Dama, detrás de la primera.
 
 **Tras el combate:**
-> La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
+> Su compañera estalla en esquirlas un instante antes. La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -396,12 +396,12 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Subís por la escalera de la derecha y las tablas de arriba estallan en esquirlas. De ellas brota una mujer cubierta de cristales dorados, que ya tiene los brazos extendidos hacia vosotros: el estruendo de la popa la ha puesto sobre aviso. Una lluvia de puntas baja silbando por los peldaños.
+> Subís por la escalera de la derecha y las tablas de arriba estallan en esquirlas. De ellas brota una mujer cubierta de cristales dorados, que ya tiene los brazos extendidos hacia vosotros: el estruendo de la popa la ha puesto sobre aviso. Una lluvia de puntas baja silbando por los peldaños. A su espalda, las tablas se abren y brota una segunda hechicera de cristal.
 
-**Combate:** Dama de Cristal. Os esperaba: la Dama actúa primero. *Despliegue:* La Dama en lo alto de la escalera derecha; los héroes abajo, en los peldaños.
+**Combate:** Dama de Cristal + Dama de Cristal. Os esperaba: la Dama actúa primero. *Despliegue:* La Dama en lo alto de la escalera derecha; los héroes abajo, en los peldaños. La segunda Dama, detrás de la primera.
 
 **Tras el combate:**
-> La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
+> Su compañera estalla en esquirlas un instante antes. La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -427,12 +427,12 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Pisáis el largo pasillo de tablas separadas. Por las rendijas sube un aire negro de la bodega. A mitad de camino, lo que parecía un montón de piedras se pone en pie: un coloso de roca con runas azules en el pecho, el mismo azul que la cadena de la dragona. Llena el pasillo de lado a lado y da el primer paso hacia vosotros.
+> Pisáis el largo pasillo de tablas separadas. Por las rendijas sube un aire negro de la bodega. A mitad de camino, lo que parecía un montón de piedras se pone en pie: un coloso de roca con runas azules en el pecho, el mismo azul que la cadena de la dragona. Llena el pasillo de lado a lado y da el primer paso hacia vosotros. Enroscada en sus hombros de roca baja una mujer con cuerpo de cobra y collar de oro, que se desliza hasta las tablas siseando.
 
-**Combate:** Golem de Piedra. Combate normal: nadie pierde turno. Los héroes eligen dónde colocarse para rodearlo, también por los costados. *Despliegue:* El Golem en la parte baja del pasillo; los héroes a su alrededor, donde elijan.
+**Combate:** Golem de Piedra + Lamia Dorada. Combate normal: nadie pierde turno. Los héroes eligen dónde colocarse para rodearlo, también por los costados. *Despliegue:* El Golem en la parte baja del pasillo; los héroes a su alrededor, donde elijan. La Lamia Dorada junto al Golem.
 
 **Tras el combate:**
-> El coloso de roca se desarma bloque a bloque y las tablas del pasillo gimen bajo el peso. Las runas azules de su pecho se apagan. Ahora podéis moveros por el centro de la nave: a izquierda y derecha, entre las ballestas, asoman dos cofres bien amarrados. Y sobre el extremo alto del pasillo cruza una sombra: algo con plumas rojas da vueltas en el cielo, cada vez más bajo.
+> La mujer serpiente queda tendida entre las piedras. El coloso de roca se desarma bloque a bloque y las tablas del pasillo gimen bajo el peso. Las runas azules de su pecho se apagan. Ahora podéis moveros por el centro de la nave: a izquierda y derecha, entre las ballestas, asoman dos cofres bien amarrados. Y sobre el extremo alto del pasillo cruza una sombra: algo con plumas rojas da vueltas en el cielo, cada vez más bajo.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -458,12 +458,12 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Corréis agachados hasta la ballesta baja de la izquierda y la giráis hacia dentro. La manivela chirría. En mitad del pasillo, el montón de piedras levanta la cabeza: es un coloso de roca con runas azules. El arpón sale antes de que termine de ponerse en pie y le astilla un hombro. Sin un solo grito, se vuelve y viene a por vosotros.
+> Corréis agachados hasta la ballesta baja de la izquierda y la giráis hacia dentro. La manivela chirría. En mitad del pasillo, el montón de piedras levanta la cabeza: es un coloso de roca con runas azules. El arpón sale antes de que termine de ponerse en pie y le astilla un hombro. Sin un solo grito, se vuelve y viene a por vosotros. Enroscada en sus hombros de roca baja una mujer con cuerpo de cobra y collar de oro, que se desliza hasta las tablas siseando.
 
-**Combate:** Golem de Piedra. Los héroes actúan primero. Quien disparó pierde su primer turno, soltándose de la ballesta. *Despliegue:* El Golem en la parte baja del pasillo; un héroe en la ballesta baja izquierda y el resto detrás de él.
+**Combate:** Golem de Piedra + Lamia Dorada. Los héroes actúan primero. Quien disparó pierde su primer turno, soltándose de la ballesta. *Despliegue:* El Golem en la parte baja del pasillo; un héroe en la ballesta baja izquierda y el resto detrás de él. La Lamia Dorada junto al Golem.
 
 **Tras el combate:**
-> El coloso de roca se desarma bloque a bloque y las tablas del pasillo gimen bajo el peso. Las runas azules de su pecho se apagan. Ahora podéis moveros por el centro de la nave: a izquierda y derecha, entre las ballestas, asoman dos cofres bien amarrados. Y sobre el extremo alto del pasillo cruza una sombra: algo con plumas rojas da vueltas en el cielo, cada vez más bajo.
+> La mujer serpiente queda tendida entre las piedras. El coloso de roca se desarma bloque a bloque y las tablas del pasillo gimen bajo el peso. Las runas azules de su pecho se apagan. Ahora podéis moveros por el centro de la nave: a izquierda y derecha, entre las ballestas, asoman dos cofres bien amarrados. Y sobre el extremo alto del pasillo cruza una sombra: algo con plumas rojas da vueltas en el cielo, cada vez más bajo.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -489,12 +489,12 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Avanzáis hacia la parte alta del pasillo. La sombra se deja caer de golpe y las tablas saltan bajo su peso: un pájaro enorme y rechoncho, con brazos y piernas casi de hombre, plumas rojas y un pico capaz de partir un remo. Abre las alas, os corta el paso y suelta un graznido que os deja los oídos zumbando.
+> Avanzáis hacia la parte alta del pasillo. La sombra se deja caer de golpe y las tablas saltan bajo su peso: un pájaro enorme y rechoncho, con brazos y piernas casi de hombre, plumas rojas y un pico capaz de partir un remo. Abre las alas, os corta el paso y suelta un graznido que os deja los oídos zumbando. Montada en su lomo llega una bruja de melena negra, que salta a las tablas alzando una calavera rodeada de llamas.
 
-**Combate:** Pajarón Coloso. Cae en picado: el Pajarón actúa primero, pero aterriza en medio del grupo y todos empiezan a su lado. *Despliegue:* El Pajarón en la parte alta del pasillo, con los héroes a su alrededor.
+**Combate:** Pajarón Coloso + Bruja Cazacráneos. Cae en picado: el Pajarón actúa primero, pero aterriza en medio del grupo y todos empiezan a su lado. *Despliegue:* El Pajarón en la parte alta del pasillo, con los héroes a su alrededor. La Bruja Cazacráneos junto al Pajarón.
 
 **Tras el combate:**
-> El enorme pájaro da un último graznido, resbala por las tablas y cae por un costado en una nube de plumas rojas. El extremo alto del pasillo es vuestro. Delante hay otro grueso tubo de hierro negro sobre un armazón de madera, y detrás de él dos escaleras suben a la proa, una a cada lado. Las dos están tapadas por una pared de hielo azul.
+> La bruja cae primero y su calavera rueda por la borda. El enorme pájaro da un último graznido, resbala por las tablas y cae por un costado en una nube de plumas rojas. El extremo alto del pasillo es vuestro. Delante hay otro grueso tubo de hierro negro sobre un armazón de madera, y detrás de él dos escaleras suben a la proa, una a cada lado. Las dos están tapadas por una pared de hielo azul.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -520,12 +520,12 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Os apostáis en la ballesta alta de la derecha, la giráis hacia el cielo y esperáis sin respirar. La sombra baja en círculos, buscando presa: un pájaro enorme y rechoncho de plumas rojas. Cuando abre las alas para caer, disparáis. El arpón le arranca un puñado de plumas y se estrella contra las tablas, aturdido y furioso.
+> Os apostáis en la ballesta alta de la derecha, la giráis hacia el cielo y esperáis sin respirar. La sombra baja en círculos, buscando presa: un pájaro enorme y rechoncho de plumas rojas. Cuando abre las alas para caer, disparáis. El arpón le arranca un puñado de plumas y se estrella contra las tablas, aturdido y furioso. Montada en su lomo llega una bruja de melena negra, que salta a las tablas alzando una calavera rodeada de llamas.
 
-**Combate:** Pajarón Coloso. Los héroes actúan primero. Quien disparó pierde su primer turno, soltándose de la ballesta. *Despliegue:* El Pajarón caído en la parte alta del pasillo; un héroe en la ballesta alta derecha.
+**Combate:** Pajarón Coloso + Bruja Cazacráneos. Los héroes actúan primero. Quien disparó pierde su primer turno, soltándose de la ballesta. *Despliegue:* El Pajarón caído en la parte alta del pasillo; un héroe en la ballesta alta derecha. La Bruja Cazacráneos junto al Pajarón.
 
 **Tras el combate:**
-> El enorme pájaro da un último graznido, resbala por las tablas y cae por un costado en una nube de plumas rojas. El extremo alto del pasillo es vuestro. Delante hay otro grueso tubo de hierro negro sobre un armazón de madera, y detrás de él dos escaleras suben a la proa, una a cada lado. Las dos están tapadas por una pared de hielo azul.
+> La bruja cae primero y su calavera rueda por la borda. El enorme pájaro da un último graznido, resbala por las tablas y cae por un costado en una nube de plumas rojas. El extremo alto del pasillo es vuestro. Delante hay otro grueso tubo de hierro negro sobre un armazón de madera, y detrás de él dos escaleras suben a la proa, una a cada lado. Las dos están tapadas por una pared de hielo azul.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -609,12 +609,12 @@ Llegan desde: `canon`
 Llegan desde: `canon-bien`
 
 **Narración** (leer en voz alta):
-> Subís por la escalera de la izquierda entre jirones de humo. Un soldado enorme, con armadura de hierro de los pies a la cabeza, sacude el casco intentando quitarse el zumbido de los oídos. Cuando os ve, ya estáis a su lado. Levanta como puede su cañón de mano.
+> Subís por la escalera de la izquierda entre jirones de humo. Un soldado enorme, con armadura de hierro de los pies a la cabeza, sacude el casco intentando quitarse el zumbido de los oídos. Cuando os ve, ya estáis a su lado. Levanta como puede su cañón de mano. Tras él asoma un ser de piel violeta y cabeza de pulpo, con armadura de espinas, que retuerce los tentáculos.
 
-**Combate:** Soldado Cañonero. Está aturdido por el cañonazo: los héroes actúan primero. *Despliegue:* El Soldado en lo alto de la escalera izquierda; los héroes junto al cañón grande.
+**Combate:** Soldado Cañonero + Devorador de Mentes. Está aturdido por el cañonazo: los héroes actúan primero. *Despliegue:* El Soldado en lo alto de la escalera izquierda; los héroes junto al cañón grande. El Devorador de Mentes, detrás del Soldado.
 
 **Tras el combate:**
-> El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.
+> El ser de los tentáculos yace a su lado. El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.
 
 **Pregunta:** ¿Cómo vais a por el Hechicero?
 
@@ -632,12 +632,12 @@ Llegan desde: `canon-bien`
 Llegan desde: `canon-revienta`
 
 **Narración** (leer en voz alta):
-> Subís por la escalera de la izquierda, aún con la ropa humeando. Arriba, plantado con las piernas abiertas, un soldado enorme con armadura de hierro os apunta con un cañón de mano. La explosión le ha dado tiempo de sobra para cargar. Acerca la mecha.
+> Subís por la escalera de la izquierda, aún con la ropa humeando. Arriba, plantado con las piernas abiertas, un soldado enorme con armadura de hierro os apunta con un cañón de mano. La explosión le ha dado tiempo de sobra para cargar. Acerca la mecha. Tras él asoma un ser de piel violeta y cabeza de pulpo, con armadura de espinas, que retuerce los tentáculos.
 
-**Combate:** Soldado Cañonero. Os esperaba: el Soldado actúa primero. *Despliegue:* El Soldado en lo alto de la escalera izquierda; los héroes junto al cañón grande.
+**Combate:** Soldado Cañonero + Devorador de Mentes. Os esperaba: el Soldado actúa primero. *Despliegue:* El Soldado en lo alto de la escalera izquierda; los héroes junto al cañón grande. El Devorador de Mentes, detrás del Soldado.
 
 **Tras el combate:**
-> El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.
+> El ser de los tentáculos yace a su lado. El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.
 
 **Pregunta:** ¿Cómo vais a por el Hechicero?
 
@@ -655,12 +655,12 @@ Llegan desde: `canon-revienta`
 Llegan desde: `canon-bien`
 
 **Narración** (leer en voz alta):
-> Subís por la escalera de la derecha entre jirones de humo. Un guerrero con cabeza de elefante, hermano del que guardaba el riachuelo, se frota los ojos con la mano libre y estornuda con la trompa. Para cuando consigue enfocaros, ya tiene vuestras armas encima.
+> Subís por la escalera de la derecha entre jirones de humo. Un guerrero con cabeza de elefante, hermano del que guardaba el riachuelo, se frota los ojos con la mano libre y estornuda con la trompa. Para cuando consigue enfocaros, ya tiene vuestras armas encima. Junto a él brota de las tablas una mujer cubierta de cristales dorados, que extiende los brazos hacia vosotros.
 
-**Combate:** Paquidermo Acorazado. Está aturdido por el cañonazo: los héroes actúan primero. *Despliegue:* El Paquidermo en lo alto de la escalera derecha; los héroes junto al cañón grande.
+**Combate:** Paquidermo Acorazado + Dama de Cristal. Está aturdido por el cañonazo: los héroes actúan primero. *Despliegue:* El Paquidermo en lo alto de la escalera derecha; los héroes junto al cañón grande. La Dama de Cristal, junto al Paquidermo.
 
 **Tras el combate:**
-> El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.
+> La mujer de cristal se hace añicos a su lado. El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.
 
 **Pregunta:** ¿Cómo vais a por el Hechicero?
 
@@ -678,12 +678,12 @@ Llegan desde: `canon-bien`
 Llegan desde: `canon-revienta`
 
 **Narración** (leer en voz alta):
-> Subís por la escalera de la derecha, aún con la ropa humeando. Arriba os cierra el paso un guerrero con cabeza de elefante, hermano del que guardaba el riachuelo, con la maza ya levantada por encima de los colmillos. Ha oído la explosión. Barrita y la descarga contra los peldaños.
+> Subís por la escalera de la derecha, aún con la ropa humeando. Arriba os cierra el paso un guerrero con cabeza de elefante, hermano del que guardaba el riachuelo, con la maza ya levantada por encima de los colmillos. Ha oído la explosión. Barrita y la descarga contra los peldaños. Junto a él brota de las tablas una mujer cubierta de cristales dorados, que extiende los brazos hacia vosotros.
 
-**Combate:** Paquidermo Acorazado. Os esperaba: el Paquidermo actúa primero. *Despliegue:* El Paquidermo en lo alto de la escalera derecha; los héroes junto al cañón grande.
+**Combate:** Paquidermo Acorazado + Dama de Cristal. Os esperaba: el Paquidermo actúa primero. *Despliegue:* El Paquidermo en lo alto de la escalera derecha; los héroes junto al cañón grande. La Dama de Cristal, junto al Paquidermo.
 
 **Tras el combate:**
-> El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.
+> La mujer de cristal se hace añicos a su lado. El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme.
 
 **Pregunta:** ¿Cómo vais a por el Hechicero?
 
@@ -701,14 +701,14 @@ Llegan desde: `canon-revienta`
 Llegan desde: `sube-der-avisados`, `sube-der`, `sube-izq-avisados`, `sube-izq`
 
 **Narración** (leer en voz alta):
-> Cargáis de frente. El Hechicero ladea la máscara de calavera, y tras ella se encienden dos puntos rojos. «Llegáis a tiempo de verlo», dice, con una voz que parece salir del fondo de un pozo. No deja su conjuro. El Guerrero del Inframundo da un paso, planta el escudo entre vosotros y su amo y levanta una maza gigante. «De aquí no pasáis».
+> Cargáis de frente. El Hechicero ladea la máscara de calavera, y tras ella se encienden dos puntos rojos. «Llegáis a tiempo de verlo», dice, con una voz que parece salir del fondo de un pozo. No deja su conjuro. El Guerrero del Inframundo da un paso, planta el escudo entre vosotros y su amo y levanta una maza gigante. «De aquí no pasáis». A su lado se planta un soldado enorme con armadura de hierro, que levanta un cañón de mano.
 
-**Para el máster:** Combate ANTEFINAL: Guerrero del Inframundo (nivel 6). Al Hechicero no se le puede atacar durante este combate: el Guerrero le cubre. Al caer el Guerrero, el Hechicero huye volando. Se le combate en el capítulo V.
+**Para el máster:** Combate ANTEFINAL: Guerrero del Inframundo (nivel 6) y un Soldado Cañonero (nivel 5). Al Hechicero no se le puede atacar durante este combate: sus guardianes le cubren. Al caer los dos, el Hechicero huye volando. Se le combate en el capítulo V.
 
-**Combate:** Guerrero del Inframundo. Combate normal. *Despliegue:* El Guerrero delante de la calavera de proa; el Hechicero detrás, bajo el hueso largo; los héroes llegan por las escaleras.
+**Combate:** Guerrero del Inframundo + Soldado Cañonero. Combate normal. *Despliegue:* El Guerrero delante de la calavera de proa; el Hechicero detrás, bajo el hueso largo; los héroes llegan por las escaleras. El Soldado Cañonero, junto al Guerrero.
 
 **Tras el combate:**
-> El Guerrero del Inframundo hinca la rodilla y se derrumba sobre su propio escudo. Ha aguantado lo justo. Detrás de él, el Hechicero baja el báculo: el orbe está lleno, y brilla de un azul que hace daño mirar. Ni siquiera se molesta en levantar un arma contra vosotros.
+> El soldado de hierro yace junto a su cañón. El Guerrero del Inframundo hinca la rodilla y se derrumba sobre su propio escudo. Ha aguantado lo justo. Detrás de él, el Hechicero baja el báculo: el orbe está lleno, y brilla de un azul que hace daño mirar. Ni siquiera se molesta en levantar un arma contra vosotros.
 
 **Sigue sin elegir →** `huida`
 
@@ -719,14 +719,14 @@ Llegan desde: `sube-der-avisados`, `sube-der`, `sube-izq-avisados`, `sube-izq`
 Llegan desde: `sube-der-avisados`, `sube-der`, `sube-izq-avisados`, `sube-izq`
 
 **Narración** (leer en voz alta):
-> En lugar de ir a por ellos, uno de vosotros descarga un golpe con todas sus fuerzas contra la cadena azul. No se rompe, pero canta como una campana y el orbe parpadea. «¡No la toquéis!», brama el Hechicero tras la máscara de calavera. Su Guerrero del Inframundo se revuelve a toda prisa, arrastrando el escudo y una maza gigante. «De aquí no pasáis».
+> En lugar de ir a por ellos, uno de vosotros descarga un golpe con todas sus fuerzas contra la cadena azul. No se rompe, pero canta como una campana y el orbe parpadea. «¡No la toquéis!», brama el Hechicero tras la máscara de calavera. Su Guerrero del Inframundo se revuelve a toda prisa, arrastrando el escudo y una maza gigante. «De aquí no pasáis». A su lado se planta un soldado enorme con armadura de hierro, que levanta un cañón de mano.
 
-**Para el máster:** Combate ANTEFINAL: Guerrero del Inframundo (nivel 6). Al Hechicero no se le puede atacar durante este combate: el Guerrero le cubre. Al caer el Guerrero, el Hechicero huye volando. Se le combate en el capítulo V.
+**Para el máster:** Combate ANTEFINAL: Guerrero del Inframundo (nivel 6) y un Soldado Cañonero (nivel 5). Al Hechicero no se le puede atacar durante este combate: sus guardianes le cubren. Al caer los dos, el Hechicero huye volando. Se le combate en el capítulo V.
 
-**Combate:** Guerrero del Inframundo. Habéis pillado al Guerrero descolocado: los héroes actúan primero. Quien dio el golpe pierde 2 de vida por el hielo. *Despliegue:* El Guerrero delante de la calavera de proa; el Hechicero detrás, bajo el hueso largo; los héroes llegan por las escaleras.
+**Combate:** Guerrero del Inframundo + Soldado Cañonero. Habéis pillado al Guerrero descolocado: los héroes actúan primero. Quien dio el golpe pierde 2 de vida por el hielo. *Despliegue:* El Guerrero delante de la calavera de proa; el Hechicero detrás, bajo el hueso largo; los héroes llegan por las escaleras. El Soldado Cañonero, junto al Guerrero.
 
 **Tras el combate:**
-> El Guerrero del Inframundo hinca la rodilla y se derrumba sobre su propio escudo. Ha aguantado lo justo. Detrás de él, el Hechicero baja el báculo: el orbe está lleno, y brilla de un azul que hace daño mirar. Ni siquiera se molesta en levantar un arma contra vosotros.
+> El soldado de hierro yace junto a su cañón. El Guerrero del Inframundo hinca la rodilla y se derrumba sobre su propio escudo. Ha aguantado lo justo. Detrás de él, el Hechicero baja el báculo: el orbe está lleno, y brilla de un azul que hace daño mirar. Ni siquiera se molesta en levantar un arma contra vosotros.
 
 **Sigue sin elegir →** `huida`
 
@@ -849,7 +849,7 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 
 **Para el máster:** Fin del capítulo IV. De vuelta en la taberna: descanso y compras. El capítulo V es la batalla final contra el Hechicero en el cementerio.
 
-**Fin del capítulo** (la carta añade la vuelta a la taberna: monedas de eventos, cofres, compras).
+**Fin del capítulo** (la carta añade la vuelta a la taberna: resumen del botín y compras; en la taberna no se dan monedas).
 
 ## Cofres del mapa
 

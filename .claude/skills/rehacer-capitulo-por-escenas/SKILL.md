@@ -89,7 +89,7 @@ Después:
 
 ## Reglas de juego que el capítulo debe cumplir
 
-- **4 combates obligatorios** en cada camino posible, de 1 o 2 bestias, con nombres exactos de `public/enemigos/enemigos.json`.
+- **4 combates obligatorios** en cada camino posible, de **2 bestias como mínimo** (nunca una sola), con nombres exactos de `public/enemigos/enemigos.json`.
 - **Mesa de combate (automática).** En cada escena con `combate`, mientras no se ha pulsado «Combate ganado», debajo del mapa y de la carta aparece una ficha del Bestiario **por cada nombre** de `combate.enemigos`: si hay dos bestias, dos fichas; si hay tres, tres. Con ella el máster puede:
   - voltear la carta para ver habilidades y ataques;
   - bajar o subir la vida con − y + (según 4/5/6 jugadores: un solo selector en la cabecera de la mesa, compartido con el Bestiario);

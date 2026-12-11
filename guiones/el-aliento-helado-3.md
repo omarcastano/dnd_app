@@ -154,12 +154,12 @@ Llegan desde: — (inicio)
 Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada`, `paquidermo`, `salida`
 
 **Narración** (leer en voz alta):
-> Seguís el riachuelo hacia el sur, hasta donde los acantilados aprietan las dos orillas. Allí, plantado con las patas en el agua azul, hay un guerrero enorme con cabeza de elefante, armadura pesada y una maza en la mano. Del cuello le cuelga el broche de la calavera con cuernos. Domina todo el paso: nadie va hacia el sur sin vérselas con él. Os ve, resopla por la trompa, golpea la corriente con la maza y avanza chapoteando.
+> Seguís el riachuelo hacia el sur, hasta donde los acantilados aprietan las dos orillas. Allí, plantado con las patas en el agua azul, hay un guerrero enorme con cabeza de elefante, armadura pesada y una maza en la mano. Del cuello le cuelga el broche de la calavera con cuernos. Domina todo el paso: nadie va hacia el sur sin vérselas con él. Os ve, resopla por la trompa, golpea la corriente con la maza y avanza chapoteando. A su lado, desde una roca de la orilla, salta un enano de barba gris con armadura, escudo redondo y una maza enorme.
 
-**Combate:** Paquidermo Acorazado. Combate en el paso, entre la orilla y el agua. *Despliegue:* El Paquidermo dentro del riachuelo; los héroes llegan desde el norte.
+**Combate:** Paquidermo Acorazado + Enano Corrompido. Combate en el paso, entre la orilla y el agua. *Despliegue:* El Paquidermo dentro del riachuelo; los héroes llegan desde el norte. El Enano Corrompido en la orilla, junto a él.
 
 **Tras el combate:**
-> El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle.
+> El enano suelta el escudo y cae boca arriba en la orilla. El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle.
 
 **Pregunta:** ¿Hacia dónde vais?
 
@@ -332,7 +332,7 @@ Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada
 **Narración** (leer en voz alta):
 > Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos, coméis, descansáis y se lo contáis todo a Tormund. El plan está claro: como la nave sube los barriles sin abrirlos, mañana antes del anochecer volveréis, os meteréis dentro de los vacíos y dejaréis que la propia Hermandad os suba a bordo.
 
-**Fin del capítulo** (la carta añade la vuelta a la taberna: monedas de eventos, cofres, compras).
+**Fin del capítulo** (la carta añade la vuelta a la taberna: resumen del botín y compras; en la taberna no se dan monedas).
 
 ## Cofres del mapa
 

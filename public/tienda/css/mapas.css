@@ -717,6 +717,11 @@
   .punto-mini { flex: 0 0 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; line-height: 0; background: #1b120a; }
   .punto-mini svg { width: 16px; height: auto; }
   .aventura-lado .puntos-leyenda { color: #f3e6c4; }
+  .puntos-leyenda .nivel { background-color: #f3e6c4; }
+  .puntos-leyenda .nivel-7 { background-color: #5a0f0f; }
+  .mapas-enemigo { font: inherit; color: inherit; background: none; border: 0; padding: 2px 0; cursor: pointer; text-align: left; }
+  .mapas-enemigo-nombre { text-decoration: underline dotted; text-underline-offset: 3px; }
+  .mapas-enemigo:hover .mapas-enemigo-nombre { text-decoration-style: solid; }
 }
 
 /* Eventos opcionales: señas de cofres (a la vista / ocultos), botín del mapa, opciones extra y PNJ de la escena */

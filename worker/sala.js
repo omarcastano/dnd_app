@@ -11,6 +11,17 @@ const PRINCIPAL = 'mesa'; // grupo del enlace /jugadores sin ?g=
 const grupoNuevo = (id, nombre) => ({ id, nombre, cerrado: false, vista: null, heroes: {}, personas: {} });
 const texto24 = (t) => String(t ?? '').trim().slice(0, 24);
 const MAX_MENSAJE = 64 * 1024;
+const MAX_MALDICIONES = 12;
+const TIPOS_MALDICION = ['vida', 'ataque'];
+
+// Maldiciones de un héroe: «vida» quita vida máxima, «ataque» quita daño a cada ataque. Duran para siempre o hasta la
+// próxima taberna. La vida máxima real = la del nivel − las maldiciones de vida (nunca menos de 1).
+const castigo = (h, tipo) => (h.maldiciones ?? []).filter((x) => x.tipo === tipo).reduce((t, x) => t + x.puntos, 0);
+function ajustarMax(h) {
+  h.maldiciones ??= [];
+  h.max = Math.max(1, (h.nivel === 2 ? h.max2 : h.max1) - castigo(h, 'vida'));
+  h.vida = Math.min(h.max, h.vida);
+}
 
 export default {
   async fetch(peticion, env) {
@@ -82,7 +93,25 @@ export class Sala extends DurableObject {
     const g = this.grupos[m.grupo];
     if (!g) return;
     if (m.t === 'ver') { ws.serializeAttachment({ ...yo, grupo: g.id }); return this.difundir(); }
-    if (m.t === 'vista') g.vista = m.vista ?? null;
+    if (m.t === 'vista') {
+      g.vista = m.vista ?? null;
+      // Al llegar a la taberna se levantan solas las maldiciones que duraban hasta entonces
+      if (g.vista?.taberna) for (const h of Object.values(g.heroes)) if (h.maldiciones?.some((x) => x.hasta === 'taberna')) { h.maldiciones = h.maldiciones.filter((x) => x.hasta !== 'taberna'); ajustarMax(h); }
+    }
+    else if (m.t === 'maldecir') {
+      const h = Object.values(g.heroes).find((x) => x.id === m.id);
+      const puntos = Number(m.puntos);
+      if (!h || !TIPOS_MALDICION.includes(m.tipo) || !Number.isInteger(puntos) || puntos < 1 || puntos > 10) return;
+      h.maldiciones ??= [];
+      if (h.maldiciones.length >= MAX_MALDICIONES) return;
+      h.maldiciones.push({ id: crypto.randomUUID().slice(0, 8), tipo: m.tipo, puntos, hasta: m.hasta === 'taberna' ? 'taberna' : 'siempre', motivo: String(m.motivo ?? '').trim().slice(0, 60) });
+      ajustarMax(h);
+    } else if (m.t === 'levantar') {
+      const h = Object.values(g.heroes).find((x) => x.id === m.id);
+      if (!h?.maldiciones?.some((x) => x.id === m.mid)) return;
+      h.maldiciones = h.maldiciones.filter((x) => x.id !== m.mid);
+      ajustarMax(h); // al levantar una de vida sube el máximo, pero la vida perdida no vuelve sola
+    }
     else if (m.t === 'renombrar') g.nombre = texto24(m.nombre) || g.nombre;
     else if (m.t === 'entrada') g.cerrado = Boolean(m.cerrado);
     else if (m.t === 'nueva') { g.vista = null; g.heroes = {}; g.personas = {}; }
@@ -139,8 +168,8 @@ export class Sala extends DurableObject {
       const h = g.heroes[yo.token];
       if (!h || ![1, 2].includes(m.nivel) || m.nivel === h.nivel) return;
       h.nivel = m.nivel;
-      h.max = m.nivel === 2 ? h.max2 : h.max1;
-      h.vida = m.nivel === 2 ? Math.min(h.max, h.vida + (h.max2 - h.max1)) : Math.min(h.max, h.vida);
+      if (m.nivel === 2) h.vida += h.max2 - h.max1;
+      ajustarMax(h);
     } else return;
     await this.guardar(g);
     this.difundir();
@@ -202,13 +231,16 @@ export class Sala extends DurableObject {
     const max1 = poder.vida ?? 10;
     const jugador = texto24(m.jugador) || 'Jugador';
     g.personas[token].nombre = jugador;
+    // Las maldiciones son de quien juega: si cambia de héroe, se las lleva
+    const maldiciones = g.heroes[token]?.maldiciones ?? [];
     g.heroes[token] = {
       id: g.heroes[token]?.id ?? crypto.randomUUID(), jugador,
       clase: m.clase, claseNombre: datos.clase?.nombre ?? m.clase, personaje: m.personaje, nombre: carta.nombre,
       imagen: `personajes/clases/${m.clase}/${carta.imagen ?? `imagenes/${carta.id}.webp`}`,
       poder: m.poder, poderNombre: poder.etiqueta, don: m.don, donNombre: don.etiqueta,
-      nivel: 1, max1, max2: poder.vida_nivel_2 ?? max1, max: max1, vida: max1,
+      nivel: 1, max1, max2: poder.vida_nivel_2 ?? max1, max: max1, vida: max1, maldiciones,
     };
+    ajustarMax(g.heroes[token]);
     return true;
   }
 

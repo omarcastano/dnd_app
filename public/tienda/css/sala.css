@@ -2,46 +2,97 @@
 .sala-boton { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 60; display: flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: 999px; border: 1px solid var(--oro); background: #1a1109ee; color: var(--oro-claro); font-family: var(--fuente-encabezado); font-size: 14px; cursor: pointer; box-shadow: var(--sombra-carta); }
 .sala-boton .sala-punto, .sala-panel .sala-punto { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--rubi); }
 .sala-boton .sala-punto.sala-si, .sala-panel .sala-punto.sala-si { background: var(--esmeralda); }
+
+/* Armazón: cabecera fija, cuerpo con scroll propio y pie fijo. En el celular ocupa toda la pantalla */
 .sala-panel {
-  margin: auto; width: min(440px, calc(100vw - 20px)); max-height: 86dvh; overflow-y: auto; padding: 16px; border: 1px solid var(--oro); border-radius: 14px; background: var(--madera); color: var(--texto); font-family: var(--fuente-texto);
+  margin: auto; width: min(640px, calc(100vw - 20px)); height: min(860px, 92dvh); max-height: none; padding: 0; overflow: hidden; border: 1px solid var(--oro); border-radius: 14px; background: var(--madera); color: var(--texto); font-family: var(--fuente-texto);
+  &[open] { display: flex; flex-direction: column; }
   &::backdrop { background: #000b; }
-  h2, h3 { font-family: var(--fuente-encabezado); color: var(--oro-claro); }
+  h2, h3, h4 { font-family: var(--fuente-encabezado); color: var(--oro-claro); }
   h2 { font-size: 20px; }
   h3 { font-size: 15px; margin: 14px 0 6px; }
+  h4 { font-size: 14px; margin-bottom: 8px; }
   button { padding: 9px 14px; border-radius: 999px; border: 1px solid var(--oro); background: transparent; color: var(--oro-claro); font: inherit; font-size: 14px; cursor: pointer; }
-  .sala-cabecera, .sala-pie { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-  .sala-pie { margin-top: 16px; }
-  .sala-error { color: var(--sangre-claro); margin-top: 10px; }
-  .sala-estado { margin-top: 10px; color: var(--oro-claro); }
-  .sala-ayuda { margin-top: 6px; color: var(--texto-tenue); font-size: 15px; }
+  button:disabled { opacity: .35; cursor: default; }
+  .sala-cabecera { flex: none; display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--oro-oscuro); background: var(--madera-2); }
+  .sala-cabecera h2 { flex: 1; }
+  .sala-cabecera > button { padding: 6px 12px; }
+  .sala-estado { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--texto-tenue); }
+  .sala-cuerpo { flex: 1; overflow-y: auto; padding: 0 16px 16px; overscroll-behavior: contain; }
+  .sala-pie { flex: none; display: flex; justify-content: flex-end; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--oro-oscuro); }
+  .sala-error { margin: 10px 16px 0; color: var(--sangre-claro); }
+  .sala-ayuda { margin-top: 8px; color: var(--texto-tenue); font-size: 14px; }
   .sala-forma { display: grid; gap: 10px; margin-top: 14px; }
   .sala-forma input { display: block; width: 100%; margin-top: 4px; padding: 11px; border-radius: 8px; border: 1px solid var(--hierro); background: var(--noche); color: var(--texto); font-size: 16px; }
-  .sala-enlace { display: grid; gap: 8px; margin-top: 10px; padding: 10px; border: 1px dashed var(--oro-oscuro); border-radius: 10px; text-align: center; }
+  .sala-peligro { font-size: 13px; border-color: var(--sangre); color: var(--sangre-claro); }
+}
+@media (max-width: 640px) {
+  .sala-panel { width: 100vw; height: 100dvh; max-width: none; border-radius: 0; border: 0; }
+}
+
+/* Grupos (fila de pestañas que se desliza) y secciones */
+.sala-panel {
+  .sala-grupos { position: sticky; top: 0; z-index: 2; display: flex; gap: 8px; margin: 0 -16px; padding: 12px 16px 10px; overflow-x: auto; background: var(--madera); scrollbar-width: thin; }
+  .sala-grupos button { flex: none; border-radius: 10px; text-align: left; border-color: var(--hierro); }
+  .sala-grupos button[aria-pressed="true"] { border-color: var(--oro-claro); background: var(--cuero); }
+  .sala-grupos small { display: block; font-size: 12px; color: var(--texto-tenue); }
+  .sala-grupos .sala-mas { min-width: 46px; text-align: center; font-size: 20px; }
+  .sala-linea { display: flex; gap: 8px; margin-top: 10px; }
+  .sala-linea input, .sala-maldecir input { font-family: inherit; flex: 1; min-width: 0; padding: 9px 11px; border-radius: 8px; border: 1px solid var(--hierro); background: var(--noche); color: var(--texto); font-size: 16px; }
+  .sala-secciones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-top: 6px; padding: 4px; border-radius: 999px; background: #0006; }
+  .sala-secciones button { border: 0; padding: 8px 4px; font-size: 13px; white-space: nowrap; color: var(--texto-tenue); }
+  .sala-secciones button[aria-selected="true"] { background: var(--oro); color: var(--noche); font-weight: 700; }
+  .sala-grupo { margin-top: 12px; }
+  .sala-enlace { display: grid; gap: 8px; margin-top: 12px; padding: 10px; border: 1px dashed var(--oro-oscuro); border-radius: 10px; text-align: center; }
   .sala-enlace span { word-break: break-all; font-size: 15px; user-select: all; }
-  .sala-heroes { list-style: none; display: grid; gap: 8px; }
-  .sala-heroe { display: grid; grid-template-columns: 48px 1fr auto; gap: 10px; align-items: center; padding: 8px; border-radius: 10px; background: var(--madera-2); }
-  .sala-heroe img { width: 48px; height: 64px; object-fit: cover; border-radius: 6px; }
-  .sala-heroe b { display: block; color: var(--oro-claro); }
-  .sala-heroe small { display: block; font-size: 13px; line-height: 1.25; }
+  .sala-entrada { width: 100%; margin-top: 12px; }
+  .sala-entrada[aria-pressed="true"] { border-color: var(--sangre); color: var(--sangre-claro); }
+  .sala-iniciar { width: 100%; padding: 13px; background: var(--oro); color: var(--noche); font-weight: 700; }
+  .sala-zona { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
+  .sala-persona { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px; border-radius: 10px; background: var(--madera-2); }
+}
+
+/* Fichas de héroe: compactas en la lista; al tocarlas se despliega el detalle con las maldiciones */
+.sala-panel {
+  .sala-heroes { list-style: none; display: grid; gap: 8px; margin-top: 10px; }
+  .sala-heroe { border-radius: 12px; background: var(--madera-2); border: 1px solid transparent; overflow: hidden; }
+  .sala-heroe.sala-abierta { border-color: var(--oro); }
+  .sala-heroe.sala-caido img { filter: grayscale(1); }
+  .sala-ficha { display: grid; grid-template-columns: 52px 1fr auto; gap: 12px; align-items: center; width: 100%; padding: 8px 12px 8px 8px; border: 0; border-radius: 0; text-align: left; color: var(--texto); }
+  .sala-ficha img { width: 52px; height: 70px; object-fit: cover; object-position: top; border-radius: 6px; }
+  .sala-datos { display: block; min-width: 0; }
+  .sala-datos b { display: block; color: var(--oro-claro); }
+  .sala-datos small { display: block; font-size: 13px; line-height: 1.3; }
+  .sala-flecha { font-style: normal; color: var(--oro-claro); transition: transform .2s; }
+  .sala-abierta .sala-flecha { transform: rotate(180deg); }
   .sala-barra { position: relative; display: block; height: 18px; margin-top: 4px; border-radius: 999px; background: #000a; overflow: hidden; }
   .sala-barra i { position: absolute; inset: 0 auto 0 0; background: var(--sangre); transition: width .3s; }
   .sala-barra em { position: relative; display: block; text-align: center; font-style: normal; font-size: 13px; line-height: 18px; color: #fff; }
-  .sala-peligro { font-size: 12px; border-color: var(--sangre); color: var(--sangre-claro); }
+  .sala-barra s { opacity: .6; }
+  .sala-sellos { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+  .sala-sellos:empty { display: none; }
+  .sala-sello { padding: 1px 8px; border-radius: 999px; font-size: 12px; border: 1px solid; }
+  .sala-sello-vida { border-color: var(--sangre); color: var(--sangre-claro); background: #8b1a1a33; }
+  .sala-sello-ataque { border-color: #9b6bd6; color: #d6b8ff; background: #5b2a9133; }
+  .sala-detalle { padding: 0 12px 14px; border-top: 1px dashed var(--oro-oscuro); }
+  .sala-maldiciones { list-style: none; display: grid; gap: 6px; margin-top: 10px; }
+  .sala-maldicion { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 10px; background: #0005; border-left: 3px solid var(--sangre); }
+  .sala-maldicion-ataque { border-left-color: #9b6bd6; }
+  .sala-maldicion > span { font-size: 20px; }
+  .sala-maldicion b { display: block; font-size: 14px; }
+  .sala-maldicion small { display: block; font-size: 12px; color: var(--texto-tenue); }
+  .sala-maldicion button { padding: 6px 10px; font-size: 12px; }
+  .sala-maldecir { display: grid; gap: 10px; margin-top: 14px; padding: 12px; border-radius: 10px; border: 1px solid var(--oro-oscuro); background: #0003; }
+  .sala-opciones { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .sala-opciones button { border-color: var(--hierro); color: var(--texto); }
+  .sala-opciones button[aria-pressed="true"] { border-color: var(--oro-claro); background: var(--cuero); color: var(--oro-claro); }
+  .sala-puntos { display: flex; align-items: center; gap: 10px; }
+  .sala-puntos button { width: 40px; height: 40px; padding: 0; font-size: 20px; }
+  .sala-puntos b { min-width: 24px; text-align: center; font-family: var(--fuente-encabezado); font-size: 22px; color: #fff; }
+  .sala-puntos span { flex: 1; font-size: 14px; color: var(--texto-tenue); }
+  .sala-maldecir-boton { padding: 12px; border-color: var(--sangre); background: var(--sangre); color: #fff; font-weight: 700; }
 }
-
-/* Administración de grupos */
-.sala-panel {
-  .sala-grupos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-  .sala-grupos button { border-radius: 10px; text-align: left; border-color: var(--hierro); }
-  .sala-grupos button[aria-pressed="true"] { border-color: var(--oro-claro); background: var(--cuero); }
-  .sala-grupos small { display: block; font-size: 12px; color: var(--texto-tenue); }
-  .sala-linea { display: flex; gap: 8px; margin-top: 10px; }
-  .sala-linea input { flex: 1; min-width: 0; padding: 9px 11px; border-radius: 8px; border: 1px solid var(--hierro); background: var(--noche); color: var(--texto); font-size: 16px; }
-  .sala-grupo { margin-top: 14px; padding-top: 6px; border-top: 1px solid var(--oro-oscuro); }
-  .sala-entrada { width: 100%; margin-top: 10px; }
-  .sala-entrada[aria-pressed="true"] { border-color: var(--sangre); color: var(--sangre-claro); }
-  .sala-acciones { display: grid; gap: 6px; }
-  .sala-persona { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px; border-radius: 10px; background: var(--madera-2); }
-  .sala-iniciar { width: 100%; margin-top: 12px; padding: 13px; background: var(--oro); color: var(--noche); font-weight: 700; }
-  .sala-zona { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
+@media (min-width: 641px) {
+  .sala-panel .sala-heroes:has(.sala-heroe) { grid-template-columns: 1fr 1fr; align-items: start; }
+  .sala-panel .sala-heroe.sala-abierta { grid-column: 1 / -1; }
 }

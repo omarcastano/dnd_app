@@ -72,25 +72,29 @@
       "x": 9,
       "y": 42,
       "tipo": "combate",
-      "texto": "Emboscada desde el acantilado: Humano y Enano Corrompidos"
+      "texto": "Emboscada desde el acantilado: Humano y Enano Corrompidos",
+      "escena": "llegada"
     },
     {
       "x": 33,
       "y": 48,
       "tipo": "combate",
-      "texto": "Paso del riachuelo: Paquidermo Acorazado"
+      "texto": "Paso del riachuelo: Paquidermo Acorazado",
+      "escena": "paquidermo"
     },
     {
       "x": 66,
       "y": 71,
       "tipo": "combate",
-      "texto": "Paso del este: Coloso Calvo y Enano Corrompido"
+      "texto": "Paso del este: Coloso Calvo y Enano Corrompido",
+      "escena": "este"
     },
     {
       "x": 89,
       "y": 49,
       "tipo": "combate",
-      "texto": "Emboscada de la salida: Devorador de Mentes y Bruja Cazacráneos"
+      "texto": "Emboscada de la salida: Devorador de Mentes y Bruja Cazacráneos",
+      "escena": "salida"
     },
     {
       "x": 51,
@@ -303,15 +307,16 @@
       "lugar": "Paso del riachuelo, al sur del prado",
       "x": 28,
       "y": 44,
-      "narracion": "Seguís el riachuelo hacia el sur, hasta donde los acantilados aprietan las dos orillas. Allí, plantado con las patas en el agua azul, hay un guerrero enorme con cabeza de elefante, armadura pesada y una maza en la mano. Del cuello le cuelga el broche de la calavera con cuernos. Domina todo el paso: nadie va hacia el sur sin vérselas con él. Os ve, resopla por la trompa, golpea la corriente con la maza y avanza chapoteando.",
+      "narracion": "Seguís el riachuelo hacia el sur, hasta donde los acantilados aprietan las dos orillas. Allí, plantado con las patas en el agua azul, hay un guerrero enorme con cabeza de elefante, armadura pesada y una maza en la mano. Del cuello le cuelga el broche de la calavera con cuernos. Domina todo el paso: nadie va hacia el sur sin vérselas con él. Os ve, resopla por la trompa, golpea la corriente con la maza y avanza chapoteando. A su lado, desde una roca de la orilla, salta un enano de barba gris con armadura, escudo redondo y una maza enorme.",
       "combate": {
         "enemigos": [
-          "Paquidermo Acorazado"
+          "Paquidermo Acorazado",
+          "Enano Corrompido"
         ],
         "nota": "Combate en el paso, entre la orilla y el agua.",
-        "despliegue": "El Paquidermo dentro del riachuelo; los héroes llegan desde el norte."
+        "despliegue": "El Paquidermo dentro del riachuelo; los héroes llegan desde el norte. El Enano Corrompido en la orilla, junto a él."
       },
-      "despues": "El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle.",
+      "despues": "El enano suelta el escudo y cae boca arriba en la orilla. El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle.",
       "pregunta": "¿Hacia dónde vais?",
       "opciones": [
         {

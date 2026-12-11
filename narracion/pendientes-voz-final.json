@@ -1,3 +1,204 @@
 {
- "pendientes": []
+ "pendientes": [
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-barca-deshielo-despues.mp3",
+   "id": "el-aliento-helado-1-escena-barca-deshielo-despues",
+   "texto": "Cuando el último acorde se apaga, el sátiro cae de rodillas sobre las tablas y el gato huye bufando hacia las rocas. Al cuello del trovador cuelga un amuleto de hueso tallado con la forma de un faro y una llama azul; está helado y late débilmente, como un corazón. Os lo guardáis. A vuestra espalda, el farol de proa sigue ardiendo rojo entre la niebla: con esa luz, la barca de Tormund puede cruzar hasta el faro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-barca-deshielo.mp3",
+   "id": "el-aliento-helado-1-escena-barca-deshielo",
+   "texto": "Cargáis el brasero del diablillo hasta la barca y metéis unas brasas en el farol de proa. Prende una llama roja, quieta, que la niebla no consigue apagar. Entonces la niebla se espesa de golpe, y por la pasarela ancha llegan unas notas de laúd. Un sátiro avanza sobre las tablas escoltado por un gato guerrero con un hacha en cada mano. Lleva al cuello un amuleto de hueso. Se detiene al veros en su barca y sonríe con dientes afilados: canta que cada noche cruza la niebla con ese aceite para el señor de la calavera, que allá arriba, en el faro, el viejo pescador ya empuja la rueda de la llama, que su señor le prometió una corona de escarcha, y que esa barca y ese fuego son suyos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-casa.mp3",
+   "id": "el-aliento-helado-1-escena-casa",
+   "texto": "Cruzáis el puente de tablas, subís al rellano de madera y seguís las tablas hasta la puerta principal, en el costado de la casa. Entráis. La chimenea de la sala lleva días apagada. En la encimera, junto a ella, hay cuencos con sopa hecha hielo, y junto a la mesa redonda, un taburete volcado, como si Tormund se hubiera levantado de golpe para mirar algo por la ventana. En el dormitorio del fondo, la cama de la manta azul está deshecha. Unas marcas finas y largas suben por la pared de piedra hasta las vigas, donde algo tensa despacio los hilos de una telaraña cubierta de escarcha. No está sola: de la chimenea apagada sale flotando una calavera envuelta en llamas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-emboscada-despues.mp3",
+   "id": "el-aliento-helado-1-escena-emboscada-despues",
+   "texto": "El sátiro cae sobre sus propios toneles y el laúd rueda por el suelo. El gato huye bufando hacia la playa. Al cuello del trovador cuelga un amuleto de hueso tallado con la forma de un faro y una llama azul; está helado y late débilmente, como un corazón. Os lo guardáis. Bajo el caldero, el brasero del diablillo sigue ardiendo, esperando."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-escena-emboscada.mp3",
+   "id": "el-aliento-helado-1-escena-emboscada",
+   "texto": "Tapáis el brasero con un caldero volcado para que su resplandor no os delate, os escondéis entre las cajas y los toneles y esperáis con las armas en la mano. La niebla entra por las rendijas como leche derramada. Entonces llegan unas notas de laúd, cada vez más cerca, y unos cascos sobre el escalón de la entrada. Un sátiro con un amuleto de hueso al cuello asoma por la puerta principal, escoltado por un gato guerrero con un hacha en cada mano, canturreando sobre un señor con cara de calavera que le prometió una corona de escarcha, y sobre un viejo pescador que allá en el faro empuja una rueda sin descanso. No mira a los lados: viene a por su aceite, para cargarlo en la barca del viejo como cada noche."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-1-paso-3.mp3",
+   "id": "el-aliento-helado-1-paso-3",
+   "texto": "La calavera ardiente se estrella contra la pared y se apaga. La tarántula cae entre sus propios hilos y la casa queda en silencio. De un clavo junto a la cama, envuelto en telaraña, descolgáis el cinturón de Tormund. En el llavero falta la llave grande, marcada con un pez como su sello: la de su almacén. Recobráis el aliento en la habitación del viejo, junto a la cama de la manta azul. Al otro lado de la puerta, en la sala, la mesa redonda sigue con el taburete volcado y un montón de papeles encima, como si alguien se hubiera levantado a toda prisa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-engendro-despues.mp3",
+   "id": "el-aliento-helado-2-escena-engendro-despues",
+   "texto": "El segundo cae a los pies de la grieta. El engendro se retuerce una última vez y queda inmóvil entre las rocas. A su alrededor hay huesos roídos de pescado y de algo más grande, y, algo apartado entre las rocas, medio amuleto de hueso con el cordón roto: su dueño lo perdió por el camino y, sin él, la bestia no lo dejó pasar. La escalera de madera ya está libre, y a su lado se abre la grieta donde dormía la bestia. De arriba baja olor a leña y a guiso; nadie se asoma, porque el mar ha ahogado el ruido de la pelea. La luz azul de la torre late cada vez más deprisa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-engendro.mp3",
+   "id": "el-aliento-helado-2-escena-engendro",
+   "texto": "El engendro se mueve a cuatro patas, encorvado, con la cresta de espinas erizada y la cabeza lisa ladeada, como si escuchara vuestros corazones. Es un perro guardián: nadie sube esa escalera sin pasar por encima de él. De la grieta junto a la escalera asoma otro igual, que enseña los dientes."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-parca-despues.mp3",
+   "id": "el-aliento-helado-2-escena-parca-despues",
+   "texto": "La calavera ardiente se estrella contra el ladrillo y se apaga. La guadaña cae al suelo con un estruendo de hierro. La túnica se vacía y los huesos de la Parca se deshacen en escarcha. La llave de la calavera con cuernos que llevaba el de la armadura negra abre los grilletes de Tormund, y el viejo os agarra del brazo, temblando: «La llama… hay que apagarla. Guía a la dragona hasta la costa». Alrededor de la gran rueda, sobre el ladrillo, brillan runas azules en cuadrícula que alimentan el fuego. Encima de una caja, junto al muro, hay un mapa pegado por una capa de hielo que no se suelta."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-parca.mp3",
+   "id": "el-aliento-helado-2-escena-parca",
+   "texto": "La Parca se revuelve y la guadaña silba a ras de suelo. Cada vez que la llama azul late, su túnica se llena de escarcha. Detrás, Tormund tira de sus cadenas y os grita que tengáis cuidado con la hoja. El Hechicero la dejó aquí para que este fuego no se apagara nunca. De la llama azul se desprende además una calavera envuelta en fuego, que se pone a girar sobre vuestras cabezas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paquidermo-despues.mp3",
+   "id": "el-aliento-helado-3-escena-paquidermo-despues",
+   "texto": "El enano suelta el escudo y cae boca arriba en la orilla. El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paquidermo.mp3",
+   "id": "el-aliento-helado-3-escena-paquidermo",
+   "texto": "Seguís el riachuelo hacia el sur, hasta donde los acantilados aprietan las dos orillas. Allí, plantado con las patas en el agua azul, hay un guerrero enorme con cabeza de elefante, armadura pesada y una maza en la mano. Del cuello le cuelga el broche de la calavera con cuernos. Domina todo el paso: nadie va hacia el sur sin vérselas con él. Os ve, resopla por la trompa, golpea la corriente con la maza y avanza chapoteando. A su lado, desde una roca de la orilla, salta un enano de barba gris con armadura, escudo redondo y una maza enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-brujo-cadena-despues.mp3",
+   "id": "el-aliento-helado-4-escena-brujo-cadena-despues",
+   "texto": "El soldado de hierro yace junto a su cañón. El Guerrero del Inframundo hinca la rodilla y se derrumba sobre su propio escudo. Ha aguantado lo justo. Detrás de él, el Hechicero baja el báculo: el orbe está lleno, y brilla de un azul que hace daño mirar. Ni siquiera se molesta en levantar un arma contra vosotros."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-brujo-cadena.mp3",
+   "id": "el-aliento-helado-4-escena-brujo-cadena",
+   "texto": "En lugar de ir a por ellos, uno de vosotros descarga un golpe con todas sus fuerzas contra la cadena azul. No se rompe, pero canta como una campana y el orbe parpadea. «¡No la toquéis!», brama el Hechicero tras la máscara de calavera. Su Guerrero del Inframundo se revuelve a toda prisa, arrastrando el escudo y una maza gigante. «De aquí no pasáis». A su lado se planta un soldado enorme con armadura de hierro, que levanta un cañón de mano."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-brujo-frente-despues.mp3",
+   "id": "el-aliento-helado-4-escena-brujo-frente-despues",
+   "texto": "El soldado de hierro yace junto a su cañón. El Guerrero del Inframundo hinca la rodilla y se derrumba sobre su propio escudo. Ha aguantado lo justo. Detrás de él, el Hechicero baja el báculo: el orbe está lleno, y brilla de un azul que hace daño mirar. Ni siquiera se molesta en levantar un arma contra vosotros."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-brujo-frente.mp3",
+   "id": "el-aliento-helado-4-escena-brujo-frente",
+   "texto": "Cargáis de frente. El Hechicero ladea la máscara de calavera, y tras ella se encienden dos puntos rojos. «Llegáis a tiempo de verlo», dice, con una voz que parece salir del fondo de un pozo. No deja su conjuro. El Guerrero del Inframundo da un paso, planta el escudo entre vosotros y su amo y levanta una maza gigante. «De aquí no pasáis». A su lado se planta un soldado enorme con armadura de hierro, que levanta un cañón de mano."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-esc-der-avisados-despues.mp3",
+   "id": "el-aliento-helado-4-escena-esc-der-avisados-despues",
+   "texto": "Su compañera estalla en esquirlas un instante antes. La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-esc-der-avisados.mp3",
+   "id": "el-aliento-helado-4-escena-esc-der-avisados",
+   "texto": "Subís por la escalera de la derecha y las tablas de arriba estallan en esquirlas. De ellas brota una mujer cubierta de cristales dorados, que ya tiene los brazos extendidos hacia vosotros: el estruendo de la popa la ha puesto sobre aviso. Una lluvia de puntas baja silbando por los peldaños. A su espalda, las tablas se abren y brota una segunda hechicera de cristal."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-esc-der-despues.mp3",
+   "id": "el-aliento-helado-4-escena-esc-der-despues",
+   "texto": "Su compañera estalla en esquirlas un instante antes. La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-esc-der.mp3",
+   "id": "el-aliento-helado-4-escena-esc-der",
+   "texto": "Subís agachados por la escalera de la derecha. En lo alto brota de entre las tablas una mujer cubierta de cristales dorados, inmóvil, con la cara vuelta hacia la proa, como quien se aburre en su guardia. Estáis a dos peldaños cuando la nave cruje y la mujer gira la cabeza. Demasiado tarde: ya tenéis las armas en alto. A su espalda, las tablas se abren y brota una segunda hechicera de cristal."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-esc-izq-avisados-despues.mp3",
+   "id": "el-aliento-helado-4-escena-esc-izq-avisados-despues",
+   "texto": "La segunda mujer serpiente rueda hasta la popa. La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-esc-izq-avisados.mp3",
+   "id": "el-aliento-helado-4-escena-esc-izq-avisados",
+   "texto": "Subís por la escalera de la izquierda, y arriba os espera una mujer de larga melena y collar de oro, alzada sobre su cuerpo de cobra. Sonríe: lleva un rato oyendo el jaleo de la popa. Antes de que lleguéis al último peldaño, su cola barre la escalera como un látigo. Detrás de ella se desenrosca otra, con el mismo collar de oro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-esc-izq-despues.mp3",
+   "id": "el-aliento-helado-4-escena-esc-izq-despues",
+   "texto": "La segunda mujer serpiente rueda hasta la popa. La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-esc-izq.mp3",
+   "id": "el-aliento-helado-4-escena-esc-izq",
+   "texto": "Subís agachados por la escalera de la izquierda. En los peldaños de arriba, enroscada para resguardarse del viento, dormita una mujer de larga melena con cuerpo de cobra y un collar de oro. La tabla bajo vuestros pies no cruje. Cuando abre los ojos, ya estáis encima de ella. Despliega los anillos con un siseo furioso. Detrás de ella se desenrosca otra, con el mismo collar de oro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-golem-ballesta-despues.mp3",
+   "id": "el-aliento-helado-4-escena-golem-ballesta-despues",
+   "texto": "La mujer serpiente queda tendida entre las piedras. El coloso de roca se desarma bloque a bloque y las tablas del pasillo gimen bajo el peso. Las runas azules de su pecho se apagan. Ahora podéis moveros por el centro de la nave: a izquierda y derecha, entre las ballestas, asoman dos cofres bien amarrados. Y sobre el extremo alto del pasillo cruza una sombra: algo con plumas rojas da vueltas en el cielo, cada vez más bajo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-golem-ballesta.mp3",
+   "id": "el-aliento-helado-4-escena-golem-ballesta",
+   "texto": "Corréis agachados hasta la ballesta baja de la izquierda y la giráis hacia dentro. La manivela chirría. En mitad del pasillo, el montón de piedras levanta la cabeza: es un coloso de roca con runas azules. El arpón sale antes de que termine de ponerse en pie y le astilla un hombro. Sin un solo grito, se vuelve y viene a por vosotros. Enroscada en sus hombros de roca baja una mujer con cuerpo de cobra y collar de oro, que se desliza hasta las tablas siseando."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-golem-despues.mp3",
+   "id": "el-aliento-helado-4-escena-golem-despues",
+   "texto": "La mujer serpiente queda tendida entre las piedras. El coloso de roca se desarma bloque a bloque y las tablas del pasillo gimen bajo el peso. Las runas azules de su pecho se apagan. Ahora podéis moveros por el centro de la nave: a izquierda y derecha, entre las ballestas, asoman dos cofres bien amarrados. Y sobre el extremo alto del pasillo cruza una sombra: algo con plumas rojas da vueltas en el cielo, cada vez más bajo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-golem.mp3",
+   "id": "el-aliento-helado-4-escena-golem",
+   "texto": "Pisáis el largo pasillo de tablas separadas. Por las rendijas sube un aire negro de la bodega. A mitad de camino, lo que parecía un montón de piedras se pone en pie: un coloso de roca con runas azules en el pecho, el mismo azul que la cadena de la dragona. Llena el pasillo de lado a lado y da el primer paso hacia vosotros. Enroscada en sus hombros de roca baja una mujer con cuerpo de cobra y collar de oro, que se desliza hasta las tablas siseando."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-pajaro-ballesta-despues.mp3",
+   "id": "el-aliento-helado-4-escena-pajaro-ballesta-despues",
+   "texto": "La bruja cae primero y su calavera rueda por la borda. El enorme pájaro da un último graznido, resbala por las tablas y cae por un costado en una nube de plumas rojas. El extremo alto del pasillo es vuestro. Delante hay otro grueso tubo de hierro negro sobre un armazón de madera, y detrás de él dos escaleras suben a la proa, una a cada lado. Las dos están tapadas por una pared de hielo azul."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-pajaro-ballesta.mp3",
+   "id": "el-aliento-helado-4-escena-pajaro-ballesta",
+   "texto": "Os apostáis en la ballesta alta de la derecha, la giráis hacia el cielo y esperáis sin respirar. La sombra baja en círculos, buscando presa: un pájaro enorme y rechoncho de plumas rojas. Cuando abre las alas para caer, disparáis. El arpón le arranca un puñado de plumas y se estrella contra las tablas, aturdido y furioso. Montada en su lomo llega una bruja de melena negra, que salta a las tablas alzando una calavera rodeada de llamas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-pajaro-despues.mp3",
+   "id": "el-aliento-helado-4-escena-pajaro-despues",
+   "texto": "La bruja cae primero y su calavera rueda por la borda. El enorme pájaro da un último graznido, resbala por las tablas y cae por un costado en una nube de plumas rojas. El extremo alto del pasillo es vuestro. Delante hay otro grueso tubo de hierro negro sobre un armazón de madera, y detrás de él dos escaleras suben a la proa, una a cada lado. Las dos están tapadas por una pared de hielo azul."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-pajaro.mp3",
+   "id": "el-aliento-helado-4-escena-pajaro",
+   "texto": "Avanzáis hacia la parte alta del pasillo. La sombra se deja caer de golpe y las tablas saltan bajo su peso: un pájaro enorme y rechoncho, con brazos y piernas casi de hombre, plumas rojas y un pico capaz de partir un remo. Abre las alas, os corta el paso y suelta un graznido que os deja los oídos zumbando. Montada en su lomo llega una bruja de melena negra, que salta a las tablas alzando una calavera rodeada de llamas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-der-avisados-despues.mp3",
+   "id": "el-aliento-helado-4-escena-sube-der-avisados-despues",
+   "texto": "La mujer de cristal se hace añicos a su lado. El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-der-avisados.mp3",
+   "id": "el-aliento-helado-4-escena-sube-der-avisados",
+   "texto": "Subís por la escalera de la derecha, aún con la ropa humeando. Arriba os cierra el paso un guerrero con cabeza de elefante, hermano del que guardaba el riachuelo, con la maza ya levantada por encima de los colmillos. Ha oído la explosión. Barrita y la descarga contra los peldaños. Junto a él brota de las tablas una mujer cubierta de cristales dorados, que extiende los brazos hacia vosotros."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-der-despues.mp3",
+   "id": "el-aliento-helado-4-escena-sube-der-despues",
+   "texto": "La mujer de cristal se hace añicos a su lado. El guerrero con cabeza de elefante dobla las rodillas y la escalera entera tiembla con su caída. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-der.mp3",
+   "id": "el-aliento-helado-4-escena-sube-der",
+   "texto": "Subís por la escalera de la derecha entre jirones de humo. Un guerrero con cabeza de elefante, hermano del que guardaba el riachuelo, se frota los ojos con la mano libre y estornuda con la trompa. Para cuando consigue enfocaros, ya tiene vuestras armas encima. Junto a él brota de las tablas una mujer cubierta de cristales dorados, que extiende los brazos hacia vosotros."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-izq-avisados-despues.mp3",
+   "id": "el-aliento-helado-4-escena-sube-izq-avisados-despues",
+   "texto": "El ser de los tentáculos yace a su lado. El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-izq-avisados.mp3",
+   "id": "el-aliento-helado-4-escena-sube-izq-avisados",
+   "texto": "Subís por la escalera de la izquierda, aún con la ropa humeando. Arriba, plantado con las piernas abiertas, un soldado enorme con armadura de hierro os apunta con un cañón de mano. La explosión le ha dado tiempo de sobra para cargar. Acerca la mecha. Tras él asoma un ser de piel violeta y cabeza de pulpo, con armadura de espinas, que retuerce los tentáculos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-izq-despues.mp3",
+   "id": "el-aliento-helado-4-escena-sube-izq-despues",
+   "texto": "El ser de los tentáculos yace a su lado. El enorme soldado cae de espaldas y su cañón de mano rueda peldaños abajo. Subís el último tramo. Bajo la gran calavera de la proa, entre dos colmillos de hueso, está él: el Hechicero Demoníaco, con su túnica larga y su máscara de calavera, sosteniendo en alto un báculo con un orbe rojizo. La cadena azul de la dragona cruza la cubierta a su lado, y cada vez que respira Velgrima, el orbe se va llenando de luz azul. Ni el estruendo le ha hecho volverse: está volcado en su conjuro y os da la espalda. Quien sí os mira es el guerrero que monta guardia a su lado, con armadura de calavera, casco de cuernos y un escudo enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-sube-izq.mp3",
+   "id": "el-aliento-helado-4-escena-sube-izq",
+   "texto": "Subís por la escalera de la izquierda entre jirones de humo. Un soldado enorme, con armadura de hierro de los pies a la cabeza, sacude el casco intentando quitarse el zumbido de los oídos. Cuando os ve, ya estáis a su lado. Levanta como puede su cañón de mano. Tras él asoma un ser de piel violeta y cabeza de pulpo, con armadura de espinas, que retuerce los tentáculos."
+  }
+ ]
 }

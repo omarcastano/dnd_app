@@ -168,7 +168,7 @@ Llegan desde: `batalla-escama`, `batalla-frente`, `batalla-lapidas`
 **Narración** (leer en voz alta):
 > Estrelláis el orbe contra el pedestal de la estatua. Estalla en mil esquirlas y el aliento azul sube en un remolino hacia lo alto, donde la dragona de hueso lo recibe con las fauces abiertas. El viento deja de oler a hierro. Por primera vez en muchos meses, empieza a caer una lluvia tibia.
 
-**Fin del capítulo** (la carta añade la vuelta a la taberna: monedas de eventos, cofres, compras).
+**Fin del capítulo** (la carta añade la vuelta a la taberna: resumen del botín y compras; en la taberna no se dan monedas).
 
 ### `orbe-velgrima` — De vuelta a su dueña
 
@@ -179,5 +179,5 @@ Llegan desde: `batalla-escama`, `batalla-frente`, `batalla-lapidas`
 **Narración** (leer en voz alta):
 > Levantáis el orbe con las dos manos. Velgrima se posa entre las tumbas con un temblor, acerca el hocico y aspira despacio hasta que el cristal queda vacío. Os mira largo rato, resopla un poco de escarcha sobre vuestras cabezas, como quien da las gracias, y alza el vuelo hacia sus glaciares.
 
-**Fin del capítulo** (la carta añade la vuelta a la taberna: monedas de eventos, cofres, compras).
+**Fin del capítulo** (la carta añade la vuelta a la taberna: resumen del botín y compras; en la taberna no se dan monedas).
 

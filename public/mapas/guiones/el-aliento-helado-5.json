@@ -30,7 +30,8 @@
       "x": 50,
       "y": 46,
       "tipo": "antefinal",
-      "texto": "Batalla final: Hechicero Demoníaco, Wendigo del Musgo y Golem de Piedra"
+      "texto": "Batalla final: Hechicero Demoníaco, Wendigo del Musgo y Golem de Piedra",
+      "escena": "batalla-frente"
     }
   ],
   "inicio": "llegada",

@@ -25,7 +25,7 @@ Guiones que hay ahora: `el-aliento-helado-1` («Los muelles callados»), que es 
   "inicio": "id de la primera escena",
   "estados": { "<marca>": { "texto": "lo que ve el máster", "icono": "icono de Font Awesome" } },
   "accesos": [ { "zona": [x1, y1, x2, y2], "puertas": [ [[x, y], [x, y]] ] } ],   // opcional: puertas (tramo de fuera a dentro) por las que el rastro del mapa entra y sale de un edificio
-  "puntos": [ { "x", "y", "tipo", "texto" } ],   // opcional: iconos de interés en el mapa (combate, cristal, hongos-morados, hongos-rojos, pala, cuerpo)
+  "puntos": [ { "x", "y", "tipo", "texto", "escena" } ],   // opcional: iconos de interés (combate, antefinal, cristal, hongos-morados, hongos-rojos, pala, cuerpo). En los de combate, `texto` es el sitio y `escena` la del combate: de ella salen cuántos enemigos hay y su nivel
   "cofres": [ { "x", "y", "nivel", "texto" } ],   // opcional: cofres ocultos, marcados en el mapa; `nivel` solo si el usuario lo dio
   "opciones_comunes": { "<id>": { "pregunta", "audio_pregunta", "opciones": [ ...opciones ] } },
   "escenas": {

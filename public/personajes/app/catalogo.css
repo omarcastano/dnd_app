@@ -58,6 +58,14 @@
   /* Resumen: vida (corazón + / −) a la izquierda y "Elegir de nuevo" a la derecha, en una sola fila compacta */
   .resumen { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
   .resumen .btn-sec { margin-top: 0; padding: 8px 14px; font-size: 13px; white-space: nowrap; }
+  /* Maldiciones de la mesa en vivo, bajo la vida */
+  .heroe-maldiciones { margin: 10px 16px 0; padding: 10px 12px; border-radius: 12px; border: 1px solid #b8281c; background: #3a0d0acc; text-align: left; }
+  .heroe-maldiciones h4 { font-family: "Cinzel", Georgia, serif; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #ff9b8f; margin-bottom: 6px; }
+  .heroe-maldiciones ul { list-style: none; display: grid; gap: 6px; }
+  .heroe-maldiciones li { display: flex; gap: 10px; align-items: center; }
+  .heroe-maldiciones li > span { font-size: 20px; }
+  .heroe-maldiciones b { display: block; color: #fff; font-size: 15px; }
+  .heroe-maldiciones small { display: block; color: #e8c9c4; font-size: 12px; }
 }
 :where(#tab-heroes, #tab-bestiario, #tab-pnj, .mapas-mesa, .robo-pnj-mesa) {
   .vida { display: inline-flex; align-items: center; gap: 4px; padding: 3px; border: 1px solid #d4af5a; border-radius: 999px; background: #d4af5a14; }

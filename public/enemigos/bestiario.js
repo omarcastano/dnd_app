@@ -14,6 +14,11 @@ export async function initBestiario() {
       carta: cartaEnemigo, subtitulo: subtituloEnemigo,
       raizUrl: RAIZ_ENEMIGOS, atributo: 'enemigo', columna: 'Enemigo', volver: '← Enemigos', vacio: 'Aún no hay enemigos', prefijo: 'taberna:bestiario',
     });
+    // Otra pestaña (Mapas) pide abrir una ficha: se vuelve a la lista si había otra abierta y se toca su fila
+    document.addEventListener('bestiario:abrir', (ev) => {
+      zona.querySelector('[data-volver]')?.click();
+      zona.querySelector(`[data-enemigo="${CSS.escape(ev.detail)}"]`)?.click();
+    });
   } catch (err) {
     console.error(err);
     zona.innerHTML = '<p class="estado alerta">No se pudo cargar el bestiario</p>';

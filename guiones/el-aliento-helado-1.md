@@ -625,12 +625,12 @@ Llegan desde: `almacen-tras-lobos`, `barca-con-llave`, `barca-tras-lobos`, `bras
 Llegan desde: `almacen-tras-lobos`, `barca-tras-lobos`, `cofre-oculto`, `lobos`, `pico`, `rastro`
 
 **Narración** (leer en voz alta):
-> Cruzáis el puente de tablas, subís al rellano de madera y seguís las tablas hasta la puerta principal, en el costado de la casa. Entráis. La chimenea de la sala lleva días apagada. En la encimera, junto a ella, hay cuencos con sopa hecha hielo, y junto a la mesa redonda, un taburete volcado, como si Tormund se hubiera levantado de golpe para mirar algo por la ventana. En el dormitorio del fondo, la cama de la manta azul está deshecha. Unas marcas finas y largas suben por la pared de piedra hasta las vigas, donde algo tensa despacio los hilos de una telaraña cubierta de escarcha.
+> Cruzáis el puente de tablas, subís al rellano de madera y seguís las tablas hasta la puerta principal, en el costado de la casa. Entráis. La chimenea de la sala lleva días apagada. En la encimera, junto a ella, hay cuencos con sopa hecha hielo, y junto a la mesa redonda, un taburete volcado, como si Tormund se hubiera levantado de golpe para mirar algo por la ventana. En el dormitorio del fondo, la cama de la manta azul está deshecha. Unas marcas finas y largas suben por la pared de piedra hasta las vigas, donde algo tensa despacio los hilos de una telaraña cubierta de escarcha. No está sola: de la chimenea apagada sale flotando una calavera envuelta en llamas.
 
-**Combate:** Tarántula Gigante. Ataca desde las vigas; el primer héroe que entre al dormitorio queda en su alcance. *Despliegue:* Tarántula en las vigas del dormitorio, al sur de la casa; los héroes entran desde la sala.
+**Combate:** Tarántula Gigante + Calavera Ardiente. Ataca desde las vigas; el primer héroe que entre al dormitorio queda en su alcance. *Despliegue:* Tarántula en las vigas del dormitorio, al sur de la casa; los héroes entran desde la sala. La Calavera Ardiente sale de la chimenea de la sala.
 
 **Tras el combate:**
-> La tarántula cae entre sus propios hilos y la casa queda en silencio. De un clavo junto a la cama, envuelto en telaraña, descolgáis el cinturón de Tormund. En el llavero falta la llave grande, marcada con un pez como su sello: la de su almacén. Recobráis el aliento en la habitación del viejo, junto a la cama de la manta azul. Al otro lado de la puerta, en la sala, la mesa redonda sigue con el taburete volcado y un montón de papeles encima, como si alguien se hubiera levantado a toda prisa.
+> La calavera ardiente se estrella contra la pared y se apaga. La tarántula cae entre sus propios hilos y la casa queda en silencio. De un clavo junto a la cama, envuelto en telaraña, descolgáis el cinturón de Tormund. En el llavero falta la llave grande, marcada con un pez como su sello: la de su almacén. Recobráis el aliento en la habitación del viejo, junto a la cama de la manta azul. Al otro lado de la puerta, en la sala, la mesa redonda sigue con el taburete volcado y un montón de papeles encima, como si alguien se hubiera levantado a toda prisa.
 
 **Pregunta:** La tarántula ha caído. ¿Qué hacéis?
 
@@ -1000,7 +1000,7 @@ Llegan desde: `almacen-comida`, `almacen-frente` (sigue), `almacen-grua-esperado
 **Tras el combate:**
 > El diablillo cae junto a su brasero con un último chisporroteo, y la rana se desploma de las cajas sobre las redes. El brasero sigue ardiendo con unas llamas rojas y quietas que no se tuercen ni con el viento: fuego de diablo, de ese que no se apaga. Junto a la entrada, en una mesa larga, queda un plato de comida que no sabéis reconocer. Sobre un tonel encontráis una hoja de carga con un hueso pintado: «Cada noche, con la niebla: el trovador carga el aceite en la barca del viejo, enciende el farol con el fuego del brasero, el único que aguanta la niebla, y lo lleva al faro». Por las rendijas veis que la niebla del mar ya avanza hacia la cala. El trovador no tardará.
 
-**Para el máster (tras el combate):** Ya tienen el fuego para el farol de la barca. El trovador (sátiro con un lobo), que usa la barca de Tormund para pasar el aceite al faro, llegará con la niebla.
+**Para el máster (tras el combate):** Ya tienen el fuego para el farol de la barca. El trovador (sátiro con un gato hachero), que usa la barca de Tormund para pasar el aceite al faro, llegará con la niebla.
 
 **Pregunta:** Tenéis el fuego y sabéis que el trovador viene. ¿Qué hacéis?
 
@@ -1037,12 +1037,12 @@ Llegan desde: `almacen-combate`, `sushi-probado`, `sushi`
 Llegan desde: `almacen-combate`, `almacen-registro`, `sushi-probado`, `sushi`
 
 **Narración** (leer en voz alta):
-> Cargáis el brasero del diablillo hasta la barca y metéis unas brasas en el farol de proa. Prende una llama roja, quieta, que la niebla no consigue apagar. Entonces la niebla se espesa de golpe, y por la pasarela ancha llegan unas notas de laúd. Un sátiro avanza sobre las tablas con un lobo espinoso a su lado, como un perro. Lleva al cuello un amuleto de hueso. Se detiene al veros en su barca y sonríe con dientes afilados: canta que cada noche cruza la niebla con ese aceite para el señor de la calavera, que allá arriba, en el faro, el viejo pescador ya empuja la rueda de la llama, que su señor le prometió una corona de escarcha, y que esa barca y ese fuego son suyos.
+> Cargáis el brasero del diablillo hasta la barca y metéis unas brasas en el farol de proa. Prende una llama roja, quieta, que la niebla no consigue apagar. Entonces la niebla se espesa de golpe, y por la pasarela ancha llegan unas notas de laúd. Un sátiro avanza sobre las tablas escoltado por un gato guerrero con un hacha en cada mano. Lleva al cuello un amuleto de hueso. Se detiene al veros en su barca y sonríe con dientes afilados: canta que cada noche cruza la niebla con ese aceite para el señor de la calavera, que allá arriba, en el faro, el viejo pescador ya empuja la rueda de la llama, que su señor le prometió una corona de escarcha, y que esa barca y ese fuego son suyos.
 
-**Combate:** Sátiro Trovador + Lobo Espinoso. Su música azuza al lobo; callar al sátiro primero corta sus efectos. Si el lobo vuelca el farol, hay que volver a encenderlo con el brasero. *Despliegue:* Sátiro y lobo llegando por la pasarela ancha del oeste; los héroes junto a la barca, con el agua a la espalda.
+**Combate:** Sátiro Trovador + Gato Hachero. Su música azuza al gato; callar al sátiro primero corta sus efectos. Si el gato vuelca el farol, hay que volver a encenderlo con el brasero. *Despliegue:* Sátiro y gato llegando por la pasarela ancha del oeste; los héroes junto a la barca, con el agua a la espalda.
 
 **Tras el combate:**
-> Cuando el último acorde se apaga, el sátiro cae de rodillas sobre las tablas y el lobo huye aullando hacia las rocas. Al cuello del trovador cuelga un amuleto de hueso tallado con la forma de un faro y una llama azul; está helado y late débilmente, como un corazón. Os lo guardáis. A vuestra espalda, el farol de proa sigue ardiendo rojo entre la niebla: con esa luz, la barca de Tormund puede cruzar hasta el faro.
+> Cuando el último acorde se apaga, el sátiro cae de rodillas sobre las tablas y el gato huye bufando hacia las rocas. Al cuello del trovador cuelga un amuleto de hueso tallado con la forma de un faro y una llama azul; está helado y late débilmente, como un corazón. Os lo guardáis. A vuestra espalda, el farol de proa sigue ardiendo rojo entre la niebla: con esa luz, la barca de Tormund puede cruzar hasta el faro.
 
 **Pregunta:** El farol de la barca arde en la niebla. ¿Qué hacéis?
 
@@ -1060,12 +1060,12 @@ Llegan desde: `almacen-combate`, `almacen-registro`, `sushi-probado`, `sushi`
 Llegan desde: `almacen-combate`, `almacen-registro`, `sushi-probado`, `sushi`
 
 **Narración** (leer en voz alta):
-> Tapáis el brasero con un caldero volcado para que su resplandor no os delate, os escondéis entre las cajas y los toneles y esperáis con las armas en la mano. La niebla entra por las rendijas como leche derramada. Entonces llegan unas notas de laúd, cada vez más cerca, y unos cascos sobre el escalón de la entrada. Un sátiro con un amuleto de hueso al cuello asoma por la puerta principal, con un lobo espinoso pegado a las piernas, canturreando sobre un señor con cara de calavera que le prometió una corona de escarcha, y sobre un viejo pescador que allá en el faro empuja una rueda sin descanso. No mira a los lados: viene a por su aceite, para cargarlo en la barca del viejo como cada noche.
+> Tapáis el brasero con un caldero volcado para que su resplandor no os delate, os escondéis entre las cajas y los toneles y esperáis con las armas en la mano. La niebla entra por las rendijas como leche derramada. Entonces llegan unas notas de laúd, cada vez más cerca, y unos cascos sobre el escalón de la entrada. Un sátiro con un amuleto de hueso al cuello asoma por la puerta principal, escoltado por un gato guerrero con un hacha en cada mano, canturreando sobre un señor con cara de calavera que le prometió una corona de escarcha, y sobre un viejo pescador que allá en el faro empuja una rueda sin descanso. No mira a los lados: viene a por su aceite, para cargarlo en la barca del viejo como cada noche.
 
-**Combate:** Sátiro Trovador + Lobo Espinoso. Su música azuza al lobo; callar al sátiro primero corta sus efectos. *Despliegue:* Sátiro y lobo en la puerta principal, en la pared sur del almacén; los héroes, escondidos entre las cajas, atacan primero.
+**Combate:** Sátiro Trovador + Gato Hachero. Su música azuza al gato; callar al sátiro primero corta sus efectos. *Despliegue:* Sátiro y gato en la puerta principal, en la pared sur del almacén; los héroes, escondidos entre las cajas, atacan primero.
 
 **Tras el combate:**
-> El sátiro cae sobre sus propios toneles y el laúd rueda por el suelo. El lobo huye aullando hacia la playa. Al cuello del trovador cuelga un amuleto de hueso tallado con la forma de un faro y una llama azul; está helado y late débilmente, como un corazón. Os lo guardáis. Bajo el caldero, el brasero del diablillo sigue ardiendo, esperando.
+> El sátiro cae sobre sus propios toneles y el laúd rueda por el suelo. El gato huye bufando hacia la playa. Al cuello del trovador cuelga un amuleto de hueso tallado con la forma de un faro y una llama azul; está helado y late débilmente, como un corazón. Os lo guardáis. Bajo el caldero, el brasero del diablillo sigue ardiendo, esperando.
 
 **Pregunta:** El trovador ha caído. ¿Qué hacéis?
 
@@ -1146,7 +1146,7 @@ Llegan desde: `aceite`, `almacen-registro-despues`, `barca-deshielo`, `barca-lib
 **Narración** (leer en voz alta):
 > Antes de iros, aseguráis la barca de Tormund con doble nudo, con el farol de proa ardiendo rojo entre la niebla, y os quedáis un momento mirando al norte. Sobre el acantilado del cabo, una luz azulada parpadea entre la niebla, donde debería arder fuego amarillo. El amuleto del sátiro tiembla en la bolsa cada vez que la luz late. Allí, como cantaba el trovador, tienen a Tormund. Volvéis a la taberna a calentaros los huesos y comprar lo necesario, porque mañana remaréis hacia el faro.
 
-**Fin del capítulo** (la carta añade la vuelta a la taberna: monedas de eventos, cofres, compras).
+**Fin del capítulo** (la carta añade la vuelta a la taberna: resumen del botín y compras; en la taberna no se dan monedas).
 
 ### `almacen-puerta-esperados` — Os están esperando
 

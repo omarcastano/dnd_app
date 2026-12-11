@@ -4,11 +4,12 @@ import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
 import { initAmbiente } from '../tienda/js/nucleo/ambiente.js';
 import { initNavegacion } from '../tienda/js/nucleo/navegacion.js?v=6';
 import { initTienda } from '../tienda/js/secciones/tienda.js';
-import { initHeroes } from '../tienda/js/secciones/heroes.js?v=8';
+import { initHeroes } from '../tienda/js/secciones/heroes.js?v=9';
 import { initTablas } from '../tienda/js/secciones/tablas.js';
 import { conectarSala, guardado } from '../tienda/js/nucleo/sala.js?v=2';
 import { conectarPartida } from '../personajes/app/partida.js';
 import { esc } from '../personajes/app/util.js';
+import { MALDICION, HASTA, sumaMaldicion, describirMaldicion } from '../personajes/app/maldiciones.js';
 import { initLightsOut } from '../tienda/js/puzzles/lightsout.js?v=4';
 import { initCipher } from '../tienda/js/puzzles/cifrado.js?v=6';
 import { initHitori } from '../tienda/js/puzzles/hitori.js?v=3';
@@ -87,17 +88,41 @@ function historia() {
     ${v.fin ? '<p class="jug-enigma">🏁 Fin del capítulo</p>' : ''}`);
 }
 
+// ---------- Maldiciones (las pone el máster) ----------
+const sellos = (h) => Object.entries(MALDICION).map(([tipo, m]) => { const n = sumaMaldicion(h, tipo); return n ? `<span class="jug-sello jug-sello-${tipo}">${m.icono} ${esc(m.texto(n))}</span>` : ''; }).join('');
+// Cada maldición nueva del propio héroe se anuncia una vez (también tras recargar: se recuerdan las ya vistas)
+const VISTAS = 'taberna:sala:maldiciones-vistas';
+let conocidas = null;
+function revisarMaldiciones() {
+  const h = mio();
+  if (!h) return;
+  const ahora = h.maldiciones ?? [];
+  const enSesion = conocidas !== null; // lo levantado mientras no se miraba no se anuncia
+  if (!conocidas) { try { conocidas = new Set(JSON.parse(guardado.leer(VISTAS) ?? '[]')); } catch { conocidas = new Set(); } }
+  const nuevas = ahora.filter((x) => !conocidas.has(x.id));
+  const levantadas = [...conocidas].filter((id) => !ahora.some((x) => x.id === id));
+  if (nuevas.length) {
+    $('jug-maldicion-lista').innerHTML = nuevas.map((x) => `<li class="jug-sello-${esc(x.tipo)}"><span>${MALDICION[x.tipo]?.icono ?? '☠'}</span><div><b>${esc(MALDICION[x.tipo]?.texto(x.puntos) ?? '')}</b><small>${esc(HASTA[x.hasta] ?? '')}${x.motivo ? ` · ${esc(x.motivo)}` : ''}</small></div></li>`).join('');
+    $('jug-maldicion-vida').textContent = `Tu vida máxima ahora es ${h.max}.`;
+    $('jug-maldicion-vida').hidden = !nuevas.some((x) => x.tipo === 'vida');
+    document.querySelectorAll('dialog[open]:not(#jug-maldicion)').forEach((d) => d.close());
+    if (!$('jug-maldicion').open) $('jug-maldicion').showModal();
+  } else if (levantadas.length && enSesion) avisar('✨ Se levantó una maldición');
+  conocidas = new Set(ahora.map((x) => x.id));
+  guardado.escribir(VISTAS, JSON.stringify([...conocidas]));
+}
+
 function grupo() {
   const hs = estado?.heroes ?? [];
   poner('jug-grupo', `<div class="tab-subtitle"><h2><i class="fa-solid fa-user-group"></i> ${esc(estado?.nombreGrupo ?? 'El grupo')}</h2></div>${hs.length ? `<ul class="jug-bestias">${hs.map((h) => `<li${h.vida === 0 ? ' class="jug-caida"' : ''}><img src="${url(h.imagen)}" alt="">
-    <div><b>${esc(h.nombre)}${h.mio ? ' (tú)' : ''}</b><small><i class="jug-punto${h.conectado ? ' jug-si' : ''}"></i> ${esc(h.jugador)} · ${esc(h.claseNombre)} nivel ${h.nivel}<br>${esc(h.poderNombre)} · ${esc(h.donNombre)}</small>${barra(h.vida, h.max)}</div></li>`).join('')}</ul>` : '<p class="jug-espera">Aún no se ha unido nadie.</p>'}
+    <div><b>${esc(h.nombre)}${h.mio ? ' (tú)' : ''}</b><small><i class="jug-punto${h.conectado ? ' jug-si' : ''}"></i> ${esc(h.jugador)} · ${esc(h.claseNombre)} nivel ${h.nivel}<br>${esc(h.poderNombre)} · ${esc(h.donNombre)}</small>${barra(h.vida, h.max)}${h.maldiciones?.length ? `<span class="jug-sellos" title="${esc(h.maldiciones.map(describirMaldicion).join(' · '))}">${sellos(h)}</span>` : ''}</div></li>`).join('')}</ul>` : '<p class="jug-espera">Aún no se ha unido nadie.</p>'}
     ${estado ? `<button type="button" class="jug-salir" data-salir${conectada ? '' : ' disabled'}>${pidiendoSalir ? '¿Seguro? Se libera tu héroe. Toca otra vez' : '<i class="fa-solid fa-right-from-bracket"></i> Salir de la partida'}</button>` : ''}`);
 }
 
 function pintar() {
   const h = mio();
   const b = $('jug-estado');
-  b.innerHTML = `<i class="jug-punto${conectada ? ' jug-si' : ''}"></i> ${fuera ? 'Fuera del grupo' : !conectada ? 'Reconectando…' : h ? `${esc(h.nombre.split(' ')[0])} <span>♥ ${h.vida}/${h.max}</span>` : 'En vivo · elige héroe'}`;
+  b.innerHTML = `<i class="jug-punto${conectada ? ' jug-si' : ''}"></i> ${fuera ? 'Fuera del grupo' : !conectada ? 'Reconectando…' : h ? `${esc(h.nombre.split(' ')[0])} <span>♥ ${h.vida}/${h.max}${h.maldiciones?.length ? ' ☠' : ''}</span>` : 'En vivo · elige héroe'}`;
   taberna();
   gente();
   historia();
@@ -166,6 +191,7 @@ async function iniciar() {
       if (espera && h && ['clase', 'personaje', 'poder', 'don'].every((k) => h[k] === espera.datos[k])) resolver(true);
       pintar();
       sincronizar();
+      revisarMaldiciones();
       enigmas.revisar(m.vista?.enigma);
       if (primera) { primera = false; if (!h) irA('heroes'); }
     },

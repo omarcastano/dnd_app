@@ -1,7 +1,13 @@
-// Panel «Mesa» del máster: grupos (cada uno con su enlace, héroes y avance), quién está dentro y qué hacer con cada uno.
-// La vida de los héroes solo se mira.
+// Panel «Mesa» del máster. Arriba, los grupos (uno por mesa, cada uno con su enlace); debajo, tres secciones:
+// · Héroes: una ficha por héroe (vida, maldiciones). Al tocarla se despliega para maldecir, levantar maldiciones,
+//   quitar el héroe o expulsar a quien lo lleva. La vida solo se mira: la cambia cada jugador.
+// · Gente: quién está dentro sin héroe y los expulsados.
+// · Grupo: nombre, enlace, entrada, vaciar y borrar.
 import { esc } from '../../../personajes/app/util.js';
+import { MALDICION, HASTA, sumaMaldicion } from '../../../personajes/app/maldiciones.js';
 import { salaDisponible, suscribirSala, entrarComoMaster, salirDeMaster, ordenMaster, verGrupo, capituloEnMesa, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
+
+const suma = sumaMaldicion;
 
 export function initSala() {
   if (!salaDisponible()) return;
@@ -13,7 +19,9 @@ export function initSala() {
   panel.setAttribute('aria-label', 'Mesa en vivo');
   document.body.append(boton, panel);
 
-  let estado, confirmar = null, copiado = false;
+  let estado, confirmar = null, copiado = false, seccion = 'heroes', abierto = null, creando = false;
+  // Lo que se está preparando para maldecir: sobrevive a las actualizaciones que llegan a cada rato
+  const nueva = { tipo: 'vida', puntos: 1, hasta: 'siempre' };
   const enlace = () => {
     const u = new URL('../../../jugadores', import.meta.url);
     if (estado.grupo !== PRINCIPAL) u.searchParams.set('g', estado.grupo);
@@ -22,33 +30,78 @@ export function initSala() {
   const actual = () => estado.grupos.find((g) => g.id === estado.grupo);
   const peligro = (id, texto) => `<button type="button" class="sala-peligro" data-sala="${id}">${confirmar === id ? '¿Seguro? Toca otra vez' : texto}</button>`;
   const punto = (si) => `<i class="sala-punto${si ? ' sala-si' : ''}"></i>`;
-  const heroe = (h) => `<li class="sala-heroe">
-    <img src="${new URL(`../../../${h.imagen}`, import.meta.url).href}" alt="">
-    <div><b>${esc(h.nombre)}</b><small>${punto(h.conectado)} ${esc(h.jugador)} · ${esc(h.claseNombre)} nivel ${h.nivel}<br>${esc(h.poderNombre)} · ${esc(h.donNombre)}</small>
-      <span class="sala-barra"><i style="width:${(100 * h.vida) / h.max}%"></i><em>${h.vida} / ${h.max}</em></span></div>
-    <div class="sala-acciones">${peligro(`liberar:${h.id}`, 'Quitar héroe')}${h.pid ? peligro(`expulsar:${h.pid}`, 'Expulsar') : ''}</div></li>`;
+  const elegido = (activo) => `aria-pressed="${activo}"`;
+
+  // ---------- Héroes ----------
+  const sellos = (h) => Object.entries(MALDICION).map(([tipo, m]) => {
+    const n = suma(h, tipo);
+    return n ? `<span class="sala-sello sala-sello-${tipo}">${m.icono} −${n} ${m.nombre.toLowerCase()}</span>` : '';
+  }).join('');
+  const maldicion = (h, x) => `<li class="sala-maldicion sala-maldicion-${x.tipo}">
+    <span>${MALDICION[x.tipo].icono}</span>
+    <div><b>${MALDICION[x.tipo].texto(x.puntos)}</b><small>${HASTA[x.hasta]}${x.motivo ? ` · ${esc(x.motivo)}` : ''}</small></div>
+    <button type="button" data-sala="levantar:${h.id}:${x.id}">Levantar</button></li>`;
+  const formaMaldicion = (h) => `<div class="sala-maldecir">
+    <h4>Nueva maldición</h4>
+    <div class="sala-opciones" role="group" aria-label="Tipo">${Object.entries(MALDICION).map(([tipo, m]) => `<button type="button" data-sala="tipo:${tipo}" ${elegido(nueva.tipo === tipo)}>${m.icono} ${m.nombre}</button>`).join('')}</div>
+    <div class="sala-puntos" role="group" aria-label="Puntos">
+      <button type="button" data-sala="puntos:-1" aria-label="Menos" ${nueva.puntos <= 1 ? 'disabled' : ''}>−</button>
+      <b>${nueva.puntos}</b>
+      <button type="button" data-sala="puntos:1" aria-label="Más" ${nueva.puntos >= 10 ? 'disabled' : ''}>+</button>
+      <span>${MALDICION[nueva.tipo].texto(nueva.puntos)}</span>
+    </div>
+    <div class="sala-opciones" role="group" aria-label="Duración">${Object.entries(HASTA).map(([k, t]) => `<button type="button" data-sala="hasta:${k}" ${elegido(nueva.hasta === k)}>${t[0].toUpperCase()}${t.slice(1)}</button>`).join('')}</div>
+    <input name="motivo" maxlength="60" placeholder="Motivo (opcional): moneda negra, espada maldita…" aria-label="Motivo">
+    <button type="button" class="sala-maldecir-boton" data-sala="maldecir:${h.id}" data-puntos="${nueva.puntos}">☠ Maldecir a ${esc(h.nombre.split(' ')[0])}</button>
+  </div>`;
+  const heroe = (h) => {
+    const abierta = abierto === h.id;
+    const atacar = suma(h, 'ataque');
+    return `<li class="sala-heroe${abierta ? ' sala-abierta' : ''}${h.vida === 0 ? ' sala-caido' : ''}">
+      <button type="button" class="sala-ficha" data-sala="abrir:${h.id}" aria-expanded="${abierta}">
+        <img src="${new URL(`../../../${h.imagen}`, import.meta.url).href}" alt="">
+        <span class="sala-datos"><b>${esc(h.nombre)}</b><small>${punto(h.conectado)} ${esc(h.jugador)} · ${esc(h.claseNombre)} nivel ${h.nivel}</small>
+          <span class="sala-barra"><i style="width:${(100 * h.vida) / h.max}%"></i><em>${h.vida} / ${h.max}${suma(h, 'vida') ? ` <s>${h.nivel === 2 ? h.max2 : h.max1}</s>` : ''}</em></span>
+          <span class="sala-sellos">${sellos(h)}</span></span>
+        <i class="sala-flecha" aria-hidden="true">▾</i>
+      </button>
+      ${abierta ? `<div class="sala-detalle">
+        <p class="sala-ayuda">${esc(h.poderNombre)} · ${esc(h.donNombre)}${atacar ? ` · cada ataque hace ${atacar} menos de daño` : ''}</p>
+        ${h.maldiciones?.length ? `<ul class="sala-maldiciones">${h.maldiciones.map((x) => maldicion(h, x)).join('')}</ul>` : '<p class="sala-ayuda">Sin maldiciones.</p>'}
+        ${formaMaldicion(h)}
+        <div class="sala-zona">${peligro(`liberar:${h.id}`, 'Quitar héroe')}${h.pid ? peligro(`expulsar:${h.pid}`, 'Expulsar al jugador') : ''}</div>
+      </div>` : ''}
+    </li>`;
+  };
+  const vistaHeroes = () => `
+    <button type="button" class="sala-iniciar" data-sala="iniciar">${capituloEnMesa() ? '▶ Ir a la historia en curso' : '▶ Iniciar la historia'}</button>
+    ${estado.heroes.length ? `<p class="sala-ayuda">Toca un héroe para maldecirlo o gestionarlo.</p><ul class="sala-heroes">${estado.heroes.map(heroe).join('')}</ul>` : '<p class="sala-ayuda">Todavía nadie tiene héroe. Comparte el enlace del grupo.</p>'}`;
+
+  // ---------- Gente ----------
   const persona = (p, extra) => `<li class="sala-persona"><span>${punto(p.conectado)} ${esc(p.nombre || 'Sin nombre')}</span>${extra}</li>`;
   const lista = (titulo, filas) => (filas.length ? `<h3>${titulo}</h3><ul class="sala-heroes">${filas.join('')}</ul>` : '');
+  const mirando = () => estado.personas.filter((p) => !p.expulsado && !p.conHeroe && p.conectado);
+  const fuera = () => estado.personas.filter((p) => p.expulsado);
+  const vistaGente = () => (lista('Dentro sin héroe', mirando().map((p) => persona(p, peligro(`expulsar:${p.pid}`, 'Expulsar'))))
+    + lista('Expulsados', fuera().map((p) => persona(p, `<button type="button" data-sala="readmitir:${p.pid}">Readmitir</button>`))))
+    || '<p class="sala-ayuda">Nadie más: todos los que entraron tienen héroe.</p>';
+
+  // ---------- Grupo ----------
+  const vistaGrupo = (g) => `
+    <form class="sala-linea" data-forma="renombrar"><input name="nombre" maxlength="24" value="${esc(g.nombre)}" data-grupo="${g.id}" aria-label="Nombre de este grupo" required><button type="submit">Renombrar</button></form>
+    <div class="sala-enlace"><span>${esc(enlace())}</span><button type="button" data-sala="compartir">${copiado ? '¡Copiado!' : 'Compartir enlace'}</button></div>
+    <button type="button" class="sala-entrada" data-sala="entrada" aria-pressed="${estado.cerrado}">${estado.cerrado ? '🔒 Entrada cerrada (tocar para abrir)' : '🔓 Entrada abierta (tocar para cerrar)'}</button>
+    <p class="sala-ayuda">${capituloEnMesa() ? 'Este grupo ya está en partida: ve lo que vas eligiendo.' : 'Elige campaña y capítulo y toca «Iniciar partida».'}</p>
+    <div class="sala-zona">${peligro('nueva', 'Vaciar grupo')}${g.id !== PRINCIPAL ? peligro('borrar', 'Borrar grupo') : ''}</div>`;
 
   const cuerpo = () => {
     const g = actual();
-    const mirando = estado.personas.filter((p) => !p.expulsado && !p.conHeroe && p.conectado);
-    const fuera = estado.personas.filter((p) => p.expulsado);
-    return `<p class="sala-estado">${estado.conectada ? 'Conectado' : 'Reconectando…'}</p>
-      <div class="sala-grupos" role="group" aria-label="Grupos">${estado.grupos.map((x) => `<button type="button" data-sala="ver:${x.id}" aria-pressed="${x.id === estado.grupo}">${esc(x.nombre)} <small>${x.heroes} 🛡 · ${x.conectados} en línea</small></button>`).join('')}</div>
-      <form class="sala-linea" data-forma="crear"><input name="nuevo" maxlength="24" placeholder="Nombre del grupo nuevo" aria-label="Nombre del grupo nuevo" required><button type="submit">Crear grupo</button></form>
-      ${g ? `<section class="sala-grupo">
-        <form class="sala-linea" data-forma="renombrar"><input name="nombre" maxlength="24" value="${esc(g.nombre)}" data-grupo="${g.id}" aria-label="Nombre de este grupo" required><button type="submit">Renombrar</button></form>
-        <div class="sala-enlace"><span>${esc(enlace())}</span><button type="button" data-sala="compartir">${copiado ? '¡Copiado!' : 'Compartir enlace'}</button></div>
-        <button type="button" class="sala-entrada" data-sala="entrada" aria-pressed="${estado.cerrado}">${estado.cerrado ? '🔒 Entrada cerrada (tocar para abrir)' : '🔓 Entrada abierta (tocar para cerrar)'}</button>
-        <button type="button" class="sala-iniciar" data-sala="iniciar">${capituloEnMesa() ? '▶ Ir a la historia en curso' : '▶ Iniciar la historia'}</button>
-        <p class="sala-ayuda">${capituloEnMesa() ? 'Este grupo ya está en partida: ve lo que vas eligiendo.' : 'Elige campaña y capítulo y toca «Iniciar partida».'}</p>
-        ${lista(`Héroes (${estado.heroes.length})`, estado.heroes.map(heroe)) || '<p class="sala-ayuda">Todavía nadie tiene héroe.</p>'}
-        ${lista('Dentro sin héroe', mirando.map((p) => persona(p, peligro(`expulsar:${p.pid}`, 'Expulsar'))))}
-        ${lista('Expulsados', fuera.map((p) => persona(p, `<button type="button" data-sala="readmitir:${p.pid}">Readmitir</button>`)))}
-        <div class="sala-zona">${peligro('nueva', 'Vaciar grupo')}${g.id !== PRINCIPAL ? peligro('borrar', 'Borrar grupo') : ''}</div>
-      </section>` : ''}
-      <footer class="sala-pie"><span></span><button type="button" data-sala="salir">Salir de máster</button></footer>`;
+    const secciones = { heroes: `🛡 Héroes (${estado.heroes.length})`, gente: `👥 Gente (${mirando().length + fuera().length})`, grupo: '⚙ Grupo' };
+    return `<div class="sala-grupos" role="group" aria-label="Grupos">${estado.grupos.map((x) => `<button type="button" data-sala="ver:${x.id}" ${elegido(x.id === estado.grupo)}>${esc(x.nombre)} <small>${x.heroes} 🛡 · ${x.conectados} en línea</small></button>`).join('')}
+        <button type="button" class="sala-mas" data-sala="crear" ${elegido(creando)} aria-label="Crear grupo">＋</button></div>
+      ${creando ? '<form class="sala-linea" data-forma="crear"><input name="nuevo" maxlength="24" placeholder="Nombre del grupo nuevo" aria-label="Nombre del grupo nuevo" required><button type="submit">Crear</button></form>' : ''}
+      ${g ? `<nav class="sala-secciones" role="tablist">${Object.entries(secciones).map(([k, t]) => `<button type="button" role="tab" data-sala="seccion:${k}" aria-selected="${seccion === k}">${t}</button>`).join('')}</nav>
+      <section class="sala-grupo">${seccion === 'gente' ? vistaGente() : seccion === 'grupo' ? vistaGrupo(g) : vistaHeroes()}</section>` : ''}`;
   };
 
   const pintar = () => {
@@ -56,17 +109,20 @@ export function initSala() {
     if (!panel.open) return;
     // El estado llega a cada rato: se conserva lo que se esté escribiendo, el foco y el desplazamiento
     const campos = [...panel.querySelectorAll('input')].map((i) => ({ nombre: i.name, grupo: i.dataset.grupo, valor: i.value, tocado: i.value !== i.defaultValue, foco: i === document.activeElement }));
-    const alto = panel.scrollTop;
-    panel.innerHTML = `<header class="sala-cabecera"><h2>Mesa en vivo</h2><button type="button" data-sala="cerrar" aria-label="Cerrar">✕</button></header>
+    const cuerpoEl = panel.querySelector('.sala-cuerpo');
+    const alto = cuerpoEl?.scrollTop ?? 0;
+    panel.innerHTML = `<header class="sala-cabecera"><h2>Mesa en vivo</h2>${estado.clave ? `<span class="sala-estado">${punto(estado.conectada)} ${estado.conectada ? 'Conectado' : 'Reconectando…'}</span>` : ''}<button type="button" data-sala="cerrar" aria-label="Cerrar">✕</button></header>
       ${estado.error ? `<p class="sala-error">${esc(estado.error)}</p>` : ''}
-      ${estado.clave ? cuerpo() : '<form class="sala-forma" data-forma="clave"><label>Clave de máster<input name="clave" type="password" autocomplete="current-password" required></label><button type="submit">Entrar como máster</button></form>'}`;
+      <div class="sala-cuerpo">${estado.clave ? cuerpo() : '<form class="sala-forma" data-forma="clave"><label>Clave de máster<input name="clave" type="password" autocomplete="current-password" required></label><button type="submit">Entrar como máster</button></form>'}</div>
+      ${estado.clave ? '<footer class="sala-pie"><button type="button" data-sala="salir">Salir de máster</button></footer>' : ''}`;
     for (const c of campos) {
       const i = panel.querySelector(`input[name="${c.nombre}"]`);
       if (!i || i.dataset.grupo !== c.grupo) continue;
       if (c.tocado) i.value = c.valor;
       if (c.foco) i.focus();
     }
-    panel.scrollTop = alto;
+    const nuevo = panel.querySelector('.sala-cuerpo');
+    if (nuevo) nuevo.scrollTop = alto;
   };
 
   boton.addEventListener('click', () => { confirmar = null; copiado = false; panel.showModal(); pintar(); });
@@ -78,14 +134,17 @@ export function initSala() {
     document.activeElement?.blur();
     e.target.reset();
     if (forma === 'clave') entrarComoMaster(texto);
-    else ordenMaster({ t: forma, nombre: texto });
+    else {
+      if (forma === 'crear') { creando = false; seccion = 'heroes'; abierto = null; }
+      ordenMaster({ t: forma, nombre: texto });
+    }
   });
   panel.addEventListener('click', async (e) => {
     if (e.target === panel) return panel.close();
     const b = e.target.closest('[data-sala]');
     if (!b) return;
     const accion = b.dataset.sala;
-    const [que, id] = accion.split(':');
+    const [que, id, otro] = accion.split(':');
     if (que === 'cerrar') return panel.close();
     if (que === 'salir') return salirDeMaster();
     if (que === 'iniciar') {
@@ -95,9 +154,26 @@ export function initSala() {
       setTimeout(() => (document.querySelector('#tab-mapas [data-av-mesa]') ?? document.querySelector('#tab-mapas'))?.scrollIntoView({ block: 'center' }), 60);
       return;
     }
-    if (que === 'ver') { confirmar = null; copiado = false; return verGrupo(id); }
+    // Navegación del panel: no toca la sala
+    if (que === 'seccion') { seccion = id; confirmar = null; return pintar(); }
+    if (que === 'crear') { creando = !creando; pintar(); panel.querySelector('input[name="nuevo"]')?.focus(); return; }
+    if (que === 'abrir') { abierto = abierto === id ? null : id; confirmar = null; return pintar(); }
+    if (que === 'tipo') { nueva.tipo = id; return pintar(); }
+    if (que === 'hasta') { nueva.hasta = id; return pintar(); }
+    if (que === 'puntos') { nueva.puntos = Math.min(10, Math.max(1, nueva.puntos + Number(id))); return pintar(); }
+    if (que === 'ver') { confirmar = null; copiado = false; abierto = null; return verGrupo(id); }
     if (que === 'entrada') return ordenMaster({ t: 'entrada', cerrado: !estado.cerrado });
     if (que === 'readmitir') return ordenMaster({ t: 'readmitir', pid: id });
+    if (que === 'levantar') return ordenMaster({ t: 'levantar', id, mid: otro });
+    if (que === 'maldecir') {
+      // El campo se vacía antes de enviar: la orden repinta el panel y lo escrito se conservaría
+      const motivo = panel.querySelector('input[name="motivo"]');
+      const texto = motivo?.value.trim() ?? '';
+      if (motivo) motivo.value = '';
+      nueva.puntos = 1;
+      ordenMaster({ t: 'maldecir', id, ...nueva, puntos: Number(b.dataset.puntos), motivo: texto });
+      return pintar();
+    }
     if (que === 'compartir') {
       try {
         if (navigator.share) await navigator.share({ title: `La Taberna · ${actual()?.nombre ?? ''}`, url: enlace() });
@@ -109,7 +185,7 @@ export function initSala() {
     if (confirmar !== accion) { confirmar = accion; return pintar(); }
     confirmar = null;
     if (que === 'expulsar') ordenMaster({ t: 'expulsar', pid: id });
-    else if (que === 'liberar') ordenMaster({ t: 'liberar', id });
+    else if (que === 'liberar') { ordenMaster({ t: 'liberar', id }); abierto = null; }
     else ordenMaster({ t: que });
     pintar();
   });

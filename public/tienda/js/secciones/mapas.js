@@ -19,7 +19,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=97';
+const V = '?v=101';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -158,9 +158,24 @@ const ICONO_PUNTO = { combate: '⚔️', antefinal: '👑', enigma: '🧩', mone
 const iconoPunto = (p) => p.emoji ?? ICONO_PUNTO[p.tipo] ?? '📍';
 const puntosDe = (e, hechos) => [...(e.puntos ?? []), ...Object.entries(e.eventos ?? {}).map(([id, v]) => ({ x: v.x, y: v.y, emoji: v.emoji, tipo: 'evento', texto: v.titulo, resumen: v.resumen, hecho: hechos?.has(id) }))];
 const puntosHtml = (e, hechos) => puntosDe(e, hechos).filter(enEl).map((p) => `<span class="plano-punto punto-${esc(p.tipo)}${p.hecho ? ' punto-hecho' : ''}" style="${pos(p)}" title="${esc(p.texto ?? '')}${p.hecho ? ' · ya hecho' : ''}">${iconoPunto(p)}</span>`).join('');
+// Nivel de cada bestia por su nombre (se rellena al cargar el Bestiario)
+let nivelPorNombre = {};
+let idPorNombre = {};
+// Enemigos de un combate, agrupados por nombre: cuántos hay, cuáles son y de qué nivel
+const enemigosHtml = (nombres) => Object.entries(nombres.reduce((total, n) => ({ ...total, [n]: (total[n] ?? 0) + 1 }), {})).map(([n, cuantos]) => {
+  const nivel = nivelPorNombre[n];
+  const id = idPorNombre[n];
+  const ficha = `${cuantos} × <span class="mapas-enemigo-nombre">${esc(n)}</span>${nivel ? ` <span class="nivel nivel-${nivel}">Nivel ${nivel}</span>` : ''}`;
+  return id ? `<button type="button" class="mapas-enemigo" data-ver-bestia="${esc(id)}" title="Ver ${esc(n)} en el Bestiario">${ficha}</button>` : ficha;
+}).join(' + ');
+// Un punto de combate (`escena`) toma sus enemigos de esa escena; de su `texto` solo se usa el sitio
+const textoPunto = (e, p) => {
+  const enemigos = e.escenas?.[p.escena]?.combate?.enemigos;
+  return enemigos ? `${esc(p.texto.split(':')[0])}: ${enemigosHtml(enemigos)}` : esc(p.texto ?? 'Cofre oculto');
+};
 const puntosLeyenda = (e, conCofres = true, abiertos, hechos) => {
   const lista = [...puntosDe(e, hechos), ...(conCofres ? e.cofres ?? [] : []).map((c) => ({ ...c, cofre: true, hecho: abiertos?.has(c.id) }))];
-  return lista.length ? `<ul class="puntos-leyenda">${lista.map((p) => `<li${p.hecho ? ' class="leyenda-hecha"' : ''}><span class="punto-mini punto-${esc(p.tipo ?? 'cofre')}${p.cofre ? claseCofre(p, abiertos) : ''}">${p.cofre ? COFRE : iconoPunto(p)}</span> <span>${p.cofre && p.visible !== undefined ? `<b>${p.visible ? '👁️ A la vista' : '⛏️ Oculto'} (nivel ${esc(p.nivel)}):</b> ` : ''}${p.resumen ? `<b>${esc(p.texto)}</b><small class="leyenda-resumen">${esc(p.resumen)}</small>` : esc(p.texto ?? 'Cofre oculto')}</span></li>`).join('')}</ul>` : '';
+  return lista.length ? `<ul class="puntos-leyenda">${lista.map((p) => `<li${p.hecho ? ' class="leyenda-hecha"' : ''}><span class="punto-mini punto-${esc(p.tipo ?? 'cofre')}${p.cofre ? claseCofre(p, abiertos) : ''}">${p.cofre ? COFRE : iconoPunto(p)}</span> <span>${p.cofre && p.visible !== undefined ? `<b>${p.visible ? '👁️ A la vista' : '⛏️ Oculto'} (nivel ${esc(p.nivel)}):</b> ` : ''}${p.resumen ? `<b>${esc(p.texto)}</b><small class="leyenda-resumen">${esc(p.resumen)}</small>` : textoPunto(e, p)}</span></li>`).join('')}</ul>` : '';
 };
 
 // Letra de cada opción en el sitio al que lleva (o donde diga su `x`/`y`); `separarLetras` las aparta si se tapan
@@ -386,6 +401,16 @@ export async function initMapas() {
     <li><i class="fa-solid fa-lock"></i><b>Requisito</b><span>${esc(c.requisito ?? 'Completar las cinco campañas')}</span></li>
     <li><i class="fa-solid fa-dragon"></i><b>Jefe final</b><span><span class="nivel nivel-7">Nivel 7</span></span></li>
     <li><i class="fa-solid fa-khanda"></i><b>Combates</b><span>${c.escenarios[0].pasos.filter((p) => p.combate).length}, el último contra la Hidra</span></li></ul>`;
+  nivelPorNombre = Object.fromEntries(bestiario.enemigos.map((b) => [b.nombre, b.nivel]));
+  idPorNombre = Object.fromEntries(bestiario.enemigos.map((b) => [b.nombre, b.id]));
+  // Tocar un enemigo abre su ficha en el Bestiario (que atiende el aviso «bestiario:abrir»). En document: el plano cuelga de <body>
+  document.addEventListener('click', (ev) => {
+    const boton = ev.target.closest('[data-ver-bestia]');
+    if (!boton) return;
+    boton.closest('dialog')?.close();
+    document.querySelector('[data-tab="bestiario"]')?.click();
+    document.dispatchEvent(new CustomEvent('bestiario:abrir', { detail: boton.dataset.verBestia }));
+  });
   const NIVEL_BESTIA = Object.fromEntries(bestiario.enemigos.map((b) => [b.id, b.nivel]));
   // Capítulo IV con combate «antefinal» (`antefinal: true`): el último gran combate antes de que el villano escape; se le combate en un capítulo posterior
   const antefinalDe = (e) => Object.values(e?.escenas ?? {}).find((s) => s.combate?.antefinal)?.combate;
@@ -398,7 +423,7 @@ export async function initMapas() {
   };
   const ficha = (i, c) => c.escenarios[i].solo_jefe ? fichaSoloJefe(c.escenarios[i]) : `<ul class="capitulo-ficha">
     <li><i class="fa-solid fa-dragon"></i><b>Bestias</b><span><span class="nivel nivel-${i + 1}">Nivel ${i + 1}</span> <span class="nivel nivel-${i + 2}">Nivel ${i + 2}</span></span></li>
-    <li><i class="fa-solid fa-khanda"></i><b>Combates</b><span>4 obligatorios, de 1–2 bestias</span></li>
+    <li><i class="fa-solid fa-khanda"></i><b>Combates</b><span>4 obligatorios, de 2 bestias</span></li>
     <li><i class="fa-solid fa-box-open"></i><b>Cofres</b><span>2 de nivel ${i + 1} + 2 de nivel ${i + 2}, ${c.escenarios[i].eventos ? '2 a la vista y 2 ocultos: solo se abren si dan con ellos en el mapa' : cofresDelMapa(c.escenarios[i]) ? 'marcados en el mapa (los que no abran, al superarlo)' : 'al superar el mapa'}</span></li>
     <li><i class="fa-solid fa-coins"></i><b>Monedas de eventos</b><span>${c.escenarios[i].eventos ? `unas ${MONEDAS_EVENTOS[i]}, solo las que ganen en el mapa (nada se regala)` : `unas ${MONEDAS_EVENTOS[i]}, solo las que ganen en el mapa (nada se regala)`}</span></li>
     ${antefinalDe(c.escenarios[i]) ? fichaAntefinal(antefinalDe(c.escenarios[i])) : ''}
@@ -413,7 +438,7 @@ export async function initMapas() {
       ${lectura(p.narracion, p.audio)}
       ${decision(p.decision, campanas[campana].escenarios[pagina - 1], k)}
       ${p.prueba ? `<p class="paso-dato prueba"><i class="fa-solid fa-dice-d20"></i> ${esc(p.prueba)}</p>` : ''}
-      ${p.combate ? `<p class="paso-dato combate"><i class="fa-solid fa-khanda"></i> <b>${p.combate.enemigos.map(esc).join(' + ')}</b>${p.combate.nota ? ` · ${esc(p.combate.nota)}` : ''}</p>` : ''}
+      ${p.combate ? `<p class="paso-dato combate"><i class="fa-solid fa-khanda"></i> <b>${enemigosHtml(p.combate.enemigos)}</b>${p.combate.nota ? ` · ${esc(p.combate.nota)}` : ''}</p>` : ''}
       ${p.enigma ? `<div class="paso-dato enigma"><i class="fa-solid fa-puzzle-piece"></i> <b>Enigma: ${esc(p.enigma.titulo ?? nombreEnigma(p.enigma.id))}</b> <small>(${esc(nombreEnigma(p.enigma.id) || p.enigma.id)})</small> · ${esc(p.enigma.recompensa ?? p.enigma.motivo)}
         ${botonEnigma(p.enigma.id, `data-enigma-paso="${k}"`)}</div>` : ''}
       ${p.pista ? `<p class="paso-dato pista"><i class="fa-solid fa-key"></i> <b>Pista:</b> ${esc(p.pista)}</p>` : ''}
@@ -791,7 +816,7 @@ export async function initMapas() {
         ${como ? `<p class="aventura-nota aventura-como"><i class="fa-solid fa-route"></i> <b>Cómo empieza:</b> ${esc(como)}</p>` : ''}
         ${nota(s.master)}
         <div class="aventura-combate">
-          <p><i class="fa-solid fa-khanda"></i> <b>${s.combate.enemigos.map(esc).join(' + ')}</b></p>
+          <p><i class="fa-solid fa-khanda"></i> <b>${enemigosHtml(s.combate.enemigos)}</b></p>
           ${s.combate.nota ? `<p>${esc(s.combate.nota)}</p>` : ''}
           ${s.combate.despliegue ? `<p><i class="fa-solid fa-chess-board"></i> <b>Despliegue:</b> ${esc(s.combate.despliegue)}</p>` : ''}
           <p class="aventura-mesa-aviso"><i class="fa-solid fa-arrow-down"></i> Debajo del mapa tenéis las cartas de ${s.combate.enemigos.length > 1 ? 'las bestias' : 'la bestia'}: vida, botín y lo que se puede robar.</p>
@@ -871,7 +896,7 @@ export async function initMapas() {
     <ol>${Object.entries(e.escenas).map(([id, s]) => {
       const { lista } = opcionesEscena(e, s);
       const destinos = s.fin ? 'Fin del capítulo' : s.vuelve ? '↩ Vuelve a la escena de la que salisteis' : s.sigue ? `→ ${e.escenas[s.sigue]?.titulo}` : [...new Set(lista.map((o) => `${o.opcion} → ${e.escenas[o.va_a]?.titulo ?? '¿?'}`))].join(' · ');
-      return `<li><b><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(s)]}"></i> ${s.evento ? `${esc(e.eventos[s.evento].emoji ?? '')} ` : ''}${esc(s.titulo)}</b> <small>(${esc(s.lugar)})</small>${s.combate ? ` — <i>${s.combate.enemigos.map(esc).join(' + ')}</i>` : ''}<br><small>${esc(destinos)}</small></li>`;
+      return `<li><b><i class="fa-solid fa-${ICONO_ESCENA[tiposEscena(s)]}"></i> ${s.evento ? `${esc(e.eventos[s.evento].emoji ?? '')} ` : ''}${esc(s.titulo)}</b> <small>(${esc(s.lugar)})</small>${s.combate ? ` — <i>${enemigosHtml(s.combate.enemigos)}</i>` : ''}<br><small>${esc(destinos)}</small></li>`;
     }).join('')}</ol></details>`;
 
   // Cada momento del libro es su propia visita a la taberna

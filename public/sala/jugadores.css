@@ -84,3 +84,23 @@ body:has(.tab-heroes.active) .version-app { display: none; }
 body:not(:has(#tab-historia.active)) .jug-volver { display: flex; }
 body:has(.tab-heroes.active .heroes:not(.con-clase)) .jug-volver { bottom: calc(56px + env(safe-area-inset-bottom)); }
 body.visor-abierto .jug-volver { display: none; }
+
+/* Maldiciones: sellos en Grupo y aviso al ser maldecido */
+:where(#tab-grupo) {
+  .jug-sellos { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  .jug-sello { padding: 1px 8px; border-radius: 999px; font-size: .8rem; border: 1px solid var(--sangre); color: var(--sangre-claro); background: #8b1a1a33; }
+  .jug-sello-ataque { border-color: #9b6bd6; color: #d6b8ff; background: #5b2a9133; }
+}
+.jug-maldito { border-color: var(--sangre); background: radial-gradient(circle at 50% 0, #5a1410, var(--madera) 70%); }
+.jug-maldito h2 { color: #ff9b8f; }
+.jug-maldito-calavera { text-align: center; font-size: 56px; line-height: 1; animation: jug-maldito-latido 1.2s ease-in-out infinite; }
+.jug-maldito-lista { list-style: none; display: grid; gap: 8px; }
+.jug-maldito-lista li { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 10px; background: #0006; border-left: 3px solid var(--sangre); }
+.jug-maldito-lista li.jug-sello-ataque { border-left-color: #9b6bd6; }
+.jug-maldito-lista li > span { font-size: 26px; }
+.jug-maldito-lista b { display: block; color: #fff; }
+.jug-maldito-lista small { display: block; color: var(--texto-tenue); }
+.jug-maldito-vida { text-align: center; color: var(--oro-claro); }
+.jug-maldito-vida[hidden] { display: none; }
+@keyframes jug-maldito-latido { 50% { transform: scale(1.12); } }
+@media (prefers-reduced-motion: reduce) { .jug-maldito-calavera { animation: none; } }

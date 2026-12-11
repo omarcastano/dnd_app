@@ -698,12 +698,12 @@ Llegan desde: `senda-sur`
 Llegan desde: `amuleto-engendro` (sigue), `engendro-sorpresa` (sigue), `escalera-cruje` (sigue)
 
 **Narración** (leer en voz alta):
-> El engendro se mueve a cuatro patas, encorvado, con la cresta de espinas erizada y la cabeza lisa ladeada, como si escuchara vuestros corazones. Es un perro guardián: nadie sube esa escalera sin pasar por encima de él.
+> El engendro se mueve a cuatro patas, encorvado, con la cresta de espinas erizada y la cabeza lisa ladeada, como si escuchara vuestros corazones. Es un perro guardián: nadie sube esa escalera sin pasar por encima de él. De la grieta junto a la escalera asoma otro igual, que enseña los dientes.
 
-**Combate:** Engendro del Abismo. Abajo, entre las rocas, solo dos héroes pueden alcanzarlo a la vez; si subieron en fila por la escalera, solo puede alcanzar al último de la fila y los demás atacan desde arriba; si pasó uno solo con el amuleto, pelean de uno en uno hasta bajar. *Despliegue:* Engendro al pie de la escalera de madera; los héroes en el camino de piedra (o en la escalera, según cómo empezó).
+**Combate:** Engendro del Abismo + Engendro del Abismo. Abajo, entre las rocas, solo dos héroes pueden alcanzarlos a la vez; si subieron en fila por la escalera, solo pueden alcanzar al último de la fila y los demás atacan desde arriba; si pasó uno solo con el amuleto, pelean de uno en uno hasta bajar. *Despliegue:* Engendro al pie de la escalera de madera; los héroes en el camino de piedra (o en la escalera, según cómo empezó). El segundo engendro sale de la grieta junto a la escalera.
 
 **Tras el combate:**
-> El engendro se retuerce una última vez y queda inmóvil entre las rocas. A su alrededor hay huesos roídos de pescado y de algo más grande, y, algo apartado entre las rocas, medio amuleto de hueso con el cordón roto: su dueño lo perdió por el camino y, sin él, la bestia no lo dejó pasar. La escalera de madera ya está libre, y a su lado se abre la grieta donde dormía la bestia. De arriba baja olor a leña y a guiso; nadie se asoma, porque el mar ha ahogado el ruido de la pelea. La luz azul de la torre late cada vez más deprisa.
+> El segundo cae a los pies de la grieta. El engendro se retuerce una última vez y queda inmóvil entre las rocas. A su alrededor hay huesos roídos de pescado y de algo más grande, y, algo apartado entre las rocas, medio amuleto de hueso con el cordón roto: su dueño lo perdió por el camino y, sin él, la bestia no lo dejó pasar. La escalera de madera ya está libre, y a su lado se abre la grieta donde dormía la bestia. De arriba baja olor a leña y a guiso; nadie se asoma, porque el mar ha ahogado el ruido de la pelea. La luz azul de la torre late cada vez más deprisa.
 
 **Pregunta:** La escalera está libre. ¿Qué hacéis?
 
@@ -1063,12 +1063,12 @@ Llegan desde: `ultimas-escaleras`
 Llegan desde: `parca-camas` (sigue), `parca-carrera` (sigue), `parca-espera` (sigue), `parca-frente` (sigue)
 
 **Narración** (leer en voz alta):
-> La Parca se revuelve y la guadaña silba a ras de suelo. Cada vez que la llama azul late, su túnica se llena de escarcha. Detrás, Tormund tira de sus cadenas y os grita que tengáis cuidado con la hoja. El Hechicero la dejó aquí para que este fuego no se apagara nunca.
+> La Parca se revuelve y la guadaña silba a ras de suelo. Cada vez que la llama azul late, su túnica se llena de escarcha. Detrás, Tormund tira de sus cadenas y os grita que tengáis cuidado con la hoja. El Hechicero la dejó aquí para que este fuego no se apagara nunca. De la llama azul se desprende además una calavera envuelta en fuego, que se pone a girar sobre vuestras cabezas.
 
-**Combate:** La Parca. Se queda entre los héroes y la llama; si alguien intenta liberar a Tormund, va a por él. Si subieron corriendo, la Parca pierde su segundo turno (Tormund la traba). *Despliegue:* De frente o entre las camas: la Parca delante de la rueda. A la carrera: junto a las últimas escaleras (arriba a la izquierda). Si la esperaron: en esas escaleras, de espaldas a los héroes. Tormund sigue encadenado a la rueda.
+**Combate:** La Parca + Calavera Ardiente. Se queda entre los héroes y la llama; si alguien intenta liberar a Tormund, va a por él. Si subieron corriendo, la Parca pierde su segundo turno (Tormund la traba). *Despliegue:* De frente o entre las camas: la Parca delante de la rueda. A la carrera: junto a las últimas escaleras (arriba a la izquierda). Si la esperaron: en esas escaleras, de espaldas a los héroes. Tormund sigue encadenado a la rueda. La Calavera Ardiente flota junto a la llama.
 
 **Tras el combate:**
-> La guadaña cae al suelo con un estruendo de hierro. La túnica se vacía y los huesos de la Parca se deshacen en escarcha. La llave de la calavera con cuernos que llevaba el de la armadura negra abre los grilletes de Tormund, y el viejo os agarra del brazo, temblando: «La llama… hay que apagarla. Guía a la dragona hasta la costa». Alrededor de la gran rueda, sobre el ladrillo, brillan runas azules en cuadrícula que alimentan el fuego. Encima de una caja, junto al muro, hay un mapa pegado por una capa de hielo que no se suelta.
+> La calavera ardiente se estrella contra el ladrillo y se apaga. La guadaña cae al suelo con un estruendo de hierro. La túnica se vacía y los huesos de la Parca se deshacen en escarcha. La llave de la calavera con cuernos que llevaba el de la armadura negra abre los grilletes de Tormund, y el viejo os agarra del brazo, temblando: «La llama… hay que apagarla. Guía a la dragona hasta la costa». Alrededor de la gran rueda, sobre el ladrillo, brillan runas azules en cuadrícula que alimentan el fuego. Encima de una caja, junto al muro, hay un mapa pegado por una capa de hielo que no se suelta.
 
 **Para el máster (tras el combate):** Tormund está libre. Para apagar la llama hay que apagar las runas (enigma). Apagar el fuego a golpes no sirve.
 
@@ -1222,7 +1222,7 @@ Llegan desde: `grabado`, `llama-apagada`, `llama-sangre`, `mirador`
 
 **Para el máster:** Si en el mapa I pidieron prestado a Zorvan, cobra al volver a la taberna: el doble de lo prestado. Si no pagan, los precios suben un 100 % lo que resta de la partida.
 
-**Fin del capítulo** (la carta añade la vuelta a la taberna: monedas de eventos, cofres, compras).
+**Fin del capítulo** (la carta añade la vuelta a la taberna: resumen del botín y compras; en la taberna no se dan monedas).
 
 ### `roca-media-sin-fardo` — La roca alargada
 
