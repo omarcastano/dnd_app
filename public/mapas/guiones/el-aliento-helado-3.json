@@ -155,8 +155,24 @@
       "texto": "Desenterraron el cofre de la pala (nivel 3)",
       "icono": "box-open"
     },
-    "maldito": {
-      "texto": "Un héroe lleva la espada maldita: −2 de vida máxima para siempre",
+    "momia-1": {
+      "texto": "De la bolsa del muerto ya salió 1 dado maldito",
+      "icono": "skull"
+    },
+    "momia-2": {
+      "texto": "De la bolsa del muerto ya salieron 2 dados malditos",
+      "icono": "skull"
+    },
+    "momia-3": {
+      "texto": "De la bolsa del muerto ya salieron 3 dados malditos",
+      "icono": "skull"
+    },
+    "momia-4": {
+      "texto": "De la bolsa del muerto ya salieron 4 dados malditos",
+      "icono": "skull"
+    },
+    "momia-5": {
+      "texto": "De la bolsa del muerto ya salieron 5 o más dados malditos",
       "icono": "skull"
     },
     "monedas-malditas": {
@@ -1917,8 +1933,8 @@
         "mirar": {
           "titulo": "El cuerpo envuelto",
           "lugar": "Rincón del sudeste",
-          "narracion": "Bajáis hacia el sudeste, entre las peñas, hasta un rincón donde el viento no llega. En el suelo hay un cuerpo envuelto de pies a cabeza en sábanas, atado con cuerdas. Sobre la tela, alguien ha escrito con letras oscuras: «Mi acero está maldito. Quien lo empuñe me entregará parte de su vida, y no la recuperará jamás». Bajo las sábanas se marca algo largo y recto.",
-          "master": "Dentro hay una espada corta. Quien la tome pierde 2 de vida máxima para el resto del juego.",
+          "narracion": "Bajáis hacia el sudeste, entre las peñas, hasta un rincón donde el viento no llega. En el suelo hay un cuerpo envuelto de pies a cabeza en sábanas, atado con cuerdas. Sobre la tela, alguien ha escrito con letras oscuras: «Mis dados están malditos. Quien se quede con uno me entregará parte de su vida, y no la recuperará jamás». Sobre el pecho se marcan unos bultos pequeños y duros.",
+          "master": "Dentro hay dados de ataque d4 y de destreza d4, todos malditos. El primero cuesta 2 de vida máxima para siempre y cada uno de los siguientes el doble que el anterior.",
           "audio": "narraciones/el-aliento-helado-3-escena-momia-mirar.mp3",
           "pregunta": "¿Qué hacéis?",
           "opciones": [
@@ -1938,19 +1954,71 @@
           "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
         },
         "abierto": {
-          "titulo": "El acero maldito",
+          "titulo": "Los dados malditos",
           "lugar": "Rincón del sudeste",
-          "narracion": "Cortáis las cuerdas y apartáis la tela. Debajo yace alguien consumido por el frío, que aprieta contra el pecho una espada corta. La hoja está limpia y afilada, sin una mancha de óxido, y despide un vaho helado. Las letras de la sábana parecen ahora más oscuras. La espada es vuestra si alguien se atreve.",
-          "master": "Si alguien la toma: gana una espada corta y pierde 2 de vida máxima para siempre.",
+          "narracion": "Cortáis las cuerdas y apartáis la tela. Debajo yace alguien consumido por el frío, que aprieta contra el pecho una bolsa abierta. Dentro hay un buen puñado de dados de cuatro caras: unos rojos, de ataque, y otros azules, de destreza. Despiden un vaho helado, y las letras de la sábana parecen ahora más oscuras.",
+          "master": "Quien coja un dado elige: d4 de ataque o d4 de destreza. El precio dobla con cada dado que sale de la bolsa, lo coja quien lo coja: −2, −4, −8, −16, −32… Ponedle la maldición de vida «para siempre» en la Mesa.",
           "audio": "narraciones/el-aliento-helado-3-escena-momia-abierto.mp3",
           "pregunta": "¿Qué hacéis?",
           "opciones": [
             {
-              "opcion": "Uno de nosotros coge la espada, aunque esté maldita",
-              "lectura": "Que uno coja la espada, aunque esté maldita.",
-              "va_a": "espada",
-              "nota": "Espada corta para quien la tome; −2 de vida máxima permanente.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-que-uno-coja-la-espada-aunque-este-maldita.mp3"
+              "opcion": "Uno de nosotros coge un dado, aunque esté maldito",
+              "lectura": "Que uno coja un dado, aunque esté maldito.",
+              "va_a": "toma-1",
+              "salvo": [
+                "momia-1"
+              ],
+              "nota": "Dado de ataque d4 o de destreza d4; −2 de vida máxima para siempre.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-que-uno-coja-un-dado-aunque-este-maldito.mp3"
+            },
+            {
+              "opcion": "Cogemos un segundo dado",
+              "lectura": "Coger un segundo dado.",
+              "va_a": "toma-2",
+              "si": [
+                "momia-1"
+              ],
+              "salvo": [
+                "momia-2"
+              ],
+              "nota": "−4 de vida máxima para quien lo coja.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-coger-un-segundo-dado.mp3"
+            },
+            {
+              "opcion": "Cogemos un tercer dado",
+              "lectura": "Coger un tercer dado.",
+              "va_a": "toma-3",
+              "si": [
+                "momia-2"
+              ],
+              "salvo": [
+                "momia-3"
+              ],
+              "nota": "−8 de vida máxima para quien lo coja.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-coger-un-tercer-dado.mp3"
+            },
+            {
+              "opcion": "Cogemos un cuarto dado",
+              "lectura": "Coger un cuarto dado.",
+              "va_a": "toma-4",
+              "si": [
+                "momia-3"
+              ],
+              "salvo": [
+                "momia-4"
+              ],
+              "nota": "−16 de vida máxima para quien lo coja.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-coger-un-cuarto-dado.mp3"
+            },
+            {
+              "opcion": "Cogemos otro dado más",
+              "lectura": "Coger otro dado más.",
+              "va_a": "toma-5",
+              "si": [
+                "momia-4"
+              ],
+              "nota": "−32 de vida máxima el quinto; cada uno después dobla el anterior (−64, −128…).",
+              "audio": "narraciones/el-aliento-helado-3-opcion-coger-otro-dado-mas.mp3"
             },
             {
               "opcion": "Dejamos el cuerpo en paz",
@@ -1961,16 +2029,125 @@
           ],
           "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis.mp3"
         },
-        "espada": {
-          "titulo": "El precio del acero",
+        "toma-1": {
+          "titulo": "El precio de la suerte",
           "lugar": "Rincón del sudeste",
-          "narracion": "En cuanto la mano se cierra sobre la empuñadura, el frío sube por el brazo hasta el pecho y se queda allí. Quien la sostiene palidece y le falta el aire un instante. La espada es ligera, perfecta. Pero algo de vuestro compañero se ha quedado en este rincón, y no va a volver.",
-          "master": "Quien la tomó: añade una espada corta y resta 2 a su vida máxima para el resto del juego.",
+          "narracion": "Una mano entra en la bolsa y saca un dado. Por un momento no pasa nada. Luego un frío negro sube por el brazo, se mete en el pecho y se lleva algo que no va a volver. El dado es bueno, muy bueno. Y en la bolsa quedan muchos más.",
+          "master": "Quien cogió el dado: anota su d4 (ataque o destreza) y −2 de vida máxima para siempre.",
           "marca": [
-            "maldito"
+            "momia-1"
           ],
-          "audio": "narraciones/el-aliento-helado-3-escena-momia-espada.mp3",
-          "vuelve": true
+          "pregunta": "¿Qué hacéis con los dados?",
+          "opciones": [
+            {
+              "opcion": "Cogemos un segundo dado",
+              "lectura": "Coger un segundo dado.",
+              "va_a": "toma-2",
+              "nota": "−4 de vida máxima para quien lo coja.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-coger-un-segundo-dado.mp3"
+            },
+            {
+              "opcion": "Ya es bastante: cerramos las sábanas y nos apartamos",
+              "lectura": "Cerrar las sábanas y apartarse.",
+              "va_a": "dejado",
+              "audio": "narraciones/el-aliento-helado-3-opcion-cerrar-las-sabanas-y-apartarse.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-3-escena-momia-toma-1.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis-con-los-dados.mp3"
+        },
+        "toma-2": {
+          "titulo": "El precio de la suerte",
+          "lugar": "Rincón del sudeste",
+          "narracion": "Otro dado sale de la bolsa. El frío llega otra vez, y muerde mucho más hondo que antes: quien lo sostiene dobla las rodillas en la nieve. Las caras brillan como recién talladas. Todavía quedan dados para todos.",
+          "master": "Quien cogió el dado: anota su d4 (ataque o destreza) y −4 de vida máxima para siempre.",
+          "marca": [
+            "momia-2"
+          ],
+          "pregunta": "¿Qué hacéis con los dados?",
+          "opciones": [
+            {
+              "opcion": "Cogemos un tercer dado",
+              "lectura": "Coger un tercer dado.",
+              "va_a": "toma-3",
+              "nota": "−8 de vida máxima para quien lo coja.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-coger-un-tercer-dado.mp3"
+            },
+            {
+              "opcion": "Ya es bastante: cerramos las sábanas y nos apartamos",
+              "lectura": "Cerrar las sábanas y apartarse.",
+              "va_a": "dejado",
+              "audio": "narraciones/el-aliento-helado-3-opcion-cerrar-las-sabanas-y-apartarse.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-3-escena-momia-toma-2.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis-con-los-dados.mp3"
+        },
+        "toma-3": {
+          "titulo": "El precio de la suerte",
+          "lugar": "Rincón del sudeste",
+          "narracion": "El tercer dado tintinea al salir. El aire se vuelve de hielo, y quien lo coge se queda blanco como la nieve, sin poder cerrar la boca. Cada uno se cobra más que el anterior. La bolsa, en cambio, parece igual de llena.",
+          "master": "Quien cogió el dado: anota su d4 (ataque o destreza) y −8 de vida máxima para siempre.",
+          "marca": [
+            "momia-3"
+          ],
+          "pregunta": "¿Qué hacéis con los dados?",
+          "opciones": [
+            {
+              "opcion": "Cogemos un cuarto dado",
+              "lectura": "Coger un cuarto dado.",
+              "va_a": "toma-4",
+              "nota": "−16 de vida máxima para quien lo coja.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-coger-un-cuarto-dado.mp3"
+            },
+            {
+              "opcion": "Ya es bastante: cerramos las sábanas y nos apartamos",
+              "lectura": "Cerrar las sábanas y apartarse.",
+              "va_a": "dejado",
+              "audio": "narraciones/el-aliento-helado-3-opcion-cerrar-las-sabanas-y-apartarse.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-3-escena-momia-toma-3.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis-con-los-dados.mp3"
+        },
+        "toma-4": {
+          "titulo": "El precio de la suerte",
+          "lugar": "Rincón del sudeste",
+          "narracion": "Al sacar el cuarto dado se oye un susurro dentro de la bolsa, como de muchas bocas a la vez. Quien lo coge cae de espaldas y tarda en levantarse. Si queda alguien con fuerzas para seguir, el muerto no se opone.",
+          "master": "Quien cogió el dado: anota su d4 (ataque o destreza) y −16 de vida máxima para siempre.",
+          "marca": [
+            "momia-4"
+          ],
+          "pregunta": "¿Qué hacéis con los dados?",
+          "opciones": [
+            {
+              "opcion": "Cogemos un quinto dado",
+              "lectura": "Coger un quinto dado.",
+              "va_a": "toma-5",
+              "nota": "−32 de vida máxima para quien lo coja.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-coger-un-quinto-dado.mp3"
+            },
+            {
+              "opcion": "Ya es bastante: cerramos las sábanas y nos apartamos",
+              "lectura": "Cerrar las sábanas y apartarse.",
+              "va_a": "dejado",
+              "audio": "narraciones/el-aliento-helado-3-opcion-cerrar-las-sabanas-y-apartarse.mp3"
+            }
+          ],
+          "audio": "narraciones/el-aliento-helado-3-escena-momia-toma-4.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis-con-los-dados.mp3"
+        },
+        "toma-5": {
+          "titulo": "El precio de la suerte",
+          "lugar": "Rincón del sudeste",
+          "narracion": "Otra mano, otro dado, y el susurro se convierte en risa. Lo que la maldición arranca ahora es casi todo lo que un cuerpo puede dar. La bolsa sigue llena, esperando al siguiente.",
+          "master": "Quien cogió el dado: anota su d4 (ataque o destreza) y −32 de vida máxima para siempre. Si repiten: −64, −128…",
+          "marca": [
+            "momia-5"
+          ],
+          "vuelve": true,
+          "repetible": true,
+          "audio": "narraciones/el-aliento-helado-3-escena-momia-toma-5.mp3"
         },
         "dejado": {
           "titulo": "Que descanse",
@@ -1982,7 +2159,7 @@
         }
       },
       "audio": "narraciones/el-aliento-helado-3-opcion-un-bulto-largo-envuelto-en-tela-descansa-en-el-rincon-del-sudeste-ir-a-verlo.mp3",
-      "resumen": "Un cuerpo envuelto guarda una espada corta maldita: quien la tome pierde 2 de vida máxima para siempre.",
+      "resumen": "Un cuerpo envuelto guarda dados d4 de ataque y de destreza, todos malditos: el primero cuesta 2 de vida máxima para siempre, el siguiente 4, luego 8, 16…",
       "vuelta": {
         "opcion": "Volvemos al cuerpo envuelto del rincón del sudeste",
         "lectura": "Volver al cuerpo envuelto del rincón del sudeste.",

@@ -976,9 +976,9 @@ Aparece en: `llegada`, `paquidermo`, `cristal`, `cristal-resuelto`, `cristal-fal
 Aparece en: `llegada`, `paquidermo`, `cristal`, `cristal-resuelto`, `cristal-fallado`, `este`, `salida` · Condición: si `paso-libre` · Opción: «Un bulto largo envuelto en tela descansa en el rincón del sudeste: vamos a verlo» (se lee: «Un bulto largo envuelto en tela descansa en el rincón del sudeste: ir a verlo.») · Posición: x 88 %, y 91 % · Empieza en `mirar`
 
 #### `momia.mirar` — El cuerpo envuelto
-> Bajáis hacia el sudeste, entre las peñas, hasta un rincón donde el viento no llega. En el suelo hay un cuerpo envuelto de pies a cabeza en sábanas, atado con cuerdas. Sobre la tela, alguien ha escrito con letras oscuras: «Mi acero está maldito. Quien lo empuñe me entregará parte de su vida, y no la recuperará jamás». Bajo las sábanas se marca algo largo y recto.
+> Bajáis hacia el sudeste, entre las peñas, hasta un rincón donde el viento no llega. En el suelo hay un cuerpo envuelto de pies a cabeza en sábanas, atado con cuerdas. Sobre la tela, alguien ha escrito con letras oscuras: «Mis dados están malditos. Quien se quede con uno me entregará parte de su vida, y no la recuperará jamás». Sobre el pecho se marcan unos bultos pequeños y duros.
 
-**Para el máster:** Dentro hay una espada corta. Quien la tome pierde 2 de vida máxima para el resto del juego.
+**Para el máster:** Dentro hay dados de ataque d4 y de destreza d4, todos malditos. El primero cuesta 2 de vida máxima para siempre y cada uno de los siguientes el doble que el anterior.
 
 **Pregunta:** ¿Qué hacéis?
 
@@ -987,24 +987,76 @@ Aparece en: `llegada`, `paquidermo`, `cristal`, `cristal-resuelto`, `cristal-fal
 | Cortamos las cuerdas y abrimos las sábanas para ver qué hay dentro | `abierto` | siempre |  |
 | Dejamos el cuerpo en paz | `dejado` | siempre |  |
 
-#### `momia.abierto` — El acero maldito
-> Cortáis las cuerdas y apartáis la tela. Debajo yace alguien consumido por el frío, que aprieta contra el pecho una espada corta. La hoja está limpia y afilada, sin una mancha de óxido, y despide un vaho helado. Las letras de la sábana parecen ahora más oscuras. La espada es vuestra si alguien se atreve.
+#### `momia.abierto` — Los dados malditos
+> Cortáis las cuerdas y apartáis la tela. Debajo yace alguien consumido por el frío, que aprieta contra el pecho una bolsa abierta. Dentro hay un buen puñado de dados de cuatro caras: unos rojos, de ataque, y otros azules, de destreza. Despiden un vaho helado, y las letras de la sábana parecen ahora más oscuras.
 
-**Para el máster:** Si alguien la toma: gana una espada corta y pierde 2 de vida máxima para siempre.
+**Para el máster:** Quien coja un dado elige: d4 de ataque o d4 de destreza. El precio dobla con cada dado que sale de la bolsa, lo coja quien lo coja: −2, −4, −8, −16, −32… Ponedle la maldición de vida «para siempre» en la Mesa.
 
 **Pregunta:** ¿Qué hacéis?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Uno de nosotros coge la espada, aunque esté maldita | `espada` | siempre | Espada corta para quien la tome; −2 de vida máxima permanente. |
+| Uno de nosotros coge un dado, aunque esté maldito | `toma-1` | salvo `momia-1` | Dado de ataque d4 o de destreza d4; −2 de vida máxima para siempre. |
+| Cogemos un segundo dado | `toma-2` | si `momia-1`; salvo `momia-2` | −4 de vida máxima para quien lo coja. |
+| Cogemos un tercer dado | `toma-3` | si `momia-2`; salvo `momia-3` | −8 de vida máxima para quien lo coja. |
+| Cogemos un cuarto dado | `toma-4` | si `momia-3`; salvo `momia-4` | −16 de vida máxima para quien lo coja. |
+| Cogemos otro dado más | `toma-5` | si `momia-4` | −32 de vida máxima el quinto; cada uno después dobla el anterior (−64, −128…). |
 | Dejamos el cuerpo en paz | `dejado` | siempre |  |
 
-#### `momia.espada` — El precio del acero (marca `maldito`)
-> En cuanto la mano se cierra sobre la empuñadura, el frío sube por el brazo hasta el pecho y se queda allí. Quien la sostiene palidece y le falta el aire un instante. La espada es ligera, perfecta. Pero algo de vuestro compañero se ha quedado en este rincón, y no va a volver.
+#### `momia.toma-1` — El precio de la suerte (marca `momia-1`)
+> Una mano entra en la bolsa y saca un dado. Por un momento no pasa nada. Luego un frío negro sube por el brazo, se mete en el pecho y se lleva algo que no va a volver. El dado es bueno, muy bueno. Y en la bolsa quedan muchos más.
 
-**Para el máster:** Quien la tomó: añade una espada corta y resta 2 a su vida máxima para el resto del juego.
+**Para el máster:** Quien cogió el dado: anota su d4 (ataque o destreza) y −2 de vida máxima para siempre.
 
-↩ **Vuelve** a la escena de la que salieron.
+**Pregunta:** ¿Qué hacéis con los dados?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Cogemos un segundo dado | `toma-2` | siempre | −4 de vida máxima para quien lo coja. |
+| Ya es bastante: cerramos las sábanas y nos apartamos | `dejado` | siempre |  |
+
+#### `momia.toma-2` — El precio de la suerte (marca `momia-2`)
+> Otro dado sale de la bolsa. El frío llega otra vez, y muerde mucho más hondo que antes: quien lo sostiene dobla las rodillas en la nieve. Las caras brillan como recién talladas. Todavía quedan dados para todos.
+
+**Para el máster:** Quien cogió el dado: anota su d4 (ataque o destreza) y −4 de vida máxima para siempre.
+
+**Pregunta:** ¿Qué hacéis con los dados?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Cogemos un tercer dado | `toma-3` | siempre | −8 de vida máxima para quien lo coja. |
+| Ya es bastante: cerramos las sábanas y nos apartamos | `dejado` | siempre |  |
+
+#### `momia.toma-3` — El precio de la suerte (marca `momia-3`)
+> El tercer dado tintinea al salir. El aire se vuelve de hielo, y quien lo coge se queda blanco como la nieve, sin poder cerrar la boca. Cada uno se cobra más que el anterior. La bolsa, en cambio, parece igual de llena.
+
+**Para el máster:** Quien cogió el dado: anota su d4 (ataque o destreza) y −8 de vida máxima para siempre.
+
+**Pregunta:** ¿Qué hacéis con los dados?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Cogemos un cuarto dado | `toma-4` | siempre | −16 de vida máxima para quien lo coja. |
+| Ya es bastante: cerramos las sábanas y nos apartamos | `dejado` | siempre |  |
+
+#### `momia.toma-4` — El precio de la suerte (marca `momia-4`)
+> Al sacar el cuarto dado se oye un susurro dentro de la bolsa, como de muchas bocas a la vez. Quien lo coge cae de espaldas y tarda en levantarse. Si queda alguien con fuerzas para seguir, el muerto no se opone.
+
+**Para el máster:** Quien cogió el dado: anota su d4 (ataque o destreza) y −16 de vida máxima para siempre.
+
+**Pregunta:** ¿Qué hacéis con los dados?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Cogemos un quinto dado | `toma-5` | siempre | −32 de vida máxima para quien lo coja. |
+| Ya es bastante: cerramos las sábanas y nos apartamos | `dejado` | siempre |  |
+
+#### `momia.toma-5` — El precio de la suerte (marca `momia-5`)
+> Otra mano, otro dado, y el susurro se convierte en risa. Lo que la maldición arranca ahora es casi todo lo que un cuerpo puede dar. La bolsa sigue llena, esperando al siguiente.
+
+**Para el máster:** Quien cogió el dado: anota su d4 (ataque o destreza) y −32 de vida máxima para siempre. Si repiten: −64, −128…
+
+↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
 #### `momia.dejado` — Que descanse
 > Dejáis el cuerpo bien cubierto con sus sábanas y las cuerdas por encima, tal como lo encontrasteis. El rincón vuelve a quedar en silencio. Volvéis sobre vuestros pasos.

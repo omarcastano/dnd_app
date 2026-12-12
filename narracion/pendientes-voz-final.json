@@ -138,6 +138,41 @@
    "texto": "Contáis las tres monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-momia-abierto.mp3",
+   "id": "el-aliento-helado-3-escena-momia-abierto",
+   "texto": "Cortáis las cuerdas y apartáis la tela. Debajo yace alguien consumido por el frío, que aprieta contra el pecho una bolsa abierta. Dentro hay un buen puñado de dados de cuatro caras: unos rojos, de ataque, y otros azules, de destreza. Despiden un vaho helado, y las letras de la sábana parecen ahora más oscuras."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-momia-mirar.mp3",
+   "id": "el-aliento-helado-3-escena-momia-mirar",
+   "texto": "Bajáis hacia el sudeste, entre las peñas, hasta un rincón donde el viento no llega. En el suelo hay un cuerpo envuelto de pies a cabeza en sábanas, atado con cuerdas. Sobre la tela, alguien ha escrito con letras oscuras: «Mis dados están malditos. Quien se quede con uno me entregará parte de su vida, y no la recuperará jamás». Sobre el pecho se marcan unos bultos pequeños y duros."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-momia-toma-1.mp3",
+   "id": "el-aliento-helado-3-escena-momia-toma-1",
+   "texto": "Una mano entra en la bolsa y saca un dado. Por un momento no pasa nada. Luego un frío negro sube por el brazo, se mete en el pecho y se lleva algo que no va a volver. El dado es bueno, muy bueno. Y en la bolsa quedan muchos más."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-momia-toma-2.mp3",
+   "id": "el-aliento-helado-3-escena-momia-toma-2",
+   "texto": "Otro dado sale de la bolsa. El frío llega otra vez, y muerde mucho más hondo que antes: quien lo sostiene dobla las rodillas en la nieve. Las caras brillan como recién talladas. Todavía quedan dados para todos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-momia-toma-3.mp3",
+   "id": "el-aliento-helado-3-escena-momia-toma-3",
+   "texto": "El tercer dado tintinea al salir. El aire se vuelve de hielo, y quien lo coge se queda blanco como la nieve, sin poder cerrar la boca. Cada uno se cobra más que el anterior. La bolsa, en cambio, parece igual de llena."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-momia-toma-4.mp3",
+   "id": "el-aliento-helado-3-escena-momia-toma-4",
+   "texto": "Al sacar el cuarto dado se oye un susurro dentro de la bolsa, como de muchas bocas a la vez. Quien lo coge cae de espaldas y tarda en levantarse. Si queda alguien con fuerzas para seguir, el muerto no se opone."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-momia-toma-5.mp3",
+   "id": "el-aliento-helado-3-escena-momia-toma-5",
+   "texto": "Otra mano, otro dado, y el susurro se convierte en risa. Lo que la maldición arranca ahora es casi todo lo que un cuerpo puede dar. La bolsa sigue llena, esperando al siguiente."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-paquidermo-despues.mp3",
    "id": "el-aliento-helado-3-escena-paquidermo-despues",
    "texto": "El enano suelta el escudo y cae boca arriba en la orilla. El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle."
@@ -168,9 +203,39 @@
    "texto": "Arriba, entre las matas, asoma un cofre gris. Alguien se llevó la escala y solo queda la pared, lisa y cubierta de hielo."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-cerrar-las-sabanas-y-apartarse.mp3",
+   "id": "el-aliento-helado-3-opcion-cerrar-las-sabanas-y-apartarse",
+   "texto": "Cerrar las sábanas y apartarse."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-coger-otra-pieza-mas.mp3",
    "id": "el-aliento-helado-3-opcion-coger-otra-pieza-mas",
    "texto": "Coger otra pieza más."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-coger-otro-dado-mas.mp3",
+   "id": "el-aliento-helado-3-opcion-coger-otro-dado-mas",
+   "texto": "Coger otro dado más."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-coger-un-cuarto-dado.mp3",
+   "id": "el-aliento-helado-3-opcion-coger-un-cuarto-dado",
+   "texto": "Coger un cuarto dado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-coger-un-quinto-dado.mp3",
+   "id": "el-aliento-helado-3-opcion-coger-un-quinto-dado",
+   "texto": "Coger un quinto dado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-coger-un-segundo-dado.mp3",
+   "id": "el-aliento-helado-3-opcion-coger-un-segundo-dado",
+   "texto": "Coger un segundo dado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-coger-un-tercer-dado.mp3",
+   "id": "el-aliento-helado-3-opcion-coger-un-tercer-dado",
+   "texto": "Coger un tercer dado."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-coger-una-cuarta-pieza.mp3",
@@ -223,6 +288,11 @@
    "texto": "Que uno coja un arma o una armadura de la carreta."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-que-uno-coja-un-dado-aunque-este-maldito.mp3",
+   "id": "el-aliento-helado-3-opcion-que-uno-coja-un-dado-aunque-este-maldito",
+   "texto": "Que uno coja un dado, aunque esté maldito."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-trepar-y-sacar-diez-o-menos.mp3",
    "id": "el-aliento-helado-3-opcion-trepar-y-sacar-diez-o-menos",
    "texto": "Trepar y sacar diez o menos."
@@ -266,6 +336,11 @@
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-que-haceis-con-la-carreta.mp3",
    "id": "el-aliento-helado-3-pregunta-que-haceis-con-la-carreta",
    "texto": "¿Qué hacéis con la carreta?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-que-haceis-con-los-dados.mp3",
+   "id": "el-aliento-helado-3-pregunta-que-haceis-con-los-dados",
+   "texto": "¿Qué hacéis con los dados?"
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-subis-a-por-el-cofre.mp3",
