@@ -72,10 +72,14 @@
   "taberna_extra": {
     "el-aliento-helado:0": [
       "marena-la-viajera"
-    ],
-    "el-aliento-helado:6": [
-      "tormund"
     ]
+  },
+  "taberna_desde": {
+    "tormund": {
+      "campana": "el-aliento-helado",
+      "pagina": 2,
+      "por_que": "Lo rescatan al final del capítulo II: desde entonces está en la taberna"
+    }
   },
   "pnj": [
     {

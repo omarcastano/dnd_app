@@ -15,10 +15,16 @@ const cargar = () => (datos ??= Promise.all([leerJson('../../pnj/pnj.json'), lee
   d: { niveles: enemigos.niveles, reglas: pnj.reglas, pnj: pnj.pnj },
   // Los de siempre y, en algunos momentos, quien la narración sienta allí (`taberna_extra`: visita → ids)
   // `taberna_si`: quien solo está si el grupo pasó por una escena (Fortunato, preso en un barril del capítulo I, hasta que lo liberan)
-  presentesEn: (l) => [...new Set([...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? []), ...encontradosHasta(l)])].filter((id) => cumple(pnj.taberna_si?.[id])).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
+  // `taberna_desde`: quien se queda en la taberna desde una página del libro en adelante (Tormund, tras rescatarlo en el II)
+  presentesEn: (l) => [...new Set([...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? []), ...quedadosEn(pnj.taberna_desde, l), ...encontradosHasta(l)])].filter((id) => cumple(pnj.taberna_si?.[id])).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
 })));
 
 const zonas = new Set();
+// `l` = «campaña:página[:taberna]»
+function quedadosEn(desde = {}, l) {
+  const m = /^(.+):(\d+)(?::taberna)?$/.exec(l ?? '');
+  return m ? Object.keys(desde).filter((id) => desde[id].campana === m[1] && Number(m[2]) >= desde[id].pagina) : [];
+}
 // Quienes encontraron por el camino y acabaron bien (los guarda el libro por capítulo): están en la taberna tras ese capítulo
 // y en el epílogo. `l` = «campaña:página[:taberna]»; en el prólogo no hay nadie todavía
 function encontradosHasta(l) {
