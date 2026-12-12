@@ -15,11 +15,15 @@
       "audio": "narraciones/buscado-lamia.mp3"
     },
     {
-      "id": "nivel-5",
+      "id": "pajaron",
+      "enemigo": "pajaron-coloso",
       "nivel": 5,
       "recompensa": 6,
-      "pendiente": true,
-      "cartel": "El cartel está a medio pintar. Volved pronto."
+      "mapa": "granja",
+      "lugar": "Granja",
+      "cartel": "Se ha comido las gallinas, el techo del granero y casi al granjero.",
+      "narracion": "Llegáis a la granja y no se oye ni una gallina. El techo del granero está hundido, hay plumas más largas que un brazo por todas partes y una vaca mira desde dentro del pozo, muy quieta. Una sombra tapa el sol. Algo enorme baja aleteando y se planta en medio del patio.",
+      "audio": "narraciones/buscado-pajaron.mp3"
     },
     {
       "id": "ogro",
