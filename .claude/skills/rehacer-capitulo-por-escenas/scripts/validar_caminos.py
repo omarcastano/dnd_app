@@ -107,8 +107,11 @@ def marcas_de_eventos(sid, m):
         if sid not in v.get("en", []) or "hecho:" + i in m: continue
         if not all(x in m for x in v.get("si", [])) or any(x in m for x in v.get("salvo", [])): continue
         pila = [(v["inicio"], frozenset())]
+        hechas = set()  # un bucle en un evento no puede colgar la validación (eventos.py lo reporta)
         while pila:
             k, puestas = pila.pop()
+            if (k, puestas) in hechas: continue
+            hechas.add((k, puestas))
             s = v["escenas"][k]
             puestas = puestas | (set(s.get("marca", [])) & CONDICIONES)
             if s.get("vuelve") and puestas - m: yield puestas | {"hecho:" + i}

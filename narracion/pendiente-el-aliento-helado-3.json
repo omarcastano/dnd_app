@@ -1,12 +1,80 @@
 {
  "mapas": [
   {
-   "id": "el-aliento-helado-3-escena-cristal-resuelto",
-   "descripcion": "La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. En la proa de esa nave viva hay un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos». El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído."
+   "id": "el-aliento-helado-3-opcion-coger-una-quinta-pieza",
+   "descripcion": "Coger una quinta pieza."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-campamento-reparto",
+   "descripcion": "«Ojo con la carreta del prado: todo ese hierro está maldito. Cada pieza que saquéis se cobra más vida que la anterior». Vuelca el barril del pescado, saca la paga de los centinelas y os pasa vuestra parte."
+  },
+  {
+   "id": "el-aliento-helado-3-opcion-volver-con-la-herrera-al-pie-de-la-pena-del-suroeste",
+   "descripcion": "Volver con la herrera, al pie de la peña del suroeste."
   },
   {
    "id": "el-aliento-helado-3-escena-herrera-fragua",
-   "descripcion": "Junto a un trineo humea una fragua, y una enana de delantal de cuero golpea con una piedra a falta de martillo. «Me contrataron para forjar los anclajes de una cubierta de barco. Cuando supe que iban sobre el lomo de la dragona encadenada, me largué». Os mira de reojo. «Veo cómo miráis ese cofre de ahí arriba. Pagué caro fiarme de caras nuevas, así que, si queréis tratos conmigo, contadme algo vuestro, algo que pasó de verdad. Y que no falten tres cosas: el nombre de alguien, un lugar y algo que perdisteis»."
+   "descripcion": "Junto a un trineo con el patín partido, una enana de delantal de cuero maldice mientras recoge sus herramientas. «La Hermandad me contrató para forjar los anclajes de un barco. Cuando supe que iban clavados en el lomo de la dragona, me largué. Ahora no tengo cómo volver, y a pie no llego. Vosotros vinisteis en trineo: llevadme con vosotros a la taberna. Allí os pago las molestias: os mejoro las armas»."
+  },
+  {
+   "id": "el-aliento-helado-3-pregunta-la-llevais-a-la-taberna",
+   "descripcion": "¿La lleváis a la taberna?"
+  },
+  {
+   "id": "el-aliento-helado-3-opcion-pagarle-un-asiento-en-el-trineo-por-tres-monedas",
+   "descripcion": "Pagarle un asiento en el trineo por tres monedas."
+  },
+  {
+   "id": "el-aliento-helado-3-opcion-dejarla-con-su-trineo-por-ahora",
+   "descripcion": "Dejarla con su trineo, por ahora."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-herrera-pagado",
+   "descripcion": "Contáis las tres monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-herrera-luego",
+   "descripcion": "«No tardéis, que aquí se me hielan hasta las cejas», dice la enana, y se sienta sobre el yunque a esperar."
+  },
+  {
+   "id": "el-aliento-helado-3-opcion-un-cofre-asoma-en-lo-alto-de-la-pena-del-suroeste-y-no-hay-escala-ir-a-por-el",
+   "descripcion": "Un cofre asoma en lo alto de la peña del suroeste y no hay escala: ir a por él."
+  },
+  {
+   "id": "el-aliento-helado-3-opcion-volver-a-por-el-cofre-de-lo-alto-de-la-pena",
+   "descripcion": "Volver a por el cofre de lo alto de la peña."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-pena-pared",
+   "descripcion": "Arriba, entre las matas, asoma un cofre gris. Alguien se llevó la escala y solo queda la pared, lisa y cubierta de hielo."
+  },
+  {
+   "id": "el-aliento-helado-3-pregunta-subis-a-por-el-cofre",
+   "descripcion": "¿Subís a por el cofre?"
+  },
+  {
+   "id": "el-aliento-helado-3-opcion-trepar-y-sacar-once-o-mas",
+   "descripcion": "Trepar y sacar once o más."
+  },
+  {
+   "id": "el-aliento-helado-3-opcion-trepar-y-sacar-diez-o-menos",
+   "descripcion": "Trepar y sacar diez o menos."
+  },
+  {
+   "id": "el-aliento-helado-3-opcion-dejar-el-cofre-donde-esta",
+   "descripcion": "Dejar el cofre donde está."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-pena-arriba",
+   "descripcion": "Un dedo, otro dedo, una rodilla. El trepador suelta el cofre gris, lo baja atado a su cinturón y desciende presumiendo como si lo hiciera todos los días."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-pena-caida",
+   "descripcion": "A media pared el hielo se parte y el trepador baja mucho más deprisa de lo que subió. La nieve no es tan blanda como parece. El cofre sigue arriba."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-pena-dejado",
+   "descripcion": "El cofre se queda en lo alto de la peña, a la vista de quien quiera jugarse el cuello."
   }
  ]
 }

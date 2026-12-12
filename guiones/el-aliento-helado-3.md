@@ -6,7 +6,7 @@
 
 **Objetivo:** Cruzar el valle de oeste a este siguiendo el mapa de la Hermandad, para alcanzar el lugar donde carga la nave de hueso.
 
-**Cómo es el mapa:** Valle nevado visto desde arriba. Un riachuelo de agua azul, poco hondo (se cruza caminando), baja de norte a sur haciendo curvas. OESTE: se entra por un prado (izquierda, arriba); al sur del prado hay un acantilado desde cuyo borde saltan las bestias. Entre ese acantilado y el agua la orilla se estrecha: es el paso que guarda el Paquidermo. Desde el prado se puede cruzar al norte (hongos morados y cristal) sin pelear; para ir al sur hay que vencerlo. Abajo a la izquierda, un llano de nieve con la pala y el cofre enterrado. ESTE DEL RIACHUELO: arriba, junto al agua, los hongos morados. Un acantilado curvo en forma de C rodea el centro; por su punta norte se llega al cristal azul, cerca de dos pinos. Abajo, junto al agua, los hongos rojos. Entre los acantilados del centro y las peñas del sur corre hacia el este el paso que lleva a la SALIDA (derecha, un poco abajo del centro). Abajo a la derecha, un rincón entre peñas con el cuerpo amortajado. Sobre la salida, al norte, el acantilado desde el que saltan las últimas bestias. Solo en los eventos opcionales: un cajón de la Hermandad al norte del prado; el campamento de los centinelas, donde un jabalí parte barriles a mazazos, en lo alto del acantilado del oeste; un goblin escondido al este de los dos pinos y, unos pasos más allá, los restos enterrados de una cabaña quemada; al pie de la peña del suroeste, una herrera desertora con su fragua y su trineo, con un cofre en lo alto de la peña; un tronco cortado con monedas y huellas descalzas a la entrada del paso del este, y una arquera herida sobre la roca redonda del sudeste.
+**Cómo es el mapa:** Valle nevado visto desde arriba. Un riachuelo de agua azul, poco hondo (se cruza caminando), baja de norte a sur haciendo curvas. OESTE: se entra por un prado (izquierda, arriba); al sur del prado hay un acantilado desde cuyo borde saltan las bestias. Entre ese acantilado y el agua la orilla se estrecha: es el paso que guarda el Paquidermo. Desde el prado se puede cruzar al norte (hongos morados y cristal) sin pelear; para ir al sur hay que vencerlo. Abajo a la izquierda, un llano de nieve con la pala y el cofre enterrado. ESTE DEL RIACHUELO: arriba, junto al agua, los hongos morados. Un acantilado curvo en forma de C rodea el centro; por su punta norte se llega al cristal azul, cerca de dos pinos. Abajo, junto al agua, los hongos rojos. Entre los acantilados del centro y las peñas del sur corre hacia el este el paso que lleva a la SALIDA (derecha, un poco abajo del centro). Abajo a la derecha, un rincón entre peñas con el cuerpo amortajado. Sobre la salida, al norte, el acantilado desde el que saltan las últimas bestias. Solo en los eventos opcionales: una carreta de armas de la Hermandad al norte del prado; el campamento de los centinelas, donde un jabalí parte barriles a mazazos, en lo alto del acantilado del oeste; un goblin escondido al este de los dos pinos y, unos pasos más allá, los restos enterrados de una cabaña quemada; al pie de la peña del suroeste, una herrera desertora con su trineo roto; en lo alto de la peña, un cofre; un tronco cortado con monedas y huellas descalzas a la entrada del paso del este, y una arquera herida sobre la roca redonda del sudeste.
 
 **Escena inicial:** `llegada` · **Escenas:** 9 · **Combates:** 4 escenas de combate (cada camino pasa por 4)
 
@@ -27,9 +27,9 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 - **El guardián del riachuelo** (Paquidermo Acorazado): Guarda el paso del agua para la Hermandad. *Cómo interpretarlo:* No habla: resopla, brama y golpea el agua. *Qué sabe:* Nada que cuente.
 - **Los que cierran el paso** (Coloso Calvo y Enano Corrompido): Cierran el único camino hacia la salida. *Cómo interpretarlo:* El coloso ríe; el enano maldice. *Qué sabe:* Nada que cuente.
 - **La bruja y el de los tentáculos** (Bruja Cazacráneos y Devorador de Mentes): La última guardia, apostada sobre la salida. *Cómo interpretarlo:* Ella canta entre dientes y grita; él no pronuncia palabra. *Qué sabe:* Llevan la orden de los barriles: la nave los sube vacíos al anochecer, sin abrirlos.
-- **Gruñón el Jabalí** (PNJ): Guerrero jabalí que cargaba barriles a sueldo para la Hermandad. No le han pagado y está ajustando cuentas con el campamento de los centinelas. *Cómo interpretarlo:* Resopla y embiste antes de pensar; sentimental con su abuela. *Qué sabe:* El cajón del prado es una trampa que no muerde si se corta antes el hilo de atrás. La herrera plantó a la Hermandad y se dejó el martillo.
+- **Gruñón el Jabalí** (PNJ): Guerrero jabalí que cargaba barriles a sueldo para la Hermandad. No le han pagado y está ajustando cuentas con el campamento de los centinelas. *Cómo interpretarlo:* Resopla y embiste antes de pensar; sentimental con su abuela. *Qué sabe:* La carreta de armas del prado está maldita: cada pieza que se coge cuesta más vida que la anterior. La herrera plantó a la Hermandad y anda varada por el suroeste.
 - **Pimpo el Erudito** (PNJ): Goblin cronista que entró en el valle para apuntar cómo carga la nave de hueso y lleva dos días escondido al este de los dos pinos. *Cómo interpretarlo:* Susurra, desconfía de todos y lo apunta todo; solo se fía de quien piensa. *Qué sabe:* Que la Hermandad enterró una caja bajo las tablas de una cabaña, la quemó encima y vendrá a por ella mañana.
-- **Hilda Yunquefuerte** (PNJ): Herrera enana contratada por la Hermandad para forjar los anclajes de una cubierta de barco. Al saber que iba clavada sobre el lomo de la dragona se marchó; arregla su trineo al pie de la peña del suroeste. *Cómo interpretarlo:* Seca y desconfiada; se ablanda con las historias sinceras. *Qué sabe:* La paga se izaba a lo alto de la peña. Una arquera venía siguiendo su trineo.
+- **Hilda Yunquefuerte** (PNJ): Herrera enana contratada por la Hermandad para forjar los anclajes de una cubierta de barco. Al saber que iban clavados en el lomo de la dragona se marchó; su trineo se rompió al pie de la peña del suroeste y quiere volver a la taberna. *Cómo interpretarlo:* Seca y malhablada, orgullosa de su oficio; le duele ver un arma mal cuidada. *Qué sabe:* Una arquera venía siguiendo su trineo.
 - **Zafira la Arquera** (PNJ): Arquera tiefling que siguió el trineo de la herrera, tumbó al que llevaba la paga a la nave y quedó tirada en la roca del sudeste con el tobillo destrozado. *Cómo interpretarlo:* Desconfiada y cortante, aguantando el dolor; respeta a quien cumple. *Qué sabe:* Que la bolsa del que llevaba la paga quedó bajo la nieve, al pie de la roca.
 
 ## Diagrama
@@ -339,7 +339,7 @@ Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada
 | id | Nivel | Se ve | Dónde |
 |---|---|---|---|
 | `pala` | 3 | oculto | Cofre enterrado junto a la pala del llano del suroeste: hay que cavar |
-| `pena` | 3 | a la vista | Cofre de la paga en lo alto de la peña del suroeste: se llevaron la escala |
+| `pena` | 3 | a la vista | Cofre de la paga en lo alto de la peña del suroeste: hay que trepar |
 | `cabana` | 4 | oculto | Caja de la Hermandad bajo la cabaña quemada, al este de los pinos: el goblin la vio enterrar |
 | `roca` | 4 | a la vista | Cofre de la paga junto a la arquera herida, en la roca redonda del sudeste |
 
@@ -349,72 +349,83 @@ Cuelgan de las escenas que indican como una opción más y al acabar devuelven a
 
 **Lugares recordados:** una vez visto, cada evento sin terminar sigue disponible desde cualquier escena de decisión, con su texto de `vuelta`.
 
-### 🌶️ `arcon` — La brasa del centinela
+### 🛒 `carreta` — La carreta maldita
 
-Aparece en: `llegada` · Condición: siempre · Opción: «Un cajón que huele a pan asoma de la nieve, al norte del prado: vamos a verlo» (se lee: «Un cajón que huele a pan asoma de la nieve, al norte del prado: ir a verlo.») · Posición: x 21 %, y 21 % · Empieza en `arcon`
+Aparece en: `llegada` · Condición: siempre · Opción: «Una carreta llena de armas y armaduras está tirada en la nieve, al norte del prado: vamos a verla» (se lee: «Una carreta llena de armas y armaduras está tirada en la nieve, al norte del prado: ir a verla.») · Posición: x 21 %, y 21 % · Empieza en `carreta`
 
-#### `arcon.arcon` — El cajón del cebo
-> Os acercáis al cajón. Es de los que la Hermandad manda cargar hacia la nave, y huele a pan, pero alrededor no hay una sola huella: nadie ha vuelto a por él. Sobre la tapa descansan un pimiento rojo como una brasa y una tablilla: «Solo un centinela de la Hermandad aguanta la brasa. Los demás, que no toquen la paga». Debajo se adivina un doble fondo.
+#### `carreta.carreta` — La carreta abandonada
+> Os acercáis. Es una carreta de la Hermandad, tumbada sobre una rueda rota y cargada hasta arriba: espadas, hachas, arcos, cascos y corazas, todo limpio y sin una mota de óxido. No hay huellas, ni guardias, ni nadie que la reclame. Los que la empujaban la dejaron tirada y no han vuelto a por nada. Podéis llevaros lo que queráis.
 
-**Para el máster:** Es la prueba de los centinelas. No es un cofre del mapa. Quien salga come picante y aguanta 1 minuto sin beber: 1 comida y 2 monedas; si bebe antes, salta la trampa (−2 de vida). Si el jabalí les avisó, pueden cortar antes el hilo. Antes de jugar: preguntad por alergias o problemas de estómago, dejad claro que quien salga puede negarse y tened agua o leche a mano.
+**Para el máster:** Todo lo que hay está maldito. Cada pieza (arma o armadura, la que quiera de las de la tienda) le quita a quien la coge vida máxima para siempre, y el precio dobla con cada pieza que sale de la carreta, la coja quien la coja: −2, −4, −8, −16, −32… Ponedle la maldición de vida «para siempre» en la Mesa.
 
-**Pregunta:** ¿Qué hacéis con el cajón?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Cortamos primero el hilo de atrás, como avisó el jabalí, y después aceptamos el reto | `brasa-segura` | si `sabe-cebo` | Sin riesgo de daño. |
-| Aceptamos el reto: que el dado elija quién se come el pimiento rojo | `brasa` | salvo `sabe-cebo` | Si bebe antes de 1 minuto, −2 de vida. |
-| Lo dejamos donde está y nos apartamos | `fuera` | siempre |  |
-
-#### `arcon.brasa` — Un minuto sin beber
-> El dado señala a uno de vosotros. Coge el pimiento, mira a los demás y se lo lleva a la boca. La tablilla lo deja claro: tiene que aguantar un minuto entero sin beber, mientras los demás cuentan. Debajo de la tapa algo cruje, tenso. Todavía puede negarse.
-
-**Para el máster:** Numerad a los jugadores y tirad un dado: a quien salga come de verdad algo picante. Si bebe antes, pierde 2 de vida. Antes de jugar: preguntad por alergias o problemas de estómago, dejad claro que quien salga puede negarse y tened agua o leche a mano.
-
-**Pregunta:** ¿Cómo acaba la prueba?
+**Pregunta:** ¿Qué hacéis con la carreta?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Aguanta un minuto entero sin beber | `premio` | siempre | 1 comida y 2 monedas. |
-| Bebe antes de que pase el minuto | `golpe` | siempre | Pierde 2 de vida. |
-| Prefiere no probarlo: nos apartamos del cajón | `fuera` | siempre | Sin castigo. |
+| Uno de nosotros coge un arma o una armadura de la carreta | `toma-1` | salvo `carreta-1` | Maldición: −2 de vida máxima para siempre. |
+| Cogemos una segunda pieza | `toma-2` | si `carreta-1`; salvo `carreta-2` | −4 de vida máxima para quien la coja. |
+| Cogemos una tercera pieza | `toma-3` | si `carreta-2`; salvo `carreta-3` | −8 de vida máxima para quien la coja. |
+| Cogemos una cuarta pieza | `toma-4` | si `carreta-3`; salvo `carreta-4` | −16 de vida máxima para quien la coja. |
+| Cogemos otra pieza más | `toma-5` | si `carreta-4` | −32 de vida máxima la quinta; cada una después dobla la anterior (−64, −128…). |
+| Lo dejamos todo donde está y nos apartamos | `fuera` | siempre |  |
 
-#### `arcon.brasa-segura` — Un minuto sin beber
-> Detrás del cajón está el hilo del que hablaba el jabalí: lo cortáis, y algo afloja dentro. Después el dado señala a uno de vosotros, que coge el pimiento y se lo lleva a la boca. Para que ceda el doble fondo tiene que aguantar un minuto entero sin beber. Todavía puede negarse.
+#### `carreta.toma-1` — El precio del hierro (marca `carreta-1`)
+> Una mano se cierra sobre el acero y lo saca del montón. Por un momento no pasa nada. Luego un frío negro sube por el brazo, se mete en el pecho y se lleva algo que no va a volver. La pieza es buena, muy buena. Y el resto de la carreta sigue ahí, al alcance.
 
-**Para el máster:** Numerad a los jugadores y tirad un dado: a quien salga come de verdad algo picante. Con el hilo cortado, beber no hace daño: solo se pierde el premio. Antes de jugar: preguntad por alergias o problemas de estómago, dejad claro que quien salga puede negarse y tened agua o leche a mano.
+**Para el máster:** Quien cogió la pieza: −2 de vida máxima para siempre.
 
-**Pregunta:** ¿Cómo acaba la prueba?
+**Pregunta:** ¿Qué hacéis con la carreta?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Aguanta un minuto entero sin beber | `premio` | siempre | 1 comida y 2 monedas. |
-| Bebe antes de que pase el minuto | `seco` | siempre | Sin premio y sin daño. |
-| Prefiere no probarlo: nos apartamos del cajón | `fuera` | siempre | Sin castigo. |
+| Cogemos una segunda pieza | `toma-2` | siempre | −4 de vida máxima para quien la coja. |
+| Ya es bastante: dejamos la carreta y nos apartamos | `fuera` | siempre |  |
 
-#### `arcon.premio` — El doble fondo (+2 monedas)
-> Pasa el minuto. Con la boca ardiendo y las lágrimas heladas en las mejillas, se oye un clic: el doble fondo se levanta. Dentro hay un pan envuelto en un trapo y dos monedas de la paga de los centinelas. Ahora sí, que alguien le pase la cantimplora.
+#### `carreta.toma-2` — El precio del hierro (marca `carreta-2`)
+> Otra pieza sale de la carreta. El frío llega otra vez, y muerde mucho más hondo que antes: quien la sostiene dobla las rodillas en la nieve. El hierro brilla como recién forjado. Todavía quedan espadas, hachas y corazas para todos.
 
-**Para el máster:** Ganan 1 comida (Panes, cura 2) y 2 monedas (al que menos tiene).
+**Para el máster:** Quien cogió la pieza: −4 de vida máxima para siempre.
 
-↩ **Vuelve** a la escena de la que salieron.
+**Pregunta:** ¿Qué hacéis con la carreta?
 
-#### `arcon.golpe` — ¡Chas!
-> En cuanto la cantimplora toca sus labios, salta un resorte y una rociada de agujas de hielo sale disparada de la tapa. Quien probaba la brasa cae sentado en la nieve, tosiendo y arañado. El cajón vuelve a cerrarse con un golpe seco.
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Cogemos una tercera pieza | `toma-3` | siempre | −8 de vida máxima para quien la coja. |
+| Ya es bastante: dejamos la carreta y nos apartamos | `fuera` | siempre |  |
 
-**Para el máster:** Quien probó el pimiento pierde 2 de vida. Sin premio.
+#### `carreta.toma-3` — El precio del hierro (marca `carreta-3`)
+> La tercera pieza cruje al soltarse del montón. El aire se vuelve de hielo, y quien la coge se queda blanco como la nieve, sin poder cerrar la boca. Cada una se cobra más que la anterior. La carreta, en cambio, parece igual de llena.
 
-↩ **Vuelve** a la escena de la que salieron.
+**Para el máster:** Quien cogió la pieza: −8 de vida máxima para siempre.
 
-#### `arcon.seco` — Sin agujas y sin pan
-> Bebe a grandes tragos, con la cara del color del pimiento. El doble fondo no se mueve, y las agujas, con el hilo cortado, tampoco. El cajón se queda cerrado, y su pan, dentro.
+**Pregunta:** ¿Qué hacéis con la carreta?
 
-**Para el máster:** Sin daño y sin premio.
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Cogemos una cuarta pieza | `toma-4` | siempre | −16 de vida máxima para quien la coja. |
+| Ya es bastante: dejamos la carreta y nos apartamos | `fuera` | siempre |  |
 
-↩ **Vuelve** a la escena de la que salieron.
+#### `carreta.toma-4` — El precio del hierro (marca `carreta-4`)
+> Al sacar la cuarta pieza se oye un susurro debajo del hierro, como de muchas bocas a la vez. Quien la coge cae de espaldas y tarda en levantarse. Si queda alguien con fuerzas para seguir, la carreta no se opone.
 
-#### `arcon.fuera` — Mejor no
-> Os miráis, miráis el pimiento y decidís que la Hermandad no regala nada. Os apartáis y dejáis el cajón bajo la pared de roca, con su tablilla y su brasa encima. Seguirá ahí cuando queráis comprobar quién de vosotros aguanta más.
+**Para el máster:** Quien cogió la pieza: −16 de vida máxima para siempre.
+
+**Pregunta:** ¿Qué hacéis con la carreta?
+
+| Opción | Va a | Condición | Nota |
+|---|---|---|---|
+| Cogemos una quinta pieza | `toma-5` | siempre | −32 de vida máxima para quien la coja. |
+| Ya es bastante: dejamos la carreta y nos apartamos | `fuera` | siempre |  |
+
+#### `carreta.toma-5` — El precio del hierro (marca `carreta-5`)
+> Otra mano, otra pieza, y el susurro se convierte en risa. Lo que la maldición arranca ahora es casi todo lo que un cuerpo puede dar. La carreta sigue cargada hasta arriba, esperando al siguiente.
+
+**Para el máster:** Quien cogió la pieza: −32 de vida máxima para siempre (si repiten: −64, −128…).
+
+↩ **Vuelve** a la escena de la que salieron (se puede repetir).
+
+#### `carreta.fuera` — Ahí se queda
+> Os apartáis de la carreta. El hierro queda amontonado sobre la nieve, limpio y brillante, sin nadie que lo vigile. Seguirá ahí si cambiáis de idea.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
@@ -425,7 +436,7 @@ Aparece en: `llegada`, `paquidermo` · Condición: siempre · Opción: «Suenan 
 #### `campamento.saqueo` — El jabalí que ajusta cuentas (PNJ: grunon-el-jabali)
 > Trepáis hacia el estruendo. Arriba acampaban los centinelas, y un jabalí enorme con armadura de cuero está volcando sus barriles a mazazos. «¡Tres lunas cargando para la Hermandad y ni una moneda! ¡Y al último que me llamó como a los que se revuelcan en el corral lo mandé volando acantilado abajo!». Al veros, agacha la cabeza y escarba la nieve. Entre mazazo y mazazo resopla y gruñe: da la impresión de que solo escucha a quien le habla igual, a gruñidos.
 
-**Para el máster:** Gruñón fue cargador a sueldo de la Hermandad y no le pagaron. Si le convencen, reparte la paga, les da el martillo que se trajo de la fragua y avisa del cajón del prado. Ya ha avisado a voces de que no soporta que lo llamen como a un animal de corral: si alguien en la mesa dice «cerdo», embiste: 4 de daño que la armadura no reduce.
+**Para el máster:** Gruñón fue cargador a sueldo de la Hermandad y no le pagaron. Si le convencen, reparte la paga y avisa de la carreta maldita del prado. Ya ha avisado a voces de que no soporta que lo llamen como a un animal de corral: si alguien en la mesa dice «cerdo», embiste: 4 de daño que la armadura no reduce.
 
 **Pregunta:** ¿Qué hacéis?
 
@@ -479,10 +490,10 @@ Aparece en: `llegada`, `paquidermo` · Condición: siempre · Opción: «Suenan 
 
 **Sigue →** `reparto`
 
-#### `campamento.reparto` — Reparto entre colegas (+4 monedas; marca `martillo-hilda`, `sabe-cebo`)
-> «Ojo con el cajón del prado: es una trampa, y casi caigo yo del hambre. Si os da por probar lo rojo, cortad antes el hilo de atrás». Vuelca el barril del pescado, saca la paga de los centinelas y os pasa vuestra parte. Después os tiende un martillo pequeño. «Es de una herrera enana que plantó a la Hermandad y se largó sin él, hacia el suroeste. Si os la cruzáis, devolvédselo».
+#### `campamento.reparto` — Reparto entre colegas (+4 monedas; marca `sabe-carreta`)
+> «Ojo con la carreta del prado: todo ese hierro está maldito. Cada pieza que saquéis se cobra más vida que la anterior». Vuelca el barril del pescado, saca la paga de los centinelas y os pasa vuestra parte.
 
-**Para el máster:** Ganan 4 monedas (al que menos tiene) y el martillo de Hilda.
+**Para el máster:** Ganan 4 monedas (al que menos tiene).
 
 ↩ **Vuelve** a la escena de la que salieron.
 
@@ -617,164 +628,67 @@ Aparece en: `llegada`, `cristal`, `cristal-resuelto`, `cristal-fallado` · Condi
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-### 📖 `herrera` — La herrera desertora
+### 🔨 `herrera` — La herrera desertora
 
 Aparece en: `paquidermo`, `este` · Condición: siempre · Opción: «Suenan golpes y maldiciones al pie de la peña del suroeste: vamos a ver quién es» (se lee: «Suenan golpes y maldiciones al pie de la peña del suroeste: ir a ver quién es.») · Posición: x 26 %, y 72 % · Empieza en `fragua`
 
-#### `herrera.fragua` — La herrera desertora (PNJ: hilda-yunquefuerte)
-> Junto a un trineo humea una fragua, y una enana de delantal de cuero golpea con una piedra a falta de martillo. «Me contrataron para forjar los anclajes de una cubierta de barco. Cuando supe que iban sobre el lomo de la dragona encadenada, me largué». Os mira de reojo. «Veo cómo miráis ese cofre de ahí arriba. Pagué caro fiarme de caras nuevas, así que, si queréis tratos conmigo, contadme algo vuestro, algo que pasó de verdad. Y que no falten tres cosas: el nombre de alguien, un lugar y algo que perdisteis».
+#### `herrera.fragua` — La herrera varada (PNJ: hilda-yunquefuerte)
+> Junto a un trineo con el patín partido, una enana de delantal de cuero maldice mientras recoge sus herramientas. «La Hermandad me contrató para forjar los anclajes de un barco. Cuando supe que iban clavados en el lomo de la dragona, me largué. Ahora no tengo cómo volver, y a pie no llego. Vosotros vinisteis en trineo: llevadme con vosotros a la taberna. Allí os pago las molestias: os mejoro las armas».
 
-**Para el máster:** Un jugador cuenta un recuerdo de su héroe. Sin tirada: lo cree si dice las tres cosas (un nombre propio, un lugar y algo que perdió). Dos intentos, con jugadores distintos. Con el martillo de Hilda no hace falta historia.
+**Para el máster:** Su asiento en el trineo cuesta 3 monedas, entre todos. Si no las juntan, puede esperar: se puede volver más tarde. Traerla abre su forja en la taberna.
 
-**Pregunta:** ¿Qué hacéis?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Le devolvemos el martillo que nos dio el jabalí | `martillo` | si `martillo-hilda` |  |
-| Uno de nosotros le cuenta un recuerdo con un nombre, un lugar y algo que perdió | `relato` | siempre | Un jugador narra; tiene que decir las tres cosas. |
-| La dejamos con su fragua, por ahora | `luego` | siempre |  |
-
-#### `herrera.martillo` — Lo que es suyo
-> La enana toma el martillo, lo pesa en la mano y se le ablanda la cara entera. «Quien devuelve una herramienta no necesita contar nada». Lo besa, escupe en las palmas y mira el yunque como se mira a un viejo amigo.
-
-**Sigue →** `libre`
-
-#### `herrera.relato` — Junto al fuego
-> La enana aparta un hierro de las brasas, se sienta en el borde del trineo y clava los ojos en quien habla. No interrumpe ni asiente. Solo escucha, con la fragua crujiendo entre palabra y palabra.
-
-**Para el máster:** El jugador cuenta su historia (un minuto basta). Contad con los dedos: nombre, lugar, pérdida.
-
-**Pregunta:** ¿Ha dicho el nombre, el lugar y lo que perdió?
+**Pregunta:** ¿La lleváis a la taberna?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Ha dicho las tres cosas | `libre` | siempre |  |
-| Le ha faltado alguna | `duda` | siempre |  |
+| Le pagamos un asiento en el trineo: 3 monedas | `pagado` | siempre | −3 monedas. Abre la forja en la taberna. |
+| Ahora no podemos: la dejamos con su trineo, por ahora | `luego` | siempre |  |
 
-#### `herrera.duda` — Falta algo
-> La enana levanta tres dedos y baja dos. «Os pedí un nombre, un lugar y algo perdido, y no me salen las cuentas». Se levanta, remueve las brasas y os da la espalda. «Que pruebe otro. Y que no se deje nada».
+#### `herrera.pagado` — Un asiento de vuelta (-3 monedas; marca `hilda-libre`)
+> Contáis las tres monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando.
 
-**Para el máster:** Queda un último intento con otro jugador.
+**Para el máster:** Pagan 3 monedas. Hilda estará en la taberna con su forja: cada nivel de un arma cuesta 1 moneda y suma +1 de daño.
 
-**Pregunta:** ¿Qué hacéis?
+↩ **Vuelve** a la escena de la que salieron.
 
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Otro de nosotros lo intenta con su propio recuerdo, sin dejarse nada | `relato2` | siempre |  |
-| La dejamos tranquila | `renuncia` | siempre |  |
+#### `herrera.luego` — Ahí sigue
+> «No tardéis, que aquí se me hielan hasta las cejas», dice la enana, y se sienta sobre el yunque a esperar.
 
-#### `herrera.relato2` — Segundo intento
-> El segundo se queda de pie, mirando la nieve un buen rato antes de empezar. La enana deja de atizar el fuego. Esta vez no le da la espalda a nadie, y el viento parece bajar la voz para dejar oír.
+↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-**Para el máster:** Segundo y último intento: nombre, lugar y pérdida.
+### 🧗 `pena` — El cofre de la peña
 
-**Pregunta:** ¿Ha dicho el nombre, el lugar y lo que perdió?
+Aparece en: `paquidermo`, `este` · Condición: siempre · Opción: «Un cofre asoma en lo alto de la peña del suroeste y no hay escala: vamos a por él» (se lee: «Un cofre asoma en lo alto de la peña del suroeste y no hay escala: ir a por él.») · Posición: x 33 %, y 81 % · Empieza en `pared`
 
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Ha dicho las tres cosas | `libre` | siempre |  |
-| Le ha faltado alguna | `renuncia` | siempre |  |
+#### `pena.pared` — La pared de hielo
+> Arriba, entre las matas, asoma un cofre gris. Alguien se llevó la escala y solo queda la pared, lisa y cubierta de hielo.
 
-#### `herrera.libre` — De vuestro lado (+3 monedas; PNJ: hilda-yunquefuerte; marca `hilda-libre`)
-> La enana saca de debajo del yunque un trapo anudado. «El anticipo de esos desgraciados. En mis manos quema; en las vuestras hará algo bueno». Luego señala lo alto de la peña. «Ahí izaban la paga, y se llevaron la escala. Y si veis a la arquera que venía tras mi trineo, decidle que los he plantado».
+**Para el máster:** Quien trepe tira un d20: con 11 o más llega arriba; si no, pierde 2 de vida y se puede volver a intentar.
 
-**Para el máster:** Ganan 3 monedas (al que menos tiene).
-
-**Sigue →** `subida`
-
-#### `herrera.subida` — Cómo llegar arriba
-> «Para subir ahí necesitáis un garfio», dice la enana, y le tiemblan las manos. «Puedo forjarlo, pero llevo dos días sin comer. O alguien me aguanta el fuelle como es debido, o me dais algo que llevarme a la boca. O trepad a pulso, que por romperse la cabeza no cobro».
-
-**Para el máster:** Fuelle: d20, 11 o más. A pulso: d20, 13 o más. Con 1 comida o 1 bebida, forja ella sola.
-
-**Pregunta:** ¿Cómo subís a por el cofre?
+**Pregunta:** ¿Subís a por el cofre?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Uno de nosotros le aguanta el fuelle para que forje el garfio | `fuelle` | siempre | Tirada d20: 11 o más. |
-| Le damos comida o bebida para que recupere fuerzas y forje el garfio | `trueque` | siempre | Gastan 1 comida o 1 bebida. |
-| Uno trepa sin garfio, a pulso, por la pared de hielo | `pulso` | siempre | Tirada d20: 13 o más. |
-| Renunciamos al cofre y nos vamos | `renuncia` | siempre |  |
+| Uno trepa y saca 11 o más | `arriba` | siempre | Tirada d20. |
+| Uno trepa y saca 10 o menos | `caida` | siempre | −2 de vida. |
+| Dejamos el cofre donde está | `dejado` | siempre |  |
 
-#### `herrera.fuelle` — Al fuelle
-> El elegido se agarra al fuelle y empieza a bombear. La fragua ruge, la cara le arde y la nieve se derrite a su alrededor. La enana marca el ritmo a martillazos sobre el yunque y no admite ni una sola queja.
-
-**Para el máster:** Tirada d20: 11 o más aguanta.
-
-**Pregunta:** ¿Cuánto saca quien aguanta el fuelle?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Sacamos 11 o más | `forjado` | siempre |  |
-| Sacamos 10 o menos | `chispas` | siempre |  |
-
-#### `herrera.forjado` — Un garfio como es debido (abre el cofre `pena`)
-> El hierro sale al rojo, la enana lo dobla en cuatro golpes y lo apaga en la nieve. Al segundo lanzamiento el garfio muerde la raíz de lo alto. Subís por la cuerda, soltáis el cofre gris y lo bajáis con cuidado hasta el suelo.
+#### `pena.arriba` — Hasta arriba (abre el cofre `pena`)
+> Un dedo, otro dedo, una rodilla. El trepador suelta el cofre gris, lo baja atado a su cinturón y desciende presumiendo como si lo hiciera todos los días.
 
 **Para el máster:** Cofre a la vista: abridlo ahora en la pestaña Cofres (nivel 3, «Gris grande»).
 
 ↩ **Vuelve** a la escena de la que salieron.
 
-#### `herrera.chispas` — Lluvia de chispas
-> A media tarea se le doblan los brazos, el fuelle tose y la fragua escupe una nube de chispas. Alguien huele a cejas quemadas. La enana rescata el hierro a medio hacer y os mira muy despacio. «El fuelle, no. ¿Qué más sabéis hacer?».
+#### `pena.caida` — Hasta abajo
+> A media pared el hielo se parte y el trepador baja mucho más deprisa de lo que subió. La nieve no es tan blanda como parece. El cofre sigue arriba.
 
-**Para el máster:** Quien aguantaba el fuelle pierde 1 de vida.
+**Para el máster:** Quien trepaba pierde 2 de vida. Pueden volver a intentarlo.
 
-**Pregunta:** ¿Y ahora?
+↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Le damos algo de comer o de beber para que recupere fuerzas | `trueque` | siempre | Gastan 1 comida o 1 bebida. |
-| Uno trepa a pulso por la pared de hielo | `pulso` | siempre | Tirada d20: 13 o más. |
-| Renunciamos al cofre y nos vamos | `renuncia` | siempre |  |
-
-#### `herrera.trueque` — Con fuerzas (abre el cofre `pena`)
-> La enana devora lo que le dais, recupera el color y se planta ante el yunque. En cuatro golpes tiene un garfio. Al segundo lanzamiento muerde la raíz de lo alto. Subís por la cuerda, soltáis el cofre gris y lo bajáis con cuidado hasta el suelo.
-
-**Para el máster:** Gastan 1 comida o 1 bebida. Cofre a la vista: abridlo ahora en la pestaña Cofres (nivel 3, «Gris grande»).
-
-↩ **Vuelve** a la escena de la que salieron.
-
-#### `herrera.pulso` — A pulso
-> El más atrevido escupe en las manos, busca una grieta y empieza a subir pegado al hielo. Desde abajo, la enana comenta en voz alta, a quien quiera oírla, que no llega ni a la mitad de toda la pared.
-
-**Para el máster:** Tirada d20: 13 o más llega arriba.
-
-**Pregunta:** ¿Cuánto saca quien trepa?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Sacamos 13 o más | `arriba` | siempre |  |
-| Sacamos 12 o menos | `caida` | siempre |  |
-
-#### `herrera.arriba` — Hasta arriba (abre el cofre `pena`)
-> Un dedo, otro dedo, una rodilla. Cuando asoma entre las matas, la enana deja caer el martillo del susto. El trepador suelta el cofre gris de la raíz, lo baja atado a su cinturón y desciende presumiendo como si lo hiciera todos los días.
-
-**Para el máster:** Cofre a la vista: abridlo ahora en la pestaña Cofres (nivel 3, «Gris grande»).
-
-↩ **Vuelve** a la escena de la que salieron.
-
-#### `herrera.caida` — Hasta abajo
-> A media pared el hielo se parte y el trepador baja mucho más deprisa de lo que subió. La nieve no es tan blanda como parece. La enana se asoma, comprueba que respira y le pregunta si ahora querrá un garfio, como la gente con cabeza.
-
-**Para el máster:** Quien trepaba pierde 3 de vida.
-
-**Pregunta:** ¿Qué hacéis ahora?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Le damos algo de comer o de beber para que recupere fuerzas | `trueque` | siempre | Gastan 1 comida o 1 bebida. |
-| Renunciamos al cofre y nos vamos | `renuncia` | siempre |  |
-
-#### `herrera.renuncia` — Ahí se queda
-> La enana apaga la fragua a patadas de nieve, ata sus cosas al trineo y echa a andar hacia la costa sin mirar atrás. El cofre sigue en lo alto de la peña, y nadie se ha quedado para ayudaros a bajarlo.
-
-**Para el máster:** No hay cofre.
-
-↩ **Vuelve** a la escena de la que salieron.
-
-#### `herrera.luego` — La piedra sigue sonando
-> «Aquí estaré hasta que arregle el patín del trineo», dice la enana, y vuelve a golpear con la piedra, maldiciendo cada vez. El cofre continúa allá arriba, bien a la vista. Los golpes os acompañan un buen rato mientras os alejáis.
+#### `pena.dejado` — Ahí arriba
+> El cofre se queda en lo alto de la peña, a la vista de quien quiera jugarse el cuello.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 

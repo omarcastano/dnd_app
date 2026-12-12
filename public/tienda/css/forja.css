@@ -1,0 +1,10 @@
+/* La forja de Hilda: en la Taberna (máster y jugadores) y en la página «La taberna» del libro */
+:where(#tab-shop, #tab-mapas, .mapas-zona, .jug-gente) {
+  .forja-hilda { margin: 14px 0 16px; padding: 12px; border: 1px solid var(--oro-oscuro); border-radius: 10px; background: var(--noche); color: var(--texto-tenue); line-height: 1.35; text-align: center; }
+  .forja-hilda h3 { font-family: var(--fuente-encabezado); color: var(--oro-claro); font-size: 1.05rem; margin-bottom: 8px; }
+  .forja-hilda b { color: var(--oro-claro); }
+  .forja-hilda table { width: 100%; margin-top: 10px; border-collapse: collapse; font-size: .9rem; }
+  .forja-hilda th, .forja-hilda td { padding: 6px 4px; border-bottom: 1px solid rgba(232, 196, 120, .25); }
+  .forja-hilda th { font-family: var(--fuente-encabezado); font-size: .72rem; color: var(--oro); }
+  .forja-hilda td:first-child, .forja-hilda th:first-child { text-align: left; }
+}
