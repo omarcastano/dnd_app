@@ -40,7 +40,7 @@ export function buscadosHtml(b, enemigos, l, g) {
       <b>${esc(bestia?.nombre ?? 'Por anunciar')}</b><small>Nivel ${ROMANOS[x.nivel]}</small><p>${esc(x.cartel)}</p>
       <p class="buscado-pago">${monedas(x.recompensa)}</p>
       ${x.pendiente || !bestia ? '' : cazada ? `<em>Cazada</em><button type="button" data-caza-reponer="${esc(x.id)}">Volver a poner el cartel</button>`
-        : `<button type="button" data-caza-ir="${esc(x.id)}">${activa?.id === x.id ? 'Estáis de caza' : 'Ir a cazarla'}</button>`}</li>`;
+        : `<button type="button" data-caza-ir="${esc(x.id)}">${activa?.id === x.id ? 'Dejar la caza' : 'Ir a cazarla'}</button>`}</li>`;
   };
   const caza = activa ? `<div class="buscado-caza"><h4>${esc(activa.lugar)}</h4>
     <img class="buscado-mapa" src="${sitio(imagenMapa(activa.mapa))}" alt="Mapa: ${esc(activa.lugar)}">
@@ -56,7 +56,7 @@ export function buscadosHtml(b, enemigos, l, g) {
 export function atenderBuscados(boton, g) {
   const st = estado(g);
   const { cazaIr, cazaReponer } = boton.dataset;
-  if (cazaIr) st.activa = cazaIr;
+  if (cazaIr) st.activa = st.activa === cazaIr ? null : cazaIr; // otro toque la deja
   else if (boton.dataset.cazaSalir !== undefined) st.activa = null;
   else if (cazaReponer) { delete st.cazadas[cazaReponer]; olvidarPelea(prefijo(cazaReponer, g)); vidas.delete(prefijo(cazaReponer, g)); }
   else return false;
