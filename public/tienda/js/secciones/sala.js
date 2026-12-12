@@ -21,7 +21,7 @@ export function initSala() {
 
   let estado, confirmar = null, copiado = false, seccion = 'heroes', abierto = null, creando = false;
   // Lo que se está preparando para maldecir: sobrevive a las actualizaciones que llegan a cada rato
-  const nueva = { tipo: 'vida', puntos: 1, hasta: 'siempre' };
+  const nueva = { tipo: 'vida', puntos: 0, hasta: 'siempre' };
   const enlace = () => {
     const u = new URL('../../../jugadores', import.meta.url);
     if (estado.grupo !== PRINCIPAL) u.searchParams.set('g', estado.grupo);
@@ -45,14 +45,14 @@ export function initSala() {
     <h4>Nueva maldición</h4>
     <div class="sala-opciones" role="group" aria-label="Tipo">${Object.entries(MALDICION).map(([tipo, m]) => `<button type="button" data-sala="tipo:${tipo}" ${elegido(nueva.tipo === tipo)}>${m.icono} ${m.nombre}</button>`).join('')}</div>
     <div class="sala-puntos" role="group" aria-label="Puntos">
-      <button type="button" data-sala="puntos:-1" aria-label="Menos" ${nueva.puntos <= 1 ? 'disabled' : ''}>−</button>
+      <button type="button" data-sala="puntos:-1" aria-label="Menos" ${nueva.puntos <= 0 ? 'disabled' : ''}>−</button>
       <b>${nueva.puntos}</b>
       <button type="button" data-sala="puntos:1" aria-label="Más" ${nueva.puntos >= 10 ? 'disabled' : ''}>+</button>
-      <span>${MALDICION[nueva.tipo].texto(nueva.puntos)}</span>
+      <span>${nueva.puntos ? MALDICION[nueva.tipo].texto(nueva.puntos) : 'Elige cuántos puntos'}</span>
     </div>
     <div class="sala-opciones" role="group" aria-label="Duración">${Object.entries(HASTA).map(([k, t]) => `<button type="button" data-sala="hasta:${k}" ${elegido(nueva.hasta === k)}>${t[0].toUpperCase()}${t.slice(1)}</button>`).join('')}</div>
     <input name="motivo" maxlength="60" placeholder="Motivo (opcional): moneda negra, espada maldita…" aria-label="Motivo">
-    <button type="button" class="sala-maldecir-boton" data-sala="maldecir:${h.id}" data-puntos="${nueva.puntos}">☠ Maldecir a ${esc(h.nombre.split(' ')[0])}</button>
+    <button type="button" class="sala-maldecir-boton" data-sala="maldecir:${h.id}" data-puntos="${nueva.puntos}" ${nueva.puntos < 1 ? 'disabled' : ''}>☠ Maldecir a ${esc(h.nombre.split(' ')[0])}</button>
   </div>`;
   const heroe = (h) => {
     const abierta = abierto === h.id;
@@ -160,17 +160,18 @@ export function initSala() {
     if (que === 'abrir') { abierto = abierto === id ? null : id; confirmar = null; return pintar(); }
     if (que === 'tipo') { nueva.tipo = id; return pintar(); }
     if (que === 'hasta') { nueva.hasta = id; return pintar(); }
-    if (que === 'puntos') { nueva.puntos = Math.min(10, Math.max(1, nueva.puntos + Number(id))); return pintar(); }
+    if (que === 'puntos') { nueva.puntos = Math.min(10, Math.max(0, nueva.puntos + Number(id))); return pintar(); }
     if (que === 'ver') { confirmar = null; copiado = false; abierto = null; return verGrupo(id); }
     if (que === 'entrada') return ordenMaster({ t: 'entrada', cerrado: !estado.cerrado });
     if (que === 'readmitir') return ordenMaster({ t: 'readmitir', pid: id });
     if (que === 'levantar') return ordenMaster({ t: 'levantar', id, mid: otro });
     if (que === 'maldecir') {
+      if (nueva.puntos < 1) return;
       // El campo se vacía antes de enviar: la orden repinta el panel y lo escrito se conservaría
       const motivo = panel.querySelector('input[name="motivo"]');
       const texto = motivo?.value.trim() ?? '';
       if (motivo) motivo.value = '';
-      nueva.puntos = 1;
+      nueva.puntos = 0;
       ordenMaster({ t: 'maldecir', id, ...nueva, puntos: Number(b.dataset.puntos), motivo: texto });
       return pintar();
     }
