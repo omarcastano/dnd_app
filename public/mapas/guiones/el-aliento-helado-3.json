@@ -97,34 +97,10 @@
       "escena": "salida"
     },
     {
-      "x": 51,
-      "y": 6,
-      "tipo": "hongos-morados",
-      "texto": "Hongos morados: quien los coma pierde 2 de vida"
-    },
-    {
-      "x": 58,
-      "y": 82,
-      "tipo": "hongos-rojos",
-      "texto": "Hongos rojos: quien los coma recupera 2 de vida"
-    },
-    {
       "x": 43,
       "y": 35,
       "tipo": "cristal",
       "texto": "Cristal azul: enigma opcional, 2 monedas"
-    },
-    {
-      "x": 22,
-      "y": 93,
-      "tipo": "pala",
-      "texto": "Pala tirada"
-    },
-    {
-      "x": 93,
-      "y": 87,
-      "tipo": "cuerpo",
-      "texto": "Cuerpo envuelto: espada corta maldita (−2 de vida máxima)"
     }
   ],
   "cofres": [
