@@ -48,22 +48,39 @@ const cumple = (c) => {
   if (!c) return true;
   try { return JSON.parse(guardado.leer(`taberna:mapas:${c.campana}:${c.capitulo}:aventura${delGrupo()}`))?.pasos?.some((p) => p.e === c.escena) ?? false; } catch { return false; }
 };
-// Muertos del grupo: id → { l } (momento en que cayó) o { vivo: true } (el máster lo desmintió). Se marca solo al dejarlo en 0
-// en una pelea, o a mano en la taberna. Quien murió ya no está desde ese momento del libro en adelante
+// Muertos del grupo. Quien quedó a 0 en una pelea (la vida guardada de su ficha, en el libro o en la taberna) está muerto
+// mientras esa pelea siga guardada; además, el máster puede marcarlo o desmentirlo a mano (id → { l } o { vivo: true }).
+// Quien murió ya no está desde ese momento del libro en adelante
 const claveMuertos = () => `taberna:tienda:muertos${delGrupo()}`;
-const muertos = () => { try { return JSON.parse(guardado.leer(claveMuertos())) ?? {}; } catch { return {}; } };
+const marcados = () => { try { return JSON.parse(guardado.leer(claveMuertos())) ?? {}; } catch { return {}; } };
 const momento = (l) => /^(.+):(\d+)(?::taberna)?$/.exec(l ?? '');
+const PELEAS = [/^taberna:mapas:([^:]+):(\d+):combate(@[^:]*)?:robo-([^:]+):\4:vida:\d+$/,
+  /^taberna:tienda:pelea:([^:]+):(\d+)(?::taberna)?(@[^:]*)?:([^:]+):\4:vida:\d+$/];
+const caidosEnPelea = () => {
+  const caidos = {};
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      const m = PELEAS.map((r) => r.exec(k)).find(Boolean);
+      if (m && (m[3] ?? '') === delGrupo() && localStorage.getItem(k) === '0') caidos[m[4]] = { l: `${m[1]}:${m[2]}` };
+    }
+  } catch {}
+  return caidos;
+};
+const muertos = () => ({ ...caidosEnPelea(), ...marcados() });
 const estaMuerto = (id, l) => {
   const x = muertos()[id];
   if (!x || x.vivo) return false;
   const [cuando, ahora] = [momento(x.l), momento(l)];
   return !cuando || !ahora || (cuando[1] === ahora[1] && Number(ahora[2]) >= Number(cuando[2]));
 };
-const anotarMuerte = (id, valor) => guardado.escribir(claveMuertos(), JSON.stringify({ ...muertos(), [id]: valor }));
-/** Lo que pinta una pelea con un PNJ: al llegar a 0 de vida queda muerto */
+const anotarMuerte = (id, valor) => guardado.escribir(claveMuertos(), JSON.stringify({ ...marcados(), [id]: valor }));
+const avisados = new Set();
+/** Lo que pinta una pelea con un PNJ: al llegar a 0 (o levantarse) se repinta la taberna */
 export function registrarPelea(id, l, v) {
-  if (v?.vida !== 0 || muertos()[id]) return;
-  anotarMuerte(id, { l });
+  const caido = v?.vida === 0;
+  if (caido === avisados.has(`${l}:${id}`)) return;
+  avisados[caido ? 'add' : 'delete'](`${l}:${id}`);
   setTimeout(dibujar, 0);
 }
 const recargoDe = ({ alMorir, caidosEn }, l) => caidosEn(l).reduce((n, q) => n + (alMorir[q.id]?.bebidas ?? 0), 0);
@@ -182,7 +199,7 @@ function atender(ev, zona, { d, presentesEn }) {
 export function olvidarVisita(l, revivir = true) {
   guardado.escribir(clave(l), null);
   // Lo que pasó en ese momento se deshace con él
-  if (revivir) guardado.escribir(claveMuertos(), JSON.stringify(Object.fromEntries(Object.entries(muertos()).filter(([, x]) => x.l !== l))));
+  if (revivir) guardado.escribir(claveMuertos(), JSON.stringify(Object.fromEntries(Object.entries(marcados()).filter(([, x]) => x.l !== l))));
   olvidarPelea(`taberna:tienda:pelea:${l}${delGrupo()}`);
   [...peleas.keys()].filter((k) => k.startsWith(`taberna:tienda:pelea:${l}${delGrupo()}:`)).forEach((k) => peleas.delete(k));
 }
