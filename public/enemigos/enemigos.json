@@ -1385,6 +1385,43 @@
           "descripcion": "Con menos de la mitad de vida, su golpe básico da además 5 de daño a otro jugador. La armadura lo reduce."
         }
       ]
+    },
+    {
+      "id": "leon-alado",
+      "nombre": "León Alado",
+      "nivel": 5,
+      "tipo": "Bestia",
+      "encuadre": "45% 50%",
+      "descripcion": "Un león enorme de melena oscura y dos alas de águila más anchas que un carro. Ruge desde los riscos y cae sobre su presa con las garras por delante.",
+      "narracion": "narraciones/leon-alado.mp3",
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Zarpazo",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Caída del rey",
+          "subtitulo": "Ataque que levanta un vendaval"
+        }
+      ],
+      "sonido": "sonidos/leon-alado-rugido.wav",
+      "sonido_muerte": "sonidos/leon-alado-muerte.mp3",
+      "robo": {
+        "objetos": {
+          "0": 5,
+          "1": 25,
+          "2": 70
+        },
+        "texto": "Enredados en la melena y en su nido del risco quedan los restos de sus presas."
+      },
+      "habilidades": [
+        {
+          "nombre": "Vendaval de alas",
+          "descripcion": "Si la Caída del rey acierta, el León bate las alas: hasta su siguiente turno nadie puede curar, comer ni beber. No se acumula."
+        }
+      ]
     }
   ]
 }
