@@ -11,7 +11,9 @@
   .buscado-cartel b { font-family: var(--fuente-encabezado); font-size: .9rem; }
   .buscado-cartel .buscado-pago { margin-top: auto; font-weight: 700; font-size: 1.1rem; }
   .buscado-cartel em { font-style: normal; font-weight: 700; color: #8b1a10; text-transform: uppercase; letter-spacing: .15em; }
-  .buscado-cazado img { filter: grayscale(1) brightness(.6); }
+  .buscado-cazado { position: relative; background: #77726a; border-color: #3c3934; color: #1d1b18; box-shadow: inset 0 0 24px rgba(0, 0, 0, .55); }
+  .buscado-cazado img { filter: grayscale(1) brightness(.4); border-color: #3c3934; }
+  .buscado-cazado em { position: absolute; top: 34%; left: 50%; transform: translate(-50%, -50%) rotate(-14deg); padding: 4px 12px; border: 3px solid #f2ece0; border-radius: 6px; color: #f2ece0; background: rgba(0, 0, 0, .55); font-size: 1.1rem; }
   .buscado-activo { box-shadow: 0 0 0 3px var(--oro-claro); }
   .buscado-tablon button { padding: 8px 10px; border: 1px solid var(--oro-oscuro); border-radius: 8px; background: var(--madera-2); color: var(--oro-claro); font: inherit; font-size: .82rem; cursor: pointer; }
   .buscado-tablon .robo-pnj-mesa button { border-radius: 999px; }
