@@ -4,7 +4,7 @@ import { forjaHtml } from '../personajes/app/forja.js';
 import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
 import { initAmbiente } from '../tienda/js/nucleo/ambiente.js';
 import { initNavegacion } from '../tienda/js/nucleo/navegacion.js?v=6';
-import { initTienda } from '../tienda/js/secciones/tienda.js';
+import { initTienda } from '../tienda/js/secciones/tienda.js?v=2';
 import { initHeroes } from '../tienda/js/secciones/heroes.js?v=9';
 import { initTablas } from '../tienda/js/secciones/tablas.js';
 import { conectarSala, guardado } from '../tienda/js/nucleo/sala.js?v=2';
@@ -49,8 +49,12 @@ const decisionJug = (pregunta, opciones) => (opciones.length ? `<div class="jug-
 // Quién está en la taberna, con quién hablan, el intento de robo y la pelea si les pillan (en Historia y en su Taberna)
 const genteHtml = (t) => (t ? `<div class="jug-gente"><h3>Quién está en la taberna</h3><ul class="jug-bestias jug-personajes">${t.personajes.map(personajeJug).join('')}</ul>
   ${decisionJug('En la taberna, ¿qué hacéis?', t.opciones)}${roboJug(t.robo)}
-  ${t.pelea ? `<ul class="jug-bestias">${bestia(t.pelea)}</ul>` : ''}${t.forja ? forjaHtml() : ''}</div>` : '');
-const gente = () => poner('taberna-pnj', genteHtml(estado?.vista?.enTaberna));
+  ${t.pelea ? `<ul class="jug-bestias">${bestia(t.pelea)}</ul>` : ''}${(t.muertos ?? []).map((n) => `<p>💀 <b>${esc(n)}</b> ha muerto.</p>`).join('')}${t.forja ? forjaHtml() : ''}</div>` : '');
+const gente = () => {
+  const t = estado?.vista?.enTaberna;
+  document.dispatchEvent(new CustomEvent('taberna:recargo', { detail: { bebidas: t?.recargo ?? 0 } }));
+  poner('taberna-pnj', genteHtml(t));
+};
 const marca = (q, clase) => `<span class="${clase}" style="left:${q.x}%;top:${q.y}%"></span>`;
 // Letras donde las puso el mapa del máster; las que se apartaron llevan una línea hasta su sitio real
 const letrasMapa = (letras) => {

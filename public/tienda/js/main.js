@@ -1,14 +1,14 @@
 import { cargarPartes } from "./nucleo/partes.js?v=3";
 import { initAmbiente } from "./nucleo/ambiente.js";
 import { initNavegacion } from "./nucleo/navegacion.js?v=6";
-import { initTienda } from "./secciones/tienda.js";
+import { initTienda } from "./secciones/tienda.js?v=2";
 import { initCofres } from "./secciones/cofres.js?v=4";
 import { initAdmin } from "./secciones/admin.js?v=5";
 import { initHeroes } from "./secciones/heroes.js?v=9";
 import { initBestiario } from "./secciones/bestiario.js?v=8";
 import { initPnj } from "./secciones/pnj.js?v=6";
-import { initMapas } from "./secciones/mapas.js?v=124";
-import { initTabernaPnj } from "./secciones/taberna-pnj.js?v=11";
+import { initMapas } from "./secciones/mapas.js?v=125";
+import { initTabernaPnj } from "./secciones/taberna-pnj.js?v=12";
 import { initTablas } from "./secciones/tablas.js";
 import { initSala } from "./secciones/sala.js?v=11";
 import { initMenu } from "./puzzles/menu.js?v=5";

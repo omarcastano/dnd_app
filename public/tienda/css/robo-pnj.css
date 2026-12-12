@@ -9,6 +9,11 @@
   .robo-pnj-persona b { color: var(--oro-claro); font-family: var(--fuente-encabezado); font-size: .85rem; }
   .robo-pnj-persona small { font-size: .78rem; }
   .robo-pnj-persona em { margin-top: auto; font-style: normal; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--oro); }
+  .robo-pnj-gente li { display: flex; flex-direction: column; gap: 4px; }
+  .robo-pnj-gente .robo-pnj-persona { flex: 1; height: auto; }
+  .robo-pnj-murio { padding: 4px; border: 1px solid rgba(232, 196, 120, .3); border-radius: 8px; background: none; color: var(--texto-tenue); font: inherit; font-size: .72rem; cursor: pointer; }
+  .robo-pnj-caido { margin: 10px 0 0; color: var(--texto-tenue); text-align: center; }
+  .robo-pnj-caido .robo-pnj-boton { display: block; margin: 6px auto 0; width: auto; }
   .robo-pnj-persona.robo-pnj-actual { border-color: var(--oro-claro); box-shadow: 0 0 0 2px var(--oro-claro); }
   .robo-pnj-persona:disabled { opacity: .45; cursor: default; }
 

@@ -7,7 +7,7 @@ import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnig
 import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=5';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=4';
 import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=4';
-import { montarTaberna, olvidarVisita } from '../../../personajes/app/taberna-pnj.js?v=11';
+import { montarTaberna, olvidarVisita, registrarPelea } from '../../../personajes/app/taberna-pnj.js?v=12';
 import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
@@ -928,7 +928,7 @@ export async function initMapas() {
     montarMesa(caja, sid, s);
     abrirTaberna();
     const r = roboDe(e, estadoAventura(e));
-    if (r?.reg?.estado === 'pillado') montarPelea(caja.querySelector('[data-robo-pelea]'), datosRobo, r.q, { prefijo: prefijoPelea(r), alPintar: (v) => { vidasBestias.set(prefijoPelea(r), v); programarPublicacion(); } });
+    if (r?.reg?.estado === 'pillado') montarPelea(caja.querySelector('[data-robo-pelea]'), datosRobo, r.q, { prefijo: prefijoPelea(r), alPintar: (v) => { vidasBestias.set(prefijoPelea(r), v); registrarPelea(r.q.id, baseVisita(), v); programarPublicacion(); } });
     vigilarLetras(caja);
     programarPublicacion();
     const carta = caja.querySelector('.aventura-carta');

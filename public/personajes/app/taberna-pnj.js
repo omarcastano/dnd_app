@@ -16,7 +16,9 @@ const cargar = () => (datos ??= Promise.all([leerJson('../../pnj/pnj.json'), lee
   // Los de siempre y, en algunos momentos, quien la narración sienta allí (`taberna_extra`: visita → ids)
   // `taberna_si`: quien solo está si el grupo pasó por una escena (Fortunato, preso en un barril del capítulo I, hasta que lo liberan)
   // `taberna_desde`: quien se queda en la taberna desde una página del libro en adelante (Tormund, tras rescatarlo en el II)
-  presentesEn: (l) => [...new Set([...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? []), ...quedadosEn(pnj.taberna_desde, l), ...encontradosHasta(l)])].filter((id) => cumple(pnj.taberna_si?.[id])).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
+  alMorir: pnj.al_morir ?? {},
+  caidosEn: (l) => pnj.pnj.filter((q) => estaMuerto(q.id, l)),
+  presentesEn: (l) => [...new Set([...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? []), ...quedadosEn(pnj.taberna_desde, l), ...encontradosHasta(l)])].filter((id) => cumple(pnj.taberna_si?.[id]) && !estaMuerto(id, l)).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
 })));
 
 const zonas = new Set();
@@ -46,6 +48,27 @@ const cumple = (c) => {
   if (!c) return true;
   try { return JSON.parse(guardado.leer(`taberna:mapas:${c.campana}:${c.capitulo}:aventura${delGrupo()}`))?.pasos?.some((p) => p.e === c.escena) ?? false; } catch { return false; }
 };
+// Muertos del grupo: id → { l } (momento en que cayó) o { vivo: true } (el máster lo desmintió). Se marca solo al dejarlo en 0
+// en una pelea, o a mano en la taberna. Quien murió ya no está desde ese momento del libro en adelante
+const claveMuertos = () => `taberna:tienda:muertos${delGrupo()}`;
+const muertos = () => { try { return JSON.parse(guardado.leer(claveMuertos())) ?? {}; } catch { return {}; } };
+const momento = (l) => /^(.+):(\d+)(?::taberna)?$/.exec(l ?? '');
+const estaMuerto = (id, l) => {
+  const x = muertos()[id];
+  if (!x || x.vivo) return false;
+  const [cuando, ahora] = [momento(x.l), momento(l)];
+  return !cuando || !ahora || (cuando[1] === ahora[1] && Number(ahora[2]) >= Number(cuando[2]));
+};
+const anotarMuerte = (id, valor) => guardado.escribir(claveMuertos(), JSON.stringify({ ...muertos(), [id]: valor }));
+/** Lo que pinta una pelea con un PNJ: al llegar a 0 de vida queda muerto */
+export function registrarPelea(id, l, v) {
+  if (v?.vida !== 0 || muertos()[id]) return;
+  anotarMuerte(id, { l });
+  setTimeout(dibujar, 0);
+}
+const recargoDe = ({ alMorir, caidosEn }, l) => caidosEn(l).reduce((n, q) => n + (alMorir[q.id]?.bebidas ?? 0), 0);
+// La tienda escucha este aviso y sube el precio de las bebidas
+const encarecer = (bebidas) => document.dispatchEvent(new CustomEvent('taberna:recargo', { detail: { bebidas } }));
 const peleas = new Map(); // prefijo → lo que va pintando la ficha de combate
 let repetirVisita = false;
 
@@ -62,11 +85,14 @@ const guardar = (l, st) => guardado.escribir(clave(l), st && JSON.stringify(st))
 // Solo cuenta quien tiene un intento abierto: un «hablando» suelto (de una versión anterior) no bloquea a nadie
 const actual = (presentes, l) => { const st = estado(l); const q0 = presentes.find((x) => x.id === st.hablando); const reg = q0 && st.robos[q0.id]; return { st, q: reg ? q0 : undefined, reg }; };
 
-function vistaDe({ d, presentesEn }, l) {
+function vistaDe(todo, l) {
+  const { d, presentesEn, caidosEn } = todo;
   const presentes = presentesEn(l);
   const { q, reg } = actual(presentes, l);
   return {
     personajes: presentes.map((x) => fichaPnj(d, x, true)),
+    recargo: recargoDe(todo, l),
+    muertos: caidosEn(l).map((x) => x.nombre),
     forja: presentes.some((x) => x.id === HERRERA),
     hablando: q?.nombre ?? null,
     opciones: reg && !reg.cerrado ? [] : presentes.filter((x) => !estado(l).robos[x.id]?.cerrado).map((x, n) => ({ letra: 'ABCDEFGH'[n], texto: opcionRobar(x) })),
@@ -79,7 +105,8 @@ async function publicar() {
   publicarEnTaberna((visita) => vistaDe(todo, visita ?? lugarActual()));
 }
 
-function pintar(zona, { d, presentesEn }) {
+function pintar(zona, todo) {
+  const { d, presentesEn, caidosEn, alMorir } = todo;
   const l = lugarDe(zona);
   const presentes = presentesEn(l);
   const { st, q, reg } = actual(presentes, l);
@@ -92,16 +119,19 @@ function pintar(zona, { d, presentesEn }) {
     const l2 = hecho ? '' : 'ABCDEFGH'[letra++];
     return `<li><button type="button" class="robo-pnj-persona${x.id === st.hablando ? ' robo-pnj-actual' : ''}" data-tpnj-robar="${esc(x.id)}"${hecho || ocupado ? ' disabled' : ''}>
       <img src="${retratoPnj(x)}" alt=""><b>${esc(x.nombre)}</b><small>${esc(x.oficio)} · Nivel ${x.nivel}</small>
-      <em>${hecho ? (r.estado === 'pillado' ? 'Os pilló' : 'Ya le robaron') : `${l2} · 🤏 Intentar robarle`}</em></button></li>`;
+      <em>${hecho ? (r.estado === 'pillado' ? 'Os pilló' : 'Ya le robaron') : `${l2} · 🤏 Intentar robarle`}</em></button><button type="button" class="robo-pnj-murio" data-tpnj-murio="${esc(x.id)}">💀 Murió</button></li>`;
   };
   const panel = reg ? roboHtml(d, q, reg, (e) => `<button type="button" class="robo-pnj-boton robo-pnj-si" data-tpnj-cerrar><i class="fa-solid fa-flag-checkered"></i> ${e === 'pillado' ? 'Pelea terminada' : 'Seguir a lo vuestro'}</button>`) : '';
+  encarecer(recargoDe(todo, l));
+  const caidos = caidosEn(l).map((x) => `<p class="robo-pnj-caido">💀 <b>${esc(x.nombre)}</b> ha muerto. ${esc(alMorir[x.id]?.texto ?? '')}
+    <button type="button" class="robo-pnj-boton" data-tpnj-revivir="${esc(x.id)}">Sigue vivo</button></p>`).join('');
   zona.innerHTML = `<section class="robo-pnj-taberna"><h3><i class="fa-solid fa-users"></i> Quién está en la taberna</h3>
-    <ul class="robo-pnj-gente">${presentes.map(opcion).join('')}</ul>${panel}
+    <ul class="robo-pnj-gente">${presentes.map(opcion).join('')}</ul>${caidos}${panel}
     ${reg?.estado === 'pillado' ? '<div data-tpnj-pelea></div>' : ''}
     ${Object.keys(st.robos).length ? `<button type="button" class="robo-pnj-boton robo-pnj-nueva" data-tpnj-nueva><i class="fa-solid fa-door-open"></i> ${repetirVisita ? '¿Seguro? Toca otra vez' : 'Nueva visita a la taberna'}</button>` : ''}</section>${presentes.some((x) => x.id === HERRERA) ? forjaHtml() : ''}`;
   if (reg?.estado === 'pillado') {
     const p = prefijo(q.id, l);
-    montarPelea(zona.querySelector('[data-tpnj-pelea]'), d, q, { prefijo: p, alPintar: (v) => { peleas.set(p, v); publicar(); } });
+    montarPelea(zona.querySelector('[data-tpnj-pelea]'), d, q, { prefijo: p, alPintar: (v) => { peleas.set(p, v); registrarPelea(q.id, l, v); publicar(); } });
   }
 }
 
@@ -123,9 +153,15 @@ function atender(ev, zona, { d, presentesEn }) {
   const l = lugarDe(zona);
   const { st, q } = actual(presentesEn(l), l);
   const p = presentesEn(l);
-  if (b.dataset.tpnjNueva !== undefined) {
+  if (b.dataset.tpnjMurio) {
+    // Se pide un segundo toque: borra a alguien de la taberna
+    if (b.dataset.seguro === undefined) { b.dataset.seguro = ''; b.textContent = '¿Seguro? Toca otra vez'; return; }
+    anotarMuerte(b.dataset.tpnjMurio, { l });
+    if (st.hablando === b.dataset.tpnjMurio) { st.hablando = null; guardar(l, st); }
+  } else if (b.dataset.tpnjRevivir) anotarMuerte(b.dataset.tpnjRevivir, { vivo: true });
+  else if (b.dataset.tpnjNueva !== undefined) {
     if (!repetirVisita) { repetirVisita = true; return dibujar(); }
-    olvidarVisita(l);
+    olvidarVisita(l, false);
   } else if (b.dataset.tpnjRobar) {
     const x = p.find((y) => y.id === b.dataset.tpnjRobar);
     if (!x || (q && !st.robos[q.id]?.cerrado) || st.robos[x.id]) return;
@@ -143,8 +179,10 @@ function atender(ev, zona, { d, presentesEn }) {
 }
 
 /** Olvida lo robado y las peleas de una visita (al reiniciar un capítulo o pedir una visita nueva) */
-export function olvidarVisita(l) {
+export function olvidarVisita(l, revivir = true) {
   guardado.escribir(clave(l), null);
+  // Lo que pasó en ese momento se deshace con él
+  if (revivir) guardado.escribir(claveMuertos(), JSON.stringify(Object.fromEntries(Object.entries(muertos()).filter(([, x]) => x.l !== l))));
   olvidarPelea(`taberna:tienda:pelea:${l}${delGrupo()}`);
   [...peleas.keys()].filter((k) => k.startsWith(`taberna:tienda:pelea:${l}${delGrupo()}:`)).forEach((k) => peleas.delete(k));
 }

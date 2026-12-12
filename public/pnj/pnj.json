@@ -74,6 +74,12 @@
       "marena-la-viajera"
     ]
   },
+  "al_morir": {
+    "zorvan-el-cantinero": {
+      "bebidas": 2,
+      "texto": "Sin cantinero hay escasez: todas las bebidas suben 2 monedas."
+    }
+  },
   "taberna_desde": {
     "tormund": {
       "campana": "el-aliento-helado",

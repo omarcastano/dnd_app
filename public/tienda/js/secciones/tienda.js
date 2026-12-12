@@ -88,6 +88,7 @@ function dadosHtml(group) {
 function groupCard(group) {
   const card = document.createElement("div");
   card.className = "card group-card";
+  card.dataset.grupo = group.name;
   card.innerHTML = `
     <div class="card-header" data-alternar-tarjeta>
       <div class="card-title-group">
@@ -108,7 +109,19 @@ function groupCard(group) {
   return card;
 }
 
+// Escasez (p. ej. murió el cantinero): las bebidas suben. Lo avisa la taberna con el evento «taberna:recargo»
+function encarecerBebidas(extra) {
+  const grupo = groups.find(g => g.name === "Bebidas");
+  const card = document.querySelector('#shop [data-grupo="Bebidas"]');
+  if (!card) return;
+  const columna = grupo.headers.indexOf("Precio");
+  card.querySelectorAll("tbody tr").forEach((tr, i) => { tr.cells[columna].innerHTML = precio(grupo.table[i][columna] + extra); });
+  card.querySelector(".tienda-escasez")?.remove();
+  if (extra) card.querySelector(".card-content").insertAdjacentHTML("afterbegin", `<p class="tienda-escasez">💀 Escasez en la taberna: cada bebida cuesta ${extra} monedas más.</p>`);
+}
+
 export function initTienda() {
+  document.addEventListener("taberna:recargo", e => encarecerBebidas(e.detail.bebidas));
   const shop = document.getElementById("shop");
   groups.forEach(group => shop.appendChild(groupCard(group)));
   shop.addEventListener("click", e => {
