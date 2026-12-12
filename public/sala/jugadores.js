@@ -1,7 +1,7 @@
 // Página de los jugadores: la historia que lleva el máster, la Taberna y la pestaña Héroes de siempre (cartas, efectos y
 // zoom incluidos), conectada a la sala para que cada uno reclame su héroe y maneje su vida. Sin notas del máster.
 import { forjaHtml } from '../personajes/app/forja.js';
-import { buscadosJugadoresHtml } from '../personajes/app/buscados.js';
+import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=4';
 import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
 import { initAmbiente } from '../tienda/js/nucleo/ambiente.js';
 import { initNavegacion } from '../tienda/js/nucleo/navegacion.js?v=6';

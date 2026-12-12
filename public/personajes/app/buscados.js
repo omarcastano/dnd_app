@@ -104,20 +104,29 @@ export function vistaBuscados(b, enemigos, l, g) {
   const x = activaDe(b, enemigos, g);
   const v = x && vidas.get(prefijo(x.id, g));
   return {
-    carteles: b.buscados.map((y) => ({ nombre: bestiaDe(enemigos, y)?.nombre ?? 'Por anunciar', nivel: ROMANOS[y.nivel], imagen: bestiaDe(enemigos, y) ? imagenBestia(y.enemigo) : null,
+    carteles: b.buscados.map((y) => ({ texto: y.cartel, activa: x?.id === y.id, dificultad: y.nivel - 3, nombre: bestiaDe(enemigos, y)?.nombre ?? 'Por anunciar', nivel: ROMANOS[y.nivel], imagen: bestiaDe(enemigos, y) ? imagenBestia(y.enemigo) : null,
       recompensa: y.recompensa, cazada: Boolean(st.cazadas[y.id]) })),
     caza: x ? { nombre: bestiaDe(enemigos, x).nombre, lugar: x.lugar, mapa: imagenMapa(x.mapa), narracion: x.narracion, cazada: Boolean(st.cazadas[x.id]), recompensa: x.recompensa,
       vida: v?.vida ?? null, max: v?.maximo ?? null, botin: v?.botin ? { texto: v.botin.texto, detalle: v.botin.detalle ?? null } : null } : null,
   };
 }
 
-/** El mismo tablón en la página de los jugadores (sin botones) */
+/** El tablón de los jugadores: un muro de misiones con los carteles clavados (sin botones) */
 export function buscadosJugadoresHtml(t, url) {
   if (!t) return '';
   const c = t.caza;
-  return `<section class="buscado-tablon"><h3>Se busca</h3><ul>${t.carteles.map((x) => `<li class="buscado-cartel${x.cazada ? ' buscado-cazado' : ''}">
-    <p class="buscado-titulo">Se busca</p>${x.imagen ? `<img src="${url(x.imagen)}" alt="${esc(x.nombre)}">` : '<div class="buscado-incognita">?</div>'}
-    <b>${esc(x.nombre)}</b><small>Nivel ${x.nivel}</small><p class="buscado-pago">${monedas(x.recompensa)}</p>${x.cazada ? '<em>Cazada</em>' : ''}</li>`).join('')}</ul>
+  const cartel = (x) => `<li class="buscado-hoja${x.cazada ? ' buscado-hoja-cazada' : ''}${x.activa && !x.cazada ? ' buscado-hoja-activa' : ''}">
+    <span class="buscado-clavo" aria-hidden="true"></span>
+    <p class="buscado-grito">Se busca</p>
+    <div class="buscado-marco">${x.imagen ? `<img src="${url(x.imagen)}" alt="${esc(x.nombre)}">` : '<div class="buscado-incognita">?</div>'}</div>
+    <h4>${esc(x.nombre)}</h4>
+    <p class="buscado-peligro" title="Peligro ${x.dificultad} de 4">${'☠'.repeat(x.dificultad)}<i>${'☠'.repeat(4 - x.dificultad)}</i></p>
+    <p class="buscado-texto">${esc(x.texto ?? '')}</p>
+    <div class="buscado-recompensa"><small>Recompensa</small><b>${x.recompensa}</b><small>monedas</small></div>
+    <span class="buscado-lacre" aria-label="Nivel ${x.nivel}">${x.nivel}</span>
+    ${x.cazada ? '<span class="buscado-sello">Cazada</span>' : x.activa ? '<span class="buscado-cinta">¡En marcha!</span>' : ''}</li>`;
+  return `<section class="buscado-muro"><header class="buscado-letrero"><h3>Tablón de cazas</h3><p>El que se atreva, que arranque un cartel</p></header>
+    <ul>${t.carteles.map(cartel).join('')}</ul>
     ${c ? `<div class="buscado-caza"><h4>${esc(c.lugar)}: ${esc(c.nombre)}</h4><img class="buscado-mapa" src="${url(c.mapa)}" alt="Mapa: ${esc(c.lugar)}">
       <div class="buscado-lectura"><p>${esc(c.narracion)}</p></div>
       ${c.vida === null ? '' : `<p class="buscado-vida">❤ ${c.vida} / ${c.max}</p>`}
