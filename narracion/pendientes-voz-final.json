@@ -13,12 +13,12 @@
   {
    "ruta": "public/enemigos/narraciones/buscado-ogro.mp3",
    "id": "buscado-ogro",
-   "texto": "El paso del centinela está en silencio. Las torres de madera cuelgan torcidas y en la nieve hay huellas tan grandes que caben dos botas en cada una. Entonces el suelo tiembla. Por detrás de las rocas asoma un ogro enorme, arrastrando una maza de madera más larga que un carro."
+   "texto": "El paso del centinela está en silencio. Las torres de madera cuelgan torcidas y en la nieve hay huellas tan grandes que caben dos botas en cada una. Entonces el suelo tiembla. Por detrás de las rocas asoma un ogro enorme, con nariz de trol y musgo en la piel, arrastrando una maza de madera más larga que un carro."
   },
   {
    "ruta": "public/enemigos/narraciones/ogro-de-la-maza.mp3",
    "id": "ogro-de-la-maza",
-   "texto": "Ogro gigante de piel gris verdosa y colmillos salientes. Blande a dos manos un tronco entero tallado como una maza. Habilidad, Batazo volador. Golpe fuerte: la víctima sale volando y pierde su siguiente turno (los taurent son inmunes). Habilidad, Maza giratoria. Con menos de la mitad de vida, su golpe básico da además cinco de daño a otro jugador. La armadura lo reduce.",
+   "texto": "Ogro trol enorme y encorvado, de nariz larga, orejas grandes y piel con musgo. Arrastra un tronco entero tallado como una maza. Habilidad, Batazo volador. Golpe fuerte: la víctima sale volando y pierde su siguiente turno (los taurent son inmunes). Habilidad, Maza giratoria. Con menos de la mitad de vida, su golpe básico da además cinco de daño a otro jugador. La armadura lo reduce.",
    "sonido": "public/enemigos/sonidos/ogro-de-la-maza-rugido.wav"
   },
   {

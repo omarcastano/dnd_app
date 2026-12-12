@@ -1352,7 +1352,7 @@
       "nivel": 6,
       "tipo": "Bestia",
       "encuadre": "50% 50%",
-      "descripcion": "Ogro gigante de piel gris verdosa y colmillos salientes. Blande a dos manos un tronco entero tallado como una maza.",
+      "descripcion": "Ogro trol enorme y encorvado, de nariz larga, orejas grandes y piel con musgo. Arrastra un tronco entero tallado como una maza.",
       "narracion": "narraciones/ogro-de-la-maza.mp3",
       "ataques": [
         {
