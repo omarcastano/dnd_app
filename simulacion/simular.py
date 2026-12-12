@@ -28,7 +28,7 @@ REGLAS DE DECISIÓN (acordadas con el autor del juego)
   · Botín: cada objeto va a un héroe vivo al azar; lo que roba el Pícaro (Manos Ligeras) y su «ojo de ladrón» son suyos. Monedas, objetos y nivel pasan de un mapa al siguiente.
   · Clases nuevas: la Chamana no ataca (sus básicas curan; si alguien cayó en el combate busca revivirlo con la especial, si alguien tiene <5 PV cura con la básica);
     el Nigromante de Llama Oscura paga 1 de vida solo si le queda más de la mitad; el Mago de Hielo quiebra primero a un enemigo escarchado; el Ejército de Huesos
-    y el daño sobrante de Crestón van al enemigo con menos vida; el Berserker tanquea como el guerrero (Marca de Sangre y Trago del Barril retan a UN enemigo).
+    y el daño sobrante de Crestón van al enemigo con menos vida; el Berserker tanquea como el guerrero (Marca de Sangre reta a UN enemigo; Trago del Barril, a todos 1 turno).
   · En cada ejecución de un mapa se sortean: los 4 grupos, el orden de encuentro (los 4 grupos son obligatorios: el equipo los pelea todos, salvo que caiga antes; con --obligatorios menor que --grupos el resto se pelea con prob. --p-opcional) y la bestia exacta de cada nivel.
 """
 import argparse, copy, json, random, re
@@ -437,8 +437,6 @@ class Partida:
             self.dano_a_enemigo(e.sangra_de, e, 1)
             if e.pv <= 0:
                 return
-        if e.provocado_turnos >= 900 and e.provocado_por is not None and e.provocado_por.aguante <= 0 and e.provocado_por.clase == "berserker":
-            e.provocado_por, e.provocado_turnos = None, 0          # Trago del Barril: solo reta mientras le quede aguante
         if e.provocado_turnos > 0 and e.provocado_por and e.provocado_por.vivo:
             objetivo = e.provocado_por
         else:
@@ -677,11 +675,10 @@ class Partida:
                 x.provocado_turnos = max(x.provocado_turnos, v)
             else:
                 x.provocado_por, x.provocado_turnos = j, v
-        elif "aguante" in tipo:                                            # Berserker Trago del Barril: aguante (no se suma) y reta a un enemigo
+        elif "aguante" in tipo:                                            # Berserker Trago del Barril: aguante (no se suma) y reta a todos 1 turno
             j.aguante = max(j.aguante, v)
-            libres = [y for y in vivos_e if y.provocado_por is not j or y.provocado_turnos <= 0]
-            x = max(libres or vivos_e, key=lambda y: y.pv)
-            x.provocado_por, x.provocado_turnos = j, 999
+            for x in vivos_e:                                              # reta a TODAS las bestias 1 turno (no depende del aguante)
+                x.provocado_por, x.provocado_turnos = j, 1
         elif "Limpia" in tipo:                                             # Chamana Voz: limpia a todos los aliados (nivel 2: y revive a todos los caídos con v)
             for x in self.vivos():
                 if x.sangrado or x.quemadura or x.miedo or x.marca_enemiga:

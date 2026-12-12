@@ -116,19 +116,19 @@
           "subtitulo": "Ataque básico y sangrado"
         }
       ],
-      "descripcion": "Bebes de tu barril y ganas tantos puntos de aguante como indique la habilidad: se pierden antes que tu vida y se acaban con el combate. Retas a un enemigo: mientras te quede aguante, solo puede atacarte a ti. No se suma: te quedas con el mayor.",
+      "descripcion": "Bebes de tu barril y ganas tantos puntos de aguante como indique la habilidad: se pierden antes que tu vida y se acaban con el combate. Además provocas a todos los enemigos, sin elegir: durante 1 turno solo pueden atacarte a ti y no a tus aliados. El aguante no se suma: te quedas con el mayor.",
       "tabla": [
         {
           "rango_d20": "11-16",
           "nombre": "Jarra Rebosante",
           "valor": 3,
-          "subtitulo": "3 de aguante y provoca"
+          "subtitulo": "3 de aguante y provoca a todos 1 turno"
         },
         {
           "rango_d20": "17+",
           "nombre": "Barril Entero",
           "valor": 5,
-          "subtitulo": "5 de aguante y provoca"
+          "subtitulo": "5 de aguante y provoca a todos 1 turno"
         }
       ]
     },
@@ -151,19 +151,19 @@
           "subtitulo": "Ataque básico y sangrado"
         }
       ],
-      "descripcion": "Bebes de tu barril y ganas tantos puntos de aguante como indique la habilidad: se pierden antes que tu vida y se acaban con el combate. Retas a un enemigo: mientras te quede aguante, solo puede atacarte a ti. No se suma: te quedas con el mayor.",
+      "descripcion": "Bebes de tu barril y ganas tantos puntos de aguante como indique la habilidad: se pierden antes que tu vida y se acaban con el combate. Además provocas a todos los enemigos, sin elegir: durante 1 turno solo pueden atacarte a ti y no a tus aliados. El aguante no se suma: te quedas con el mayor.",
       "tabla": [
         {
           "rango_d20": "11-16",
           "nombre": "Sorbo de Hidromiel",
           "valor": 2,
-          "subtitulo": "2 de aguante y provoca"
+          "subtitulo": "2 de aguante y provoca a todos 1 turno"
         },
         {
           "rango_d20": "17+",
           "nombre": "Trago Largo",
           "valor": 4,
-          "subtitulo": "4 de aguante y provoca"
+          "subtitulo": "4 de aguante y provoca a todos 1 turno"
         }
       ]
     },
@@ -219,7 +219,7 @@
         {
           "etiqueta": "Trago del Barril",
           "efecto": "barril",
-          "detalle": "Tanque: bebe, gana aguante y reta a un enemigo. 30 de vida (40 en nivel 2)",
+          "detalle": "Tanque: bebe, gana aguante y provoca a todos los enemigos 1 turno; con Marca de Sangre hace sangrar y retar a uno. 30 de vida (40 en nivel 2)",
           "vida": 30,
           "vida_nivel_2": 40,
           "cartas": [
