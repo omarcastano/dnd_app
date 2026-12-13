@@ -1,64 +1,32 @@
 {
  "mapas": [
   {
-   "id": "el-aliento-helado-3-escena-momia-mirar",
-   "descripcion": "Bajáis hacia el sudeste, entre las peñas, hasta un rincón donde el viento no llega. En el suelo hay un cuerpo envuelto de pies a cabeza en sábanas, atado con cuerdas. Sobre la tela, alguien ha escrito con letras oscuras: «Mis dados están malditos. Quien se quede con uno me entregará parte de su vida, y no la recuperará jamás». Sobre el pecho se marcan unos bultos pequeños y duros."
+   "id": "el-aliento-helado-3-opcion-coger-el-libro-y-llevarselo",
+   "descripcion": "Coger el libro y llevárselo."
   },
   {
-   "id": "el-aliento-helado-3-escena-momia-abierto",
-   "descripcion": "Cortáis las cuerdas y apartáis la tela. Debajo yace alguien consumido por el frío, que aprieta contra el pecho una bolsa abierta. Dentro hay un buen puñado de dados de cuatro caras: unos rojos, de ataque, y otros azules, de destreza. Despiden un vaho helado, y las letras de la sábana parecen ahora más oscuras."
+   "id": "el-aliento-helado-3-opcion-dejar-el-libro-donde-esta-y-apartarse-despacio-del-tronco",
+   "descripcion": "Dejar el libro donde está y apartarse despacio del tronco."
   },
   {
-   "id": "el-aliento-helado-3-opcion-que-uno-coja-un-dado-aunque-este-maldito",
-   "descripcion": "Que uno coja un dado, aunque esté maldito."
+   "id": "el-aliento-helado-3-pregunta-cogeis-el-libro",
+   "descripcion": "¿Cogéis el libro?"
   },
   {
-   "id": "el-aliento-helado-3-opcion-coger-un-segundo-dado",
-   "descripcion": "Coger un segundo dado."
+   "id": "el-aliento-helado-3-escena-tocon-tocon",
+   "descripcion": "Os acercáis al tronco cortado. Encima, sin un solo copo de nieve, descansa un libro grueso de tapas negras y cierres de hierro. Perteneció a un mago muy poderoso. En la madera alguien arañó, con trazos torcidos: «Su poder es grande, pero siempre pide un sacrificio»."
   },
   {
-   "id": "el-aliento-helado-3-opcion-coger-un-tercer-dado",
-   "descripcion": "Coger un tercer dado."
+   "id": "el-aliento-helado-3-escena-tocon-libro",
+   "descripcion": "Cogéis el libro del tronco. Pesa más de lo que parece y los cierres se abren solos. Las páginas pasan deprisa, sin que sople el viento, y quien lo sostiene siente en las manos un poder enorme que espera algo a cambio."
   },
   {
-   "id": "el-aliento-helado-3-opcion-coger-un-cuarto-dado",
-   "descripcion": "Coger un cuarto dado."
+   "id": "el-aliento-helado-3-escena-tocon-luego",
+   "descripcion": "Dejáis el libro donde está, cerrado sobre la madera vieja, y os apartáis muy despacio del tronco cortado. A vuestra espalda suena un chasquido de hierro, como si algo os siguiera esperando."
   },
   {
-   "id": "el-aliento-helado-3-opcion-coger-otro-dado-mas",
-   "descripcion": "Coger otro dado más."
-  },
-  {
-   "id": "el-aliento-helado-3-escena-momia-toma-1",
-   "descripcion": "Una mano entra en la bolsa y saca un dado. Por un momento no pasa nada. Luego un frío negro sube por el brazo, se mete en el pecho y se lleva algo que no va a volver. El dado es bueno, muy bueno. Y en la bolsa quedan muchos más."
-  },
-  {
-   "id": "el-aliento-helado-3-pregunta-que-haceis-con-los-dados",
-   "descripcion": "¿Qué hacéis con los dados?"
-  },
-  {
-   "id": "el-aliento-helado-3-opcion-cerrar-las-sabanas-y-apartarse",
-   "descripcion": "Cerrar las sábanas y apartarse."
-  },
-  {
-   "id": "el-aliento-helado-3-escena-momia-toma-2",
-   "descripcion": "Otro dado sale de la bolsa. El frío llega otra vez, y muerde mucho más hondo que antes: quien lo sostiene dobla las rodillas en la nieve. Las caras brillan como recién talladas. Todavía quedan dados para todos."
-  },
-  {
-   "id": "el-aliento-helado-3-escena-momia-toma-3",
-   "descripcion": "El tercer dado tintinea al salir. El aire se vuelve de hielo, y quien lo coge se queda blanco como la nieve, sin poder cerrar la boca. Cada uno se cobra más que el anterior. La bolsa, en cambio, parece igual de llena."
-  },
-  {
-   "id": "el-aliento-helado-3-escena-momia-toma-4",
-   "descripcion": "Al sacar el cuarto dado se oye un susurro dentro de la bolsa, como de muchas bocas a la vez. Quien lo coge cae de espaldas y tarda en levantarse. Si queda alguien con fuerzas para seguir, el muerto no se opone."
-  },
-  {
-   "id": "el-aliento-helado-3-opcion-coger-un-quinto-dado",
-   "descripcion": "Coger un quinto dado."
-  },
-  {
-   "id": "el-aliento-helado-3-escena-momia-toma-5",
-   "descripcion": "Otra mano, otro dado, y el susurro se convierte en risa. Lo que la maldición arranca ahora es casi todo lo que un cuerpo puede dar. La bolsa sigue llena, esperando al siguiente."
+   "id": "el-aliento-helado-3-opcion-volver-al-tronco-cortado-con-el-libro-a-la-entrada-del-paso-del-este",
+   "descripcion": "Volver al tronco cortado con el libro, a la entrada del paso del este."
   }
  ]
 }

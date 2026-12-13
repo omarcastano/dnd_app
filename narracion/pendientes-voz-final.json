@@ -203,9 +203,29 @@
    "texto": "Arriba, entre las matas, asoma un cofre gris. Alguien se llevó la escala y solo queda la pared, lisa y cubierta de hielo."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-tocon-libro.mp3",
+   "id": "el-aliento-helado-3-escena-tocon-libro",
+   "texto": "Cogéis el libro del tronco. Pesa más de lo que parece y los cierres se abren solos. Las páginas pasan deprisa, sin que sople el viento, y quien lo sostiene siente en las manos un poder enorme que espera algo a cambio."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-tocon-luego.mp3",
+   "id": "el-aliento-helado-3-escena-tocon-luego",
+   "texto": "Dejáis el libro donde está, cerrado sobre la madera vieja, y os apartáis muy despacio del tronco cortado. A vuestra espalda suena un chasquido de hierro, como si algo os siguiera esperando."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-tocon-tocon.mp3",
+   "id": "el-aliento-helado-3-escena-tocon-tocon",
+   "texto": "Os acercáis al tronco cortado. Encima, sin un solo copo de nieve, descansa un libro grueso de tapas negras y cierres de hierro. Perteneció a un mago muy poderoso. En la madera alguien arañó, con trazos torcidos: «Su poder es grande, pero siempre pide un sacrificio»."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-cerrar-las-sabanas-y-apartarse.mp3",
    "id": "el-aliento-helado-3-opcion-cerrar-las-sabanas-y-apartarse",
    "texto": "Cerrar las sábanas y apartarse."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-coger-el-libro-y-llevarselo.mp3",
+   "id": "el-aliento-helado-3-opcion-coger-el-libro-y-llevarselo",
+   "texto": "Coger el libro y llevárselo."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-coger-otra-pieza-mas.mp3",
@@ -261,6 +281,11 @@
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-dejar-el-cofre-donde-esta.mp3",
    "id": "el-aliento-helado-3-opcion-dejar-el-cofre-donde-esta",
    "texto": "Dejar el cofre donde está."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-dejar-el-libro-donde-esta-y-apartarse-despacio-del-tronco.mp3",
+   "id": "el-aliento-helado-3-opcion-dejar-el-libro-donde-esta-y-apartarse-despacio-del-tronco",
+   "texto": "Dejar el libro donde está y apartarse despacio del tronco."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-dejar-la-carreta-y-apartarse.mp3",
@@ -323,9 +348,19 @@
    "texto": "Volver a por el cofre de lo alto de la peña."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-volver-al-tronco-cortado-con-el-libro-a-la-entrada-del-paso-del-este.mp3",
+   "id": "el-aliento-helado-3-opcion-volver-al-tronco-cortado-con-el-libro-a-la-entrada-del-paso-del-este",
+   "texto": "Volver al tronco cortado con el libro, a la entrada del paso del este."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-volver-con-la-herrera-al-pie-de-la-pena-del-suroeste.mp3",
    "id": "el-aliento-helado-3-opcion-volver-con-la-herrera-al-pie-de-la-pena-del-suroeste",
    "texto": "Volver con la herrera, al pie de la peña del suroeste."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-cogeis-el-libro.mp3",
+   "id": "el-aliento-helado-3-pregunta-cogeis-el-libro",
+   "texto": "¿Cogéis el libro?"
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-pregunta-la-llevais-a-la-taberna.mp3",

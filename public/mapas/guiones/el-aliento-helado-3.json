@@ -175,9 +175,9 @@
       "texto": "De la bolsa del muerto ya salieron 5 o más dados malditos",
       "icono": "skull"
     },
-    "monedas-malditas": {
-      "texto": "Un héroe cogió el oro del tronco cortado: −2 de vida máxima para siempre",
-      "icono": "coins"
+    "libro-mago": {
+      "texto": "Un héroe lleva el libro del mago: +4 de daño, a cambio de un sacrificio",
+      "icono": "book"
     },
     "sabe-carreta": {
       "texto": "El jabalí les avisó: la carreta del prado está maldita y cada pieza cuesta más",
@@ -1308,124 +1308,61 @@
       ],
       "opcion": "Algo brilla sobre un tronco cortado, a la entrada del paso del este: vamos a verlo",
       "lectura": "Algo brilla sobre un tronco cortado, a la entrada del paso del este: ir a verlo.",
-      "emoji": "💀",
-      "titulo": "El oro del cargador",
+      "emoji": "📕",
+      "titulo": "El libro del mago",
       "x": 54,
       "y": 67,
       "inicio": "tocon",
       "escenas": {
         "tocon": {
-          "titulo": "El oro del tronco cortado",
+          "titulo": "El libro del tronco cortado",
           "lugar": "Tronco cortado a la boca del paso del este",
-          "narracion": "Os acercáis al tronco cortado. Encima hay una pila de monedas de oro muy ordenada, sin un solo copo, todas con la calavera con cuernos. Las huellas descalzas nacen aquí: algún cargador dejó su paga y echó a correr. Antes arañó en la madera, con trazos torcidos: «El oro del amo recuerda la mano que lo toca».",
-          "master": "Las monedas están malditas al tacto, con guante o sin él. El agua corriente las limpia. El hielo del faro las destruye. No lo digáis.",
-          "pregunta": "¿Qué hacéis con las monedas?",
+          "narracion": "Os acercáis al tronco cortado. Encima, sin un solo copo de nieve, descansa un libro grueso de tapas negras y cierres de hierro. Perteneció a un mago muy poderoso. En la madera alguien arañó, con trazos torcidos: «Su poder es grande, pero siempre pide un sacrificio».",
+          "master": "El libro empieza en +4 de daño, pero su poder va acompañado de un sacrificio: explícalo tú.",
+          "pregunta": "¿Cogéis el libro?",
           "opciones": [
             {
-              "opcion": "Las cogemos una a una con los guantes bien puestos y las guardamos",
-              "lectura": "Cogerlas una a una con los guantes bien puestos y guardarlas.",
-              "va_a": "punado",
-              "audio": "narraciones/el-aliento-helado-3-opcion-cogerlas-una-a-una-con-los-guantes-bien-puestos-y-guardarlas.mp3"
+              "opcion": "Cogemos el libro y nos lo llevamos",
+              "lectura": "Coger el libro y llevárselo.",
+              "va_a": "libro",
+              "audio": "narraciones/el-aliento-helado-3-opcion-coger-el-libro-y-llevarselo.mp3"
             },
             {
-              "opcion": "Las empujamos a un casco con la punta de un arma y las lavamos en el riachuelo",
-              "lectura": "Empujarlas a un casco con la punta de un arma y lavarlas en el riachuelo.",
-              "va_a": "lavado",
-              "nota": "Tirada d20 de quien las lave.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-empujarlas-a-un-casco-con-la-punta-de-un-arma-y-lavarlas-en-el-riachuelo.mp3"
-            },
-            {
-              "opcion": "Les arrimamos con cuidado el trozo de hielo del faro para que les arranque el mal",
-              "lectura": "Arrimarles con cuidado el trozo de hielo del faro para que les arranque el mal.",
-              "va_a": "escarcha",
-              "audio": "narraciones/el-aliento-helado-3-opcion-arrimarles-con-cuidado-el-trozo-de-hielo-del-faro-para-que-les-arranque-el-mal.mp3"
-            },
-            {
-              "opcion": "Las dejamos donde están, sin rozarlas, y nos apartamos despacio del tronco",
-              "lectura": "Dejarlas donde están, sin rozarlas, y apartarse despacio del tronco.",
+              "opcion": "Dejamos el libro donde está y nos apartamos despacio del tronco",
+              "lectura": "Dejar el libro donde está y apartarse despacio del tronco.",
               "va_a": "luego",
-              "audio": "narraciones/el-aliento-helado-3-opcion-dejarlas-donde-estan-sin-rozarlas-y-apartarse-despacio-del-tronco.mp3"
+              "audio": "narraciones/el-aliento-helado-3-opcion-dejar-el-libro-donde-esta-y-apartarse-despacio-del-tronco.mp3"
             }
           ],
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-que-haceis-con-las-monedas.mp3",
+          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-cogeis-el-libro.mp3",
           "audio": "narraciones/el-aliento-helado-3-escena-tocon-tocon.mp3"
         },
-        "punado": {
-          "titulo": "La mano marcada",
+        "libro": {
+          "titulo": "El libro del mago",
           "lugar": "Tronco cortado a la boca del paso del este",
-          "narracion": "Os ajustáis los guantes y vais guardando el oro, que pesa y tintinea de maravilla. Pero el frío atraviesa el cuero. Cuando quien las ha cogido se quita el guante, tiene en la palma, en negro, una calavera con cuernos que no se borra ni frotando con nieve. Siente que le tiran de algo por dentro, muy despacio, y que ese algo ya no es suyo.",
-          "master": "Ganan 3 monedas (al que menos tiene). Quien las cogió pierde 2 de vida máxima para el resto del juego.",
-          "monedas": 3,
+          "narracion": "Cogéis el libro del tronco. Pesa más de lo que parece y los cierres se abren solos. Las páginas pasan deprisa, sin que sople el viento, y quien lo sostiene siente en las manos un poder enorme que espera algo a cambio.",
+          "master": "Anota quién lleva el libro: +4 de daño. Explica ahora el sacrificio.",
           "marca": [
-            "monedas-malditas"
+            "libro-mago"
           ],
           "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-tocon-punado.mp3"
-        },
-        "lavado": {
-          "titulo": "Agua que corre",
-          "lugar": "Tronco cortado a la boca del paso del este",
-          "narracion": "Sin rozarlas con los dedos, las hacéis caer dentro de un casco y las lleváis hasta la orilla. El agua azul está tan fría que corta la respiración, y la corriente tira con ganas de todo lo que se le acerca.",
-          "master": "Tirada d20: 9 o más no se le escapa el casco.",
-          "pregunta": "¿Cuánto saca quien las lava?",
-          "opciones": [
-            {
-              "opcion": "Sacamos 9 o más",
-              "lectura": "Nueve o más.",
-              "va_a": "limpias",
-              "audio": "narraciones/el-aliento-helado-3-opcion-nueve-o-mas.mp3"
-            },
-            {
-              "opcion": "Sacamos 8 o menos",
-              "lectura": "Ocho o menos.",
-              "va_a": "corriente",
-              "audio": "narraciones/el-aliento-helado-3-opcion-ocho-o-menos.mp3"
-            }
-          ],
-          "audio": "narraciones/el-aliento-helado-3-escena-tocon-lavado.mp3",
-          "audio_pregunta": "narraciones/el-aliento-helado-3-pregunta-cuanto-saca-quien-las-lava.mp3"
-        },
-        "limpias": {
-          "titulo": "Oro limpio",
-          "lugar": "Tronco cortado a la boca del paso del este",
-          "narracion": "Bajo el agua, las calaveras sueltan un humo negro que la corriente se lleva río abajo. Cuando sacáis el casco, quedan tres monedas lisas, sin marca alguna, y los dedos de quien las lavó colorados como un tomate maduro. Pero enteros.",
-          "master": "Ganan 3 monedas (al que menos tiene), sin maldición.",
-          "monedas": 3,
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-tocon-limpias.mp3"
-        },
-        "corriente": {
-          "titulo": "Se las lleva",
-          "lugar": "Tronco cortado a la boca del paso del este",
-          "narracion": "La corriente da un tirón, el casco se vuelca y las monedas se esparcen por el fondo. Con los brazos en el agua helada hasta los codos, quien las lavaba solo consigue rescatar una, ya lisa y sin calavera, antes de dejar de sentir las manos.",
-          "master": "Ganan 1 moneda (al que menos tiene). Quien las lavaba pierde 1 de vida por el frío.",
-          "monedas": 1,
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-tocon-corriente.mp3"
-        },
-        "escarcha": {
-          "titulo": "Hielo contra oro",
-          "lugar": "Tronco cortado a la boca del paso del este",
-          "narracion": "En cuanto el trozo de hielo sale de la manta, las monedas empiezan a chillar como una tetera. Una tras otra revientan en un polvo negro y una ráfaga de escarcha os golpea la cara. En el tronco cortado no queda nada que valga la pena recoger.",
-          "master": "Cada héroe pierde 1 de vida. No hay monedas.",
-          "vuelve": true,
-          "audio": "narraciones/el-aliento-helado-3-escena-tocon-escarcha.mp3"
+          "audio": "narraciones/el-aliento-helado-3-escena-tocon-libro.mp3"
         },
         "luego": {
           "titulo": "Mejor no tocar",
           "lugar": "Tronco cortado a la boca del paso del este",
-          "narracion": "Dejáis el oro donde está, tan limpio y tan bien ordenado, y os apartáis muy despacio del tronco cortado. A cada paso cuesta más no volver la cabeza para mirar cómo brilla, tan quieto y tan ordenado, sobre la madera vieja.",
+          "narracion": "Dejáis el libro donde está, cerrado sobre la madera vieja, y os apartáis muy despacio del tronco cortado. A vuestra espalda suena un chasquido de hierro, como si algo os siguiera esperando.",
           "vuelve": true,
           "repetible": true,
           "audio": "narraciones/el-aliento-helado-3-escena-tocon-luego.mp3"
         }
       },
       "audio": "narraciones/el-aliento-helado-3-opcion-algo-brilla-sobre-un-tronco-cortado-a-la-entrada-del-paso-del-este-ir-a-verlo.mp3",
-      "resumen": "Oro maldito sobre un tronco: cogerlo, aun con guantes, quita 2 de vida máxima; lavarlo en el río lo limpia (hasta 3 monedas).",
+      "resumen": "El libro de un mago muy poderoso: +4 de daño a cambio de un sacrificio que explica el máster.",
       "vuelta": {
-        "opcion": "Volvemos al tronco cortado con oro, a la entrada del paso del este",
-        "lectura": "Volver al tronco cortado con oro, a la entrada del paso del este.",
-        "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-tronco-cortado-con-oro-a-la-entrada-del-paso-del-este.mp3"
+        "opcion": "Volvemos al tronco cortado con el libro, a la entrada del paso del este",
+        "lectura": "Volver al tronco cortado con el libro, a la entrada del paso del este.",
+        "audio": "narraciones/el-aliento-helado-3-opcion-volver-al-tronco-cortado-con-el-libro-a-la-entrada-del-paso-del-este.mp3"
       }
     },
     "arquera": {
