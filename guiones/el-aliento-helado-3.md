@@ -692,66 +692,31 @@ Aparece en: `paquidermo`, `este` · Condición: siempre · Opción: «Un cofre a
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
-### 💀 `tocon` — El oro del cargador
+### 📕 `tocon` — El libro del mago
 
 Aparece en: `paquidermo`, `este` · Condición: siempre · Opción: «Algo brilla sobre un tronco cortado, a la entrada del paso del este: vamos a verlo» (se lee: «Algo brilla sobre un tronco cortado, a la entrada del paso del este: ir a verlo.») · Posición: x 54 %, y 67 % · Empieza en `tocon`
 
-#### `tocon.tocon` — El oro del tronco cortado
-> Os acercáis al tronco cortado. Encima hay una pila de monedas de oro muy ordenada, sin un solo copo, todas con la calavera con cuernos. Las huellas descalzas nacen aquí: algún cargador dejó su paga y echó a correr. Antes arañó en la madera, con trazos torcidos: «El oro del amo recuerda la mano que lo toca».
+#### `tocon.tocon` — El libro del tronco cortado
+> Os acercáis al tronco cortado. Encima, sin un solo copo de nieve, descansa un libro grueso de tapas negras y cierres de hierro. Perteneció a un mago muy poderoso. En la madera alguien arañó, con trazos torcidos: «Su poder es grande, pero siempre pide un sacrificio».
 
-**Para el máster:** Las monedas están malditas al tacto, con guante o sin él. El agua corriente las limpia. El hielo del faro las destruye. No lo digáis.
+**Para el máster:** El libro empieza en +4 de daño, pero su poder va acompañado de un sacrificio: explícalo tú.
 
-**Pregunta:** ¿Qué hacéis con las monedas?
-
-| Opción | Va a | Condición | Nota |
-|---|---|---|---|
-| Las cogemos una a una con los guantes bien puestos y las guardamos | `punado` | siempre |  |
-| Las empujamos a un casco con la punta de un arma y las lavamos en el riachuelo | `lavado` | siempre | Tirada d20 de quien las lave. |
-| Les arrimamos con cuidado el trozo de hielo del faro para que les arranque el mal | `escarcha` | siempre |  |
-| Las dejamos donde están, sin rozarlas, y nos apartamos despacio del tronco | `luego` | siempre |  |
-
-#### `tocon.punado` — La mano marcada (+3 monedas; marca `monedas-malditas`)
-> Os ajustáis los guantes y vais guardando el oro, que pesa y tintinea de maravilla. Pero el frío atraviesa el cuero. Cuando quien las ha cogido se quita el guante, tiene en la palma, en negro, una calavera con cuernos que no se borra ni frotando con nieve. Siente que le tiran de algo por dentro, muy despacio, y que ese algo ya no es suyo.
-
-**Para el máster:** Ganan 3 monedas (al que menos tiene). Quien las cogió pierde 2 de vida máxima para el resto del juego.
-
-↩ **Vuelve** a la escena de la que salieron.
-
-#### `tocon.lavado` — Agua que corre
-> Sin rozarlas con los dedos, las hacéis caer dentro de un casco y las lleváis hasta la orilla. El agua azul está tan fría que corta la respiración, y la corriente tira con ganas de todo lo que se le acerca.
-
-**Para el máster:** Tirada d20: 9 o más no se le escapa el casco.
-
-**Pregunta:** ¿Cuánto saca quien las lava?
+**Pregunta:** ¿Cogéis el libro?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Sacamos 9 o más | `limpias` | siempre |  |
-| Sacamos 8 o menos | `corriente` | siempre |  |
+| Cogemos el libro y nos lo llevamos | `libro` | siempre |  |
+| Dejamos el libro donde está y nos apartamos despacio del tronco | `luego` | siempre |  |
 
-#### `tocon.limpias` — Oro limpio (+3 monedas)
-> Bajo el agua, las calaveras sueltan un humo negro que la corriente se lleva río abajo. Cuando sacáis el casco, quedan tres monedas lisas, sin marca alguna, y los dedos de quien las lavó colorados como un tomate maduro. Pero enteros.
+#### `tocon.libro` — El libro del mago (marca `libro-mago`)
+> Cogéis el libro del tronco. Pesa más de lo que parece y los cierres se abren solos. Las páginas pasan deprisa, sin que sople el viento, y quien lo sostiene siente en las manos un poder enorme que espera algo a cambio.
 
-**Para el máster:** Ganan 3 monedas (al que menos tiene), sin maldición.
-
-↩ **Vuelve** a la escena de la que salieron.
-
-#### `tocon.corriente` — Se las lleva (+1 monedas)
-> La corriente da un tirón, el casco se vuelca y las monedas se esparcen por el fondo. Con los brazos en el agua helada hasta los codos, quien las lavaba solo consigue rescatar una, ya lisa y sin calavera, antes de dejar de sentir las manos.
-
-**Para el máster:** Ganan 1 moneda (al que menos tiene). Quien las lavaba pierde 1 de vida por el frío.
-
-↩ **Vuelve** a la escena de la que salieron.
-
-#### `tocon.escarcha` — Hielo contra oro
-> En cuanto el trozo de hielo sale de la manta, las monedas empiezan a chillar como una tetera. Una tras otra revientan en un polvo negro y una ráfaga de escarcha os golpea la cara. En el tronco cortado no queda nada que valga la pena recoger.
-
-**Para el máster:** Cada héroe pierde 1 de vida. No hay monedas.
+**Para el máster:** Anota quién lleva el libro: +4 de daño. Explica ahora el sacrificio.
 
 ↩ **Vuelve** a la escena de la que salieron.
 
 #### `tocon.luego` — Mejor no tocar
-> Dejáis el oro donde está, tan limpio y tan bien ordenado, y os apartáis muy despacio del tronco cortado. A cada paso cuesta más no volver la cabeza para mirar cómo brilla, tan quieto y tan ordenado, sobre la madera vieja.
+> Dejáis el libro donde está, cerrado sobre la madera vieja, y os apartáis muy despacio del tronco cortado. A vuestra espalda suena un chasquido de hierro, como si algo os siguiera esperando.
 
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
