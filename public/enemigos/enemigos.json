@@ -1008,7 +1008,7 @@
       "habilidades": [
         {
           "nombre": "Piedra rebotante",
-          "descripcion": "Si la Runa de eco acierta, las runas del Golem se encienden hasta el inicio de su siguiente turno: el primer ataque que le acierte rebota y hace 2 de daño al atacante, que la armadura no reduce. Solo se activa una vez y no se acumula."
+          "descripcion": "Si la Runa de eco acierta, las runas del Golem se encienden hasta el inicio de su siguiente turno: el primer ataque que le acierte rebota y hace 4 de daño al atacante, que la armadura no reduce. Solo se activa una vez y no se acumula."
         }
       ]
     },
@@ -1045,7 +1045,7 @@
       "habilidades": [
         {
           "nombre": "Mecha encendida",
-          "descripcion": "Si el Cañonazo acierta, la víctima queda con una mecha encendida. Al inicio del siguiente turno del Soldado, la mecha estalla: la víctima sufre 2 de daño que la armadura no reduce y otro jugador que elige el enemigo sufre 2 más. Cualquier jugador puede apagarla antes renunciando a su ataque en su turno. No se acumula."
+          "descripcion": "Si el Cañonazo acierta, la víctima queda con una mecha encendida. Al inicio del siguiente turno del Soldado, la mecha estalla: la víctima sufre 4 de daño que la armadura no reduce y otro jugador que elige el enemigo sufre 4 más. Cualquier jugador puede apagarla antes renunciando a su ataque en su turno. No se acumula."
         }
       ]
     },
@@ -1218,7 +1218,7 @@
       "habilidades": [
         {
           "nombre": "Sello de condena",
-          "descripcion": "Si el Rayo infernal acierta, sella a la víctima: la próxima vez que ataque al Hechicero sufre 3 de daño que ignora la armadura y el sello se rompe. Solo un sello a la vez."
+          "descripcion": "Si el Rayo infernal acierta, sella a la víctima: la próxima vez que ataque al Hechicero sufre 5 de daño que ignora la armadura y el sello se rompe. Solo un sello a la vez."
         },
         {
           "nombre": "Espectro devoto",
@@ -1298,7 +1298,7 @@
       "habilidades": [
         {
           "nombre": "Caída libre",
-          "descripcion": "Si la Presa en picado acierta, agarra a la víctima y la suelta desde lo alto al empezar su siguiente turno: sufre 3 de daño que ignora la armadura. Solo agarra a un jugador a la vez."
+          "descripcion": "Si la Presa en picado acierta, agarra a la víctima y la suelta desde lo alto al empezar su siguiente turno: sufre 5 de daño que ignora la armadura. Solo agarra a un jugador a la vez."
         },
         {
           "nombre": "Vuelo rasante",
@@ -1342,7 +1342,7 @@
         },
         {
           "nombre": "Calor acumulado",
-          "descripcion": "Cada golpe básico (d20 de 5-15) del Señor suma 1 de calor. Al llegar a 3, estalla: 2 de daño a todos los jugadores que ignora la armadura y el calor vuelve a 0."
+          "descripcion": "Cada golpe básico (d20 de 5-15) del Señor suma 1 de calor. Al llegar a 3, estalla: 4 de daño a todos los jugadores que ignora la armadura y el calor vuelve a 0."
         }
       ]
     },
@@ -1382,7 +1382,7 @@
         },
         {
           "nombre": "Maza giratoria",
-          "descripcion": "Con menos de la mitad de vida, su golpe básico da además 5 de daño a otro jugador. La armadura lo reduce."
+          "descripcion": "Con menos de la mitad de vida, su golpe básico da además 7 de daño a otro jugador. La armadura lo reduce."
         }
       ]
     },
