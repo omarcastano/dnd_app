@@ -635,19 +635,19 @@ Aparece en: `paquidermo`, `este` · Condición: siempre · Opción: «Suenan gol
 #### `herrera.fragua` — La herrera varada (PNJ: hilda-yunquefuerte)
 > Junto a un trineo con el patín partido, una enana de delantal de cuero maldice mientras recoge sus herramientas. «La Hermandad me contrató para forjar los anclajes de un barco. Cuando supe que iban clavados en el lomo de la dragona, me largué. Ahora no tengo cómo volver, y a pie no llego. Vosotros vinisteis en trineo: llevadme con vosotros a la taberna. Allí os pago las molestias: os mejoro las armas».
 
-**Para el máster:** Su asiento en el trineo cuesta 3 monedas, entre todos. Si no las juntan, puede esperar: se puede volver más tarde. Traerla abre su forja en la taberna.
+**Para el máster:** Su asiento en el trineo cuesta 10 monedas, entre todos. Si no las juntan, puede esperar: se puede volver más tarde. Traerla abre su forja en la taberna.
 
 **Pregunta:** ¿La lleváis a la taberna?
 
 | Opción | Va a | Condición | Nota |
 |---|---|---|---|
-| Le pagamos un asiento en el trineo: 3 monedas | `pagado` | siempre | −3 monedas. Abre la forja en la taberna. |
+| Le pagamos un asiento en el trineo: 10 monedas | `pagado` | siempre | −10 monedas. Abre la forja en la taberna. |
 | Ahora no podemos: la dejamos con su trineo, por ahora | `luego` | siempre |  |
 
-#### `herrera.pagado` — Un asiento de vuelta (-3 monedas; marca `hilda-libre`)
-> Contáis las tres monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando.
+#### `herrera.pagado` — Un asiento de vuelta (-10 monedas; marca `hilda-libre`)
+> Contáis las diez monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando.
 
-**Para el máster:** Pagan 3 monedas. Hilda estará en la taberna con su forja: cada nivel de un arma cuesta 1 moneda y suma +1 de daño.
+**Para el máster:** Pagan 10 monedas. Hilda estará en la taberna con su forja: cada nivel de un arma cuesta 1 moneda y suma +1 de daño.
 
 ↩ **Vuelve** a la escena de la que salieron.
 

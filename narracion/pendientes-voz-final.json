@@ -145,7 +145,7 @@
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-herrera-pagado.mp3",
    "id": "el-aliento-helado-3-escena-herrera-pagado",
-   "texto": "Contáis las tres monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando."
+   "texto": "Contáis las diez monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-momia-abierto.mp3",
@@ -323,9 +323,9 @@
    "texto": "Dejarlo todo donde está y apartarse."
   },
   {
-   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-pagarle-un-asiento-en-el-trineo-por-tres-monedas.mp3",
-   "id": "el-aliento-helado-3-opcion-pagarle-un-asiento-en-el-trineo-por-tres-monedas",
-   "texto": "Pagarle un asiento en el trineo por tres monedas."
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-pagarle-un-asiento-en-el-trineo-por-diez-monedas.mp3",
+   "id": "el-aliento-helado-3-opcion-pagarle-un-asiento-en-el-trineo-por-diez-monedas",
+   "texto": "Pagarle un asiento en el trineo por diez monedas."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-opcion-que-uno-coja-un-arma-o-una-armadura-de-la-carreta.mp3",

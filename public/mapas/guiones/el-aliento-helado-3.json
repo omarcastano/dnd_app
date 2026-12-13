@@ -1165,18 +1165,18 @@
           "titulo": "La herrera varada",
           "lugar": "Peña del suroeste",
           "narracion": "Junto a un trineo con el patín partido, una enana de delantal de cuero maldice mientras recoge sus herramientas. «La Hermandad me contrató para forjar los anclajes de un barco. Cuando supe que iban clavados en el lomo de la dragona, me largué. Ahora no tengo cómo volver, y a pie no llego. Vosotros vinisteis en trineo: llevadme con vosotros a la taberna. Allí os pago las molestias: os mejoro las armas».",
-          "master": "Su asiento en el trineo cuesta 3 monedas, entre todos. Si no las juntan, puede esperar: se puede volver más tarde. Traerla abre su forja en la taberna.",
+          "master": "Su asiento en el trineo cuesta 10 monedas, entre todos. Si no las juntan, puede esperar: se puede volver más tarde. Traerla abre su forja en la taberna.",
           "pnj": [
             "hilda-yunquefuerte"
           ],
           "pregunta": "¿La lleváis a la taberna?",
           "opciones": [
             {
-              "opcion": "Le pagamos un asiento en el trineo: 3 monedas",
-              "lectura": "Pagarle un asiento en el trineo por tres monedas.",
+              "opcion": "Le pagamos un asiento en el trineo: 10 monedas",
+              "lectura": "Pagarle un asiento en el trineo por diez monedas.",
               "va_a": "pagado",
-              "nota": "−3 monedas. Abre la forja en la taberna.",
-              "audio": "narraciones/el-aliento-helado-3-opcion-pagarle-un-asiento-en-el-trineo-por-tres-monedas.mp3"
+              "nota": "−10 monedas. Abre la forja en la taberna.",
+              "audio": "narraciones/el-aliento-helado-3-opcion-pagarle-un-asiento-en-el-trineo-por-diez-monedas.mp3"
             },
             {
               "opcion": "Ahora no podemos: la dejamos con su trineo, por ahora",
@@ -1191,9 +1191,9 @@
         "pagado": {
           "titulo": "Un asiento de vuelta",
           "lugar": "Peña del suroeste",
-          "narracion": "Contáis las tres monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando.",
-          "master": "Pagan 3 monedas. Hilda estará en la taberna con su forja: cada nivel de un arma cuesta 1 moneda y suma +1 de daño.",
-          "monedas": -3,
+          "narracion": "Contáis las diez monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando.",
+          "master": "Pagan 10 monedas. Hilda estará en la taberna con su forja: cada nivel de un arma cuesta 1 moneda y suma +1 de daño.",
+          "monedas": -10,
           "marca": [
             "hilda-libre"
           ],
@@ -1211,7 +1211,7 @@
           "audio": "narraciones/el-aliento-helado-3-escena-herrera-luego.mp3"
         }
       },
-      "resumen": "Herrera varada: por 3 monedas la llevan en el trineo y en la taberna les mejora las armas (+1 de daño por nivel, 1 moneda cada uno).",
+      "resumen": "Herrera varada: por 10 monedas la llevan en el trineo y en la taberna les mejora las armas (+1 de daño por nivel, 1 moneda cada uno).",
       "vuelta": {
         "opcion": "Volvemos con la herrera, al pie de la peña del suroeste",
         "lectura": "Volver con la herrera, al pie de la peña del suroeste.",
