@@ -26,16 +26,16 @@
     },
     {
       "nombre": "Los que cierran el paso",
-      "rol": "Coloso Calvo y Enano Corrompido",
+      "rol": "Dama de Cristal y Golem de Piedra",
       "quien": "Cierran el único camino hacia la salida.",
-      "como_interpretarlo": "El coloso ríe; el enano maldice.",
+      "como_interpretarlo": "La hechicera amenaza en susurros; el golem no habla.",
       "que_sabe": "Nada que cuente."
     },
     {
-      "nombre": "La bruja y el de los tentáculos",
-      "rol": "Bruja Cazacráneos y Devorador de Mentes",
+      "nombre": "El león y el de los tentáculos",
+      "rol": "León Alado y Devorador de Mentes",
       "quien": "La última guardia, apostada sobre la salida.",
-      "como_interpretarlo": "Ella canta entre dientes y grita; él no pronuncia palabra.",
+      "como_interpretarlo": "El león ruge; el de los tentáculos no pronuncia palabra.",
       "que_sabe": "Llevan la orden de los barriles: la nave los sube vacíos al anochecer, sin abrirlos."
     },
     {
@@ -79,21 +79,21 @@
       "x": 33,
       "y": 48,
       "tipo": "combate",
-      "texto": "Paso del riachuelo: Paquidermo Acorazado",
+      "texto": "Paso del riachuelo: Paquidermo Acorazado y Soldado Cañonero",
       "escena": "paquidermo"
     },
     {
       "x": 66,
       "y": 71,
       "tipo": "combate",
-      "texto": "Paso del este: Coloso Calvo y Enano Corrompido",
+      "texto": "Paso del este: Dama de Cristal y Golem de Piedra",
       "escena": "este"
     },
     {
       "x": 89,
       "y": 49,
       "tipo": "combate",
-      "texto": "Emboscada de la salida: Devorador de Mentes y Bruja Cazacráneos",
+      "texto": "Emboscada de la salida: Devorador de Mentes y León Alado",
       "escena": "salida"
     },
     {
@@ -315,16 +315,16 @@
       "lugar": "Paso del riachuelo, al sur del prado",
       "x": 28,
       "y": 44,
-      "narracion": "Seguís el riachuelo hacia el sur, hasta donde los acantilados aprietan las dos orillas. Allí, plantado con las patas en el agua azul, hay un guerrero enorme con cabeza de elefante, armadura pesada y una maza en la mano. Del cuello le cuelga el broche de la calavera con cuernos. Domina todo el paso: nadie va hacia el sur sin vérselas con él. Os ve, resopla por la trompa, golpea la corriente con la maza y avanza chapoteando. A su lado, desde una roca de la orilla, salta un enano de barba gris con armadura, escudo redondo y una maza enorme.",
+      "narracion": "Seguís el riachuelo hacia el sur, hasta donde los acantilados aprietan las dos orillas. Allí, plantado con las patas en el agua azul, hay un guerrero enorme con cabeza de elefante, armadura pesada y una maza en la mano. Del cuello le cuelga el broche de la calavera con cuernos. Domina todo el paso: nadie va hacia el sur sin vérselas con él. Os ve, resopla por la trompa, golpea la corriente con la maza y avanza chapoteando. A su lado, detrás de una roca de la orilla, se levanta un soldado enorme con armadura completa y casco de hierro, que os apunta con un cañón de pólvora.",
       "combate": {
         "enemigos": [
           "Paquidermo Acorazado",
-          "Enano Corrompido"
+          "Soldado Cañonero"
         ],
         "nota": "Combate en el paso, entre la orilla y el agua.",
-        "despliegue": "El Paquidermo dentro del riachuelo; los héroes llegan desde el norte. El Enano Corrompido en la orilla, junto a él."
+        "despliegue": "El Paquidermo dentro del riachuelo; los héroes llegan desde el norte. El Soldado Cañonero en la orilla, junto a él."
       },
-      "despues": "El enano suelta el escudo y cae boca arriba en la orilla. El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle.",
+      "despues": "El soldado suelta el cañón y cae boca arriba en la orilla. El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle.",
       "pregunta": "¿Hacia dónde vais?",
       "opciones": [
         {
@@ -438,16 +438,16 @@
       "lugar": "Paso entre los acantilados del este",
       "x": 61,
       "y": 63,
-      "narracion": "Tomáis el camino del este, que se mete entre las paredes de roca. Es la única forma de llegar a la salida. No estáis solos: un gigante calvo, tan grande como el de la cocina del faro y también sin camisa a pesar del frío, os espera con una maza en la mano. A su lado, otro enano de barba gris sostiene un escudo redondo. Los dos llevan el broche de la calavera con cuernos. El coloso suelta una carcajada y carga contra vosotros.",
+      "narracion": "Tomáis el camino del este, que se mete entre las paredes de roca. Es la única forma de llegar a la salida. No estáis solos: lo que parecía un derrumbe se pone en pie, un coloso de bloques de roca con runas azules en el pecho. A su lado brota de la tierra una hechicera con falda de cristales dorados. Los dos llevan el broche de la calavera con cuernos. La hechicera levanta las garras de esquirlas y el coloso avanza contra vosotros.",
       "combate": {
         "enemigos": [
-          "Coloso Calvo",
-          "Enano Corrompido"
+          "Dama de Cristal",
+          "Golem de Piedra"
         ],
         "nota": "No hay forma de rodearlos: para salir del valle hay que vencerlos.",
         "despliegue": "Los dos enemigos en mitad del paso; los héroes llegan desde el oeste."
       },
-      "despues": "El coloso cae como un árbol talado y el enano rueda por la nieve. El paso entre los acantilados queda libre. La salida del valle está hacia el este, al pie de otra pared de roca. Antes de llegar, hacia el sudeste, entre las peñas se abre un rincón apartado donde se ve un bulto largo envuelto en tela.",
+      "despues": "El coloso de roca se desmorona en un montón de piedras y la hechicera se deshace en esquirlas sobre la nieve. El paso entre los acantilados queda libre. La salida del valle está hacia el este, al pie de otra pared de roca. Antes de llegar, hacia el sudeste, entre las peñas se abre un rincón apartado donde se ve un bulto largo envuelto en tela.",
       "pregunta": "¿Hacia dónde vais?",
       "opciones": [
         {
@@ -466,16 +466,16 @@
       "lugar": "A las puertas de la salida",
       "x": 89,
       "y": 62,
-      "narracion": "Os encamináis hacia el final del valle. La salida está a la vista, un camino de nieve al pie de un acantilado que se alza al norte. Casi lo habéis conseguido. Entonces el trozo de hielo del faro tiembla en su manta y desde lo alto de la roca llega un canto entre dientes. Dos sombras se dejan caer: un ser de piel violeta con cabeza de pulpo y una mujer de melena negra que alza una calavera. Aterrizan delante de vosotros y os cortan el camino.",
+      "narracion": "Os encamináis hacia el final del valle. La salida está a la vista, un camino de nieve al pie de un acantilado que se alza al norte. Casi lo habéis conseguido. Entonces el trozo de hielo del faro tiembla en su manta y desde lo alto de la roca llega un rugido. Dos sombras se dejan caer: un ser de piel violeta con cabeza de pulpo y un león enorme con alas de águila. Aterrizan delante de vosotros y os cortan el camino.",
       "combate": {
         "enemigos": [
           "Devorador de Mentes",
-          "Bruja Cazacráneos"
+          "León Alado"
         ],
         "nota": "Emboscada: las dos bestias actúan primero.",
-        "despliegue": "Los dos saltan desde el acantilado del norte y caen sobre el camino, entre los héroes y la salida."
+        "despliegue": "Los dos caen desde el acantilado del norte sobre el camino, entre los héroes y la salida."
       },
-      "despues": "La bruja calla para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás.",
+      "despues": "El león pliega las alas para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás.",
       "pregunta": "¿A dónde vais?",
       "opciones": [
         {

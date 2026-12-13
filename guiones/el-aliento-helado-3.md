@@ -25,8 +25,8 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 - **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No aparece: solo se le oye en el cristal, con voz hueca. *Qué sabe:* Manda sus órdenes por el cristal azul. Su nave de hueso carga al este del valle y parte mañana al anochecer.
 - **Los centinelas del acantilado** (Humano y Enano Corrompidos): Vigías de la Hermandad apostados sobre el prado. *Cómo interpretarlo:* El enano se burla: «llegáis tarde». *Qué sabe:* La nave baja mañana al anochecer, al otro lado del valle.
 - **El guardián del riachuelo** (Paquidermo Acorazado): Guarda el paso del agua para la Hermandad. *Cómo interpretarlo:* No habla: resopla, brama y golpea el agua. *Qué sabe:* Nada que cuente.
-- **Los que cierran el paso** (Coloso Calvo y Enano Corrompido): Cierran el único camino hacia la salida. *Cómo interpretarlo:* El coloso ríe; el enano maldice. *Qué sabe:* Nada que cuente.
-- **La bruja y el de los tentáculos** (Bruja Cazacráneos y Devorador de Mentes): La última guardia, apostada sobre la salida. *Cómo interpretarlo:* Ella canta entre dientes y grita; él no pronuncia palabra. *Qué sabe:* Llevan la orden de los barriles: la nave los sube vacíos al anochecer, sin abrirlos.
+- **Los que cierran el paso** (Dama de Cristal y Golem de Piedra): Cierran el único camino hacia la salida. *Cómo interpretarlo:* La hechicera amenaza en susurros; el golem no habla. *Qué sabe:* Nada que cuente.
+- **El león y el de los tentáculos** (León Alado y Devorador de Mentes): La última guardia, apostada sobre la salida. *Cómo interpretarlo:* El león ruge; el de los tentáculos no pronuncia palabra. *Qué sabe:* Llevan la orden de los barriles: la nave los sube vacíos al anochecer, sin abrirlos.
 - **Gruñón el Jabalí** (PNJ): Guerrero jabalí que cargaba barriles a sueldo para la Hermandad. No le han pagado y está ajustando cuentas con el campamento de los centinelas. *Cómo interpretarlo:* Resopla y embiste antes de pensar; sentimental con su abuela. *Qué sabe:* La carreta de armas del prado está maldita: cada pieza que se coge cuesta más vida que la anterior. La herrera plantó a la Hermandad y anda varada por el suroeste.
 - **Pimpo el Erudito** (PNJ): Goblin cronista que entró en el valle para apuntar cómo carga la nave de hueso y lleva dos días escondido al este de los dos pinos. *Cómo interpretarlo:* Susurra, desconfía de todos y lo apunta todo; solo se fía de quien piensa. *Qué sabe:* Que la Hermandad enterró una caja bajo las tablas de una cabaña, la quemó encima y vendrá a por ella mañana.
 - **Hilda Yunquefuerte** (PNJ): Herrera enana contratada por la Hermandad para forjar los anclajes de una cubierta de barco. Al saber que iban clavados en el lomo de la dragona se marchó; su trineo se rompió al pie de la peña del suroeste y quiere volver a la taberna. *Cómo interpretarlo:* Seca y malhablada, orgullosa de su oficio; le duele ver un arma mal cuidada. *Qué sabe:* Una arquera venía siguiendo su trineo.
@@ -154,12 +154,12 @@ Llegan desde: — (inicio)
 Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada`, `paquidermo`, `salida`
 
 **Narración** (leer en voz alta):
-> Seguís el riachuelo hacia el sur, hasta donde los acantilados aprietan las dos orillas. Allí, plantado con las patas en el agua azul, hay un guerrero enorme con cabeza de elefante, armadura pesada y una maza en la mano. Del cuello le cuelga el broche de la calavera con cuernos. Domina todo el paso: nadie va hacia el sur sin vérselas con él. Os ve, resopla por la trompa, golpea la corriente con la maza y avanza chapoteando. A su lado, desde una roca de la orilla, salta un enano de barba gris con armadura, escudo redondo y una maza enorme.
+> Seguís el riachuelo hacia el sur, hasta donde los acantilados aprietan las dos orillas. Allí, plantado con las patas en el agua azul, hay un guerrero enorme con cabeza de elefante, armadura pesada y una maza en la mano. Del cuello le cuelga el broche de la calavera con cuernos. Domina todo el paso: nadie va hacia el sur sin vérselas con él. Os ve, resopla por la trompa, golpea la corriente con la maza y avanza chapoteando. A su lado, detrás de una roca de la orilla, se levanta un soldado enorme con armadura completa y casco de hierro, que os apunta con un cañón de pólvora.
 
-**Combate:** Paquidermo Acorazado + Enano Corrompido. Combate en el paso, entre la orilla y el agua. *Despliegue:* El Paquidermo dentro del riachuelo; los héroes llegan desde el norte. El Enano Corrompido en la orilla, junto a él.
+**Combate:** Paquidermo Acorazado + Soldado Cañonero. Combate en el paso, entre la orilla y el agua. *Despliegue:* El Paquidermo dentro del riachuelo; los héroes llegan desde el norte. El Soldado Cañonero en la orilla, junto a él.
 
 **Tras el combate:**
-> El enano suelta el escudo y cae boca arriba en la orilla. El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle.
+> El soldado suelta el cañón y cae boca arriba en la orilla. El gigante dobla las rodillas y se desploma en el riachuelo, que apenas le cubre media armadura. La corriente sigue su camino, azul y tranquila. El paso hacia el sur queda libre. Al otro lado del agua, en la orilla este, se ven unas manchas rojas en la nieve. Al suroeste se extiende un llano blanco donde asoma el mango de una herramienta. Y hacia el este, entre dos paredes de roca, sigue el camino hacia la salida del valle.
 
 **Pregunta:** ¿Hacia dónde vais?
 
@@ -274,12 +274,12 @@ Llegan desde: `cristal-runas`
 Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada`, `paquidermo`, `salida`
 
 **Narración** (leer en voz alta):
-> Tomáis el camino del este, que se mete entre las paredes de roca. Es la única forma de llegar a la salida. No estáis solos: un gigante calvo, tan grande como el de la cocina del faro y también sin camisa a pesar del frío, os espera con una maza en la mano. A su lado, otro enano de barba gris sostiene un escudo redondo. Los dos llevan el broche de la calavera con cuernos. El coloso suelta una carcajada y carga contra vosotros.
+> Tomáis el camino del este, que se mete entre las paredes de roca. Es la única forma de llegar a la salida. No estáis solos: lo que parecía un derrumbe se pone en pie, un coloso de bloques de roca con runas azules en el pecho. A su lado brota de la tierra una hechicera con falda de cristales dorados. Los dos llevan el broche de la calavera con cuernos. La hechicera levanta las garras de esquirlas y el coloso avanza contra vosotros.
 
-**Combate:** Coloso Calvo + Enano Corrompido. No hay forma de rodearlos: para salir del valle hay que vencerlos. *Despliegue:* Los dos enemigos en mitad del paso; los héroes llegan desde el oeste.
+**Combate:** Dama de Cristal + Golem de Piedra. No hay forma de rodearlos: para salir del valle hay que vencerlos. *Despliegue:* Los dos enemigos en mitad del paso; los héroes llegan desde el oeste.
 
 **Tras el combate:**
-> El coloso cae como un árbol talado y el enano rueda por la nieve. El paso entre los acantilados queda libre. La salida del valle está hacia el este, al pie de otra pared de roca. Antes de llegar, hacia el sudeste, entre las peñas se abre un rincón apartado donde se ve un bulto largo envuelto en tela.
+> El coloso de roca se desmorona en un montón de piedras y la hechicera se deshace en esquirlas sobre la nieve. El paso entre los acantilados queda libre. La salida del valle está hacia el este, al pie de otra pared de roca. Antes de llegar, hacia el sudeste, entre las peñas se abre un rincón apartado donde se ve un bulto largo envuelto en tela.
 
 **Pregunta:** ¿Hacia dónde vais?
 
@@ -301,12 +301,12 @@ Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada
 Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada`, `paquidermo`, `salida`
 
 **Narración** (leer en voz alta):
-> Os encamináis hacia el final del valle. La salida está a la vista, un camino de nieve al pie de un acantilado que se alza al norte. Casi lo habéis conseguido. Entonces el trozo de hielo del faro tiembla en su manta y desde lo alto de la roca llega un canto entre dientes. Dos sombras se dejan caer: un ser de piel violeta con cabeza de pulpo y una mujer de melena negra que alza una calavera. Aterrizan delante de vosotros y os cortan el camino.
+> Os encamináis hacia el final del valle. La salida está a la vista, un camino de nieve al pie de un acantilado que se alza al norte. Casi lo habéis conseguido. Entonces el trozo de hielo del faro tiembla en su manta y desde lo alto de la roca llega un rugido. Dos sombras se dejan caer: un ser de piel violeta con cabeza de pulpo y un león enorme con alas de águila. Aterrizan delante de vosotros y os cortan el camino.
 
-**Combate:** Devorador de Mentes + Bruja Cazacráneos. Emboscada: las dos bestias actúan primero. *Despliegue:* Los dos saltan desde el acantilado del norte y caen sobre el camino, entre los héroes y la salida.
+**Combate:** Devorador de Mentes + León Alado. Emboscada: las dos bestias actúan primero. *Despliegue:* Los dos caen desde el acantilado del norte sobre el camino, entre los héroes y la salida.
 
 **Tras el combate:**
-> La bruja calla para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás.
+> El león pliega las alas para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás.
 
 **Para el máster (tras el combate):** Si queda algo sin mirar, pueden volver antes de salir.
 
