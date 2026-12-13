@@ -190,8 +190,8 @@
         55,
         70
       ],
-      "basico": 9,
-      "fuerte": 12,
+      "basico": 11,
+      "fuerte": 14,
       "habilidades": 1,
       "efecto": 2,
       "botin": {
@@ -233,8 +233,8 @@
         80,
         102
       ],
-      "basico": 10,
-      "fuerte": 13,
+      "basico": 12,
+      "fuerte": 15,
       "habilidades": 2,
       "botin": {
         "pesos": {
