@@ -30,10 +30,10 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 
 - **El Hechicero Demoníaco** (villano): El amo de la Hermandad del Hueso. En la proa de su nave sostiene el hechizo de la cadena y va llenando el orbe de su báculo con el aliento de la dragona. Aquí no se le combate: se queda peleando su Guerrero del Inframundo y él huye volando hacia el cementerio. *Cómo interpretarlo:* Pausado y cortés, como un maestro ante alumnos torpes; la voz le sale como del fondo de un pozo. «Llegáis a tiempo de verlo». *Qué sabe:* Nunca quiso a la dragona como montura: quería su aliento para abrir de par en par la puerta de su mundo.
 - **Velgrima** (víctima): La dragona de hueso y alas grises sobre la que va montada la cubierta: ella es la nave. La sujeta una cadena de hielo azul enroscada en el largo cuerno de su cabeza. *Cómo interpretarlo:* No habla: rugidos que hacen temblar las tablas, resoplidos de escarcha y dos luces azules en las cuencas de la calavera que lo entienden todo. *Qué sabe:* Nada que pueda contar.
-- **Las guardianas de popa** (Lamia Dorada o Dama de Cristal): Vigilan las dos escaleras de popa; el grupo se enfrenta solo a la de la escalera que elija. *Cómo interpretarlo:* La Lamia sisea y se burla; la Dama no dice nada, solo cruje. *Qué sabe:* Nada que cuente.
+- **Las guardianas de popa** (Wendigo del Musgo o Golem de Piedra): Vigilan las dos escaleras de popa; el grupo se enfrenta solo a la de la escalera que elija. *Cómo interpretarlo:* El wendigo cruje y no habla; el golem avanza sin decir nada. *Qué sabe:* Nada que cuente.
 - **La tripulación del centro** (Golem de Piedra, Gárgola Alabardera, Pajarón Coloso y Señor de las Brasas): El montón de piedras que se pone en pie si alguien pisa el pasillo, con la gárgola posada encima, y el ave que patrulla el cielo, junto al ser de fuego. *Cómo interpretarlo:* El golem avanza sin ruido de voz; el pajarón grazna hasta aturdir. *Qué sabe:* Nada que cuente.
 - **Los guardianes de proa** (Soldado Cañonero y Glotón Tragaalmas, o León Alado y Ogro de la Maza): Detrás de la pared de hielo, uno en cada escalera. *Cómo interpretarlo:* El soldado gruñe órdenes y la mole babea; el león ruge y el ogro resopla. *Qué sabe:* Nada que cuente.
-- **Durgan Martillo de Fe** (PNJ): Enano paladín de la Forja Sagrada que se coló en la nave para recuperar las ofrendas saqueadas de su templo. Vigila escondido entre los barriles de popa. *Cómo interpretarlo:* Casi todo con gestos; cuando habla, es un hilo de voz solemne. *Qué sabe:* Ha oído cantar a una mujer junto a las ballestas.
+- **Durgan Martillo de Fe** (PNJ): Enano paladín de la Forja Sagrada que se coló en la nave para recuperar las ofrendas saqueadas de su templo. Vigila escondido entre los barriles de popa. *Cómo interpretarlo:* Casi todo con gestos; cuando habla, es un hilo de voz solemne. *Qué sabe:* Ha oído rugir algo como un horno junto a las ballestas.
 - **Lady Elanor** (PNJ): Noble élfica que se coló en la nave de hueso por su cuenta. Está herida y enganchada por la capa en el torno de la ballesta alta de la izquierda, medio fuera de la borda, con una bolsa de monedas al cinto. *Cómo interpretarlo:* Altiva y desagradable incluso colgando del vacío: no suplica, no promete y no da las gracias. *Qué sabe:* Su casa no deja deudas, pero no piensa decirlo hasta saber que va a sobrevivir.
 - **El Encapuchado** (PNJ): Un desconocido que robaba parte de la paga del Hechicero: escondió un hatillo en el tubo de popa y, al pillarle, lo colgaron bajo el hueso largo de la proa. *Cómo interpretarlo:* Voz baja y amable, nunca enseña la cara. Tiene una mano casi libre y una daga. *Qué sabe:* Dónde guarda el resto de lo que robó. No dice su nombre.
 - **El guardián del Hechicero** (Guerrero del Inframundo): La mano derecha del Hechicero: armadura de calavera, casco con cuernos, capa, un escudo enorme y una maza gigante. Se queda peleando para que su amo escape. *Cómo interpretarlo:* Parco y leal; planta el escudo en las tablas y solo dice «De aquí no pasáis». *Qué sabe:* Nada que cuente.
@@ -45,10 +45,10 @@ Flecha continua = opción (con su condición); discontinua = `sigue` (sin elecci
 ```mermaid
 flowchart TD
   llegada["Polizones en la nave de hueso"]
-  esc_izq(["⚔ La guardiana dorada"])
+  esc_izq(["⚔ Las astas en la escalera"])
   esc_izq_avisados(["⚔ Os estaba esperando"])
-  esc_der(["⚔ La estatua de cristal"])
-  esc_der_avisados(["⚔ Cristales afilados"])
+  esc_der(["⚔ La guardia de piedra"])
+  esc_der_avisados(["⚔ Los puños de roca"])
   golem(["⚔ Las piedras que caminan"])
   golem_ballesta(["⚔ El arpón primero"])
   pajaro(["⚔ Plumas rojas"])
@@ -227,8 +227,8 @@ flowchart TD
 
 | Opción | Va a | Condición | Nota para el máster |
 |---|---|---|---|
-| Subimos por la escalera izquierda del tubo negro, hacia el siseo | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| Subimos por la escalera izquierda del tubo negro, hacia el siseo | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -275,7 +275,7 @@ flowchart TD
 Llegan desde: — (inicio)
 
 **Narración** (leer en voz alta):
-> Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. A los lados no hay velas, sino dos alas enormes de hueso y piel gris que baten solas: la nave es Velgrima, la dragona, con una cubierta de tablas clavada sobre el lomo. Habéis venido a soltarla, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un siseo lento; en lo alto de la derecha destella algo como cristal. A vuestro alrededor hay sacos, varios barriles y una caja de tablas cruzadas en la esquina derecha. Nadie os ha visto. Todavía.
+> Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. A los lados no hay velas, sino dos alas enormes de hueso y piel gris que baten solas: la nave es Velgrima, la dragona, con una cubierta de tablas clavada sobre el lomo. Habéis venido a soltarla, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un crujido de madera vieja; en lo alto de la derecha asoma un resplandor de runas azules. A vuestro alrededor hay sacos, varios barriles y una caja de tablas cruzadas en la esquina derecha. Nadie os ha visto. Todavía.
 
 **Para el máster:** Objetivo: llegar a la proa y liberar a Velgrima. Se sube por la escalera izquierda o por la derecha (una de las dos, con combate). En la popa hay cosas que registrar antes. Mientras no hagan ruido, el guardián de la escalera no los espera.
 
@@ -283,8 +283,8 @@ Llegan desde: — (inicio)
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -296,26 +296,26 @@ Llegan desde: — (inicio)
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `esc-izq` — La guardiana dorada
+### `esc-izq` — Las astas en la escalera
 
 *Combate* · Lugar: Escalera izquierda de la popa · Posición: x 43.7 %, y 73 % · Pone marcas: `arriba`
 
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Subís agachados por la escalera de la izquierda. En los peldaños de arriba, enroscada para resguardarse del viento, dormita una mujer de larga melena con cuerpo de cobra y un collar de oro. La tabla bajo vuestros pies no cruje. Cuando abre los ojos, ya estáis encima de ella. Despliega los anillos con un siseo furioso. Detrás de ella se desenrosca otra, con el mismo collar de oro.
+> Subís agachados por la escalera de la izquierda. En los peldaños de arriba, encogida para resguardarse del viento, dormita una criatura de piel de corteza y musgo, con astas como ramas. La tabla bajo vuestros pies no cruje. Cuando levanta su rostro liso, sin ojos ni boca, ya estáis encima de ella. Se despliega con un crujido de madera vieja. Detrás de ella se levanta otra igual.
 
-**Combate:** Lamia Dorada + Lamia Dorada. Sorpresa: los héroes actúan primero. *Despliegue:* La Lamia en lo alto de la escalera izquierda; los héroes en los peldaños y en la popa. La segunda Lamia, detrás de la primera.
+**Combate:** Wendigo del Musgo + Wendigo del Musgo. Sorpresa: los héroes actúan primero. *Despliegue:* El Wendigo en lo alto de la escalera izquierda; los héroes en los peldaños y en la popa. El segundo Wendigo, detrás del primero.
 
 **Tras el combate:**
-> La segunda mujer serpiente rueda hasta la popa. La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
+> La segunda criatura de musgo rueda hasta la popa. La primera se desploma sobre los peldaños y sus astas se parten como ramas secas. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -334,19 +334,19 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Subís por la escalera de la izquierda, y arriba os espera una mujer de larga melena y collar de oro, alzada sobre su cuerpo de cobra. Sonríe: lleva un rato oyendo el jaleo de la popa. Antes de que lleguéis al último peldaño, su cola barre la escalera como un látigo. Detrás de ella se desenrosca otra, con el mismo collar de oro.
+> Subís por la escalera de la izquierda, y arriba os espera una criatura de piel de corteza y musgo, con astas como ramas y un rostro liso sin facciones: lleva un rato oyendo el jaleo de la popa. Antes de que lleguéis al último peldaño, sus garras de madera barren la escalera. Detrás de ella se levanta otra igual.
 
-**Combate:** Lamia Dorada + Lamia Dorada. Os esperaba: la Lamia actúa primero. *Despliegue:* La Lamia en lo alto de la escalera izquierda; los héroes abajo, en los peldaños. La segunda Lamia, detrás de la primera.
+**Combate:** Wendigo del Musgo + Wendigo del Musgo. Os esperaba: el Wendigo actúa primero. *Despliegue:* El Wendigo en lo alto de la escalera izquierda; los héroes abajo, en los peldaños. El segundo Wendigo, detrás del primero.
 
 **Tras el combate:**
-> La segunda mujer serpiente rueda hasta la popa. La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
+> La segunda criatura de musgo rueda hasta la popa. La primera se desploma sobre los peldaños y sus astas se parten como ramas secas. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -358,26 +358,26 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `esc-der` — La estatua de cristal
+### `esc-der` — La guardia de piedra
 
 *Combate* · Lugar: Escalera derecha de la popa · Posición: x 57.4 %, y 73 % · Pone marcas: `arriba`
 
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Subís agachados por la escalera de la derecha. En lo alto brota de entre las tablas una mujer cubierta de cristales dorados, inmóvil, con la cara vuelta hacia la proa, como quien se aburre en su guardia. Estáis a dos peldaños cuando la nave cruje y la mujer gira la cabeza. Demasiado tarde: ya tenéis las armas en alto. A su espalda, las tablas se abren y brota una segunda hechicera de cristal.
+> Subís agachados por la escalera de la derecha. En lo alto, lo que parecía un bulto de piedras de lastre es un coloso de roca, sentado e inmóvil, con la cara vuelta hacia la proa, como quien se aburre en su guardia. Estáis a dos peldaños cuando la nave cruje y el coloso gira la cabeza. Demasiado tarde: ya tenéis las armas en alto. A su espalda, otro montón de bloques se pone en pie, con runas azules en el pecho.
 
-**Combate:** Dama de Cristal + Dama de Cristal. Sorpresa: los héroes actúan primero. *Despliegue:* La Dama brota en lo alto de la escalera derecha; los héroes en los peldaños y en la popa. La segunda Dama, detrás de la primera.
+**Combate:** Golem de Piedra + Golem de Piedra. Sorpresa: los héroes actúan primero. *Despliegue:* El Golem se alza en lo alto de la escalera derecha; los héroes en los peldaños y en la popa. El segundo Golem, detrás del primero.
 
 **Tras el combate:**
-> Su compañera estalla en esquirlas un instante antes. La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
+> El segundo coloso se desarma un instante antes. El primero se parte de arriba abajo y sus bloques caen por la borda, con las runas ya apagadas. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -389,26 +389,26 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 
 ᶜ = viene de opciones comunes; si va al mismo destino que otra opción ya visible, no se muestra.
 
-### `esc-der-avisados` — Cristales afilados
+### `esc-der-avisados` — Los puños de roca
 
 *Combate* · Lugar: Escalera derecha de la popa · Posición: x 57.4 %, y 70.5 % · Pone marcas: `arriba`
 
 Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `esc-izq-avisados`, `esc-izq`, `golem-ballesta`, `golem`, `llegada`, `pajaro-ballesta`, `pajaro`
 
 **Narración** (leer en voz alta):
-> Subís por la escalera de la derecha y las tablas de arriba estallan en esquirlas. De ellas brota una mujer cubierta de cristales dorados, que ya tiene los brazos extendidos hacia vosotros: el estruendo de la popa la ha puesto sobre aviso. Una lluvia de puntas baja silbando por los peldaños. A su espalda, las tablas se abren y brota una segunda hechicera de cristal.
+> Subís por la escalera de la derecha y arriba os espera un coloso de roca con runas azules, ya en pie y con los puños en alto: el estruendo de la popa lo ha puesto sobre aviso. Descarga un golpe que hace saltar astillas por los peldaños. A su espalda se levanta otro igual.
 
-**Combate:** Dama de Cristal + Dama de Cristal. Os esperaba: la Dama actúa primero. *Despliegue:* La Dama en lo alto de la escalera derecha; los héroes abajo, en los peldaños. La segunda Dama, detrás de la primera.
+**Combate:** Golem de Piedra + Golem de Piedra. Os esperaba: el Golem actúa primero. *Despliegue:* El Golem en lo alto de la escalera derecha; los héroes abajo, en los peldaños. El segundo Golem, detrás del primero.
 
 **Tras el combate:**
-> Su compañera estalla en esquirlas un instante antes. La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
+> El segundo coloso se desarma un instante antes. El primero se parte de arriba abajo y sus bloques caen por la borda, con las runas ya apagadas. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.
 
 **Pregunta:** ¿Qué hacéis ahora?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -438,8 +438,8 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -469,8 +469,8 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -500,8 +500,8 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -531,8 +531,8 @@ Llegan desde: `cadena-baculo`, `cadena-manos`, `esc-der-avisados`, `esc-der`, `e
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -743,8 +743,8 @@ Llegan desde: `disparo`, `mirada`
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -771,8 +771,8 @@ Llegan desde: `disparo`, `mirada`
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
-| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el siseo | Subir por la escalera izquierda del tubo negro, hacia el siseo. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
+| 1 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
+| 2 ᶜ | Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera | Subir por la escalera izquierda del tubo negro, hacia el crujido de madera. | `esc-izq-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 3 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der` | salvo `arriba` o `ruido` | Combate. Sorpresa a favor. |
 | 4 ᶜ | Subimos por la escalera derecha del tubo negro, hacia el destello de cristal | Subir por la escalera derecha del tubo negro, hacia el destello de cristal. | `esc-der-avisados` | si `ruido`; salvo `arriba` | Combate. Los esperan por el ruido. |
 | 5 ᶜ | Avanzamos todos juntos a pie hasta el montón de piedras, listos para rodearlo | Avanzar todos juntos a pie hasta el montón de piedras, listos para rodearlo. | `golem` | si `arriba`; salvo `pasillo-libre` | Combate normal: nadie pierde turno y eligen cómo rodearlo. |
@@ -922,7 +922,7 @@ Aparece en: `llegada`, `esc-izq`, `esc-izq-avisados`, `esc-der`, `esc-der-avisad
 | Tampoco lo ha entendido | `adios` | siempre |  |
 
 #### `paladin.jura` — Entendido (+4 monedas)
-> Al enano se le ilumina la cara. Se golpea el pecho en silencio, se acerca y habla apenas con aliento. Se coló para recuperar las ofrendas de su templo. «Quien viene a eso no debe ir con la bolsa vacía». Os entrega cuatro monedas. «Una voz de mujer canta junto a las ballestas». «Si alguno va herido, la Forja también cura». Y mira vuestras mochilas, hambriento.
+> Al enano se le ilumina la cara. Se golpea el pecho en silencio, se acerca y habla apenas con aliento. Se coló para recuperar las ofrendas de su templo. «Quien viene a eso no debe ir con la bolsa vacía». Os entrega cuatro monedas. «Algo ruge como un horno junto a las ballestas». «Si alguno va herido, la Forja también cura». Y mira vuestras mochilas, hambriento.
 
 **Para el máster:** Ganan 4 monedas. Si comparten 1 comida, otras 4. Si piden que imponga las manos, un héroe recupera 3 de vida.
 

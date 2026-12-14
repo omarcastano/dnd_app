@@ -19,9 +19,9 @@
     },
     {
       "nombre": "Las guardianas de popa",
-      "rol": "Lamia Dorada o Dama de Cristal",
+      "rol": "Wendigo del Musgo o Golem de Piedra",
       "quien": "Vigilan las dos escaleras de popa; el grupo se enfrenta solo a la de la escalera que elija.",
-      "como_interpretarlo": "La Lamia sisea y se burla; la Dama no dice nada, solo cruje.",
+      "como_interpretarlo": "El wendigo cruje y no habla; el golem avanza sin decir nada.",
       "que_sabe": "Nada que cuente."
     },
     {
@@ -43,7 +43,7 @@
       "rol": "PNJ",
       "quien": "Enano paladín de la Forja Sagrada que se coló en la nave para recuperar las ofrendas saqueadas de su templo. Vigila escondido entre los barriles de popa.",
       "como_interpretarlo": "Casi todo con gestos; cuando habla, es un hilo de voz solemne.",
-      "que_sabe": "Ha oído cantar a una mujer junto a las ballestas."
+      "que_sabe": "Ha oído rugir algo como un horno junto a las ballestas."
     },
     {
       "nombre": "Lady Elanor",
@@ -72,14 +72,14 @@
       "x": 43.7,
       "y": 73,
       "tipo": "combate",
-      "texto": "Escalera izquierda de popa: Lamia Dorada",
+      "texto": "Escalera izquierda de popa: Wendigo del Musgo",
       "escena": "esc-izq"
     },
     {
       "x": 57.4,
       "y": 74,
       "tipo": "combate",
-      "texto": "Escalera derecha de popa: Dama de Cristal",
+      "texto": "Escalera derecha de popa: Golem de Piedra",
       "escena": "esc-der"
     },
     {
@@ -223,19 +223,19 @@
     "barco": {
       "opciones": [
         {
-          "opcion": "Subimos por la escalera izquierda del tubo negro, hacia el siseo",
-          "lectura": "Subir por la escalera izquierda del tubo negro, hacia el siseo.",
+          "opcion": "Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera",
+          "lectura": "Subir por la escalera izquierda del tubo negro, hacia el crujido de madera.",
           "va_a": "esc-izq",
           "nota": "Combate. Sorpresa a favor.",
           "salvo": [
             "arriba",
             "ruido"
           ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-subir-por-la-escalera-izquierda-del-tubo-negro-hacia-el-siseo.mp3"
+          "audio": "narraciones/el-aliento-helado-4-opcion-subir-por-la-escalera-izquierda-del-tubo-negro-hacia-el-crujido-de-madera.mp3"
         },
         {
-          "opcion": "Subimos por la escalera izquierda del tubo negro, hacia el siseo",
-          "lectura": "Subir por la escalera izquierda del tubo negro, hacia el siseo.",
+          "opcion": "Subimos por la escalera izquierda del tubo negro, hacia el crujido de madera",
+          "lectura": "Subir por la escalera izquierda del tubo negro, hacia el crujido de madera.",
           "va_a": "esc-izq-avisados",
           "nota": "Combate. Los esperan por el ruido.",
           "si": [
@@ -244,7 +244,7 @@
           "salvo": [
             "arriba"
           ],
-          "audio": "narraciones/el-aliento-helado-4-opcion-subir-por-la-escalera-izquierda-del-tubo-negro-hacia-el-siseo.mp3"
+          "audio": "narraciones/el-aliento-helado-4-opcion-subir-por-la-escalera-izquierda-del-tubo-negro-hacia-el-crujido-de-madera.mp3"
         },
         {
           "opcion": "Subimos por la escalera derecha del tubo negro, hacia el destello de cristal",
@@ -426,7 +426,7 @@
       "lugar": "La popa, junto a los barriles",
       "x": 50,
       "y": 84,
-      "narracion": "Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. A los lados no hay velas, sino dos alas enormes de hueso y piel gris que baten solas: la nave es Velgrima, la dragona, con una cubierta de tablas clavada sobre el lomo. Habéis venido a soltarla, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un siseo lento; en lo alto de la derecha destella algo como cristal. A vuestro alrededor hay sacos, varios barriles y una caja de tablas cruzadas en la esquina derecha. Nadie os ha visto. Todavía.",
+      "narracion": "Un golpe seco os despierta del entumecimiento. Levantáis las tapas de los barriles vacíos en los que os subió la Hermandad y asomáis la cabeza: estáis en la popa de la nave de hueso, y la nave vuela. A los lados no hay velas, sino dos alas enormes de hueso y piel gris que baten solas: la nave es Velgrima, la dragona, con una cubierta de tablas clavada sobre el lomo. Habéis venido a soltarla, y su cadena está en la proa, al otro extremo. Delante sube una escalera a cada lado de un grueso tubo de hierro negro: en lo alto de la izquierda suena un crujido de madera vieja; en lo alto de la derecha asoma un resplandor de runas azules. A vuestro alrededor hay sacos, varios barriles y una caja de tablas cruzadas en la esquina derecha. Nadie os ha visto. Todavía.",
       "master": "Objetivo: llegar a la proa y liberar a Velgrima. Se sube por la escalera izquierda o por la derecha (una de las dos, con combate). En la popa hay cosas que registrar antes. Mientras no hagan ruido, el guardián de la escalera no los espera.",
       "pregunta": "¿Qué hacéis?",
       "opciones": [
@@ -438,20 +438,20 @@
       "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis.mp3"
     },
     "esc-izq": {
-      "titulo": "La guardiana dorada",
+      "titulo": "Las astas en la escalera",
       "lugar": "Escalera izquierda de la popa",
       "x": 43.7,
       "y": 73,
-      "narracion": "Subís agachados por la escalera de la izquierda. En los peldaños de arriba, enroscada para resguardarse del viento, dormita una mujer de larga melena con cuerpo de cobra y un collar de oro. La tabla bajo vuestros pies no cruje. Cuando abre los ojos, ya estáis encima de ella. Despliega los anillos con un siseo furioso. Detrás de ella se desenrosca otra, con el mismo collar de oro.",
+      "narracion": "Subís agachados por la escalera de la izquierda. En los peldaños de arriba, encogida para resguardarse del viento, dormita una criatura de piel de corteza y musgo, con astas como ramas. La tabla bajo vuestros pies no cruje. Cuando levanta su rostro liso, sin ojos ni boca, ya estáis encima de ella. Se despliega con un crujido de madera vieja. Detrás de ella se levanta otra igual.",
       "combate": {
         "enemigos": [
-          "Lamia Dorada",
-          "Lamia Dorada"
+          "Wendigo del Musgo",
+          "Wendigo del Musgo"
         ],
         "nota": "Sorpresa: los héroes actúan primero.",
-        "despliegue": "La Lamia en lo alto de la escalera izquierda; los héroes en los peldaños y en la popa. La segunda Lamia, detrás de la primera."
+        "despliegue": "El Wendigo en lo alto de la escalera izquierda; los héroes en los peldaños y en la popa. El segundo Wendigo, detrás del primero."
       },
-      "despues": "La segunda mujer serpiente rueda hasta la popa. La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.",
+      "despues": "La segunda criatura de musgo rueda hasta la popa. La primera se desploma sobre los peldaños y sus astas se parten como ramas secas. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.",
       "marca": [
         "arriba"
       ],
@@ -470,16 +470,16 @@
       "lugar": "Escalera izquierda de la popa",
       "x": 43.7,
       "y": 70.5,
-      "narracion": "Subís por la escalera de la izquierda, y arriba os espera una mujer de larga melena y collar de oro, alzada sobre su cuerpo de cobra. Sonríe: lleva un rato oyendo el jaleo de la popa. Antes de que lleguéis al último peldaño, su cola barre la escalera como un látigo. Detrás de ella se desenrosca otra, con el mismo collar de oro.",
+      "narracion": "Subís por la escalera de la izquierda, y arriba os espera una criatura de piel de corteza y musgo, con astas como ramas y un rostro liso sin facciones: lleva un rato oyendo el jaleo de la popa. Antes de que lleguéis al último peldaño, sus garras de madera barren la escalera. Detrás de ella se levanta otra igual.",
       "combate": {
         "enemigos": [
-          "Lamia Dorada",
-          "Lamia Dorada"
+          "Wendigo del Musgo",
+          "Wendigo del Musgo"
         ],
-        "nota": "Os esperaba: la Lamia actúa primero.",
-        "despliegue": "La Lamia en lo alto de la escalera izquierda; los héroes abajo, en los peldaños. La segunda Lamia, detrás de la primera."
+        "nota": "Os esperaba: el Wendigo actúa primero.",
+        "despliegue": "El Wendigo en lo alto de la escalera izquierda; los héroes abajo, en los peldaños. El segundo Wendigo, detrás del primero."
       },
-      "despues": "La segunda mujer serpiente rueda hasta la popa. La mujer serpiente se desploma sobre los peldaños y su collar de oro resbala hasta vuestros pies. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.",
+      "despues": "La segunda criatura de musgo rueda hasta la popa. La primera se desploma sobre los peldaños y sus astas se parten como ramas secas. Habéis ganado la escalera izquierda. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.",
       "marca": [
         "arriba"
       ],
@@ -494,20 +494,20 @@
       "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3"
     },
     "esc-der": {
-      "titulo": "La estatua de cristal",
+      "titulo": "La guardia de piedra",
       "lugar": "Escalera derecha de la popa",
       "x": 57.4,
       "y": 73,
-      "narracion": "Subís agachados por la escalera de la derecha. En lo alto brota de entre las tablas una mujer cubierta de cristales dorados, inmóvil, con la cara vuelta hacia la proa, como quien se aburre en su guardia. Estáis a dos peldaños cuando la nave cruje y la mujer gira la cabeza. Demasiado tarde: ya tenéis las armas en alto. A su espalda, las tablas se abren y brota una segunda hechicera de cristal.",
+      "narracion": "Subís agachados por la escalera de la derecha. En lo alto, lo que parecía un bulto de piedras de lastre es un coloso de roca, sentado e inmóvil, con la cara vuelta hacia la proa, como quien se aburre en su guardia. Estáis a dos peldaños cuando la nave cruje y el coloso gira la cabeza. Demasiado tarde: ya tenéis las armas en alto. A su espalda, otro montón de bloques se pone en pie, con runas azules en el pecho.",
       "combate": {
         "enemigos": [
-          "Dama de Cristal",
-          "Dama de Cristal"
+          "Golem de Piedra",
+          "Golem de Piedra"
         ],
         "nota": "Sorpresa: los héroes actúan primero.",
-        "despliegue": "La Dama brota en lo alto de la escalera derecha; los héroes en los peldaños y en la popa. La segunda Dama, detrás de la primera."
+        "despliegue": "El Golem se alza en lo alto de la escalera derecha; los héroes en los peldaños y en la popa. El segundo Golem, detrás del primero."
       },
-      "despues": "Su compañera estalla en esquirlas un instante antes. La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.",
+      "despues": "El segundo coloso se desarma un instante antes. El primero se parte de arriba abajo y sus bloques caen por la borda, con las runas ya apagadas. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.",
       "marca": [
         "arriba"
       ],
@@ -522,20 +522,20 @@
       "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-que-haceis-ahora.mp3"
     },
     "esc-der-avisados": {
-      "titulo": "Cristales afilados",
+      "titulo": "Los puños de roca",
       "lugar": "Escalera derecha de la popa",
       "x": 57.4,
       "y": 70.5,
-      "narracion": "Subís por la escalera de la derecha y las tablas de arriba estallan en esquirlas. De ellas brota una mujer cubierta de cristales dorados, que ya tiene los brazos extendidos hacia vosotros: el estruendo de la popa la ha puesto sobre aviso. Una lluvia de puntas baja silbando por los peldaños. A su espalda, las tablas se abren y brota una segunda hechicera de cristal.",
+      "narracion": "Subís por la escalera de la derecha y arriba os espera un coloso de roca con runas azules, ya en pie y con los puños en alto: el estruendo de la popa lo ha puesto sobre aviso. Descarga un golpe que hace saltar astillas por los peldaños. A su espalda se levanta otro igual.",
       "combate": {
         "enemigos": [
-          "Dama de Cristal",
-          "Dama de Cristal"
+          "Golem de Piedra",
+          "Golem de Piedra"
         ],
-        "nota": "Os esperaba: la Dama actúa primero.",
-        "despliegue": "La Dama en lo alto de la escalera derecha; los héroes abajo, en los peldaños. La segunda Dama, detrás de la primera."
+        "nota": "Os esperaba: el Golem actúa primero.",
+        "despliegue": "El Golem en lo alto de la escalera derecha; los héroes abajo, en los peldaños. El segundo Golem, detrás del primero."
       },
-      "despues": "Su compañera estalla en esquirlas un instante antes. La hechicera se resquebraja de arriba abajo y cae convertida en un montón de cristales dorados que el viento se lleva por la borda. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.",
+      "despues": "El segundo coloso se desarma un instante antes. El primero se parte de arriba abajo y sus bloques caen por la borda, con las runas ya apagadas. Habéis ganado la escalera derecha. Arriba se abre la cubierta: junto a vosotros, el tubo negro; más allá, un largo pasillo de tablas separadas que cruza la nave hacia la proa, y a cada lado las grandes ballestas apuntando al vacío. En mitad del pasillo hay amontonadas unas grandes piedras, de las que sirven para dar peso a un barco, pero entre ellas parpadea una luz azul que no debería estar ahí.",
       "marca": [
         "arriba"
       ],
@@ -1094,7 +1094,7 @@
         "jura": {
           "titulo": "Entendido",
           "lugar": "Esquina izquierda de la popa",
-          "narracion": "Al enano se le ilumina la cara. Se golpea el pecho en silencio, se acerca y habla apenas con aliento. Se coló para recuperar las ofrendas de su templo. «Quien viene a eso no debe ir con la bolsa vacía». Os entrega cuatro monedas. «Una voz de mujer canta junto a las ballestas». «Si alguno va herido, la Forja también cura». Y mira vuestras mochilas, hambriento.",
+          "narracion": "Al enano se le ilumina la cara. Se golpea el pecho en silencio, se acerca y habla apenas con aliento. Se coló para recuperar las ofrendas de su templo. «Quien viene a eso no debe ir con la bolsa vacía». Os entrega cuatro monedas. «Algo ruge como un horno junto a las ballestas». «Si alguno va herido, la Forja también cura». Y mira vuestras mochilas, hambriento.",
           "master": "Ganan 4 monedas. Si comparten 1 comida, otras 4. Si piden que imponga las manos, un héroe recupera 3 de vida.",
           "monedas": 4,
           "pregunta": "¿Qué hacéis?",
