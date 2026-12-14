@@ -274,8 +274,8 @@
         110,
         140
       ],
-      "basico": 11,
-      "fuerte": 14,
+      "basico": 13,
+      "fuerte": 16,
       "habilidades": 3,
       "botin": {
         "pesos": {
@@ -1134,11 +1134,11 @@
         },
         {
           "nombre": "Baba de cuello cortado",
-          "descripcion": "Matar una cabeza: 2 de daño sin armadura."
+          "descripcion": "Matar una cabeza: 4 de daño sin armadura."
         },
         {
           "nombre": "Segunda boca",
-          "descripcion": "Golpe fuerte: muerde a otro jugador (6)."
+          "descripcion": "Golpe fuerte: muerde a otro jugador (8)."
         },
         {
           "nombre": "Cuellos furiosos",
