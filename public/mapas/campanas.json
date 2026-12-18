@@ -5,9 +5,13 @@
       "nombre": "El Aliento Helado",
       "gancho": "Un invierno que no termina congela la costa: Velgrima, la dragona de hueso, ha despertado encadenada a la voluntad de un hechicero demoníaco que quiere su aliento.",
       "villano": {
-        "nombre": "El Hechicero Demoníaco",
-        "bestia": "hechicero-demoniaco",
-        "descripcion": "Brujo de túnica larga y máscara de calavera que encadenó a la dragona Velgrima con un hechizo de hielo azul y fundó la Hermandad del Hueso. Hiela la costa con la dragona mientras junta su aliento en el orbe de su báculo: con él quiere abrir de par en par la puerta de su mundo. Sobre el lomo de la dragona, convertida en su nave de hueso, deja peleando a su Guerrero del Inframundo y huye volando; se le combate en el viejo cementerio de la colina."
+        "nombre": "El Devorador Soberano",
+        "bestia": "devorador-soberano",
+        "descripcion": "Líder de los cuatro Devoradores, ilítidos de cabeza de pulpo que esperan al otro lado de la puerta del abismo, bajo el viejo cementerio de la colina. Flota a un palmo del suelo y lleva a su lado a un hechicero con bastón, a uno con un tentáculo en la espalda y a uno de armadura. La puerta solo se abre con cinco piedras talladas: dos están en el cementerio y tres tras los portales que se abren en sus ruinas. Para abrirla sin ellas, necesitan el aliento helado de Velgrima.",
+        "lugarteniente": {
+          "nombre": "El Hechicero Demoníaco",
+          "descripcion": "Brujo de túnica larga y máscara de calavera que encadenó a la dragona Velgrima con un hechizo de hielo azul y fundó la Hermandad del Hueso. Hiela la costa con la dragona para juntar su aliento en el orbe de su báculo, pero no es el amo: es el criado de los Devoradores."
+        }
       },
       "introduccion": "Este invierno no termina. En el puerto nadie se atreve a zarpar y cada noche baja de las montañas un viento que huele a hierro. En la taberna los viejos susurran que Velgrima, la vieja dragona de hueso de los glaciares, ha despertado. Pero Marena la Viajera, que acaba de bajar de las montañas, jura otra cosa: sobre el cuello de la dragona vio de pie una figura de túnica larga y máscara de calavera con cuernos, que la guiaba con un báculo de luz roja como un pastor guía a su rebaño. Bartolo, el tabernero, deja sobre la mesa la bolsa de monedas que ha juntado el pueblo y un encargo sencillo: seguid el rastro del frío hasta quien lo manda. La última noticia llegó del viejo Tormund, el pescador de la costa norte, que dio la alarma hace tres días y no ha vuelto. El camino empieza en su casa.",
       "escenarios": [
@@ -300,6 +304,44 @@
               [
                 96,
                 61
+              ]
+            ]
+          }
+        },
+        {
+          "mapa": "cementerio",
+          "titulo": "La puerta del abismo",
+          "guion": "guiones/el-aliento-helado-4.json",
+          "final": true,
+          "combates": 3,
+          "ficha_combates": "3 portales, cada uno con una bestia de nivel 6 y dos de nivel 5",
+          "plano": {
+            "entrada": {
+              "x": 49,
+              "y": 96,
+              "texto": "Por el camino del sur"
+            },
+            "salida": {
+              "x": 50,
+              "y": 55,
+              "texto": "La plaza de la estatua"
+            },
+            "ruta": [
+              [
+                49,
+                96
+              ],
+              [
+                50,
+                78
+              ],
+              [
+                50,
+                62
+              ],
+              [
+                50,
+                52
               ]
             ]
           }

@@ -1,0 +1,484 @@
+{
+  "_acerca": "Guion del capítulo IV (final) de «El Aliento Helado» («La puerta del abismo»). FUENTE ÚNICA de la historia: la app lo carga (campo `guion` en public/mapas/campanas.json) y lo mezcla con la ficha (mapa, título, plano). Esquema, reglas y flujo de trabajo: guiones/LEEME.md. Vista legible generada (no editar): guiones/el-aliento-helado-4.md (make guiones).",
+  "objetivo": "Reunir las cinco piedras talladas (dos en el cementerio y tres tras los portales), resolver el acertijo de la estatua y vencer a los cuatro Devoradores que suben del abismo.",
+  "geografia": "Cementerio visto desde arriba. Dos caminos de piedra se cruzan en una plaza redonda (centro) con una estatua de ángel de alas abiertas; los caminos norte, sur, este y oeste tienen escaleras. Hierba y lápidas torcidas alrededor; se entra por el camino del sur (abajo). Sarcófago de piedra de tapa corrida al oeste del camino del sur (x33,y61). Tumba con flores rojas al este de la plaza (x85,y35). Ruinas de una vieja tumba (muros bajos) al noroeste (x22,y18): portal de madera de arriba redonda. Acantilado de roca con enredaderas en la esquina noreste (x94,y11): entrada con una cabeza de hidra a cada lado. Muro de piedra y zanja de tierra al suroeste (x14,y88): puerta de la calavera. Los portales llevan a otros mapas: iglesia (portal del arco), cueva con lago verde (hidras) y campo de cultivo con un esqueleto gigante (calavera).",
+  "personajes": [
+    {
+      "nombre": "Devorador Soberano",
+      "rol": "jefe final (nivel 7)",
+      "quien": "El líder del grupo: un ilítido de túnica de gala que flota a un palmo del suelo. Cuelga del cinto la máscara del Hechicero.",
+      "como_interpretarlo": "Habla despacio y con desprecio, sin moverse.",
+      "que_sabe": "Que el Hechicero Demoníaco solo era su criado y que las cinco piedras eran la única forma de abrirles la puerta."
+    },
+    {
+      "nombre": "Devorador Hechicero",
+      "rol": "nivel 6",
+      "quien": "Ilítido con capucha y un bastón retorcido.",
+      "como_interpretarlo": "Susurra conjuros y no deja de mirar a los héroes.",
+      "que_sabe": "Nada que cuente."
+    },
+    {
+      "nombre": "Devorador Tentacular",
+      "rol": "nivel 6",
+      "quien": "Ilítido con capucha y un tentáculo enorme que le sale de la espalda.",
+      "como_interpretarlo": "Silencioso; el tentáculo se mueve solo.",
+      "que_sabe": "Nada que cuente."
+    },
+    {
+      "nombre": "Devorador Acorazado",
+      "rol": "nivel 6",
+      "quien": "Ilítido con una armadura normal y una espada.",
+      "como_interpretarlo": "Directo y frío, como un soldado.",
+      "que_sabe": "Nada que cuente."
+    }
+  ],
+  "puntos": [
+    {
+      "x": 33,
+      "y": 61,
+      "tipo": "cristal",
+      "texto": "Piedra de la pirámide: sarcófago de la tapa corrida",
+      "escena": "tumba-piramide"
+    },
+    {
+      "x": 85,
+      "y": 35,
+      "tipo": "cristal",
+      "texto": "Piedra del ojo: tumba de las flores rojas",
+      "escena": "tumba-ojo"
+    },
+    {
+      "x": 22,
+      "y": 18,
+      "tipo": "combate",
+      "texto": "Portal del arco (iglesia): Gárgola Alabardera, Golem de Piedra y León Alado",
+      "escena": "portal-arco"
+    },
+    {
+      "x": 94,
+      "y": 11,
+      "tipo": "combate",
+      "texto": "Entrada de las hidras (cueva): Ogro de la Maza, Wendigo del Musgo y Pajarón Coloso",
+      "escena": "portal-hidras"
+    },
+    {
+      "x": 14,
+      "y": 88,
+      "tipo": "combate",
+      "texto": "Puerta de la calavera (campo del gigante): Guerrero del Inframundo, Soldado Cañonero y Golem de Piedra",
+      "escena": "portal-calavera"
+    },
+    {
+      "x": 50,
+      "y": 47,
+      "tipo": "antefinal",
+      "texto": "Batalla final: los cuatro Devoradores",
+      "escena": "abismo"
+    }
+  ],
+  "inicio": "llegada",
+  "estados": {
+    "piramide": {
+      "texto": "Tienen la piedra de la pirámide",
+      "icono": "mountain"
+    },
+    "ojo": {
+      "texto": "Tienen la piedra del ojo",
+      "icono": "eye"
+    },
+    "rayo": {
+      "texto": "Tienen la piedra del rayo",
+      "icono": "bolt"
+    },
+    "espada": {
+      "texto": "Tienen la piedra de la espada",
+      "icono": "khanda"
+    },
+    "remolino": {
+      "texto": "Tienen la piedra del remolino",
+      "icono": "tornado"
+    }
+  },
+  "opciones_comunes": {
+    "hub": {
+      "opciones": [
+        {
+          "opcion": "Rodeamos la estatua del ángel para mirar de cerca los cinco huecos",
+          "lectura": "Rodear la estatua del ángel para mirar de cerca los cinco huecos.",
+          "va_a": "estatua",
+          "nota": "Solo mirar: no hay combate.",
+          "salvo": [
+            "estatua"
+          ],
+          "audio": "narraciones/el-aliento-helado-4-opcion-rodear-la-estatua-del-angel-para-mirar-de-cerca-los-cinco-huecos.mp3"
+        },
+        {
+          "opcion": "Nos acercamos al sarcófago de piedra de la tapa corrida, junto al camino del sur",
+          "lectura": "Acercarse al sarcófago de piedra de la tapa corrida, junto al camino del sur.",
+          "va_a": "tumba-piramide",
+          "nota": "Una de las dos piedras del cementerio. Sin combate.",
+          "salvo": [
+            "tumba-piramide"
+          ],
+          "audio": "narraciones/el-aliento-helado-4-opcion-acercarse-al-sarcofago-de-piedra-de-la-tapa-corrida-junto-al-camino-del-sur.mp3"
+        },
+        {
+          "opcion": "Vamos a la tumba de las flores rojas, al este de la plaza",
+          "lectura": "Ir a la tumba de las flores rojas, al este de la plaza.",
+          "va_a": "tumba-ojo",
+          "nota": "Una de las dos piedras del cementerio. Sin combate.",
+          "salvo": [
+            "tumba-ojo"
+          ],
+          "audio": "narraciones/el-aliento-helado-4-opcion-ir-a-la-tumba-de-las-flores-rojas-al-este-de-la-plaza.mp3"
+        },
+        {
+          "opcion": "Vamos al portal de madera de arriba redonda, entre las ruinas del noroeste",
+          "lectura": "Ir al portal de madera de arriba redonda, entre las ruinas del noroeste.",
+          "va_a": "portal-arco",
+          "nota": "Portal 1 de 3. Combate al otro lado (nivel 6 + dos de nivel 5).",
+          "salvo": [
+            "arco"
+          ],
+          "audio": "narraciones/el-aliento-helado-4-opcion-ir-al-portal-de-madera-de-arriba-redonda-entre-las-ruinas-del-noroeste.mp3"
+        },
+        {
+          "opcion": "Vamos a la entrada de roca con una cabeza de hidra a cada lado, en la esquina noreste",
+          "lectura": "Ir a la entrada de roca con una cabeza de hidra a cada lado, en la esquina noreste.",
+          "va_a": "portal-hidras",
+          "nota": "Portal 2 de 3. Combate al otro lado (nivel 6 + dos de nivel 5).",
+          "salvo": [
+            "hidras"
+          ],
+          "audio": "narraciones/el-aliento-helado-4-opcion-ir-a-la-entrada-de-roca-con-una-cabeza-de-hidra-a-cada-lado-en-la-esquina-noreste.mp3"
+        },
+        {
+          "opcion": "Vamos a la puerta de la calavera, junto al muro de piedra del suroeste",
+          "lectura": "Ir a la puerta de la calavera, junto al muro de piedra del suroeste.",
+          "va_a": "portal-calavera",
+          "nota": "Portal 3 de 3. Combate al otro lado (nivel 6 + dos de nivel 5).",
+          "salvo": [
+            "calavera"
+          ],
+          "audio": "narraciones/el-aliento-helado-4-opcion-ir-a-la-puerta-de-la-calavera-junto-al-muro-de-piedra-del-suroeste.mp3"
+        },
+        {
+          "opcion": "Volvemos a la estatua con las cinco piedras en la mano",
+          "lectura": "Volver a la estatua con las cinco piedras en la mano.",
+          "va_a": "acertijo",
+          "nota": "Enigma físico: tienen que colocar las piedras en el orden correcto.",
+          "si": [
+            "piramide",
+            "ojo",
+            "rayo",
+            "remolino",
+            "espada"
+          ],
+          "salvo": [
+            "abismo"
+          ],
+          "audio": "narraciones/el-aliento-helado-4-opcion-volver-a-la-estatua-con-las-cinco-piedras-en-la-mano.mp3"
+        }
+      ]
+    }
+  },
+  "escenas": {
+    "llegada": {
+      "titulo": "El cementerio de la colina",
+      "lugar": "Entrada sur del cementerio",
+      "x": 49,
+      "y": 92,
+      "narracion": "Esa noche las campanas de la colina suenan solas, y al alba subís hasta el cementerio por el camino de piedra que entra por el sur. La niebla se arrastra entre las lápidas torcidas y, al fondo, en una plaza redonda, se alza un ángel de piedra con las alas abiertas. Al pie de la estatua, en el basamento, veis cinco huecos redondos, todos vacíos, como si faltaran cinco piedras. Bajo el musgo hay letras talladas: «Cinco piedras cierran la puerta. Cinco piedras la abren. Quien la abra sin ellas no saldrá». El suelo late bajo vuestras botas, como un corazón enorme.",
+      "master": "Capítulo final. Objetivo: reunir las 5 piedras talladas (pirámide, ojo, rayo, espada y remolino). Dos están en el cementerio y tres detrás de tres portales; cada portal acaba en un combate (una bestia de nivel 6 y dos de nivel 5). Con las cinco piedras, la estatua propone un acertijo físico: ellos colocan las piedras en el orden correcto. Si aciertan, se abre el abismo y hay batalla final contra cuatro Devoradores. Todo se puede hacer en el orden que quieran.",
+      "pregunta": "¿Por dónde empezáis?",
+      "opciones": [
+        {
+          "comunes": "hub"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-4-escena-llegada.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-por-donde-empezais.mp3"
+    },
+    "plaza": {
+      "titulo": "La plaza del ángel",
+      "lugar": "Plaza redonda del centro",
+      "x": 50,
+      "y": 55,
+      "narracion": "Volvéis a la plaza redonda. La niebla se ha espesado un poco más y el ángel de piedra sigue con las alas abiertas, mirando a ningún sitio. Las campanas, sin que nadie las toque, siguen sonando a lo lejos. Quedan sitios por ver.",
+      "master": "Lleva la cuenta de las piedras con ellos: pirámide, ojo, rayo, espada y remolino.",
+      "pregunta": "¿Adónde vais ahora?",
+      "opciones": [
+        {
+          "comunes": "hub"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-4-escena-plaza.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-adonde-vais-ahora.mp3"
+    },
+    "estatua": {
+      "titulo": "Los cinco huecos",
+      "lugar": "Pie de la estatua del ángel",
+      "x": 50,
+      "y": 47,
+      "narracion": "Rodeáis el basamento de la estatua. Es un anillo de piedra fría con cinco huecos redondos, del tamaño de un puño. Sobre cada hueco hay un símbolo tallado: una pirámide, un ojo, un rayo, una espada y un remolino. Más abajo el musgo tapa otras letras, que no se dejan leer, como si esperaran algo. Con la mano notáis que las cinco piedras cabrían justo. Ahora sabéis qué buscar.",
+      "master": "Aún no hay acertijo: las letras de debajo solo se leen cuando las cinco piedras están a la vista.",
+      "pregunta": "¿Adónde vais ahora?",
+      "opciones": [
+        {
+          "comunes": "hub"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-4-escena-estatua.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-adonde-vais-ahora.mp3"
+    },
+    "tumba-piramide": {
+      "titulo": "El sarcófago de la tapa corrida",
+      "lugar": "Junto al camino del sur, a la izquierda",
+      "x": 33,
+      "y": 61,
+      "marca": [
+        "piramide"
+      ],
+      "narracion": "Junto al camino del sur hay un sarcófago de piedra con la tapa corrida, como si alguien hubiera mirado dentro hace poco. Entre la tapa y el borde brilla algo. Entre todos empujáis la losa. Dentro no hay cuerpo, solo un hueco con forma de puño, y en él, sobre una tela podrida, descansa una piedra negra tallada con una pirámide. Está helada y pesa más de lo que parece.",
+      "master": "Piedra de la PIRÁMIDE. Se la quedan y la guarda quien digan.",
+      "pregunta": "¿Adónde vais ahora?",
+      "opciones": [
+        {
+          "comunes": "hub"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-4-escena-tumba-piramide.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-adonde-vais-ahora.mp3"
+    },
+    "tumba-ojo": {
+      "titulo": "La tumba de las flores rojas",
+      "lugar": "Al este de la plaza",
+      "x": 85,
+      "y": 35,
+      "marca": [
+        "ojo"
+      ],
+      "narracion": "Al este de la plaza, entre tumbas rotas, crece un ramo de flores rojas sobre una lápida plana. Son las únicas flores frescas del cementerio, y alguien las pone cada día. Bajo las flores la lápida suena hueca. La levantáis y, dentro, envuelta en un pañuelo, hay una piedra tallada con un ojo abierto. Al cogerla, sentís que el ojo os sigue con la mirada.",
+      "master": "Piedra del OJO. Se la quedan y la guarda quien digan.",
+      "pregunta": "¿Adónde vais ahora?",
+      "opciones": [
+        {
+          "comunes": "hub"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-4-escena-tumba-ojo.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-adonde-vais-ahora.mp3"
+    },
+    "portal-arco": {
+      "titulo": "El portal del arco",
+      "lugar": "Ruinas del noroeste",
+      "x": 22,
+      "y": 18,
+      "narracion": "Entre los muros caídos de una vieja tumba, en el noroeste, se alza un portal que no debería estar ahí: una puerta de madera oscura con la parte de arriba redonda, claveteada de hierro y con una mirilla en lo alto. No hay pared a su alrededor, y por los lados se ve la hierba. Pero por la rendija de abajo se cuela una luz de velas y huele a cera fría. Al otro lado hay otro lugar.",
+      "master": "Portal 1 de 3. Al otro lado: una iglesia. Piedra del RAYO. Combate al final: Gárgola Alabardera (nivel 6), Golem de Piedra y León Alado (nivel 5).",
+      "sigue": "arco",
+      "audio": "narraciones/el-aliento-helado-4-escena-portal-arco.mp3"
+    },
+    "arco": {
+      "titulo": "La iglesia sin tiempo",
+      "lugar": "Pasillo central de la iglesia",
+      "x": 40,
+      "y": 50,
+      "marca": [
+        "rayo"
+      ],
+      "narracion": "Cruzáis y la puerta se cierra sola a vuestra espalda. Estáis en una iglesia de piedra: filas de bancos de madera, una alfombra roja que llega hasta el altar y velas encendidas que nadie ha encendido. Sobre el altar, al fondo, crepita una luz amarilla, como una tormenta pequeña: una piedra tallada con un rayo. Entre ella y vosotros esperan tres guardianes: una gárgola con una alabarda enorme, un coloso de bloques de piedra y un león con alas, agazapado entre los bancos.",
+      "combate": {
+        "enemigos": [
+          "Gárgola Alabardera",
+          "Golem de Piedra",
+          "León Alado"
+        ],
+        "nota": "Los tres guardan el altar; la gárgola es la de nivel 6.",
+        "despliegue": "Los héroes entran por la puerta del oeste, a la izquierda. La gárgola espera sobre la alfombra roja, el golem entre los bancos del norte y el león entre los del sur."
+      },
+      "despues": "Cae el último guardián y las velas se apagan una a una. Sobre el altar, entre dos candelabros, la piedra con el rayo palpita caliente; al cogerla, os cosquillea la mano hasta el codo. Detrás de vosotros, la puerta de arriba redonda se abre sola y deja ver otra vez la niebla del cementerio.",
+      "master_despues": "Piedra del RAYO conseguida.",
+      "sigue": "plaza",
+      "mapa": "iglesia",
+      "audio": "narraciones/el-aliento-helado-4-escena-arco.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-4-escena-arco-despues.mp3"
+    },
+    "portal-hidras": {
+      "titulo": "La entrada de las hidras",
+      "lugar": "Acantilado de la esquina noreste",
+      "x": 94,
+      "y": 11,
+      "narracion": "En el acantilado de la esquina noreste, bajo las enredaderas, la roca se abre en una entrada tallada. Dos cabezas de hidra de piedra, una a cada lado, enseñan colmillos del largo de un brazo y vigilan un hueco negro. De dentro sube un aire húmedo y se oye un goteo lejano. En la frente de una de las cabezas hay un círculo grabado que parece girar cuando lo miráis: un remolino.",
+      "master": "Portal 2 de 3. Al otro lado: una cueva con un lago verde. Piedra del REMOLINO. Combate al final: Ogro de la Maza (nivel 6), Wendigo del Musgo y Pajarón Coloso (nivel 5).",
+      "sigue": "hidras",
+      "audio": "narraciones/el-aliento-helado-4-escena-portal-hidras.mp3"
+    },
+    "hidras": {
+      "titulo": "El lago del remolino",
+      "lugar": "Plataforma central de la cueva",
+      "x": 63,
+      "y": 63,
+      "marca": [
+        "remolino"
+      ],
+      "narracion": "El túnel baja hasta una cueva enorme. Pasarelas y escaleras de madera unen los salientes de roca sobre un lago de aguas verdes que brilla sin luz propia. En medio del lago el agua gira despacio, como un remolino sin fondo, y en el centro flota una piedra tallada que da vueltas con él. Para llegar al borde hay que cruzar la plataforma de madera, y allí os esperan un ogro con una maza hecha de un tronco, un wendigo de piel de musgo y un pajarón enorme de pico negro.",
+      "combate": {
+        "enemigos": [
+          "Ogro de la Maza",
+          "Wendigo del Musgo",
+          "Pajarón Coloso"
+        ],
+        "nota": "El ogro es el de nivel 6. Cuidado con el agua: nadie quiere caer al lago.",
+        "despliegue": "Los héroes llegan por la pasarela del norte. El ogro bloquea la plataforma central, el wendigo sube por la escalera del oeste y el pajarón salta desde el saliente del sur, sobre el lago."
+      },
+      "despues": "El último cae al agua y las pasarelas crujen. El remolino del lago se serena y la piedra, que flotaba en el centro, se acerca sola hasta el borde, como atraída por vuestras manos. La cogéis: tiene un remolino tallado y gotea agua helada. Arriba, entre las dos cabezas, el túnel os deja volver al cementerio.",
+      "master_despues": "Piedra del REMOLINO conseguida.",
+      "sigue": "plaza",
+      "mapa": "cueva",
+      "audio": "narraciones/el-aliento-helado-4-escena-hidras.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-4-escena-hidras-despues.mp3"
+    },
+    "portal-calavera": {
+      "titulo": "La puerta de la calavera",
+      "lugar": "Muro de piedra del suroeste",
+      "x": 14,
+      "y": 88,
+      "narracion": "Al pie del muro de piedra del suroeste, donde la tierra se abre en una zanja, hay una entrada de roca negra con una calavera enorme tallada en lo alto. Las cuencas son dos agujeros oscuros y la mandíbula abierta es la puerta. Huele a polvo y a hierro viejo. Sobre la frente de la calavera hay grabada una espada, hundida hasta la empuñadura.",
+      "master": "Portal 3 de 3. Al otro lado: un campo con un esqueleto gigante. Piedra de la ESPADA. Combate al final: Guerrero del Inframundo (nivel 6), Soldado Cañonero y Golem de Piedra (nivel 5).",
+      "sigue": "calavera",
+      "audio": "narraciones/el-aliento-helado-4-escena-portal-calavera.mp3"
+    },
+    "calavera": {
+      "titulo": "El campo del gigante",
+      "lugar": "Sendero de barro junto al esqueleto",
+      "x": 62,
+      "y": 38,
+      "marca": [
+        "espada"
+      ],
+      "narracion": "Cruzáis la boca de la calavera y salís a un campo de cultivo bajo un cielo sin sol. Entre los surcos yace el esqueleto de una criatura enorme, con una calavera como una cabaña y las costillas alzadas como arcos. Entre las costillas asoma la empuñadura de una espada de piedra, clavada hasta la mitad. Entre vosotros y ella, en el sendero de barro, esperan un guerrero con armadura de calaveras y una maza gigante, un soldado con un cañón y un coloso de bloques de piedra.",
+      "combate": {
+        "enemigos": [
+          "Guerrero del Inframundo",
+          "Soldado Cañonero",
+          "Golem de Piedra"
+        ],
+        "nota": "El guerrero es el de nivel 6. El soldado dispara desde lejos.",
+        "despliegue": "Los héroes salen por la boca de la calavera, en una esquina del campo. El guerrero avanza por el sendero de barro, el soldado se planta junto a la mano del esqueleto y el golem se alza entre los surcos."
+      },
+      "despues": "Cae el último y la espada de piedra se suelta de las costillas con un chasquido seco. Pesa como una espada de verdad, pero no tiene filo: es una piedra tallada con esa forma. Un viento seco cruza el campo y, a lo lejos, la boca de la calavera se abre para dejaros volver.",
+      "master_despues": "Piedra de la ESPADA conseguida.",
+      "sigue": "plaza",
+      "mapa": "campo-de-esqueletos",
+      "audio": "narraciones/el-aliento-helado-4-escena-calavera.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-4-escena-calavera-despues.mp3"
+    },
+    "acertijo": {
+      "titulo": "El acertijo de la estatua",
+      "lugar": "Pie de la estatua del ángel",
+      "x": 50,
+      "y": 47,
+      "narracion": "Ponéis las cinco piedras ante los huecos. El musgo del basamento se enciende con una luz fría y las letras se leen solas, con una voz hueca que sale de la piedra: «El último guardián de esta puerta vivió una sola noche, y la vivió en este orden. Primero miró, porque quien no vigila no vive. Después subió a lo más firme de la tumba, lo que tiene cuatro caras que acaban en punta. Con el filo en la mano defendió su puesto. Entonces el cielo se enfureció y le cayó encima. Y lo que quedó de él se lo tragó la tierra, dando vueltas. Cinco cosas, cinco huecos: ponedlas como él las vivió.»",
+      "master": "ENIGMA FÍSICO: ellos colocan sus piedras en fila, de izquierda a derecha, en el orden de la historia. SOLUCIÓN: ojo, pirámide, espada, rayo, remolino. Pista si se atascan: «el guardián hizo cosas, una detrás de otra; fijaos en qué verbo va con cada símbolo». No leas la solución.",
+      "pregunta": "¿Habéis colocado las piedras en el orden correcto?",
+      "opciones": [
+        {
+          "opcion": "Sí, las hemos puesto en su orden",
+          "lectura": "Sí, las hemos puesto en su orden.",
+          "va_a": "abismo",
+          "nota": "Se abre el abismo y empieza la batalla final.",
+          "audio": "narraciones/el-aliento-helado-4-opcion-si-las-hemos-puesto-en-su-orden.mp3"
+        },
+        {
+          "opcion": "No, nos hemos equivocado",
+          "lectura": "No, nos hemos equivocado.",
+          "va_a": "acertijo-fallo",
+          "nota": "Cada héroe pierde 1 de vida y tienen una segunda oportunidad.",
+          "audio": "narraciones/el-aliento-helado-4-opcion-no-nos-hemos-equivocado.mp3"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-4-escena-acertijo.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-habeis-colocado-las-piedras-en-el-orden-correcto.mp3"
+    },
+    "acertijo-fallo": {
+      "titulo": "Las piedras queman",
+      "lugar": "Pie de la estatua del ángel",
+      "x": 50,
+      "y": 47,
+      "narracion": "Las piedras se ponen al rojo una a una y escupen chispas. Un golpe de calor os recorre las manos y os tira hacia atrás. La losa no se mueve y las letras se apagan. Con las manos aún temblando, recogéis las cinco piedras: la estatua os da otra oportunidad.",
+      "master": "Cada héroe pierde 1 de vida. Les quedan unos instantes para pensar antes de la segunda oportunidad. Dales la pista: «el guardián hizo cosas, una detrás de otra; fijaos en qué verbo va con cada símbolo».",
+      "sigue": "acertijo-2",
+      "audio": "narraciones/el-aliento-helado-4-escena-acertijo-fallo.mp3"
+    },
+    "acertijo-2": {
+      "titulo": "La segunda oportunidad",
+      "lugar": "Pie de la estatua del ángel",
+      "x": 50,
+      "y": 47,
+      "narracion": "Las letras del musgo se encienden de nuevo y repiten el acertijo, más despacio, con la misma voz hueca. Volvéis a poner las cinco piedras ante los huecos.",
+      "master": "Relee el acertijo del cuadro anterior si lo piden. SOLUCIÓN: ojo, pirámide, espada, rayo, remolino (de izquierda a derecha).",
+      "pregunta": "¿Habéis colocado las piedras en el orden correcto?",
+      "opciones": [
+        {
+          "opcion": "Sí, las hemos puesto en su orden",
+          "lectura": "Sí, las hemos puesto en su orden.",
+          "va_a": "abismo",
+          "nota": "Se abre el abismo y empieza la batalla final.",
+          "audio": "narraciones/el-aliento-helado-4-opcion-si-las-hemos-puesto-en-su-orden.mp3"
+        },
+        {
+          "opcion": "No, volvemos a equivocarnos",
+          "lectura": "No, volvemos a equivocarnos.",
+          "va_a": "acertijo-sangre",
+          "nota": "Ofrenda de sangre: el abismo se abre igualmente.",
+          "audio": "narraciones/el-aliento-helado-4-opcion-no-volvemos-a-equivocarnos.mp3"
+        }
+      ],
+      "audio": "narraciones/el-aliento-helado-4-escena-acertijo-2.mp3",
+      "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-habeis-colocado-las-piedras-en-el-orden-correcto.mp3"
+    },
+    "acertijo-sangre": {
+      "titulo": "La ofrenda de sangre",
+      "lugar": "Pie de la estatua del ángel",
+      "x": 50,
+      "y": 47,
+      "narracion": "Las piedras se clavan en vuestras manos y no se sueltan. Las letras del musgo cambian y ahora dicen otra cosa: «Lo que la cabeza no abre, la sangre lo abre». Un hilo de sangre baja por cada mano hasta los huecos y las cinco piedras se encajan solas, en su orden.",
+      "master": "Ofrenda de sangre: tú decides cuánta vida pierde cada héroe (no está fijado). A cambio, el abismo se abre sin más tiradas.",
+      "sigue": "abismo",
+      "audio": "narraciones/el-aliento-helado-4-escena-acertijo-sangre.mp3"
+    },
+    "abismo": {
+      "titulo": "El abismo se abre",
+      "lugar": "La plaza de la estatua",
+      "x": 50,
+      "y": 52,
+      "narracion": "Al encajar la última piedra, las cinco se encienden a la vez y el ángel gira despacio sobre su basamento. Donde estaba, el suelo se hunde y aparece una escalera negra. De abajo sube un frío que no es de invierno y suben cuatro figuras. Un Devorador flota a un palmo del suelo, con túnica de gala y los tentáculos moviéndose sin viento: es el líder. Con él, uno con capucha y un bastón retorcido, otro con capucha y un tentáculo enorme que le sale de la espalda, y otro con una armadura normal. Del cinto del líder cuelga la máscara de calavera del Hechicero.",
+      "master": "BATALLA FINAL de la campaña: cuatro Devoradores. El líder (nivel 7) flota. Los otros tres son de nivel 6.",
+      "combate": {
+        "enemigos": [
+          "Devorador Soberano",
+          "Devorador Hechicero",
+          "Devorador Tentacular",
+          "Devorador Acorazado"
+        ],
+        "jefe": true,
+        "nota": "Batalla final. Que el Soberano flote sobre los demás.",
+        "despliegue": "Los Devoradores salen de la escalera abierta bajo la estatua, en el centro de la plaza. Los héroes empiezan en el camino del sur."
+      },
+      "despues": "Cae el último Devorador y la escalera se hunde con un trueno. El ángel gira de vuelta sobre su basamento y las cinco piedras se enfrían y se deshacen en polvo entre vuestros dedos. La puerta del abismo queda cerrada. Entre la ceniza del líder queda la máscara de calavera con cuernos del Hechicero Demoníaco. Las campanas dejan de sonar y, por primera vez en meses, el viento no huele a hierro.",
+      "sigue": "fin",
+      "audio": "narraciones/el-aliento-helado-4-escena-abismo.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-4-escena-abismo-despues.mp3"
+    },
+    "fin": {
+      "titulo": "Fin de la campaña",
+      "lugar": "Plaza de la estatua",
+      "x": 50,
+      "y": 55,
+      "narracion": "Recogéis la máscara y bajáis la colina. Detrás de vosotros, la niebla se abre y deja pasar el primer sol del año.",
+      "fin": true,
+      "audio": "narraciones/el-aliento-helado-4-escena-fin.mp3"
+    }
+  }
+}

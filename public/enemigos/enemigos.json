@@ -228,7 +228,9 @@
     {
       "nivel": 6,
       "nombre": "Mini jefe",
-      "d20": {"fuerte": 12},
+      "d20": {
+        "fuerte": 12
+      },
       "vida": [
         58,
         80,
@@ -270,7 +272,9 @@
     {
       "nivel": 7,
       "nombre": "Jefe final",
-      "d20": {"fuerte": 12},
+      "d20": {
+        "fuerte": 12
+      },
       "vida": [
         80,
         110,
@@ -1422,6 +1426,174 @@
         {
           "nombre": "Vendaval de alas",
           "descripcion": "Si la Caída del rey acierta, el León bate las alas: hasta su siguiente turno nadie puede curar, comer ni beber. No se acumula."
+        }
+      ]
+    },
+    {
+      "id": "devorador-soberano",
+      "nombre": "Devorador Soberano",
+      "nivel": 7,
+      "tipo": "Humanoide",
+      "encuadre": "50% 30%",
+      "descripcion": "Ilítido de piel violeta y túnica de gala negra y morada, que flota a un palmo del suelo. Sus seis tentáculos se mecen sin viento y manda a los demás con la mente.",
+      "narracion": "narraciones/devorador-soberano.mp3",
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Latigazo mental",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Mirada vacía",
+          "subtitulo": "Ataque que paraliza"
+        }
+      ],
+      "sonido": "sonidos/devorador-soberano-voz.wav",
+      "sonido_muerte": "sonidos/devorador-soberano-muerte.mp3",
+      "robo": {
+        "objetos": {
+          "1": 20,
+          "2": 80
+        },
+        "texto": "Bajo los pliegues de su túnica de gala guarda joyas y talismanes arrebatados a sus víctimas."
+      },
+      "habilidades": [
+        {
+          "nombre": "Mirada paralizante",
+          "descripcion": "Si la Mirada vacía acierta, la víctima pierde su siguiente turno. Solo paraliza a un jugador a la vez."
+        },
+        {
+          "nombre": "Hambre compartida",
+          "descripcion": "Cada vez que cae otro Devorador, el Soberano recupera 8 de vida (sin superar su máximo)."
+        },
+        {
+          "nombre": "Flota sobre el suelo",
+          "descripcion": "Los ataques cuerpo a cuerpo contra él hacen 2 de daño menos. Los ataques a distancia y los conjuros no se reducen."
+        },
+        {
+          "nombre": "Furia del abismo",
+          "descripcion": "Cuando baja de la mitad de su vida, su Latigazo mental hace 5 de daño más hasta el final del combate."
+        }
+      ]
+    },
+    {
+      "id": "devorador-hechicero",
+      "nombre": "Devorador Hechicero",
+      "nivel": 6,
+      "tipo": "Humanoide",
+      "encuadre": "50% 30%",
+      "descripcion": "Ilítido de piel violeta con capucha gris y un bastón retorcido coronado por un cristal verde. Lanza conjuros con una mano y sujeta el bastón con la otra.",
+      "narracion": "narraciones/devorador-hechicero.mp3",
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Golpe de bastón",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Descarga encadenada",
+          "subtitulo": "Ataque que salta a otro jugador"
+        }
+      ],
+      "sonido": "sonidos/devorador-hechicero-voz.wav",
+      "sonido_muerte": "sonidos/devorador-hechicero-muerte.mp3",
+      "robo": {
+        "objetos": {
+          "1": 10,
+          "2": 90
+        },
+        "texto": "En los bolsillos de su túnica y colgados del bastón guarda cristales y ofrendas."
+      },
+      "habilidades": [
+        {
+          "nombre": "Salto de la descarga",
+          "descripcion": "Si la Descarga encadenada acierta, otro jugador (a elección del enemigo) sufre también 5 de daño que ignora la armadura."
+        },
+        {
+          "nombre": "Silencio mental",
+          "descripcion": "Si la Descarga encadenada acierta, la víctima no puede usar habilidades en su siguiente turno: solo ataque básico."
+        }
+      ]
+    },
+    {
+      "id": "devorador-tentacular",
+      "nombre": "Devorador Tentacular",
+      "nivel": 6,
+      "tipo": "Humanoide",
+      "encuadre": "50% 30%",
+      "descripcion": "Ilítido de piel violeta con capucha parda y ropa raída, del que sale por la espalda un tentáculo enorme cubierto de ventosas. Con él agarra a su presa.",
+      "narracion": "narraciones/devorador-tentacular.mp3",
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Puñetazo viscoso",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Tentáculo aferrado",
+          "subtitulo": "Ataque que agarra"
+        }
+      ],
+      "sonido": "sonidos/devorador-tentacular-voz.wav",
+      "sonido_muerte": "sonidos/devorador-tentacular-muerte.mp3",
+      "robo": {
+        "objetos": {
+          "1": 10,
+          "2": 90
+        },
+        "texto": "Entre los harapos de su capa y enredados en el tentáculo lleva objetos de quienes atrapó."
+      },
+      "habilidades": [
+        {
+          "nombre": "Presa de ventosas",
+          "descripcion": "Si el Tentáculo aferrado acierta, agarra a la víctima: en su turno solo puede atacar al Devorador. Se suelta si le hace 10 o más de daño en un solo turno o si el Devorador cae. Solo agarra a un jugador a la vez."
+        },
+        {
+          "nombre": "Carne que se cierra",
+          "descripcion": "Al empezar su turno recupera 3 de vida (sin superar su máximo)."
+        }
+      ]
+    },
+    {
+      "id": "devorador-acorazado",
+      "nombre": "Devorador Acorazado",
+      "nivel": 6,
+      "tipo": "Humanoide",
+      "encuadre": "50% 30%",
+      "descripcion": "Ilítido de piel violeta con armadura de acero y capa roja, sin capucha. Blande una espada larga y se cubre con un escudo redondo.",
+      "narracion": "narraciones/devorador-acorazado.mp3",
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Tajo de espada",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Embestida de escudo",
+          "subtitulo": "Ataque que derriba"
+        }
+      ],
+      "sonido": "sonidos/devorador-acorazado-voz.wav",
+      "sonido_muerte": "sonidos/devorador-acorazado-muerte.mp3",
+      "robo": {
+        "objetos": {
+          "1": 10,
+          "2": 90
+        },
+        "texto": "Entre las placas de su armadura y en la bolsa del cinto guarda lo que ha saqueado."
+      },
+      "habilidades": [
+        {
+          "nombre": "Derribo",
+          "descripcion": "Si la Embestida de escudo acierta, la víctima cae al suelo: en su siguiente turno ataca con −3."
+        },
+        {
+          "nombre": "Armadura de acero",
+          "descripcion": "Resta 3 al daño de cada ataque que recibe (un golpe acertado hace siempre al menos 1)."
         }
       ]
     }

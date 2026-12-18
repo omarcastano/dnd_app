@@ -1,3 +1,198 @@
 {
- "pendientes": []
+ "pendientes": [
+  {
+   "ruta": "public/enemigos/narraciones/devorador-acorazado.mp3",
+   "id": "devorador-acorazado",
+   "texto": "Ilítido de piel violeta con armadura de acero y capa roja, sin capucha. Blande una espada larga y se cubre con un escudo redondo. Habilidad, Derribo. Si la Embestida de escudo acierta, la víctima cae al suelo: en su siguiente turno ataca con menos tres. Habilidad, Armadura de acero. Resta tres al daño de cada ataque que recibe (un golpe acertado hace siempre al menos uno).",
+   "sonido": "public/enemigos/sonidos/devorador-acorazado-voz.wav"
+  },
+  {
+   "ruta": "public/enemigos/narraciones/devorador-hechicero.mp3",
+   "id": "devorador-hechicero",
+   "texto": "Ilítido de piel violeta con capucha gris y un bastón retorcido coronado por un cristal verde. Lanza conjuros con una mano y sujeta el bastón con la otra. Habilidad, Salto de la descarga. Si la Descarga encadenada acierta, otro jugador (a elección del enemigo) sufre también cinco de daño que ignora la armadura. Habilidad, Silencio mental. Si la Descarga encadenada acierta, la víctima no puede usar habilidades en su siguiente turno: solo ataque básico.",
+   "sonido": "public/enemigos/sonidos/devorador-hechicero-voz.wav"
+  },
+  {
+   "ruta": "public/enemigos/narraciones/devorador-soberano.mp3",
+   "id": "devorador-soberano",
+   "texto": "Ilítido de piel violeta y túnica de gala negra y morada, que flota a un palmo del suelo. Sus seis tentáculos se mecen sin viento y manda a los demás con la mente. Habilidad, Mirada paralizante. Si la Mirada vacía acierta, la víctima pierde su siguiente turno. Solo paraliza a un jugador a la vez. Habilidad, Hambre compartida. Cada vez que cae otro Devorador, el Soberano recupera ocho de vida (sin superar su máximo). Habilidad, Flota sobre el suelo. Los ataques cuerpo a cuerpo contra él hacen dos de daño menos. Los ataques a distancia y los conjuros no se reducen. Habilidad, Furia del abismo. Cuando baja de la mitad de su vida, su Latigazo mental hace cinco de daño más hasta el final del combate.",
+   "sonido": "public/enemigos/sonidos/devorador-soberano-voz.wav"
+  },
+  {
+   "ruta": "public/enemigos/narraciones/devorador-tentacular.mp3",
+   "id": "devorador-tentacular",
+   "texto": "Ilítido de piel violeta con capucha parda y ropa raída, del que sale por la espalda un tentáculo enorme cubierto de ventosas. Con él agarra a su presa. Habilidad, Presa de ventosas. Si el Tentáculo aferrado acierta, agarra a la víctima: en su turno solo puede atacar al Devorador. Se suelta si le hace diez o más de daño en un solo turno o si el Devorador cae. Solo agarra a un jugador a la vez. Habilidad, Carne que se cierra. Al empezar su turno recupera tres de vida (sin superar su máximo).",
+   "sonido": "public/enemigos/sonidos/devorador-tentacular-voz.wav"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-abismo-despues.mp3",
+   "id": "el-aliento-helado-4-escena-abismo-despues",
+   "texto": "Cae el último Devorador y la escalera se hunde con un trueno. El ángel gira de vuelta sobre su basamento y las cinco piedras se enfrían y se deshacen en polvo entre vuestros dedos. La puerta del abismo queda cerrada. Entre la ceniza del líder queda la máscara de calavera con cuernos del Hechicero Demoníaco. Las campanas dejan de sonar y, por primera vez en meses, el viento no huele a hierro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-abismo.mp3",
+   "id": "el-aliento-helado-4-escena-abismo",
+   "texto": "Al encajar la última piedra, las cinco se encienden a la vez y el ángel gira despacio sobre su basamento. Donde estaba, el suelo se hunde y aparece una escalera negra. De abajo sube un frío que no es de invierno y suben cuatro figuras. Un Devorador flota a un palmo del suelo, con túnica de gala y los tentáculos moviéndose sin viento: es el líder. Con él, uno con capucha y un bastón retorcido, otro con capucha y un tentáculo enorme que le sale de la espalda, y otro con una armadura normal. Del cinto del líder cuelga la máscara de calavera del Hechicero."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-acertijo-2.mp3",
+   "id": "el-aliento-helado-4-escena-acertijo-2",
+   "texto": "Las letras del musgo se encienden de nuevo y repiten el acertijo, más despacio, con la misma voz hueca. Volvéis a poner las cinco piedras ante los huecos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-acertijo-fallo.mp3",
+   "id": "el-aliento-helado-4-escena-acertijo-fallo",
+   "texto": "Las piedras se ponen al rojo una a una y escupen chispas. Un golpe de calor os recorre las manos y os tira hacia atrás. La losa no se mueve y las letras se apagan. Con las manos aún temblando, recogéis las cinco piedras: la estatua os da otra oportunidad."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-acertijo-sangre.mp3",
+   "id": "el-aliento-helado-4-escena-acertijo-sangre",
+   "texto": "Las piedras se clavan en vuestras manos y no se sueltan. Las letras del musgo cambian y ahora dicen otra cosa: «Lo que la cabeza no abre, la sangre lo abre». Un hilo de sangre baja por cada mano hasta los huecos y las cinco piedras se encajan solas, en su orden."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-acertijo.mp3",
+   "id": "el-aliento-helado-4-escena-acertijo",
+   "texto": "Ponéis las cinco piedras ante los huecos. El musgo del basamento se enciende con una luz fría y las letras se leen solas, con una voz hueca que sale de la piedra: «El último guardián de esta puerta vivió una sola noche, y la vivió en este orden. Primero miró, porque quien no vigila no vive. Después subió a lo más firme de la tumba, lo que tiene cuatro caras que acaban en punta. Con el filo en la mano defendió su puesto. Entonces el cielo se enfureció y le cayó encima. Y lo que quedó de él se lo tragó la tierra, dando vueltas. Cinco cosas, cinco huecos: ponedlas como él las vivió.»"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-arco-despues.mp3",
+   "id": "el-aliento-helado-4-escena-arco-despues",
+   "texto": "Cae el último guardián y las velas se apagan una a una. Sobre el altar, entre dos candelabros, la piedra con el rayo palpita caliente; al cogerla, os cosquillea la mano hasta el codo. Detrás de vosotros, la puerta de arriba redonda se abre sola y deja ver otra vez la niebla del cementerio."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-arco.mp3",
+   "id": "el-aliento-helado-4-escena-arco",
+   "texto": "Cruzáis y la puerta se cierra sola a vuestra espalda. Estáis en una iglesia de piedra: filas de bancos de madera, una alfombra roja que llega hasta el altar y velas encendidas que nadie ha encendido. Sobre el altar, al fondo, crepita una luz amarilla, como una tormenta pequeña: una piedra tallada con un rayo. Entre ella y vosotros esperan tres guardianes: una gárgola con una alabarda enorme, un coloso de bloques de piedra y un león con alas, agazapado entre los bancos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-calavera-despues.mp3",
+   "id": "el-aliento-helado-4-escena-calavera-despues",
+   "texto": "Cae el último y la espada de piedra se suelta de las costillas con un chasquido seco. Pesa como una espada de verdad, pero no tiene filo: es una piedra tallada con esa forma. Un viento seco cruza el campo y, a lo lejos, la boca de la calavera se abre para dejaros volver."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-calavera.mp3",
+   "id": "el-aliento-helado-4-escena-calavera",
+   "texto": "Cruzáis la boca de la calavera y salís a un campo de cultivo bajo un cielo sin sol. Entre los surcos yace el esqueleto de una criatura enorme, con una calavera como una cabaña y las costillas alzadas como arcos. Entre las costillas asoma la empuñadura de una espada de piedra, clavada hasta la mitad. Entre vosotros y ella, en el sendero de barro, esperan un guerrero con armadura de calaveras y una maza gigante, un soldado con un cañón y un coloso de bloques de piedra."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-estatua.mp3",
+   "id": "el-aliento-helado-4-escena-estatua",
+   "texto": "Rodeáis el basamento de la estatua. Es un anillo de piedra fría con cinco huecos redondos, del tamaño de un puño. Sobre cada hueco hay un símbolo tallado: una pirámide, un ojo, un rayo, una espada y un remolino. Más abajo el musgo tapa otras letras, que no se dejan leer, como si esperaran algo. Con la mano notáis que las cinco piedras cabrían justo. Ahora sabéis qué buscar."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-fin.mp3",
+   "id": "el-aliento-helado-4-escena-fin",
+   "texto": "Recogéis la máscara y bajáis la colina. Detrás de vosotros, la niebla se abre y deja pasar el primer sol del año."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-hidras-despues.mp3",
+   "id": "el-aliento-helado-4-escena-hidras-despues",
+   "texto": "El último cae al agua y las pasarelas crujen. El remolino del lago se serena y la piedra, que flotaba en el centro, se acerca sola hasta el borde, como atraída por vuestras manos. La cogéis: tiene un remolino tallado y gotea agua helada. Arriba, entre las dos cabezas, el túnel os deja volver al cementerio."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-hidras.mp3",
+   "id": "el-aliento-helado-4-escena-hidras",
+   "texto": "El túnel baja hasta una cueva enorme. Pasarelas y escaleras de madera unen los salientes de roca sobre un lago de aguas verdes que brilla sin luz propia. En medio del lago el agua gira despacio, como un remolino sin fondo, y en el centro flota una piedra tallada que da vueltas con él. Para llegar al borde hay que cruzar la plataforma de madera, y allí os esperan un ogro con una maza hecha de un tronco, un wendigo de piel de musgo y un pajarón enorme de pico negro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-llegada.mp3",
+   "id": "el-aliento-helado-4-escena-llegada",
+   "texto": "Esa noche las campanas de la colina suenan solas, y al alba subís hasta el cementerio por el camino de piedra que entra por el sur. La niebla se arrastra entre las lápidas torcidas y, al fondo, en una plaza redonda, se alza un ángel de piedra con las alas abiertas. Al pie de la estatua, en el basamento, veis cinco huecos redondos, todos vacíos, como si faltaran cinco piedras. Bajo el musgo hay letras talladas: «Cinco piedras cierran la puerta. Cinco piedras la abren. Quien la abra sin ellas no saldrá». El suelo late bajo vuestras botas, como un corazón enorme."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-plaza.mp3",
+   "id": "el-aliento-helado-4-escena-plaza",
+   "texto": "Volvéis a la plaza redonda. La niebla se ha espesado un poco más y el ángel de piedra sigue con las alas abiertas, mirando a ningún sitio. Las campanas, sin que nadie las toque, siguen sonando a lo lejos. Quedan sitios por ver."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-portal-arco.mp3",
+   "id": "el-aliento-helado-4-escena-portal-arco",
+   "texto": "Entre los muros caídos de una vieja tumba, en el noroeste, se alza un portal que no debería estar ahí: una puerta de madera oscura con la parte de arriba redonda, claveteada de hierro y con una mirilla en lo alto. No hay pared a su alrededor, y por los lados se ve la hierba. Pero por la rendija de abajo se cuela una luz de velas y huele a cera fría. Al otro lado hay otro lugar."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-portal-calavera.mp3",
+   "id": "el-aliento-helado-4-escena-portal-calavera",
+   "texto": "Al pie del muro de piedra del suroeste, donde la tierra se abre en una zanja, hay una entrada de roca negra con una calavera enorme tallada en lo alto. Las cuencas son dos agujeros oscuros y la mandíbula abierta es la puerta. Huele a polvo y a hierro viejo. Sobre la frente de la calavera hay grabada una espada, hundida hasta la empuñadura."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-portal-hidras.mp3",
+   "id": "el-aliento-helado-4-escena-portal-hidras",
+   "texto": "En el acantilado de la esquina noreste, bajo las enredaderas, la roca se abre en una entrada tallada. Dos cabezas de hidra de piedra, una a cada lado, enseñan colmillos del largo de un brazo y vigilan un hueco negro. De dentro sube un aire húmedo y se oye un goteo lejano. En la frente de una de las cabezas hay un círculo grabado que parece girar cuando lo miráis: un remolino."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-tumba-ojo.mp3",
+   "id": "el-aliento-helado-4-escena-tumba-ojo",
+   "texto": "Al este de la plaza, entre tumbas rotas, crece un ramo de flores rojas sobre una lápida plana. Son las únicas flores frescas del cementerio, y alguien las pone cada día. Bajo las flores la lápida suena hueca. La levantáis y, dentro, envuelta en un pañuelo, hay una piedra tallada con un ojo abierto. Al cogerla, sentís que el ojo os sigue con la mirada."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-tumba-piramide.mp3",
+   "id": "el-aliento-helado-4-escena-tumba-piramide",
+   "texto": "Junto al camino del sur hay un sarcófago de piedra con la tapa corrida, como si alguien hubiera mirado dentro hace poco. Entre la tapa y el borde brilla algo. Entre todos empujáis la losa. Dentro no hay cuerpo, solo un hueco con forma de puño, y en él, sobre una tela podrida, descansa una piedra negra tallada con una pirámide. Está helada y pesa más de lo que parece."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-acercarse-al-sarcofago-de-piedra-de-la-tapa-corrida-junto-al-camino-del-sur.mp3",
+   "id": "el-aliento-helado-4-opcion-acercarse-al-sarcofago-de-piedra-de-la-tapa-corrida-junto-al-camino-del-sur",
+   "texto": "Acercarse al sarcófago de piedra de la tapa corrida, junto al camino del sur."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-ir-a-la-entrada-de-roca-con-una-cabeza-de-hidra-a-cada-lado-en-la-esquina-noreste.mp3",
+   "id": "el-aliento-helado-4-opcion-ir-a-la-entrada-de-roca-con-una-cabeza-de-hidra-a-cada-lado-en-la-esquina-noreste",
+   "texto": "Ir a la entrada de roca con una cabeza de hidra a cada lado, en la esquina noreste."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-ir-a-la-puerta-de-la-calavera-junto-al-muro-de-piedra-del-suroeste.mp3",
+   "id": "el-aliento-helado-4-opcion-ir-a-la-puerta-de-la-calavera-junto-al-muro-de-piedra-del-suroeste",
+   "texto": "Ir a la puerta de la calavera, junto al muro de piedra del suroeste."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-ir-a-la-tumba-de-las-flores-rojas-al-este-de-la-plaza.mp3",
+   "id": "el-aliento-helado-4-opcion-ir-a-la-tumba-de-las-flores-rojas-al-este-de-la-plaza",
+   "texto": "Ir a la tumba de las flores rojas, al este de la plaza."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-ir-al-portal-de-madera-de-arriba-redonda-entre-las-ruinas-del-noroeste.mp3",
+   "id": "el-aliento-helado-4-opcion-ir-al-portal-de-madera-de-arriba-redonda-entre-las-ruinas-del-noroeste",
+   "texto": "Ir al portal de madera de arriba redonda, entre las ruinas del noroeste."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-no-nos-hemos-equivocado.mp3",
+   "id": "el-aliento-helado-4-opcion-no-nos-hemos-equivocado",
+   "texto": "No, nos hemos equivocado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-no-volvemos-a-equivocarnos.mp3",
+   "id": "el-aliento-helado-4-opcion-no-volvemos-a-equivocarnos",
+   "texto": "No, volvemos a equivocarnos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-rodear-la-estatua-del-angel-para-mirar-de-cerca-los-cinco-huecos.mp3",
+   "id": "el-aliento-helado-4-opcion-rodear-la-estatua-del-angel-para-mirar-de-cerca-los-cinco-huecos",
+   "texto": "Rodear la estatua del ángel para mirar de cerca los cinco huecos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-si-las-hemos-puesto-en-su-orden.mp3",
+   "id": "el-aliento-helado-4-opcion-si-las-hemos-puesto-en-su-orden",
+   "texto": "Sí, las hemos puesto en su orden."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-opcion-volver-a-la-estatua-con-las-cinco-piedras-en-la-mano.mp3",
+   "id": "el-aliento-helado-4-opcion-volver-a-la-estatua-con-las-cinco-piedras-en-la-mano",
+   "texto": "Volver a la estatua con las cinco piedras en la mano."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-pregunta-adonde-vais-ahora.mp3",
+   "id": "el-aliento-helado-4-pregunta-adonde-vais-ahora",
+   "texto": "¿Adónde vais ahora?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-pregunta-habeis-colocado-las-piedras-en-el-orden-correcto.mp3",
+   "id": "el-aliento-helado-4-pregunta-habeis-colocado-las-piedras-en-el-orden-correcto",
+   "texto": "¿Habéis colocado las piedras en el orden correcto?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-4-pregunta-por-donde-empezais.mp3",
+   "id": "el-aliento-helado-4-pregunta-por-donde-empezais",
+   "texto": "¿Por dónde empezáis?"
+  }
+ ]
 }
