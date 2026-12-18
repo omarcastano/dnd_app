@@ -19,7 +19,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=113';
+const V = '?v=114';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -397,7 +397,8 @@ export async function initMapas() {
       return `<li><button type="button" data-pagina="${i}"${marca(i === pagina && !enEntreacto)}>${esc(t)}</button></li>${extra}`;
     }).join('')}</ol>`;
   const entreactoHtml = (q) => (q ? `<h4>${esc(q.titulo)}</h4>${lectura(q.recuento, q.audio_recuento, 'La historia hasta aquí')}
-    ${q.cobro ? `${lectura(q.cobro.narracion, q.cobro.audio, 'Lo que toca ahora')}<p class="aventura-nota"><i class="fa-solid fa-coins"></i> ${esc(q.cobro.master)}</p>` : ''}` : '');
+    ${q.cobro ? `${lectura(q.cobro.narracion, q.cobro.audio, 'Lo que toca ahora')}<p class="aventura-nota"><i class="fa-solid fa-coins"></i> ${esc(q.cobro.master)}</p>` : ''}
+    ${q.encuentro ? `${lectura(q.encuentro.narracion, q.encuentro.audio, 'Lo que cuenta Tormund')}<p class="aventura-nota"><i class="fa-solid fa-wand-sparkles"></i> ${esc(q.encuentro.master)}</p>` : ''}` : '');
 
   const fichaFinal = (c) => `<ul class="capitulo-ficha">
     <li><i class="fa-solid fa-lock"></i><b>Requisito</b><span>${esc(c.requisito ?? 'Completar las cinco campañas')}</span></li>
@@ -713,7 +714,7 @@ export async function initMapas() {
     const c = campanas[campana];
     if (c && enTabernaCap()) {
       const q = entreactoDe(c, pagina);
-      return { campana: c, titulo: q?.titulo ?? 'La taberna', texto: q ? [q.recuento, q.cobro?.narracion].filter(Boolean).join(' ') : resumenTaberna() };
+      return { campana: c, titulo: q?.titulo ?? 'La taberna', texto: q ? [q.recuento, q.cobro?.narracion, q.encuentro?.narracion].filter(Boolean).join(' ') : resumenTaberna() };
     }
     if (!c || (pagina !== 0 && pagina !== ultima(c))) return null;
     return { campana: c, titulo: pagina === 0 ? 'Prólogo' : 'Epílogo', texto: pagina === 0 ? c.introduccion : c.epilogo };

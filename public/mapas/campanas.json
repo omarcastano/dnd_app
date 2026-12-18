@@ -360,6 +360,16 @@
             "audio": "narraciones/el-aliento-helado-entreacto-2-cobro.mp3",
             "master": "Antes de abrir la tienda: el equipo paga 20 monedas entre todos (como quieran repartirlas) y cada héroe recibe 1 pan (cura 2). Sin trineo no hay capítulo III."
           }
+        },
+        "3": {
+          "titulo": "Antes de subir a la colina",
+          "recuento": "Antes de seguir, repasemos lo que sabéis. Velgrima, la vieja dragona de hueso, está atada con hielo azul por un hechicero de máscara de calavera, que le roba el aliento y la ha convertido en su nave. Tormund, ya a salvo, os contó cómo funciona. Entrasteis al valle del cristal por el oeste y lo cruzasteis hasta la salida del este. En el camino os cerraron el paso la Hermandad del Hueso y sus bestias: los centinelas del acantilado, el Paquidermo del riachuelo, la Dama de Cristal con su Golem y, ya cerca de la salida, el León Alado y el Devorador de Mentes. Por el cristal azul oísteis la voz hueca del hechicero dando órdenes. Desde lo alto del camino visteis el llano donde la Hermandad amontona los barriles para la nave, que todavía no ha bajado. Al volver a la taberna, Marena os contó lo que le decía su abuela: bajo la estatua del cementerio de la colina hay una puerta, la puerta del abismo. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes. Si la fuerzan sin ellas, sube todo lo que hay abajo. Dos piedras están en la colina y las otras tres, tras unas puertas al final de los caminos. Mañana, antes del anochecer, tenéis que llegar antes que la nave.",
+          "audio_recuento": "narraciones/el-aliento-helado-entreacto-3-recuento.mp3",
+          "encuentro": {
+            "narracion": "Tormund, con la manta sobre los hombros, os mira un buen rato antes de hablar. «Antes de subir a esa colina, escuchadme. Allí no os van a hacer solo rasguños, y hay males que no se curan con pan ni con sueño: las maldiciones. Si alguno de vosotros carga con una, no conviene que suba así. Hay una mujer que sabe quitarlas. Se llama Elyndra, la Hechicera Eterna. Es una elfa de pelo rubio y ojos azules, con una capa de plata y un báculo de cristal, y dicen que lleva mil años viva. Mi abuelo ya hablaba de ella». El viejo pescador dibuja en el aire un tocón enorme. «La encontraréis en la Arboleda: un árbol milenario cortado, tan ancho como una torre, con un altar de piedra al pie, sobre un círculo de arena dorada. No hay nadie más allí, ni bestias ni Hermandad. Pero cuidado: no es mansa. Le gusta la gente sincera y no soporta las burlas. Si la tratáis bien, os curará. Si no, os recibirá con su báculo».",
+            "audio": "narraciones/el-aliento-helado-entreacto-3-elyndra.mp3",
+            "master": "Elyndra la Hechicera Eterna (PNJ de nivel 10) está sola en el mapa de la Arboleda, sin más bestias ni PNJ. Puede quitar las maldiciones, también las de «para siempre». Todavía no está escrito cómo se llega ni qué pide a cambio."
+          }
         }
       }
     }
