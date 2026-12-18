@@ -4,10 +4,11 @@
 import { MEDALLON } from '../../../personajes/app/cartas.js';
 import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
 import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=7';
-import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=10';
-import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=6';
-import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=7';
-import { montarTaberna, olvidarVisita, registrarPelea } from '../../../personajes/app/taberna-pnj.js?v=20';
+import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=11';
+import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=7';
+import { cartaPnj, subtituloPnj, RAIZ_PNJ as RAIZ_CARTA_PNJ } from '../../../pnj/carta.js?v=5';
+import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=8';
+import { montarTaberna, olvidarVisita, registrarPelea } from '../../../personajes/app/taberna-pnj.js?v=21';
 import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
@@ -19,7 +20,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=115';
+const V = '?v=116';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -239,7 +240,7 @@ const opcionesEscena = (e, s) => {
   return { pregunta: s.pregunta ?? ref?.pregunta ?? '¿Qué hacéis?', lista };
 };
 const marcasDe = (e, pasos) => {
-  const m = new Set();
+  const m = new Set(e.previas ?? []); // `previas`: marcas heredadas de otro capítulo (visitas)
   for (const p of pasos) {
     const s = e.escenas[p.e];
     m.add(p.e); (s?.marca ?? []).forEach((x) => m.add(x));
@@ -303,6 +304,9 @@ export async function initMapas() {
   // se carga y se mezcla con la ficha de campanas.json, así el guion es la única fuente de la historia.
   await Promise.all(campanas.flatMap((c) => c.escenarios.filter((e) => e.guion)
     .map((e) => leer(e.guion).then((g) => { const { _acerca, ...resto } = g; Object.assign(e, resto); }).catch(() => {}))));
+  // Una visita (`visita` de un entreacto, p. ej. Elyndra) es un mini-capítulo con su guion aparte: se carga igual
+  await Promise.all(campanas.flatMap((c) => Object.values(c.entreactos ?? {}).filter((q) => q.visita?.guion)
+    .map((q) => leer(q.visita.guion).then((g) => { const { _acerca, ...resto } = g; Object.assign(q.visita, resto); }).catch(() => {}))));
   campanas.forEach((c) => c.escenarios.forEach(aplanarEventos));
   const mapaDe = Object.fromEntries(mapas.map((m) => [m.id, m]));
   const raiz = zonaLibro.closest('.mapas-zona');
@@ -398,13 +402,14 @@ export async function initMapas() {
     }).join('')}</ol>`;
   const entreactoHtml = (q) => (q ? `<h4>${esc(q.titulo)}</h4>${lectura(q.recuento, q.audio_recuento, 'La historia hasta aquí')}
     ${q.cobro ? `${lectura(q.cobro.narracion, q.cobro.audio, 'Lo que toca ahora')}<p class="aventura-nota"><i class="fa-solid fa-coins"></i> ${esc(q.cobro.master)}</p>` : ''}
-    ${q.encuentro ? `${lectura(q.encuentro.narracion, q.encuentro.audio, 'Lo que cuenta Tormund')}<p class="aventura-nota"><i class="fa-solid fa-wand-sparkles"></i> ${esc(q.encuentro.master)}</p>` : ''}` : '');
+    ${q.encuentro ? `${lectura(q.encuentro.narracion, q.encuentro.audio, 'Lo que cuenta Tormund')}<p class="aventura-nota"><i class="fa-solid fa-wand-sparkles"></i> ${esc(q.encuentro.master)}</p>` : ''}
+    ${q.visita ? `<div class="aventura-fin"><button type="button" class="aventura-ganado" data-av-excursion><i class="fa-solid fa-tree"></i> ${esc(q.visita.boton)}</button></div>` : ''}` : '');
 
   const fichaFinal = (c) => `<ul class="capitulo-ficha">
     <li><i class="fa-solid fa-lock"></i><b>Requisito</b><span>${esc(c.requisito ?? 'Completar las cinco campañas')}</span></li>
     <li><i class="fa-solid fa-dragon"></i><b>Jefe final</b><span><span class="nivel nivel-7">Nivel 7</span></span></li>
     <li><i class="fa-solid fa-khanda"></i><b>Combates</b><span>${c.escenarios[0].pasos.filter((p) => p.combate).length}, el último contra la Hidra</span></li></ul>`;
-  nivelPorNombre = Object.fromEntries(bestiario.enemigos.map((b) => [b.nombre, b.nivel]));
+  nivelPorNombre = Object.fromEntries([...bestiario.enemigos, ...listaPnj].map((b) => [b.nombre, b.nivel]));
   idPorNombre = Object.fromEntries(bestiario.enemigos.map((b) => [b.nombre, b.id]));
   // Tocar un enemigo abre su ficha en el Bestiario (que atiende el aviso «bestiario:abrir»). En document: el plano cuelga de <body>
   document.addEventListener('click', (ev) => {
@@ -484,14 +489,14 @@ export async function initMapas() {
     ${q.que_sabe ? `<p class="pnj-dato"><i class="fa-solid fa-comment-dots"></i> ${esc(q.que_sabe)}</p>` : ''}
     ${Number.isInteger(q.paso) ? `<p class="pnj-dato"><i class="fa-solid fa-location-dot"></i> Aparece en el paso ${q.paso + 1}</p>` : ''}</article>`;
 
-  const capitulo = (c, i) => {
-    const e = c.escenarios[i];
+  const capitulo = (c, i, visita = null) => {
+    const e = visita ?? c.escenarios[i];
     const m = mapaDe[e.mapa];
-    const final = c.final;
+    const final = c.final && !visita;
     const cabecera = `<header class="capitulo-cabecera">
       <button type="button" class="capitulo-mapa" data-ver-paso="-1" aria-label="Abrir el plano del capítulo"><span class="plano-lienzo"><img src="${img(e.mapa)}" alt="${esc(m?.nombre)}">${capasPlano(e, { detalle: false })}</span><span class="capitulo-mapa-boton"><i class="fa-solid fa-map-location-dot"></i> Abrir plano</span></button>
-      <div><p class="capitulo-num">${final ? 'Gran final' : `Capítulo ${ROMANOS[i]}`} · ${esc(m?.nombre)}</p><h3>${esc(e.titulo)}</h3>
-      <p class="capitulo-objetivo"><i class="fa-solid fa-bullseye"></i> ${esc(e.objetivo)}</p>${final ? fichaFinal(c) : ficha(i, c)}</div></header>`;
+      <div><p class="capitulo-num">${visita ? 'Visita' : final ? 'Gran final' : `Capítulo ${ROMANOS[i]}`} · ${esc(m?.nombre)}</p><h3>${esc(e.titulo)}</h3>
+      <p class="capitulo-objetivo"><i class="fa-solid fa-bullseye"></i> ${esc(e.objetivo)}</p>${visita ? '' : final ? fichaFinal(c) : ficha(i, c)}</div></header>`;
     if (e.escenas) {
       return `${cabecera}
       ${e.personajes?.length ? `<details class="capitulo-seccion aventura-pnj"><summary><i class="fa-solid fa-user"></i> Personajes de este capítulo (${e.personajes.length})</summary><div class="pnj-lista">${e.personajes.map(pnj).join('')}</div></details>` : ''}
@@ -512,9 +517,14 @@ export async function initMapas() {
   // ----- Aventura -----
   // Cada grupo de la mesa en vivo lleva su propio avance (el principal, y sin mesa, usa las claves de siempre)
   const delGrupo = () => (hayMaster() && grupoActivo() !== PRINCIPAL ? `@${grupoActivo()}` : '');
-  const claveTaberna = () => `${claveAventura()}:taberna`;
-  const enTabernaCap = () => campana !== null && pagina > 0 && pagina < ultima(campanas[campana]) && leerGuardado(claveTaberna()) === true;
-  const claveAventura = () => `taberna:mapas:${campanas[campana]?.id ?? campana}:${pagina}:aventura${delGrupo()}`;
+  // La visita (excursión) de un entreacto es un mini-capítulo con su propio avance, dentro de la taberna del capítulo:
+  // `claveTaberna` sigue siendo la del capítulo y la visita vuelve a ella al terminar
+  const raizCap = () => `taberna:mapas:${campanas[campana]?.id ?? campana}:${pagina}`;
+  const claveTaberna = () => `${raizCap()}:aventura${delGrupo()}:taberna`;
+  const claveExcursion = () => `${raizCap()}:aventura${delGrupo()}:excursion`;
+  const enExcursion = () => campana !== null && pagina > 0 && pagina < ultima(campanas[campana]) && leerGuardado(claveExcursion()) === true && Boolean(entreactoDe(campanas[campana], pagina)?.visita?.escenas);
+  const enTabernaCap = () => campana !== null && pagina > 0 && pagina < ultima(campanas[campana]) && !enExcursion() && leerGuardado(claveTaberna()) === true;
+  const claveAventura = () => `${raizCap()}${enExcursion() ? '-visita' : ''}:aventura${delGrupo()}`;
   const estadoAventura = (e) => {
     const g = leerGuardado(claveAventura());
     const ok = g && Array.isArray(g.pasos) && g.pasos.length && g.pasos.every((p) => e.escenas[p?.e]);
@@ -525,7 +535,7 @@ export async function initMapas() {
   // Mesa de combate: en cada escena con combate, una ficha por bestia (la misma carta y el mismo motor que el Bestiario:
   // vida según 4/5/6 jugadores, voltear la carta, botín al llegar a 0 y robo del Pícaro). Vida y botín se guardan por escena.
   // Usa el mismo enemigos.json que ya se cargó al arrancar (`bestiario`).
-  const prefijoMesa = () => `taberna:mapas:${campanas[campana]?.id ?? campana}:${pagina}:combate${delGrupo()}`;
+  const prefijoMesa = () => `${raizCap()}${enExcursion() ? '-visita' : ''}:combate${delGrupo()}`;
   const olvidarMesa = () => { try { Object.keys(localStorage).filter((k) => k.startsWith(prefijoMesa() + ':')).forEach((k) => localStorage.removeItem(k)); } catch {} };
   const MOVIL_MESA = 700; // por debajo, la mesa es un carrusel: una bestia por pantalla y se pasa deslizando
   const mesaHtml = (s) => {
@@ -558,8 +568,11 @@ export async function initMapas() {
       s.combate.enemigos.forEach((nombre, i) => {
         const zona = mesa.querySelector(`[data-mesa-bestia="${i}"]`);
         const bestia = bestiario.enemigos.find((x) => x.nombre === nombre);
-        if (!bestia) { zona.innerHTML = `<p class="mapas-bestia-falta">${esc(nombre)}: no está en el Bestiario.</p>`; return; }
-        montarFicha(mesa, zona, d, bestia, { carta: cartaEnemigo, subtitulo: subtituloEnemigo, raizUrl: RAIZ_ENEMIGOS, prefijo: `${prefijoMesa()}:${sid}:${i}`, escala: escala(),
+        const personaje = bestia ? null : listaPnj.find((x) => x.nombre === nombre); // un PNJ también puede ser el rival (p. ej. Elyndra)
+        if (!bestia && !personaje) { zona.innerHTML = `<p class="mapas-bestia-falta">${esc(nombre)}: no está en el Bestiario ni entre los PNJ.</p>`; return; }
+        const tipo = personaje ? { d: { niveles: bestiario.niveles, fichas: listaPnj }, carta: cartaPnj(datosPnj.reglas), subtitulo: subtituloPnj, raizUrl: RAIZ_CARTA_PNJ }
+          : { d, carta: cartaEnemigo, subtitulo: subtituloEnemigo, raizUrl: RAIZ_ENEMIGOS };
+        montarFicha(mesa, zona, tipo.d, bestia ?? personaje, { carta: tipo.carta, subtitulo: tipo.subtitulo, raizUrl: tipo.raizUrl, prefijo: `${prefijoMesa()}:${sid}:${i}`, escala: escala(),
           alPintar: (_z, _b, v) => { vidasBestias.set(`${prefijoMesa()}:${sid}:${i}`, v); programarPublicacion(); } });
       });
     };
@@ -696,9 +709,10 @@ export async function initMapas() {
       // develó con «Ver qué lleva», lo que carga cada bestia
       bestias: r?.reg?.estado === 'pillado' ? [vistaPelea(r.q, vidasBestias.get(prefijoPelea(r)))] : s.combate && !regreso ? s.combate.enemigos.map((nombre, i) => {
         const b = bestiario.enemigos.find((x) => x.nombre === nombre);
+        const pj = b ? null : listaPnj.find((x) => x.nombre === nombre);
         const v = vidasBestias.get(`${prefijoMesa()}:${sid}:${i}`);
         const objeto = (x) => ({ tipo: x.tipo, texto: x.texto, detalle: x.detalle ?? null, robado: Boolean(x.robado) });
-        return { nombre, nivel: b?.nivel ?? null, imagen: b ? `enemigos/imagenes/${b.id}.webp` : null, vida: v?.vida ?? null, max: v?.maximo ?? null,
+        return { nombre, nivel: (b ?? pj)?.nivel ?? null, imagen: b ? `enemigos/imagenes/${b.id}.webp` : pj ? `pnj/imagenes/${pj.id}.webp` : null, vida: v?.vida ?? null, max: v?.maximo ?? null,
           botin: v?.botin ? objeto(v.botin) : null, lleva: v?.robo ? v.robo.map(objeto) : null };
       }) : [],
       enigma: !antesDelCombate && s.enigma ? enigmaJugadores(s.enigma) : null,
@@ -836,7 +850,10 @@ export async function initMapas() {
           <button type="button" class="aventura-ganado" data-av-ganado><i class="fa-solid fa-trophy"></i> Combate ganado: ¿qué pasa después?</button>
         </div>`;
     } else {
-      const decision = s.fin && (e.solo_jefe || e.final)
+      const decision = s.fin && e.excursion
+        ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna.</b> La visita ha terminado.</p>
+            <button type="button" class="aventura-ganado" data-av-excursion-fin><i class="fa-solid fa-beer-mug-empty"></i> Volver a la taberna</button></div>`
+        : s.fin && (e.solo_jefe || e.final)
         ? `<div class="aventura-fin"><p class="aventura-nota"><i class="fa-solid fa-flag-checkered"></i> <b>Fin de la campaña.</b></p>
             <button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al epílogo</button></div>`
         : s.fin && e.eventos
@@ -915,7 +932,7 @@ export async function initMapas() {
   // Cada momento del libro es su propia visita a la taberna
   // La taberna de después de cada capítulo es su propia página (sin mapa ni escenas): cada una es una visita aparte
   const baseVisita = () => `${campanas[campana]?.id ?? campana}:${pagina}`;
-  const visitaDe = () => `${baseVisita()}${enTabernaCap() ? ':taberna' : ''}`;
+  const visitaDe = () => `${baseVisita()}${enExcursion() ? ':visita' : enTabernaCap() ? ':taberna' : ''}`;
   const abrirTaberna = () => { const hueco = zonaLibro.querySelector('[data-taberna-pnj]'); if (hueco) montarTaberna(hueco, visitaDe()); };
 
   let direccion = 'adelante';
@@ -989,7 +1006,7 @@ export async function initMapas() {
       if (i === st.pasos.length - 1) return true;
       st.pasos = st.pasos.slice(0, i + 1); st.pasos.at(-1).o = null; st.fase = e.escenas[st.pasos.at(-1).e].combate ? 1 : 0;
       direccion = 'atras';
-    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidar(claveRobos()); olvidar(claveTaberna()); olvidar(claveEncontrados()); olvidarMesa(); olvidarVisita(baseVisita()); olvidarVisita(`${baseVisita()}:taberna`); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
+    } else if (d.avReiniciar !== undefined) { olvidar(claveAventura()); olvidar(claveSello()); olvidar(claveRobos()); if (!enExcursion()) { olvidar(claveTaberna()); olvidar(claveEncontrados()); } olvidarMesa(); olvidarVisita(visitaDe()); if (!enExcursion()) olvidarVisita(baseVisita()); direccion = 'atras'; dibujarAventura(); enfocarAventura(); return true; }
     else return false;
     guardarAventura(st);
     dibujarAventura();
@@ -1041,7 +1058,7 @@ export async function initMapas() {
   function dibujarLibro() {
     if (campana === null) { zonaLibro.innerHTML = portada(); return; }
     const c = campanas[campana];
-    const cuerpo = pagina === 0 ? prologo(c) : pagina === ultima(c) ? epilogo(c) : enTabernaCap() ? paginaTaberna(c, pagina - 1) : capitulo(c, pagina - 1);
+    const cuerpo = pagina === 0 ? prologo(c) : pagina === ultima(c) ? epilogo(c) : enExcursion() ? capitulo(c, pagina - 1, escenarioActual()) : enTabernaCap() ? paginaTaberna(c, pagina - 1) : capitulo(c, pagina - 1);
     zonaLibro.innerHTML = `<article class="libro">
       <header class="libro-cabecera"><button type="button" class="libro-volver" data-cerrar-campana><i class="fa-solid fa-arrow-left"></i> Todas las campañas</button>
         <h2>${esc(c.nombre)}</h2><p>${esc(c.gancho)}</p>${indice(c)}</header>
@@ -1051,7 +1068,7 @@ export async function initMapas() {
         <span>${etiquetaPagina(c, pagina)}</span>
         <button type="button" data-pagina="${pagina + 1}"${pagina === ultima(c) ? ' disabled' : ''}>${pagina < ultima(c) ? etiquetaPagina(c, pagina + 1) : ''} ›</button>
       </footer></article>`;
-    if (pagina > 0 && pagina < ultima(c) && !enTabernaCap()) ajustarRutas(zonaLibro, c.escenarios[pagina - 1].plano?.ruta);
+    if (pagina > 0 && pagina < ultima(c) && !enTabernaCap()) ajustarRutas(zonaLibro, escenarioActual()?.plano?.ruta);
     direccion = 'adelante';
     dibujarAventura();
     programarPublicacion();
@@ -1095,7 +1112,20 @@ export async function initMapas() {
   plano.setAttribute('aria-label', 'Plano del capítulo');
   document.body.append(plano);
   let capaPlano = 'general';
-  const escenarioActual = () => campanas[campana]?.escenarios[pagina - 1];
+  // Marcas del capítulo de esta taberna que la visita necesita (`hereda`), p. ej. «libro-mago»
+  const marcasPrevias = (v) => {
+    const cap = campanas[campana]?.escenarios[pagina - 1];
+    const g = leerGuardado(`${raizCap()}:aventura${delGrupo()}`);
+    if (!cap?.escenas || !v.hereda?.length || !g || !Array.isArray(g.pasos) || !g.pasos.every((x) => cap.escenas[x?.e])) return [];
+    const m = marcasDe(cap, g.pasos);
+    return v.hereda.filter((x) => m.has(x));
+  };
+  const escenarioActual = () => {
+    if (!enExcursion()) return campanas[campana]?.escenarios[pagina - 1];
+    const v = entreactoDe(campanas[campana], pagina).visita;
+    v.previas = marcasPrevias(v);
+    return v;
+  };
   const ordenCapas = (e) => (e.escenas ? ['general'] : ['general', 'llegada', ...e.pasos.map((_, k) => k)]);
   const nombreCapa = (e, capa) => (capa === 'general' ? (e.escenas ? 'Recorrido' : 'Vista general') : capa === 'llegada' ? 'Llegada' : `${capa + 1}. ${e.pasos[capa].titulo}`);
   const sinSitio = (o) => (enEl(o) ? '' : ' <small class="plano-sin-sitio">(sin sitio en el mapa)</small>');
@@ -1177,7 +1207,7 @@ export async function initMapas() {
           <div class="plano-lienzo grande capa-${typeof capaPlano === 'number' ? 'paso' : capaPlano}"><img src="${img(e.escenas ? mapaEsc(e, vistaAventura(e).s) : e.mapa)}" alt="${esc(mapaDe[e.escenas ? mapaEsc(e, vistaAventura(e).s) : e.mapa]?.nombre)}">${e.escenas ? vistaAventura(e).marcas : capasPlano(e, { capa: capaPlano, camino: caminoDe(e, capaPlano) })}</div>
         </div>
         <aside class="plano-leyenda">
-          <p class="capitulo-num">${esc(c.nombre)} · ${c.final ? 'Gran final' : `Capítulo ${ROMANOS[pagina - 1]}`}</p><h3>${esc(e.titulo)}</h3>
+          <p class="capitulo-num">${esc(c.nombre)} · ${enExcursion() ? 'Visita' : c.final ? 'Gran final' : `Capítulo ${ROMANOS[pagina - 1]}`}</p><h3>${esc(e.titulo)}</h3>
           <h4 class="plano-capa-nombre">${esc(nombreCapa(e, capaPlano))}</h4>
           ${capaPlano === 'general' ? panelGeneral(e) : capaPlano === 'llegada' ? panelLlegada(e) : panelPaso(e, capaPlano)}
         </aside></div>`;
@@ -1269,7 +1299,7 @@ export async function initMapas() {
     raiz.querySelectorAll('.mapas-vista').forEach((s) => { s.hidden = s.dataset.vista !== v; });
     if (v === 'campanas') abrirTaberna();
   };
-  const irA = (ci, p) => { if (campana !== null) olvidar(claveTaberna()); campana = ci; pagina = p; dibujarLibro(); mostrarVista('campanas'); zonaLibro.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  const irA = (ci, p) => { if (campana !== null) { olvidar(claveTaberna()); olvidar(claveExcursion()); } campana = ci; pagina = p; dibujarLibro(); mostrarVista('campanas'); zonaLibro.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
 
   raiz.addEventListener('click', (ev) => {
     if (atenderNarracion(ev)) return;
@@ -1284,6 +1314,12 @@ export async function initMapas() {
     if (b.dataset.verMapa) return verMapa(b.dataset.verMapa);
     if (b.dataset.verPaso !== undefined) return verPlano(capaDe(b.dataset.verPaso), b.dataset.verRef);
     if (b.dataset.enigma) return abrirEnigma(b.dataset.enigma, Number(b.dataset.enigmaPaso), b.dataset.enigmaEscena);
+    if (b.dataset.avExcursion !== undefined || b.dataset.avExcursionFin !== undefined) {
+      if (b.dataset.avExcursion !== undefined) guardar(claveExcursion(), true); else olvidar(claveExcursion());
+      direccion = 'adelante';
+      dibujarLibro();
+      return zonaLibro.scrollIntoView({ behavior: sinMovimiento() ? 'auto' : 'smooth', block: 'start' });
+    }
     if (b.dataset.avTaberna !== undefined || b.dataset.avSinTaberna !== undefined) {
       if (b.dataset.avTaberna !== undefined) guardar(claveTaberna(), true); else olvidar(claveTaberna());
       dibujarLibro();

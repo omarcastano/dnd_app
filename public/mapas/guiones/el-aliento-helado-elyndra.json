@@ -1,0 +1,247 @@
+{
+  "_acerca": "Guion de la visita a Elyndra, tras el capítulo III de «El Aliento Helado» (entreacto 3, botón «Ir a la cabaña de Elyndra»). Es una excursión, no un capítulo: no cuenta para la ruta ni tiene cofres ni eventos. Hereda la marca `libro-mago` del capítulo III. Un único combate por camino, contra Elyndra (nivel 10).",
+  "objetivo": "Llegar a la cabaña de Elyndra, hablar con Elyndra la Hechicera Eterna y conseguir que quite las maldiciones del grupo.",
+  "geografia": "Cabaña de troncos vista desde arriba. Arriba, la cabaña de tejado de musgo con su porche de madera y la puerta, y a la derecha un cobertizo. Delante, un patio de hierba con un sendero de tierra, un huerto a la derecha y un tocón. Abajo, un arroyo que se cruza por un puente de tablas: por ahí se entra. Elyndra espera en el patio. No hay nadie más.",
+  "personajes": [
+    {
+      "nombre": "Elyndra la Hechicera Eterna",
+      "rol": "hechicera (nivel 10)",
+      "quien": "Elfa rubia de ojos azules, con capa plateada y un báculo de cristal entre runas flotantes. Ha vivido mil años.",
+      "como_interpretarlo": "Habla despacio, sin levantar la voz, con el cansancio de mil años. Ni se enfada a gritos ni se ríe de más.",
+      "que_sabe": "Perdió su libro de hechizos hace meses. Puede quitar maldiciones. No soporta las burlas ni a los ladrones."
+    }
+  ],
+  "inicio": "llegada",
+  "estados": {
+    "libro-mago": {
+      "texto": "Llevan el libro de Elyndra (+4 de daño)",
+      "icono": "book"
+    },
+    "libro-devuelto": {
+      "texto": "Elyndra ya tiene su libro",
+      "icono": "book"
+    }
+  },
+  "escenas": {
+    "llegada": {
+      "titulo": "El puente de tablas",
+      "lugar": "Puente sobre el arroyo",
+      "x": 43,
+      "y": 88,
+      "narracion": "Cruzáis el puente de tablas sobre el arroyo y llegáis a un claro donde se alza una cabaña de troncos con el tejado cubierto de musgo. De la chimenea no sale humo, pero el aire huele a leña. Hay un huerto a un lado, tocones y un hacha clavada en el porche. Los pájaros han dejado de cantar. Sentada en los escalones del porche, una elfa de pelo rubio y capa de plata os mira sin moverse, con un báculo de cristal y unas runas que flotan en el aire a su alrededor.",
+      "master": "Elyndra está sola en este mapa: no hay más bestias ni más personajes. Si el grupo lleva el libro del tronco cortado (aparece en los estados), la escena siguiente cambia.",
+      "pnj": [
+        "elyndra-la-hechicera-eterna"
+      ],
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-llegada.mp3",
+      "pregunta": "¿Cómo os acercáis?",
+      "opciones": [
+        {
+          "opcion": "Nos acercamos despacio, con las manos a la vista, a hablar con Elyndra",
+          "lectura": "Acercarse despacio, con las manos a la vista, a hablar con Elyndra.",
+          "va_a": "saludo",
+          "salvo": [
+            "libro-mago"
+          ],
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-acercarse-despacio-con-las-manos-a-la-vista-a-hablar-con-elyndra.mp3"
+        },
+        {
+          "opcion": "Nos acercamos despacio, con las manos a la vista, a hablar con Elyndra",
+          "lectura": "Acercarse despacio, con las manos a la vista, a hablar con Elyndra.",
+          "va_a": "reconoce",
+          "si": [
+            "libro-mago"
+          ],
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-acercarse-despacio-con-las-manos-a-la-vista-a-hablar-con-elyndra.mp3"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-como-os-acercais.mp3"
+    },
+    "reconoce": {
+      "titulo": "Mi libro",
+      "lugar": "Patio de la cabaña",
+      "x": 48,
+      "y": 66,
+      "narracion": "Elyndra se levanta de golpe. No mira vuestras caras: mira el libro de tapas negras y cierres de hierro, con la hoja de plata en la tapa, que lleva uno de vosotros. «Mi libro», susurra, y las runas que flotan a su alrededor se ponen rojas. «Llevo meses buscándolo y lo traéis colgado del cinto. Ladrones. Os arrepentiréis de haber nacido».",
+      "master": "Elyndra no escucha: cree de verdad que lo han robado. Quien lleve el libro sigue con su +4 de daño durante el combate.",
+      "pnj": [
+        "elyndra-la-hechicera-eterna"
+      ],
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-reconoce.mp3",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": [
+        {
+          "opcion": "Levantamos las manos y gritamos que lo encontramos sobre un tronco cortado",
+          "lectura": "Levantar las manos y gritar que lo encontrasteis sobre un tronco cortado.",
+          "va_a": "pelea-libro",
+          "nota": "Elyndra no escucha: ataca ella primero, antes de que nadie pueda hablar.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-levantar-las-manos-y-gritar-que-lo-encontrasteis-sobre-un-tronco-cortado.mp3"
+        },
+        {
+          "opcion": "Nos ponemos en guardia antes de que levante el báculo",
+          "lectura": "Ponerse en guardia antes de que levante el báculo.",
+          "va_a": "pelea-libro",
+          "nota": "Los héroes atacan primero: ella todavía tiene el báculo bajado.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-ponerse-en-guardia-antes-de-que-levante-el-baculo.mp3"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-que-haceis.mp3"
+    },
+    "pelea-libro": {
+      "titulo": "La Hechicera Eterna",
+      "lugar": "Patio de la cabaña, frente al porche",
+      "x": 50,
+      "y": 68,
+      "narracion": "Elyndra golpea el suelo con el báculo y las runas se encienden a su alrededor. «Lo devolveréis con vuestra sangre», dice sin levantar la voz. El aire se enfría y las tablas del porche crujen como un avispero.",
+      "master": "Elyndra es de nivel 10 y pelea para recuperar su libro, no para matar: cuando llegue a 0 de vida no muere, cae de rodillas. Mientras dure el combate, el libro sigue sumando +4 a quien lo lleve.",
+      "combate": {
+        "enemigos": [
+          "Elyndra la Hechicera Eterna"
+        ],
+        "nota": "Nivel 10: golpes de 35 y 38. Su reacción «Eco del tiempo» está en su carta.",
+        "despliegue": "Los héroes llegan por el puente de tablas, abajo. Elyndra espera en el patio, frente al porche de la cabaña."
+      },
+      "despues": "Elyndra cae de rodillas y el báculo rueda por la hierba. Las runas se apagan una a una. Quien lleva el libro lo deja sobre el escalón del porche, despacio, sin soltar la mirada. Ella lo contempla sin tocarlo. «Si fuerais ladrones habríais huido con él en vez de dejarlo ahí», dice con la voz cansada. «Os creo».",
+      "sigue": "devuelven",
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-pelea-libro.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-elyndra-escena-pelea-libro-despues.mp3"
+    },
+    "devuelven": {
+      "titulo": "El libro vuelve a su dueña",
+      "lugar": "Porche de la cabaña",
+      "x": 48,
+      "y": 56,
+      "narracion": "Elyndra recoge el libro y lo aprieta contra el pecho. Las runas vuelven a ser azules. «Mil años, y nunca me alegré tanto de que me trajeran algo, aunque lo hicierais de la peor manera». Toca el suelo con la punta del báculo y un viento tibio recorre el claro. Todo lo que os pesaba, los males que ningún pan cura, se va con él.",
+      "master": "El libro vuelve a Elyndra: el héroe que lo llevaba pierde el +4 de daño. Levanta ahora todas las maldiciones del grupo, también las de «para siempre» (panel Mesa, ficha de cada héroe). Su pelea ya cuenta: no hay trato ni bendición.",
+      "marca": [
+        "libro-devuelto"
+      ],
+      "pnj": [
+        "elyndra-la-hechicera-eterna"
+      ],
+      "sigue": "fin",
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-devuelven.mp3"
+    },
+    "saludo": {
+      "titulo": "La hechicera eterna",
+      "lugar": "Patio de la cabaña",
+      "x": 48,
+      "y": 66,
+      "narracion": "Elyndra se levanta sin prisa. «Mil años he vivido, y mil héroes han caído ante mí. Arrodillaos y quizá os deje marchar. Si no, seréis polvo de estrellas». Os mira uno por uno y, de pronto, sonríe apenas. «Pero nadie sube hasta aquí sin un motivo. Decidme el vuestro».",
+      "master": "Elyndra se muestra altiva, pero escucha. Si piden quitar maldiciones y son sinceros, ayuda. Si intentan tomarla por la fuerza, pelea.",
+      "pnj": [
+        "elyndra-la-hechicera-eterna"
+      ],
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-saludo.mp3",
+      "pregunta": "¿Qué le contestáis?",
+      "opciones": [
+        {
+          "opcion": "Le contamos la verdad: Tormund nos habló de ella y venimos a que quite las maldiciones",
+          "lectura": "Contarle la verdad: Tormund os habló de ella y venís a que quite las maldiciones.",
+          "va_a": "pregunta-trato",
+          "nota": "Responder con sinceridad: puede curaros y bendeciros.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-contarle-la-verdad-tormund-os-hablo-de-ella-y-venis-a-que-quite-las-maldiciones.mp3"
+        },
+        {
+          "opcion": "La desafiamos: queremos las maldiciones fuera y su bolsita de plata, y la ganaremos por la fuerza",
+          "lectura": "Desafiarla: queréis las maldiciones fuera y su bolsita de plata, por la fuerza.",
+          "va_a": "pelea-desafio",
+          "nota": "Pelean contra ella con el botín de su nivel y el robo posible. Si ganan, quita las maldiciones, pero sin bendición.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-desafiarla-quereis-las-maldiciones-fuera-y-su-bolsita-de-plata-por-la-fuerza.mp3"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-que-le-contestais.mp3"
+    },
+    "pregunta-trato": {
+      "titulo": "La pregunta de Elyndra",
+      "lugar": "Patio de la cabaña",
+      "x": 48,
+      "y": 66,
+      "narracion": "Elyndra escucha sin interrumpir. Cuando termináis, clava sus ojos azules en cada uno de vosotros. «Os haré una sola pregunta, a cada uno: ¿qué dejaríais atrás para salvar a vuestros compañeros? Contestad con una frase, y sin burlas».",
+      "master": "Cada jugador contesta con una frase sincera y distinta (decides tú). Si todos lo hacen, bendice al grupo y cura las maldiciones. Si alguien se burla o repite lo de otro, se enfada.",
+      "pnj": [
+        "elyndra-la-hechicera-eterna"
+      ],
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-pregunta-trato.mp3",
+      "pregunta": "¿Cómo contestan?",
+      "opciones": [
+        {
+          "opcion": "Todos contestamos con una frase sincera y distinta",
+          "lectura": "Contestar todos con una frase sincera y distinta.",
+          "va_a": "bendicion",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-contestar-todos-con-una-frase-sincera-y-distinta.mp3"
+        },
+        {
+          "opcion": "Alguien se burla de la pregunta o repite lo que dijo otro",
+          "lectura": "Burlarse de la pregunta o repetir lo que dijo otro.",
+          "va_a": "pelea-burla",
+          "nota": "Elyndra no soporta las burlas: ataca ella primero.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-burlarse-de-la-pregunta-o-repetir-lo-que-dijo-otro.mp3"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-como-contestan.mp3"
+    },
+    "bendicion": {
+      "titulo": "La bendición",
+      "lugar": "Porche de la cabaña",
+      "x": 48,
+      "y": 56,
+      "narracion": "Elyndra asiente despacio. «Eso es lo que hace falta». Levanta el báculo y una luz dorada cae sobre el claro. Las heridas se cierran y los males que os pesaban desaparecen uno a uno.",
+      "master": "Cada jugador recupera 2 de vida. Levanta ahora todas las maldiciones del grupo, también las de «para siempre» (panel Mesa, ficha de cada héroe).",
+      "pnj": [
+        "elyndra-la-hechicera-eterna"
+      ],
+      "sigue": "fin",
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-bendicion.mp3"
+    },
+    "pelea-burla": {
+      "titulo": "El báculo de Elyndra",
+      "lugar": "Patio de la cabaña, frente al porche",
+      "x": 50,
+      "y": 68,
+      "narracion": "Elyndra deja de sonreír. El aire se enfría y las runas que flotan a su alrededor se ponen rojas. «Mil años, y todavía no he aprendido a aguantar a los necios», dice, y baja el báculo hacia vosotros.",
+      "master": "Elyndra es de nivel 10. Cuando llegue a 0 de vida no muere, cae de rodillas.",
+      "combate": {
+        "enemigos": [
+          "Elyndra la Hechicera Eterna"
+        ],
+        "nota": "Nivel 10: golpes de 35 y 38. Su reacción «Eco del tiempo» está en su carta.",
+        "despliegue": "Los héroes están en el patio, frente al porche. Elyndra se aparta unos pasos y alza el báculo."
+      },
+      "despues": "Elyndra cae de rodillas y el báculo rueda por la hierba. «Basta», jadea. Os mira un buen rato. «Sois duros de cabeza, pero no sois malos. Las maldiciones son vuestras: yo no las quito a quien se ríe de mí. Marchaos antes de que me arrepienta».",
+      "sigue": "fin",
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-pelea-burla.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-elyndra-escena-pelea-burla-despues.mp3",
+      "master_despues": "Las maldiciones del grupo se quedan. Si quieren quitárselas tendrán que encontrar otra forma más adelante."
+    },
+    "pelea-desafio": {
+      "titulo": "Por la fuerza",
+      "lugar": "Patio de la cabaña, frente al porche",
+      "x": 50,
+      "y": 68,
+      "narracion": "Elyndra os escucha hasta el final, y entonces sonríe de verdad por primera vez. «Hace tiempo que nadie se atreve». Clava la punta del báculo en la tierra y las runas se encienden. «Si me ganáis, tendréis lo que pedís».",
+      "master": "Elyndra es de nivel 10. Cuando llegue a 0 de vida no muere, cae de rodillas. Su botín y su robo son los de su nivel.",
+      "combate": {
+        "enemigos": [
+          "Elyndra la Hechicera Eterna"
+        ],
+        "nota": "Nivel 10: golpes de 35 y 38. Su reacción «Eco del tiempo» está en su carta.",
+        "despliegue": "Los héroes están en el patio, frente al porche. Elyndra se coloca junto al tocón."
+      },
+      "despues": "Elyndra cae de rodillas y se echa a reír, una risa seca y larga. «Mil años y alguien por fin me gana por derecho». Se incorpora con esfuerzo y toca el suelo con el báculo: un viento tibio recorre el claro y se lleva los males que os pesaban. «Hecho. La bendición no, que no habéis contestado a mi pregunta».",
+      "sigue": "fin",
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-pelea-desafio.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-elyndra-escena-pelea-desafio-despues.mp3",
+      "master_despues": "Levanta todas las maldiciones del grupo, también las de «para siempre» (panel Mesa). No hay bendición: nadie recupera vida."
+    },
+    "fin": {
+      "titulo": "Camino de vuelta",
+      "lugar": "Puente sobre el arroyo",
+      "x": 43,
+      "y": 88,
+      "narracion": "Volvéis por el puente de tablas. Detrás de vosotros, el viento se calma y los pájaros, uno a uno, vuelven a cantar. Entre los árboles, la hechicera eterna os ve marchar.",
+      "fin": true,
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-fin.mp3"
+    }
+  }
+}

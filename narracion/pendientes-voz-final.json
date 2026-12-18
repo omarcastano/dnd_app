@@ -201,9 +201,129 @@
    "texto": "¿Por dónde empezáis?"
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-bendicion.mp3",
+   "id": "el-aliento-helado-elyndra-escena-bendicion",
+   "texto": "Elyndra asiente despacio. «Eso es lo que hace falta». Levanta el báculo y una luz dorada cae sobre el claro. Las heridas se cierran y los males que os pesaban desaparecen uno a uno."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-devuelven.mp3",
+   "id": "el-aliento-helado-elyndra-escena-devuelven",
+   "texto": "Elyndra recoge el libro y lo aprieta contra el pecho. Las runas vuelven a ser azules. «Mil años, y nunca me alegré tanto de que me trajeran algo, aunque lo hicierais de la peor manera». Toca el suelo con la punta del báculo y un viento tibio recorre el claro. Todo lo que os pesaba, los males que ningún pan cura, se va con él."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-fin.mp3",
+   "id": "el-aliento-helado-elyndra-escena-fin",
+   "texto": "Volvéis por el puente de tablas. Detrás de vosotros, el viento se calma y los pájaros, uno a uno, vuelven a cantar. Entre los árboles, la hechicera eterna os ve marchar."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-llegada.mp3",
+   "id": "el-aliento-helado-elyndra-escena-llegada",
+   "texto": "Cruzáis el puente de tablas sobre el arroyo y llegáis a un claro donde se alza una cabaña de troncos con el tejado cubierto de musgo. De la chimenea no sale humo, pero el aire huele a leña. Hay un huerto a un lado, tocones y un hacha clavada en el porche. Los pájaros han dejado de cantar. Sentada en los escalones del porche, una elfa de pelo rubio y capa de plata os mira sin moverse, con un báculo de cristal y unas runas que flotan en el aire a su alrededor."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pelea-burla-despues.mp3",
+   "id": "el-aliento-helado-elyndra-escena-pelea-burla-despues",
+   "texto": "Elyndra cae de rodillas y el báculo rueda por la hierba. «Basta», jadea. Os mira un buen rato. «Sois duros de cabeza, pero no sois malos. Las maldiciones son vuestras: yo no las quito a quien se ríe de mí. Marchaos antes de que me arrepienta»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pelea-burla.mp3",
+   "id": "el-aliento-helado-elyndra-escena-pelea-burla",
+   "texto": "Elyndra deja de sonreír. El aire se enfría y las runas que flotan a su alrededor se ponen rojas. «Mil años, y todavía no he aprendido a aguantar a los necios», dice, y baja el báculo hacia vosotros."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pelea-desafio-despues.mp3",
+   "id": "el-aliento-helado-elyndra-escena-pelea-desafio-despues",
+   "texto": "Elyndra cae de rodillas y se echa a reír, una risa seca y larga. «Mil años y alguien por fin me gana por derecho». Se incorpora con esfuerzo y toca el suelo con el báculo: un viento tibio recorre el claro y se lleva los males que os pesaban. «Hecho. La bendición no, que no habéis contestado a mi pregunta»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pelea-desafio.mp3",
+   "id": "el-aliento-helado-elyndra-escena-pelea-desafio",
+   "texto": "Elyndra os escucha hasta el final, y entonces sonríe de verdad por primera vez. «Hace tiempo que nadie se atreve». Clava la punta del báculo en la tierra y las runas se encienden. «Si me ganáis, tendréis lo que pedís»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pelea-libro-despues.mp3",
+   "id": "el-aliento-helado-elyndra-escena-pelea-libro-despues",
+   "texto": "Elyndra cae de rodillas y el báculo rueda por la hierba. Las runas se apagan una a una. Quien lleva el libro lo deja sobre el escalón del porche, despacio, sin soltar la mirada. Ella lo contempla sin tocarlo. «Si fuerais ladrones habríais huido con él en vez de dejarlo ahí», dice con la voz cansada. «Os creo»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pelea-libro.mp3",
+   "id": "el-aliento-helado-elyndra-escena-pelea-libro",
+   "texto": "Elyndra golpea el suelo con el báculo y las runas se encienden a su alrededor. «Lo devolveréis con vuestra sangre», dice sin levantar la voz. El aire se enfría y las tablas del porche crujen como un avispero."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pregunta-trato.mp3",
+   "id": "el-aliento-helado-elyndra-escena-pregunta-trato",
+   "texto": "Elyndra escucha sin interrumpir. Cuando termináis, clava sus ojos azules en cada uno de vosotros. «Os haré una sola pregunta, a cada uno: ¿qué dejaríais atrás para salvar a vuestros compañeros? Contestad con una frase, y sin burlas»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-reconoce.mp3",
+   "id": "el-aliento-helado-elyndra-escena-reconoce",
+   "texto": "Elyndra se levanta de golpe. No mira vuestras caras: mira el libro de tapas negras y cierres de hierro, con la hoja de plata en la tapa, que lleva uno de vosotros. «Mi libro», susurra, y las runas que flotan a su alrededor se ponen rojas. «Llevo meses buscándolo y lo traéis colgado del cinto. Ladrones. Os arrepentiréis de haber nacido»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-saludo.mp3",
+   "id": "el-aliento-helado-elyndra-escena-saludo",
+   "texto": "Elyndra se levanta sin prisa. «Mil años he vivido, y mil héroes han caído ante mí. Arrodillaos y quizá os deje marchar. Si no, seréis polvo de estrellas». Os mira uno por uno y, de pronto, sonríe apenas. «Pero nadie sube hasta aquí sin un motivo. Decidme el vuestro»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-acercarse-despacio-con-las-manos-a-la-vista-a-hablar-con-elyndra.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-acercarse-despacio-con-las-manos-a-la-vista-a-hablar-con-elyndra",
+   "texto": "Acercarse despacio, con las manos a la vista, a hablar con Elyndra."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-burlarse-de-la-pregunta-o-repetir-lo-que-dijo-otro.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-burlarse-de-la-pregunta-o-repetir-lo-que-dijo-otro",
+   "texto": "Burlarse de la pregunta o repetir lo que dijo otro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-contarle-la-verdad-tormund-os-hablo-de-ella-y-venis-a-que-quite-las-maldiciones.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-contarle-la-verdad-tormund-os-hablo-de-ella-y-venis-a-que-quite-las-maldiciones",
+   "texto": "Contarle la verdad: Tormund os habló de ella y venís a que quite las maldiciones."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-contestar-todos-con-una-frase-sincera-y-distinta.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-contestar-todos-con-una-frase-sincera-y-distinta",
+   "texto": "Contestar todos con una frase sincera y distinta."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-desafiarla-quereis-las-maldiciones-fuera-y-su-bolsita-de-plata-por-la-fuerza.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-desafiarla-quereis-las-maldiciones-fuera-y-su-bolsita-de-plata-por-la-fuerza",
+   "texto": "Desafiarla: queréis las maldiciones fuera y su bolsita de plata, por la fuerza."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-levantar-las-manos-y-gritar-que-lo-encontrasteis-sobre-un-tronco-cortado.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-levantar-las-manos-y-gritar-que-lo-encontrasteis-sobre-un-tronco-cortado",
+   "texto": "Levantar las manos y gritar que lo encontrasteis sobre un tronco cortado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-ponerse-en-guardia-antes-de-que-levante-el-baculo.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-ponerse-en-guardia-antes-de-que-levante-el-baculo",
+   "texto": "Ponerse en guardia antes de que levante el báculo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-pregunta-como-contestan.mp3",
+   "id": "el-aliento-helado-elyndra-pregunta-como-contestan",
+   "texto": "¿Cómo contestan?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-pregunta-como-os-acercais.mp3",
+   "id": "el-aliento-helado-elyndra-pregunta-como-os-acercais",
+   "texto": "¿Cómo os acercáis?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-pregunta-que-haceis.mp3",
+   "id": "el-aliento-helado-elyndra-pregunta-que-haceis",
+   "texto": "¿Qué hacéis?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-pregunta-que-le-contestais.mp3",
+   "id": "el-aliento-helado-elyndra-pregunta-que-le-contestais",
+   "texto": "¿Qué le contestáis?"
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-entreacto-3-elyndra.mp3",
    "id": "el-aliento-helado-entreacto-3-elyndra",
-   "texto": "Tormund, con la manta sobre los hombros, os mira un buen rato antes de hablar. «Antes de subir a esa colina, escuchadme. Allí no os van a hacer solo rasguños, y hay males que no se curan con pan ni con sueño: las maldiciones. Si alguno de vosotros carga con una, no conviene que suba así. Hay una mujer que sabe quitarlas. Se llama Elyndra, la Hechicera Eterna. Es una elfa de pelo rubio y ojos azules, con una capa de plata y un báculo de cristal, y dicen que lleva mil años viva. Mi abuelo ya hablaba de ella. Hace tiempo perdió su libro de hechizos, uno grueso, de tapas negras y cierres de hierro, con una hoja de plata en la tapa. Lo busca desde entonces, y ay de quien se lo encuentre encima: no escucha, ataca». El viejo pescador dibuja en el aire un tocón enorme. «La encontraréis en la Arboleda: un árbol milenario cortado, tan ancho como una torre, con un altar de piedra al pie, sobre un círculo de arena dorada. No hay nadie más allí, ni bestias ni Hermandad. Pero cuidado: no es mansa. Le gusta la gente sincera y no soporta las burlas. Si la tratáis bien, os curará. Si no, os recibirá con su báculo»."
+   "texto": "Tormund, con la manta sobre los hombros, os mira un buen rato antes de hablar. «Antes de subir a esa colina, escuchadme. Allí no os van a hacer solo rasguños, y hay males que no se curan con pan ni con sueño: las maldiciones. Si alguno de vosotros carga con una, no conviene que suba así. Hay una mujer que sabe quitarlas. Se llama Elyndra, la Hechicera Eterna. Es una elfa de pelo rubio y ojos azules, con una capa de plata y un báculo de cristal, y dicen que lleva mil años viva. Mi abuelo ya hablaba de ella. Hace tiempo perdió su libro de hechizos, uno grueso, de tapas negras y cierres de hierro, con una hoja de plata en la tapa. Lo busca desde entonces, y ay de quien se lo encuentre encima: no escucha, ataca». El viejo pescador dibuja en el aire un tejado inclinado. «La encontraréis en una cabaña de troncos en medio del bosque, con el tejado cubierto de musgo y un huerto al lado. Hay que cruzar un arroyo por un puente de tablas. No hay nadie más allí, ni bestias ni Hermandad. Pero cuidado: no es mansa. Le gusta la gente sincera y no soporta las burlas. Si la tratáis bien, os curará. Si no, os recibirá con su báculo»."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-entreacto-3-recuento.mp3",

@@ -2,7 +2,7 @@
 // y las peleas por robo (libro de campañas y Taberna), para que el personaje se vea igual en todos los sitios.
 import { esc } from '../personajes/app/util.js';
 import { MEDALLON } from '../personajes/app/cartas.js';
-import { ROMANOS, ESQUINAS, filaAtaque, cartaVolteable } from '../personajes/app/combate.js?v=10';
+import { ROMANOS, ESQUINAS, filaAtaque, cartaVolteable } from '../personajes/app/combate.js?v=11';
 
 export const RAIZ_PNJ = new URL('./', import.meta.url);
 const RAIZ = RAIZ_PNJ;
