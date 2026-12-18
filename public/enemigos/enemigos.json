@@ -1596,6 +1596,46 @@
           "descripcion": "Resta 3 al daño de cada ataque que recibe (un golpe acertado hace siempre al menos 1)."
         }
       ]
+    },
+    {
+      "id": "gorila-cornudo",
+      "nombre": "Gorila Cornudo",
+      "nivel": 6,
+      "tipo": "Bestia",
+      "encuadre": "50% 25%",
+      "descripcion": "Gorila gigantesco de pelaje negro, ojos rojos y dos cuernos curvos de diablo. Golpea el suelo con los puños y embiste con la cabeza baja.",
+      "narracion": "narraciones/gorila-cornudo.mp3",
+      "ataques": [
+        {
+          "golpe": "basico",
+          "nombre": "Puñetazo aplastante",
+          "subtitulo": "Ataque básico"
+        },
+        {
+          "golpe": "fuerte",
+          "nombre": "Embestida de cuernos",
+          "subtitulo": "Ataque que ensarta"
+        }
+      ],
+      "sonido": "sonidos/gorila-cornudo-rugido.wav",
+      "sonido_muerte": "sonidos/gorila-cornudo-muerte.mp3",
+      "robo": {
+        "objetos": {
+          "1": 10,
+          "2": 90
+        },
+        "texto": "Entre el pelaje de la espalda y en la cuerda que le cuelga del cuello lleva cosas que arrancó a los viajeros."
+      },
+      "habilidades": [
+        {
+          "nombre": "Cuernos clavados",
+          "descripcion": "Si la Embestida de cuernos acierta, la víctima queda ensartada y sufre 5 de daño que ignora la armadura al empezar el siguiente turno del gorila. Solo ensarta a un jugador a la vez."
+        },
+        {
+          "nombre": "Furia de simio",
+          "descripcion": "Cuando baja de la mitad de su vida, se golpea el pecho y ruge: hasta el final del combate su Puñetazo aplastante hace 4 de daño más."
+        }
+      ]
     }
   ]
 }

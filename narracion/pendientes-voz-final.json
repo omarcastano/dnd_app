@@ -25,6 +25,12 @@
    "sonido": "public/enemigos/sonidos/devorador-tentacular-voz.wav"
   },
   {
+   "ruta": "public/enemigos/narraciones/gorila-cornudo.mp3",
+   "id": "gorila-cornudo",
+   "texto": "Gorila gigantesco de pelaje negro, ojos rojos y dos cuernos curvos de diablo. Golpea el suelo con los puños y embiste con la cabeza baja. Habilidad, Cuernos clavados. Si la Embestida de cuernos acierta, la víctima queda ensartada y sufre cinco de daño que ignora la armadura al empezar el siguiente turno del gorila. Solo ensarta a un jugador a la vez. Habilidad, Furia de simio. Cuando baja de la mitad de su vida, se golpea el pecho y ruge: hasta el final del combate su Puñetazo aplastante hace cuatro de daño más.",
+   "sonido": "public/enemigos/sonidos/gorila-cornudo-rugido.wav"
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cristal-resuelto.mp3",
    "id": "el-aliento-helado-3-escena-cristal-resuelto",
    "texto": "La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. En la proa de esa nave viva hay un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos hacia la colina del cementerio». El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído."
