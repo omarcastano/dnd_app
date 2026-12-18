@@ -13,6 +13,7 @@ const texto24 = (t) => String(t ?? '').trim().slice(0, 24);
 const MAX_MENSAJE = 64 * 1024;
 const MAX_MALDICIONES = 12;
 const TIPOS_MALDICION = ['vida', 'ataque'];
+const MAX_ARMAS = 4; // el máster solo registra lo que lleva cada héroe: no cambia ninguna cifra
 
 // Maldiciones de un héroe: «vida» quita vida máxima, «ataque» quita daño a cada ataque. Duran para siempre o hasta la
 // próxima taberna. La vida máxima real = la del nivel − las maldiciones de vida (nunca menos de 1).
@@ -111,6 +112,24 @@ export class Sala extends DurableObject {
       if (!h?.maldiciones?.some((x) => x.id === m.mid)) return;
       h.maldiciones = h.maldiciones.filter((x) => x.id !== m.mid);
       ajustarMax(h); // al levantar una de vida sube el máximo, pero la vida perdida no vuelve sola
+    }
+    else if (m.t === 'equipar') {
+      // Registro del equipo: armas (varias) y una sola armadura; el máster lo anota y el jugador lo ve
+      const h = Object.values(g.heroes).find((x) => x.id === m.id);
+      const valor = Number(m.valor);
+      const nombre = String(m.nombre ?? '').trim().slice(0, 40);
+      if (!h || !nombre || !['arma', 'armadura'].includes(m.tipo) || !Number.isInteger(valor) || valor < 0 || valor > 20) return;
+      const pieza = { id: crypto.randomUUID().slice(0, 8), nombre, valor };
+      if (m.tipo === 'arma') {
+        h.armas ??= [];
+        if (h.armas.length >= MAX_ARMAS) return;
+        h.armas.push({ ...pieza, manos: m.manos === 2 ? 2 : 1 });
+      } else h.armadura = pieza;
+    } else if (m.t === 'desequipar') {
+      const h = Object.values(g.heroes).find((x) => x.id === m.id);
+      if (!h) return;
+      if (h.armadura?.id === m.eid) h.armadura = null;
+      else h.armas = (h.armas ?? []).filter((x) => x.id !== m.eid);
     }
     else if (m.t === 'renombrar') g.nombre = texto24(m.nombre) || g.nombre;
     else if (m.t === 'entrada') g.cerrado = Boolean(m.cerrado);
@@ -231,14 +250,16 @@ export class Sala extends DurableObject {
     const max1 = poder.vida ?? 10;
     const jugador = texto24(m.jugador) || 'Jugador';
     g.personas[token].nombre = jugador;
-    // Las maldiciones son de quien juega: si cambia de héroe, se las lleva
+    // Las maldiciones y el equipo son de quien juega: si cambia de héroe, se los lleva
     const maldiciones = g.heroes[token]?.maldiciones ?? [];
+    const armas = g.heroes[token]?.armas ?? [];
+    const armadura = g.heroes[token]?.armadura ?? null;
     g.heroes[token] = {
       id: g.heroes[token]?.id ?? crypto.randomUUID(), jugador,
       clase: m.clase, claseNombre: datos.clase?.nombre ?? m.clase, personaje: m.personaje, nombre: carta.nombre,
       imagen: `personajes/clases/${m.clase}/${carta.imagen ?? `imagenes/${carta.id}.webp`}`,
       poder: m.poder, poderNombre: poder.etiqueta, don: m.don, donNombre: don.etiqueta,
-      nivel: 1, max1, max2: poder.vida_nivel_2 ?? max1, max: max1, vida: max1, maldiciones,
+      nivel: 1, max1, max2: poder.vida_nivel_2 ?? max1, max: max1, vida: max1, maldiciones, armas, armadura,
     };
     ajustarMax(g.heroes[token]);
     return true;

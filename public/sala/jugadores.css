@@ -87,6 +87,7 @@ body.visor-abierto .jug-volver { display: none; }
 
 /* Maldiciones: sellos en Grupo y aviso al ser maldecido */
 :where(#tab-grupo) {
+  .jug-equipo { display: block; margin-top: 4px; opacity: .85; }
   .jug-sellos { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
   .jug-sello { padding: 1px 8px; border-radius: 999px; font-size: .8rem; border: 1px solid var(--sangre); color: var(--sangre-claro); background: #8b1a1a33; }
   .jug-sello-ataque { border-color: #9b6bd6; color: #d6b8ff; background: #5b2a9133; }

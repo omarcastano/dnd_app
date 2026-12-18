@@ -3,11 +3,17 @@
 //   quitar el héroe o expulsar a quien lo lleva. La vida solo se mira: la cambia cada jugador.
 // · Gente: quién está dentro sin héroe y los expulsados.
 // · Grupo: nombre, enlace, entrada, vaciar y borrar.
+import { groups } from '../datos/tienda.js';
 import { esc } from '../../../personajes/app/util.js';
 import { MALDICION, HASTA, sumaMaldicion } from '../../../personajes/app/maldiciones.js';
 import { salaDisponible, suscribirSala, entrarComoMaster, salirDeMaster, ordenMaster, verGrupo, capituloEnMesa, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 const suma = sumaMaldicion;
+
+// Catálogo de la tienda: [nombre, daño|reduce, manos] (las armaduras traen un icono en el nombre: se le quita)
+const sinHtml = (t) => String(t).replace(/<[^>]*>/g, '').trim();
+const catalogo = (grupo) => (groups.find((x) => x.name === grupo)?.table ?? []).map((f) => ({ nombre: sinHtml(f[0]), valor: f[3], manos: f[4] ?? 1 }));
+const ARMAS = catalogo('Armas'), ARMADURAS = catalogo('Armaduras');
 
 export function initSala() {
   if (!salaDisponible()) return;
@@ -54,6 +60,21 @@ export function initSala() {
     <input name="motivo" maxlength="60" placeholder="Motivo (opcional): moneda negra, espada maldita…" aria-label="Motivo">
     <button type="button" class="sala-maldecir-boton" data-sala="maldecir:${h.id}" data-puntos="${nueva.puntos}" ${nueva.puntos < 1 ? 'disabled' : ''}>☠ Maldecir a ${esc(h.nombre.split(' ')[0])}</button>
   </div>`;
+  const equipoFila = (h, x, texto) => `<li class="sala-pieza"><span><b>${esc(x.nombre)}</b> <small>${texto}</small></span><button type="button" data-sala="desequipar:${h.id}:${x.id}">Quitar</button></li>`;
+  const formaEquipo = (h) => {
+    const manos = (h.armas ?? []).reduce((t, x) => t + x.manos, 0);
+    const avisos = [manos > 2 ? `Lleva ${manos} manos de armas (solo hay 2).` : '', (h.armas ?? []).length >= 4 ? 'Máximo 4 armas anotadas.' : ''].filter(Boolean);
+    return `<div class="sala-equipo">
+      <h4>⚔ Armas</h4>
+      ${h.armas?.length ? `<ul class="sala-piezas">${h.armas.map((x) => equipoFila(h, x, `+${x.valor} de daño · ${x.manos} ${x.manos === 1 ? 'mano' : 'manos'}`)).join('')}</ul>` : '<p class="sala-ayuda">Sin armas anotadas.</p>'}
+      ${avisos.map((a) => `<p class="sala-aviso">⚠ ${a}</p>`).join('')}
+      <select data-equipar="arma:${h.id}" aria-label="Añadir arma"><option value="">＋ Añadir arma…</option>${ARMAS.map((a, i) => `<option value="${i}">${esc(a.nombre)} (+${a.valor}, ${a.manos}M)</option>`).join('')}</select>
+      <h4>🛡 Armadura</h4>
+      ${h.armadura ? `<ul class="sala-piezas">${equipoFila(h, h.armadura, `−${h.armadura.valor} por golpe`)}</ul>` : '<p class="sala-ayuda">Sin armadura anotada.</p>'}
+      <select data-equipar="armadura:${h.id}" aria-label="${h.armadura ? 'Cambiar armadura' : 'Añadir armadura'}"><option value="">${h.armadura ? '⇄ Cambiar armadura…' : '＋ Añadir armadura…'}</option>${ARMADURAS.map((a, i) => `<option value="${i}">${esc(a.nombre)} (−${a.valor})</option>`).join('')}</select>
+    </div>`;
+  };
+  const resumenEquipo = (h) => [...(h.armas ?? []).map((x) => `⚔ ${esc(x.nombre)}`), h.armadura ? `🛡 ${esc(h.armadura.nombre)}` : ''].filter(Boolean).join(' · ');
   const heroe = (h) => {
     const abierta = abierto === h.id;
     const atacar = suma(h, 'ataque');
@@ -62,12 +83,13 @@ export function initSala() {
         <img src="${new URL(`../../../${h.imagen}`, import.meta.url).href}" alt="">
         <span class="sala-datos"><b>${esc(h.nombre)}</b><small>${punto(h.conectado)} ${esc(h.jugador)} · ${esc(h.claseNombre)} nivel ${h.nivel}</small>
           <span class="sala-barra"><i style="width:${(100 * h.vida) / h.max}%"></i><em>${h.vida} / ${h.max}${suma(h, 'vida') ? ` <s>${h.nivel === 2 ? h.max2 : h.max1}</s>` : ''}</em></span>
-          <span class="sala-sellos">${sellos(h)}</span></span>
+          <span class="sala-sellos">${sellos(h)}</span>${resumenEquipo(h) ? `<small class="sala-resumen">${resumenEquipo(h)}</small>` : ''}</span>
         <i class="sala-flecha" aria-hidden="true">▾</i>
       </button>
       ${abierta ? `<div class="sala-detalle">
         <p class="sala-ayuda">${esc(h.poderNombre)} · ${esc(h.donNombre)}${atacar ? ` · cada ataque hace ${atacar} menos de daño` : ''}</p>
         ${h.maldiciones?.length ? `<ul class="sala-maldiciones">${h.maldiciones.map((x) => maldicion(h, x)).join('')}</ul>` : '<p class="sala-ayuda">Sin maldiciones.</p>'}
+        ${formaEquipo(h)}
         ${formaMaldicion(h)}
         <div class="sala-zona">${peligro(`liberar:${h.id}`, 'Quitar héroe')}${h.pid ? peligro(`expulsar:${h.pid}`, 'Expulsar al jugador') : ''}</div>
       </div>` : ''}
@@ -139,6 +161,14 @@ export function initSala() {
       ordenMaster({ t: forma, nombre: texto });
     }
   });
+  panel.addEventListener('change', (e) => {
+    const sel = e.target.closest('[data-equipar]');
+    if (!sel || sel.value === '') return;
+    const [tipo, id] = sel.dataset.equipar.split(':');
+    const x = (tipo === 'arma' ? ARMAS : ARMADURAS)[Number(sel.value)];
+    if (x) ordenMaster({ t: 'equipar', id, tipo, nombre: x.nombre, valor: x.valor, manos: x.manos });
+    sel.value = '';
+  });
   panel.addEventListener('click', async (e) => {
     if (e.target === panel) return panel.close();
     const b = e.target.closest('[data-sala]');
@@ -164,6 +194,7 @@ export function initSala() {
     if (que === 'ver') { confirmar = null; copiado = false; abierto = null; return verGrupo(id); }
     if (que === 'entrada') return ordenMaster({ t: 'entrada', cerrado: !estado.cerrado });
     if (que === 'readmitir') return ordenMaster({ t: 'readmitir', pid: id });
+    if (que === 'desequipar') return ordenMaster({ t: 'desequipar', id, eid: otro });
     if (que === 'levantar') return ordenMaster({ t: 'levantar', id, mid: otro });
     if (que === 'maldecir') {
       if (nueva.puntos < 1) return;
