@@ -1,6 +1,6 @@
 {
   "reglas": {
-    "d20": "Cada enemigo tira un d20 en su turno: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (con su habilidad). En los niveles 6 y 7 el fuerte sale con 12+ (el básico, 3-11).",
+    "d20": "Cada enemigo tira un d20 en su turno: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (con su habilidad). En los niveles 6, 7 y 8 el fuerte sale con 12+ (el básico, 3-11).",
     "ataques_por_ronda": [
       "4 jugadores: 1 ataque por ronda.",
       "5 jugadores: 1 ataque por ronda y un segundo ataque cada 3 rondas.",
@@ -228,9 +228,7 @@
     {
       "nivel": 6,
       "nombre": "Mini jefe",
-      "d20": {
-        "fuerte": 12
-      },
+      "d20": {"fuerte": 12},
       "vida": [
         58,
         80,
@@ -272,9 +270,7 @@
     {
       "nivel": 7,
       "nombre": "Jefe final",
-      "d20": {
-        "fuerte": 12
-      },
+      "d20": {"fuerte": 12},
       "vida": [
         80,
         110,
@@ -310,6 +306,48 @@
         "objetos": {
           "1": 20,
           "2": 80
+        }
+      }
+    },
+    {
+      "nivel": 8,
+      "nombre": "Jefe supremo",
+      "d20": {"fuerte": 12},
+      "vida": [
+        106,
+        146,
+        186
+      ],
+      "basico": 25,
+      "fuerte": 28,
+      "habilidades": 4,
+      "botin": {
+        "pesos": {
+          "nada": 40,
+          "monedas": 15,
+          "comida": 8,
+          "bebida": 7,
+          "dado": 10,
+          "arma": 10,
+          "armadura": 10
+        },
+        "monedas": [
+          3,
+          5
+        ]
+      },
+      "robo": {
+        "pesos": {
+          "monedas": 15,
+          "comida": 48,
+          "bebida": 7,
+          "dado": 10,
+          "arma": 10,
+          "armadura": 10
+        },
+        "objetos": {
+          "1": 10,
+          "2": 90
         }
       }
     }
@@ -1095,7 +1133,7 @@
     {
       "id": "hidra-de-cinco-cabezas",
       "nombre": "Hidra Quíntuple",
-      "nivel": 7,
+      "nivel": 8,
       "tipo": "Monstruo",
       "encuadre": "70% 50%",
       "descripcion": "Hidra de cinco cabezas con crestas de estegosaurio. Sus cuellos rebrotan.",
@@ -1103,14 +1141,14 @@
       "cabezas": {
         "cantidad": 5,
         "vida": [
-          17,
-          23,
-          26
+          21,
+          29,
+          35
         ],
         "regenera": [
-          6,
-          8,
-          9
+          7,
+          10,
+          11
         ]
       },
       "ataques": [

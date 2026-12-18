@@ -1,13 +1,13 @@
 ---
 name: crear-enemigo
-description: Crea un enemigo (bestia) para el Bestiario de La Taberna a partir de un nivel (1-7), un nombre y una descripción escrita de la criatura (nunca una foto). Genera su imagen con Qwen-Image 2512 local desde la descripción (1-3 candidatos) y elige la que mejor la cumple, toma vida, daño, botín y robo del Pícaro de la tabla de niveles de public/enemigos/enemigos.json, diseña ataques y habilidades (veneno, sangrado, miedo…), busca sus dos sonidos libres de derechos CC0 (efecto al inicio de la narración y quejido de muerte) y los prepara con pedalboard, genera la narración con Qwen3-TTS y lo deja en el catálogo. Úsala cuando el usuario pida crear/añadir un enemigo, bicho, monstruo o bestia.
+description: Crea un enemigo (bestia) para el Bestiario de La Taberna a partir de un nivel (1-8), un nombre y una descripción escrita de la criatura (nunca una foto). Genera su imagen con Qwen-Image 2512 local desde la descripción (1-3 candidatos) y elige la que mejor la cumple, toma vida, daño, botín y robo del Pícaro de la tabla de niveles de public/enemigos/enemigos.json, diseña ataques y habilidades (veneno, sangrado, miedo…), busca sus dos sonidos libres de derechos CC0 (efecto al inicio de la narración y quejido de muerte) y los prepara con pedalboard, genera la narración con Qwen3-TTS y lo deja en el catálogo. Úsala cuando el usuario pida crear/añadir un enemigo, bicho, monstruo o bestia.
 ---
 
 # Crear un enemigo (Bestiario)
 
 > **GPU: cada modelo se carga una sola vez.** Si hay varios personajes, trabaja por fases: primero TODAS las imágenes en un solo `generar_imagen.py --lote` (ComfyUI mantiene Qwen-Image cargado), luego `parar_comfyui.sh` una vez, luego TODOS los audios en una sola ejecución (una sola carga del modelo en `narracion/generar_audio.py`). Nunca alternar imagen → audio por personaje.
 
-Entradas del usuario: **nivel** (1-7), **nombre** y **descripción** de la criatura (aspecto, rasgos, colores, armas). **Nunca esperes ni pidas una foto** (regla del usuario: las fotos de figuras daban imágenes poco fieles); la imagen sale siempre de la descripción. Si falta algo, pregúntalo; si deja libertad (tipo, habilidad, descripción), propón todo coherente y avanza.
+Entradas del usuario: **nivel** (1-8), **nombre** y **descripción** de la criatura (aspecto, rasgos, colores, armas). **Nunca esperes ni pidas una foto** (regla del usuario: las fotos de figuras daban imágenes poco fieles); la imagen sale siempre de la descripción. Si falta algo, pregúntalo; si deja libertad (tipo, habilidad, descripción), propón todo coherente y avanza.
 
 ## 0. Principios (del trabajo ya hecho con el usuario; respétalos)
 - **La tabla de niveles manda.** Vida, daño básico, daño fuerte y efecto salen de `niveles` en `public/enemigos/enemigos.json`. **Nunca inventes ni «mejores» números** al crear un enemigo. Los números los afina el usuario con su experiencia de juego: si pide cambiarlos, edita esa tabla (un solo sitio), sube la versión visible y **muestra la tabla N1-N7 actualizada** (memoria `enemigos-tabla-niveles-actualizada`).
@@ -29,9 +29,9 @@ Entradas del usuario: **nivel** (1-7), **nombre** y **descripción** de la criat
 - **Tienda** (`public/tienda/js/datos/tienda.js`; las unidades son el **stock total de la campaña**): armaduras 4 pecheras (reduce 5), 4 cascos (3), 2 escudos (4) → un jugador puede llevar pechera + casco (hasta 8) y los escudos no alcanzan para todos; armas +1 a +3 (25 unidades); comida 23 y bebida 16 (curan 1-4, unos 85 PV en total); dados. **Un golpe acertado siempre hace al menos 1 de daño** tras la armadura. Por eso el daño directo de N4-N5 es alto (8-12) y lo que ignora la armadura (el **efecto**) es la presión fiable.
 - **Daño de los jugadores** (cartas): ataque básico 1-2 (nivel 1) o 2-3 (nivel 2), DPS `5-11/12+`, tanque `7-13/14+`, sanador `9-15/16+`; las especiales valen casi lo mismo que el básico. Sin equipo, un grupo de 4 hace ~4 de daño por ronda; con equipo completo y nivel 2, ~14. Las vidas de la tabla salen de (daño del grupo por ronda × rondas que debe aguantar, ~3,4-3,5; menos en N1 tras el ajuste del usuario) y escalan ×1,3 con 5 y ×1,5 con 6 jugadores.
 - **Ataques del enemigo por ronda**: 4 jug. → 1 por ronda; 5 → 1 y un segundo cada 3 rondas; 6 → 1 y un segundo cada 2 (cada ataque es otro d20 y puede ir a otro jugador). Esta regla vive en `reglas.ataques_por_ronda` del JSON (no se muestra en la UI).
-- **Tirada del enemigo (d20)**: `1-2` falla, `3-13` golpe básico, `14+` golpe fuerte (dispara su habilidad); en los niveles 6 y 7 el fuerte sale con `12+` (`d20` de `niveles`). Es global (constante `D20` en `public/personajes/app/combate.js`, motor común con la pestaña PNJ, y `reglas.d20` del JSON); no lo cambies por enemigo.
+- **Tirada del enemigo (d20)**: `1-2` falla, `3-13` golpe básico, `14+` golpe fuerte (dispara su habilidad); en los niveles 6, 7 y 8 el fuerte sale con `12+` (`d20` de `niveles`). Es global (constante `D20` en `public/personajes/app/combate.js`, motor común con la pestaña PNJ, y `reglas.d20` del JSON); no lo cambies por enemigo.
 - **Efecto** (`efecto` de la fila del nivel): puntos de daño **que ignoran la armadura** asociados al golpe fuerte (N1: sangrado 1 × 2 rondas = 2). La habilidad debe valer ese presupuesto.
-- N6 (mini jefe) y N7 (jefe final) tienen cifras **viejas y pendientes de rehacer** (sin `efecto`): si te piden uno de esos niveles, avisa al usuario y acuerda con él los números antes de crear nada. Mini jefe: 2 habilidades; jefe final: 3 + una reacción al bajar de la mitad de vida; ambos escalan sus ataques por ronda con los jugadores.
+- N6 (mini jefe), N7 (jefe final) y N8 (jefe supremo: solo la Hidra Quíntuple, con botín y robo copiados del N7) tienen cifras **viejas y pendientes de rehacer** (sin `efecto`): si te piden uno de esos niveles, avisa al usuario y acuerda con él los números antes de crear nada. Mini jefe: 2 habilidades; jefe final: 3 + una reacción al bajar de la mitad de vida; ambos escalan sus ataques por ronda con los jugadores.
 
 ## 1b. Botín (regla importante)
 Al derrotar a un enemigo (vida a 0 en su vista) la app **tira el botín al azar y lo muestra** («Botín: Tarta de fresa · cura 2»). Está implementado en `public/enemigos/bestiario.js` y los datos viven en la fila del nivel (`botin` en `niveles` de `enemigos.json`), así que **un enemigo nuevo lo hereda solo al fijar su `nivel`; no hay que escribir nada de botín en el enemigo.**
@@ -47,6 +47,7 @@ Al derrotar a un enemigo (vida a 0 en su vista) la app **tira el botín al azar 
   | N5 | 8 | 26 | 12 | 10 | 9 | 18 | 17 | 3-6 |
   | N6 | 0 | 20 | 10 | 8 | 10 | 26 | 26 | 4-8 |
   | N7 | 0 | 15 | 8 | 7 | 10 | 30 | 30 | 6-10 |
+  | N8 | = N7 | | | | | | | |
 - **Si el usuario cambia el botín**, edítalo en la fila del nivel (comprueba que los pesos suman 100), sube la versión y muestra la tabla de botín junto a la de niveles. Si pide un botín propio para un enemigo concreto, pregúntale cómo quiere que conviva con el del nivel antes de tocar el código.
 - El botín se guarda en este dispositivo mientras el enemigo está derrotado y se descarta al subir la vida o reiniciar.
 
@@ -61,7 +62,7 @@ La habilidad *Manos Ligeras* del Pícaro (`public/personajes/clases/picaro/picar
 ## 2. Diseño del enemigo
 Lee `public/enemigos/enemigos.json` (enemigos ya hechos: **no repitas nombres de habilidad ni de ataque**) y las habilidades de las clases (`python3 .claude/skills/crear-personaje/scripts/inventario_clases.py`) para no copiar mecánicas.
 - **Ataques (siempre 2)**: `{"golpe":"basico"}` (d20 `3-13`) y `{"golpe":"fuerte"}` (d20 `14+`). Su número sale del nivel; tú solo pones `nombre` y `subtitulo` (qué es: «Ataque básico», «Ataque que causa sangrado»…). El fuerte suele llevar la habilidad.
-- **Habilidades por nivel**: N1-N5 una; N6 dos; N7 tres + reacción. Catálogo (aparece desde):
+- **Habilidades por nivel**: N1-N5 una; N6 dos; N7 tres + reacción; N8 cuatro. Catálogo (aparece desde):
   | Habilidad | Desde | Notas |
   |---|---|---|
   | Veneno | N1 | daño al inicio del turno de la víctima, 2 rondas, ignora armadura |

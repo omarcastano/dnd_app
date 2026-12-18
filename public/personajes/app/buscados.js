@@ -3,8 +3,8 @@
 // (taberna-pnj.js), así que lo ven el máster y los jugadores.
 import { esc } from './util.js';
 import { MEDALLON } from './cartas.js';
-import { montarFicha, botinHtml, JUGADORES, CLAVE_JUGADORES, ROMANOS } from './combate.js?v=9';
-import { olvidarPelea } from './robo-pnj.js?v=6';
+import { montarFicha, botinHtml, JUGADORES, CLAVE_JUGADORES, ROMANOS } from './combate.js?v=10';
+import { olvidarPelea } from './robo-pnj.js?v=7';
 import { cartaEnemigo, subtituloEnemigo, RAIZ_ENEMIGOS } from '../../enemigos/carta.js';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 
@@ -120,7 +120,7 @@ export function buscadosJugadoresHtml(t, url) {
     <p class="buscado-grito">Se busca</p>
     <div class="buscado-marco">${x.imagen ? `<img src="${url(x.imagen)}" alt="${esc(x.nombre)}">` : '<div class="buscado-incognita">?</div>'}</div>
     <h4>${esc(x.nombre)}</h4>
-    <p class="buscado-peligro" title="Peligro ${x.dificultad} de 4">${'☠'.repeat(x.dificultad)}<i>${'☠'.repeat(4 - x.dificultad)}</i></p>
+    <p class="buscado-peligro" title="Peligro ${x.dificultad} de 5">${'☠'.repeat(x.dificultad)}<i>${'☠'.repeat(5 - x.dificultad)}</i></p>
     <p class="buscado-texto">${esc(x.texto ?? '')}</p>
     <div class="buscado-recompensa"><small>Recompensa</small><b>${x.recompensa}</b><small>monedas</small></div>
     <span class="buscado-lacre" aria-label="Nivel ${x.nivel}">${x.nivel}</span>

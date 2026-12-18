@@ -6,14 +6,14 @@ import { esc } from './util.js';
 import { atenderNarracion } from './narracion.js?v=2';
 import { groups as TIENDA } from '../../tienda/js/datos/tienda.js';
 
-export const ROMANOS = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
+export const ROMANOS = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
 export const ESQUINAS = '<i class="esquina a"></i><i class="esquina b"></i><i class="esquina c"></i><i class="esquina d"></i>';
 export const JUGADORES = [4, 5, 6];
 const CORAZON = '<svg viewBox="0 0 32 29" class="vida-corazon" aria-hidden="true"><path d="M16 28C6 20 1 15 1 9a7.5 7.5 0 0 1 15-2 7.5 7.5 0 0 1 15 2c0 6-5 11-15 19z"/></svg>';
 
 // Rango del d20 de cada tipo de golpe (los mismos para todas las fichas)
 export const D20 = { basico: '3-13', fuerte: '14+' };
-// Un nivel puede adelantar el golpe fuerte con `d20: { fuerte: N }` en `niveles` (niveles 6 y 7: 12+)
+// Un nivel puede adelantar el golpe fuerte con `d20: { fuerte: N }` en `niveles` (niveles 6, 7 y 8: 12+)
 export const rangoD20 = (n, golpe) => {
   const f = n?.d20?.fuerte;
   if (!f) return D20[golpe];

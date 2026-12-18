@@ -39,8 +39,8 @@
     {
       "id": "hidra",
       "enemigo": "hidra-de-cinco-cabezas",
-      "nivel": 7,
-      "recompensa": 24,
+      "nivel": 8,
+      "recompensa": 48,
       "mapa": "cueva",
       "lugar": "Cueva del lago",
       "cartel": "Cinco cabezas en el lago de la cueva. Por cada una que cortan, vuelve otra.",

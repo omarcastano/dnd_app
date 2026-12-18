@@ -296,6 +296,7 @@
   .libro-pagina .libro-paso h5, .libro-pagina .paso-meta, .libro-pagina .paso-dato, .libro-pagina .lectura p, .libro-pagina .capitulo-seccion > h4 { text-align: left; }
   .nivel-6 { color: #6e1f1f; background: rgba(160, 50, 50, 0.25); }
   .nivel-7 { color: #fff; background: #5a0f0f; border-color: #5a0f0f; }
+  .nivel-8 { color: #fff; background: #2b0a2e; border-color: #2b0a2e; }
   .etiqueta-jefe { background: #b8860b; }
   .libro-lugarteniente { background: rgba(120, 80, 10, .12); border-color: rgba(120, 80, 10, .35); }
   .libro-lugarteniente i { color: #8a6a10; }
@@ -719,6 +720,7 @@
   .aventura-lado .puntos-leyenda { color: #f3e6c4; }
   .puntos-leyenda .nivel { background-color: #f3e6c4; }
   .puntos-leyenda .nivel-7 { background-color: #5a0f0f; }
+  .puntos-leyenda .nivel-8 { background-color: #2b0a2e; }
   .mapas-enemigo { font: inherit; color: inherit; background: none; border: 0; padding: 2px 0; cursor: pointer; text-align: left; }
   .mapas-enemigo-nombre { text-decoration: underline dotted; text-underline-offset: 3px; }
   .mapas-enemigo:hover .mapas-enemigo-nombre { text-decoration-style: solid; }

@@ -1,7 +1,7 @@
 // Página de los jugadores: la historia que lleva el máster, la Taberna y la pestaña Héroes de siempre (cartas, efectos y
 // zoom incluidos), conectada a la sala para que cada uno reclame su héroe y maneje su vida. Sin notas del máster.
 import { forjaHtml } from '../personajes/app/forja.js';
-import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=5';
+import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=6';
 import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
 import { initAmbiente } from '../tienda/js/nucleo/ambiente.js';
 import { initNavegacion } from '../tienda/js/nucleo/navegacion.js?v=6';
@@ -17,7 +17,7 @@ import { initCipher } from '../tienda/js/puzzles/cifrado.js?v=6';
 import { initHitori } from '../tienda/js/puzzles/hitori.js?v=3';
 import { initPolvora } from '../tienda/js/puzzles/polvora.js?v=2';
 import { botonEnigma, crearEnigmas } from './enigmas.js?v=1';
-import { ICONOS_BOTIN } from '../personajes/app/combate.js?v=9';
+import { ICONOS_BOTIN } from '../personajes/app/combate.js?v=10';
 
 const SITIO = new URL('../', import.meta.url);
 const GRUPO = new URLSearchParams(location.search).get('g') ?? undefined; // cada grupo tiene su enlace

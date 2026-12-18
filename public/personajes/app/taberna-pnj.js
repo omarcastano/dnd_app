@@ -5,8 +5,8 @@
 import { esc } from './util.js';
 import { atenderNarracion } from './narracion.js?v=2';
 import { forjaHtml, HERRERA } from './forja.js';
-import { cargarBuscados, buscadosHtml, atenderBuscados, montarCaza, vistaBuscados } from './buscados.js?v=5';
-import { fichaPnj, atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=6';
+import { cargarBuscados, buscadosHtml, atenderBuscados, montarCaza, vistaBuscados } from './buscados.js?v=6';
+import { fichaPnj, atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=7';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 import { hayMaster, grupoActivo, suscribirSala, publicarEnTaberna, visitaEnVivo, PRINCIPAL } from '../../tienda/js/nucleo/sala-master.js?v=6';
 
