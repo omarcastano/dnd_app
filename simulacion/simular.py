@@ -52,7 +52,7 @@ ARMAS = {"Espada corta": (7, 4, 1, 1), "Espada larga": (1, 5, 2, 1), "Alabarda":
          "Espada doble": (1, 7, 3, 2), "Puñal": (1, 3, 1, 1), "Daga": (4, 4, 1, 1), "Arco": (2, 6, 2, 2),
          "Hacha corta": (2, 4, 1, 1), "Maza": (1, 5, 2, 1),
          "Bastón": (3, 4, 1, 1), "Libro de conjuros": (3, 4, 1, 1)}
-ARMADURAS = {"Escudo grande": (3, 5, 6), "Escudo pequeño": (3, 3, 2), "Pechera": (5, 7, 5), "Casco": (6, 6, 3)}
+ARMADURAS = {"Escudo grande": (3, 5, 4), "Escudo pequeño": (3, 3, 2), "Pechera": (5, 7, 5), "Casco": (6, 6, 3)}
 ESCUDOS = ("Escudo grande", "Escudo pequeño")
 PRECIO_DADO = {"ataque": 4, "sanacion": 3, "destreza": 4}   # d4 por tipo (los d6 de la tienda no se simulan)
 PUEDE_ESCUDO = {"guerrero-orco", "paladin", "berserker"}
