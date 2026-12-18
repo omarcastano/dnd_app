@@ -27,16 +27,16 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 ## Personajes
 
 - **Tormund** (víctima): Viejo pescador de la costa norte; de joven cuidó este faro. El Hechicero Demoníaco se lo llevó de la cala por un portal y lo tiene encadenado a la gran rueda de la llama para que la haga girar. *Cómo interpretarlo:* Voz ronca y tiritona; agarra a los héroes del brazo y habla atropellado. En cuanto entra en calor le vuelve el humor de viejo marino. *Qué sabe:* El de la máscara de calavera es un Hechicero Demoníaco, amo de la Hermandad del Hueso: encadenó a la dragona Velgrima con hielo azul y usa la luz del faro para traerla cada noche a la costa y robarle el aliento, que guarda en su báculo. En el valle de las estribaciones hay un cristal del mismo hielo que esa cadena: por él el Hechicero manda sus órdenes a la Hermandad, escritas en runas numeradas (donde un número se repite en una hilera, una runa miente). Al este del valle carga su nave de hueso, que no es otra cosa que la propia dragona con una cubierta de tablas encima.
-- **El gato** (enemigo): Gato Hachero, cargador de la Hermandad del Hueso en el barco partido: descargaba el aceite que traía el trovador y lo subía por el mástil hasta el acantilado. *Cómo interpretarlo:* Maúlla y ronronea, charlatán y fanfarrón; toma el farol rojo de la barca por el del trovador y suelta la lengua con quien crea de los suyos. *Qué sabe:* Cómo funciona el faro: los dos hermanos de la cocina suben el aceite a la torre, la de la guadaña obliga al viejo pescador a alimentar la llama, y una bestia guarda la escalera.
-- **La calavera** (enemigo): Calavera Ardiente que hace de farol del muelle de la Hermandad: su fuego de muerto es de los pocos que la niebla helada no apaga, y guiaba al trovador hasta el barco partido. *Cómo interpretarlo:* No habla: chilla y chisporrotea. *Qué sabe:* Nada que cuente.
-- **El engendro** (enemigo): Engendro del Abismo, perro guardián de la Parca al pie de la escalera de madera. *Cómo interpretarlo:* No habla: silba al respirar y olfatea. Deja pasar a quien huela a hueso (los amuletos de la Hermandad). *Qué sabe:* Nada que cuente.
-- **Grom** (enemigo): Coloso Calvo, hermano de la Hermandad del Hueso: sube el aceite a la torre y guarda la puerta de la cocina. *Cómo interpretarlo:* Grave, lento y glotón; desconfiado, pero se fía de quien dice la contraseña. *Qué sabe:* La contraseña de la cocina («El hueso no duerme») y que la de la guadaña quiere aceite porque la llama flojea.
-- **El hermano de la armadura negra** (enemigo): Humano Corrompido, el que manda en la casa del faro. Lleva la llave de los grilletes de Tormund; bajo el yelmo tiene la cara gris de venas azules. *Cómo interpretarlo:* Habla poco, con la voz hueca dentro del yelmo. *Qué sabe:* Que el señor de la calavera quiere vivo al viejo mientras la llama arda.
+- **El enano** (enemigo): Enano Corrompido, cargador de la Hermandad del Hueso en el barco partido: descargaba el aceite que traía el trovador y lo subía por el mástil hasta el acantilado. *Cómo interpretarlo:* Gruñón y charlatán; toma el farol rojo de la barca por el del trovador y suelta la lengua con quien crea de los suyos. *Qué sabe:* Cómo funciona el faro: los dos hermanos de la cocina suben el aceite a la torre, la de la guadaña obliga al viejo pescador a alimentar la llama, y una bestia guarda la escalera.
+- **El guerrero** (enemigo): Humano Corrompido de armadura negra y hacha de doble filo, vigía del muelle de la Hermandad: custodia los toneles y espera al trovador junto al enano. *Cómo interpretarlo:* No habla: gira el hacha y resopla bajo el yelmo. *Qué sabe:* Nada que cuente.
+- **Las lamias** (enemigo): Dos Lamias Doradas, guardianas de la Parca al pie de la escalera de madera. *Cómo interpretarlo:* No hablan: sisean y huelen el aire con la lengua. Dejan pasar a quien huela a hueso (los amuletos de la Hermandad). *Qué sabe:* Nada que cuente.
+- **Grom** (enemigo): Paquidermo Acorazado, hermano de la Hermandad del Hueso: sube el aceite a la torre y guarda la puerta de la cocina. *Cómo interpretarlo:* Grave, lento y glotón; desconfiado, pero se fía de quien dice la contraseña. *Qué sabe:* La contraseña de la cocina («El hueso no duerme») y que la de la guadaña quiere aceite porque la llama flojea.
+- **El hermano ilítido** (enemigo): Devorador de Mentes, el que manda en la casa del faro. Lleva la llave de los grilletes de Tormund; tiene la piel violeta y la cabeza de pulpo. *Cómo interpretarlo:* Habla poco, con una voz que suena dentro de la cabeza. *Qué sabe:* Que el señor de la calavera quiere vivo al viejo mientras la llama arda.
 - **La Parca** (enemigo): Guardiana de la llama azul que el Hechicero dejó en el faro. *Cómo interpretarlo:* Voz seca y hueca, lenta y solemne; no se aparta de la llama si no la obligan. *Qué sabe:* Que su señor necesita la luz para traer a la dragona hasta la costa.
 - **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No se le ve: al apagarse la llama solo se oye su carcajada seca y hueca. *Qué sabe:* Desde que se apaga el faro, sabe quiénes son los héroes.
 - **Velgrima** (víctima): Vieja dragona de hueso y alas grises de los glaciares, encadenada con hielo azul a la voluntad del Hechicero. La Hermandad quiere montarle una cubierta sobre el lomo y usarla como nave. *Cómo interpretarlo:* Solo se oye su rugido lejano cuando se apaga la llama (y se la ve a lo lejos desde lo alto del faro). *Qué sabe:* El grabado de la rueda muestra a una figura con máscara de calavera que la sujeta con una cadena al cuello.
 - **Barbanegra** (PNJ): Corsario dueño del barco partido. La Hermandad lo echó a la roca grande del norte para cargar el aceite en su barco; no se mueve de allí sin su venganza. *Cómo interpretarlo:* Vozarrón, teatral, orgulloso de su lengua. Respeta a quien le contesta con gracia. *Qué sabe:* Hace unas noches vio un círculo negro en lo alto del faro, y desde entonces oye toser a un viejo.
-- **Rufo** (PNJ): Zorro contrabandista que subió a vender queso a la casa y, aprovechando el jaleo, huye con tres bolsas del hermano de la armadura negra. *Cómo interpretarlo:* Susurra deprisa, mira por encima del hombro y regatea hasta corriendo. *Qué sabe:* El de la armadura negra marca sus bolsas con carteles y pone trampas en las falsas.
+- **Rufo** (PNJ): Zorro contrabandista que subió a vender queso a la casa y, aprovechando el jaleo, huye con tres bolsas del hermano ilítido. *Cómo interpretarlo:* Susurra deprisa, mira por encima del hombro y regatea hasta corriendo. *Qué sabe:* El ilítido marca sus bolsas con carteles y pone trampas en las falsas.
 - **Ramiro** (PNJ): Cocinero del barco partido, traído a guisar para los hermanos. Al empezar la pelea se metió en un saco de harina y no se fía de nadie. *Cómo interpretarlo:* Muy deprisa, con el cucharón en alto. Adora los trabalenguas. *Qué sabe:* Grom escondía sus ahorros en el saco de la harina.
 
 ## Diagrama
@@ -48,7 +48,7 @@ flowchart TD
   llegada["El cabo del faro"]
   roca["La punta de la roca"]
   proa_engano["¡Llegas tarde, músico!"]
-  gato_charla["Lengua de gato"]
+  gato_charla["Lengua suelta"]
   pecio_asalto["Al abordaje"]
   popa["La popa del timón"]
   bodega["La bodega del aceite"]
@@ -73,7 +73,7 @@ flowchart TD
   cocina_amuleto["Sangre en el cordón"]
   cocina_emboscada["Bajo la lona"]
   cruzar_plataforma["El reclamo"]
-  cocina_combate(["⚔ Maza y hacha"])
+  cocina_combate(["⚔ Maza y tentáculos"])
   hogar["Guiso de los hermanos"]
   almacen["El cuarto de los trastos"]
   buscar_barriles["Los barriles"]
@@ -157,7 +157,7 @@ flowchart TD
   plataforma -->|"Abrimos de golpe la puerta de la cocina,"| cocina_irrumpir
   plataforma -->|"Damos tres golpes en la puerta de la coc [si contrasena]"| cocina_contrasena
   plataforma -->|"Llamamos a la puerta y nos hacemos pasar [salvo contrasena]"| cocina_amuleto
-  plataforma -->|"Como sabemos que el calvo saldrá a por a [si sabe-casa]"| cocina_emboscada
+  plataforma -->|"Como sabemos que Grom saldrá a por aceit [si sabe-casa]"| cocina_emboscada
   plataforma -->|"Volvemos a los peldaños de tablas y los "| cruzar_plataforma
   cocina_irrumpir -.-> cocina_combate
   cocina_contrasena -.-> cocina_combate
@@ -264,7 +264,7 @@ flowchart TD
 | Opción | Va a | Condición | Nota para el máster |
 |---|---|---|---|
 | Nos acercamos de puntillas y atacamos a la bestia mientras duerme | `engendro-sorpresa` | siempre | Los héroes atacan primero. |
-| Subimos en fila por los peldaños podridos, con el más fuerte al final: si despierta, tendrá que pasar por él | `escalera-cruje` | siempre | El engendro despierta y ataca primero, pero en la escalera solo alcanza al último de la fila. |
+| Subimos en fila por los peldaños podridos, con el más fuerte al final: si despierta, tendrá que pasar por él | `escalera-cruje` | siempre | La lamia despierta y ataca primero, pero en la escalera solo alcanza al último de la fila. |
 | Como olfatea nuestro amuleto, uno se adelanta y se lo enseña para ver si nos deja pasar | `amuleto-engendro` | siempre | Deja pasar al que lleva el amuleto, pero no a los demás: el grupo empieza separado. |
 | *(las de `atras`)* | — | siempre |  |
 
@@ -327,13 +327,13 @@ Llegan desde: — (inicio)
 **Narración** (leer en voz alta):
 > Al alba remáis en la barca de Tormund, con el farol de proa ardiendo rojo entre la niebla helada. El amuleto de hueso del sátiro late en la bolsa. Por fin la niebla se abre: a la izquierda, un acantilado de roca gris y, arriba, la torre del faro, con una llama azul. A la derecha, un barco grande partido en dos. En su mitad más cercana, la proa, flota una luz anaranjada y una silueta otea la niebla; la otra mitad, la del timón, queda arriba, al fondo a la derecha. Esta barca y su farol rojo son los que usaba el trovador: quien espera allí bien puede tomaros por él. A vuestra izquierda asoma una roca grande y pelada, desde la que mirar sin que os vean. Entre ella y el barco, el agua está sembrada de tablas y rocas: la barca no llega a la pared.
 
-**Para el máster:** La barca no puede acercarse al acantilado: el único camino al faro es el puente de palos del barco partido. La silueta es el Gato Hachero, que espera al trovador para descargar el aceite; la luz es una Calavera Ardiente. Si en el capítulo I echaron el aceite al mar, la llama azul late débil y el gato está impaciente.
+**Para el máster:** La barca no puede acercarse al acantilado: el único camino al faro es el puente de palos del barco partido. Las siluetas son un Enano Corrompido y un Humano Corrompido, que esperan al trovador para descargar el aceite; la luz es el farol de hierro del muelle. Si en el capítulo I echaron el aceite al mar, la llama azul late débil y el enano está impaciente.
 
 **Pregunta:** ¿Hacia dónde remáis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Remamos con el farol rojo a la vista hacia la luz naranja de la proa, la mitad de abajo del barco, como hacía el trovador | Remar con el farol rojo a la vista hacia la luz naranja de la proa, la mitad de abajo del barco, como hacía el trovador. | `proa-engano` | siempre | El gato los toma por el trovador hasta que los ve de cerca. |
+| 1 | Remamos con el farol rojo a la vista hacia la luz naranja de la proa, la mitad de abajo del barco, como hacía el trovador | Remar con el farol rojo a la vista hacia la luz naranja de la proa, la mitad de abajo del barco, como hacía el trovador. | `proa-engano` | siempre | El enano los toma por el trovador hasta que los ve de cerca. |
 | 2 | Tapamos el farol para que no nos vean y rodeamos el barco hasta la popa, la mitad de arriba, la del timón | Tapar el farol para que no os vean y rodear el barco hasta la popa, la mitad de arriba, la del timón. | `popa` | siempre | Llegan sin ser vistos. En la popa está la bodega. |
 | 3 | Tapamos el farol y amarramos en la roca pelada de la izquierda, junto a nuestra barca, para estudiar el cabo sin que nos vean | Tapar el farol y amarrar en la roca pelada de la izquierda, junto a vuestra barca, para estudiar el cabo sin que os vean. | `roca` | siempre | En la punta de la roca hay un cofre oculto. |
 
@@ -352,7 +352,7 @@ Llegan desde: `bodega-tras`, `bodega`, `cofre-norte`, `cornisa`, `fardo`, `llega
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Destapamos el farol y remamos hacia la luz naranja de la proa, la mitad de abajo del barco, como hacía el trovador | Destapar el farol y remar hacia la luz naranja de la proa, la mitad de abajo del barco, como hacía el trovador. | `proa-engano` | salvo `muelle` | El gato los toma por el trovador hasta que los ve de cerca. |
+| 1 | Destapamos el farol y remamos hacia la luz naranja de la proa, la mitad de abajo del barco, como hacía el trovador | Destapar el farol y remar hacia la luz naranja de la proa, la mitad de abajo del barco, como hacía el trovador. | `proa-engano` | salvo `muelle` | El enano los toma por el trovador hasta que los ve de cerca. |
 | 2 | Tapamos el farol para que no nos vean y rodeamos el barco hasta la popa, la mitad de arriba, la del timón | Tapar el farol para que no os vean y rodear el barco hasta la popa, la mitad de arriba, la del timón. | `popa` | salvo `muelle` | Llegan sin ser vistos. En la popa está la bodega. |
 | 3 ᶜ | Vamos a la proa, la mitad de abajo del barco, y avanzamos hacia el cabo por su mástil caído, que sale sobre el agua | Ir a la proa, la mitad de abajo del barco, y avanzar hacia el cabo por su mástil caído, que sale sobre el agua. | `mastil` | si `muelle` | El único camino al faro. |
 | 4 ᶜ | Vamos en la barca a la popa, la mitad del timón, y bajamos por su escotilla a registrar la bodega | Ir en la barca a la popa, la mitad del timón, y bajar por su escotilla a registrar la bodega. | `bodega-tras` | si `muelle`; salvo `bodega` | Cofre oculto y la contraseña de la cocina del faro. |
@@ -367,27 +367,27 @@ Llegan desde: `bodega-tras`, `bodega`, `cofre-norte`, `cornisa`, `fardo`, `llega
 Llegan desde: `llegada`, `roca`
 
 **Narración** (leer en voz alta):
-> Remáis despacio hacia la luz. Al acercaros la distinguís bien: una calavera envuelta en llamas que flota sobre la proa como un farol, con un fuego que la niebla no consigue apagar. En la cubierta inclinada os espera un gato enorme, de pie como un hombre, con un hacha en cada mano y una armadura de cuero. Solo ve vuestro farol rojo entre la bruma. «¡Llegas tarde, músico!», maúlla. «Los hermanos llevan toda la noche esperando el aceite, y la de la guadaña está de un humor de perros.» Todavía no os ha visto la cara.
+> Remáis despacio hacia la luz. Al acercaros la distinguís bien: un farol de hierro colgado de la proa, con una llama roja que la niebla no consigue apagar. En la cubierta inclinada os espera un enano de barba gris, con armadura pesada y una maza al hombro, y a su lado un guerrero de armadura negra que hace girar un hacha de doble filo. El enano solo ve vuestro farol rojo entre la bruma. «¡Llegas tarde, músico!», gruñe. «Los hermanos llevan toda la noche esperando el aceite, y la de la guadaña está de un humor de perros.» Todavía no os ha visto la cara.
 
-**Para el máster:** El Gato Hachero cree que llega el trovador. Ni él ni la calavera los han reconocido todavía.
+**Para el máster:** El Enano Corrompido cree que llega el trovador. Ni él ni el guerrero los han reconocido todavía.
 
-**Pregunta:** El gato os toma por el trovador. ¿Qué hacéis?
+**Pregunta:** El enano os toma por el trovador. ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Nos hacemos pasar por el trovador para sacarle información al gato | Haceros pasar por el trovador para sacarle información al gato. | `gato-charla` | siempre | Les cuenta cómo funciona el faro hasta que la calavera les ilumina la cara. |
-| 2 | Saltamos de la barca a la cubierta y atacamos antes de que el gato nos vea la cara | Saltar de la barca a la cubierta y atacar antes de que el gato os vea la cara. | `pecio-asalto` | siempre | Los héroes atacan primero. |
+| 1 | Nos hacemos pasar por el trovador para sacarle información al enano | Haceros pasar por el trovador para sacarle información al enano. | `gato-charla` | siempre | Les cuenta cómo funciona el faro hasta que el farol les ilumina la cara. |
+| 2 | Saltamos de la barca a la cubierta y atacamos antes de que el enano nos vea la cara | Saltar de la barca a la cubierta y atacar antes de que el enano os vea la cara. | `pecio-asalto` | siempre | Los héroes atacan primero. |
 
-### `gato-charla` — Lengua de gato
+### `gato-charla` — Lengua suelta
 
 *Escena* · Lugar: Proa del barco partido · Posición: x 93 %, y 81 % · Pone marcas: `sabe-casa`
 
 Llegan desde: `proa-engano`
 
 **Narración** (leer en voz alta):
-> Uno de vosotros imita la cantinela burlona del sátiro. El gato suelta la lengua mientras amarráis y subís a la cubierta: el aceite sube por las cuerdas del mástil hasta los hermanos de la casa, el calvo grandullón y el de la armadura negra, que lo llevan a la torre; el calvo, en cuanto acaba de comer, sale a por los toneles. Allí arriba, la de la guadaña obliga al viejo pescador a dar de comer a la llama azul, porque solo él sabe hacer girar la rueda de la llama. Y a la bestia de la escalera, dice, mejor no darle la espalda. Entonces la calavera baja a miraros de cerca y su fuego os ilumina la cara. Chilla. El gato deja de reír y alza las hachas.
+> Uno de vosotros imita la cantinela burlona del sátiro. El enano suelta la lengua mientras amarráis y subís a la cubierta: el aceite sube por las cuerdas del mástil hasta los hermanos de la casa, el de la trompa y el de los tentáculos, que lo llevan a la torre; el de la trompa, en cuanto acaba de comer, sale a por los toneles. Allí arriba, la de la guadaña obliga al viejo pescador a dar de comer a la llama azul, porque solo él sabe hacer girar la rueda de la llama. Y a las bestias de la escalera, dice, mejor no darles la espalda. Entonces el guerrero de la armadura negra se acerca a miraros de cerca y el farol os ilumina la cara. Gruñe. El enano deja de reír y alza la maza.
 
-**Para el máster:** Ya saben que Tormund está vivo, en la torre, con la Parca; que en la casa hay dos hermanos (el Coloso Calvo y el Humano Corrompido) y que un engendro guarda la escalera. El combate empieza sin ventaja: los héroes ya están en la cubierta.
+**Para el máster:** Ya saben que Tormund está vivo, en la torre, con la Parca; que en la casa hay dos hermanos (el Paquidermo Acorazado y el Devorador de Mentes) y que dos lamias guardan la escalera. El combate empieza sin ventaja: los héroes ya están en la cubierta.
 
 **Sigue sin elegir →** `pecio-combate`
 
@@ -398,7 +398,7 @@ Llegan desde: `proa-engano`
 Llegan desde: `proa-engano`
 
 **Narración** (leer en voz alta):
-> No le dais tiempo a mirar dos veces. La barca toca el casco y saltáis a la cubierta inclinada con las armas en la mano, agarrándoos a la borda para no resbalar hacia el agua. El gato abre mucho los ojos amarillos: «¡Tú no eres el músico!». Sobre vuestras cabezas, la calavera suelta un chillido y su fuego se aviva como una antorcha. Ya estáis encima de ellos.
+> No le dais tiempo a mirar dos veces. La barca toca el casco y saltáis a la cubierta inclinada con las armas en la mano, agarrándoos a la borda para no resbalar hacia el agua. El enano abre mucho los ojos: «¡Tú no eres el músico!». A su lado, el guerrero de la armadura negra levanta el hacha de doble filo con un gruñido. Ya estáis encima de ellos.
 
 **Para el máster:** Los héroes atacan primero.
 
@@ -411,15 +411,15 @@ Llegan desde: `proa-engano`
 Llegan desde: `llegada`, `roca`
 
 **Narración** (leer en voz alta):
-> Tapáis el farol rojo con una manta, remáis en la penumbra hasta la mitad de arriba del barco y trepáis por el casco hasta la cubierta del timón. La madera cruje de escarcha, y una escotilla abierta deja ver una escalera que baja a la bodega. De aquí sale un palo fino hacia el cabo, pero cruzarlo a la vista de la proa sería una locura. Entre las dos mitades flotan tablas sueltas sobre el agua azul. En la proa, un gato enorme con un hacha en cada mano os da la espalda, y sobre él flota una calavera en llamas. Esperan a alguien, y no sois vosotros.
+> Tapáis el farol rojo con una manta, remáis en la penumbra hasta la mitad de arriba del barco y trepáis por el casco hasta la cubierta del timón. La madera cruje de escarcha, y una escotilla abierta deja ver una escalera que baja a la bodega. De aquí sale un palo fino hacia el cabo, pero cruzarlo a la vista de la proa sería una locura. Entre las dos mitades flotan tablas sueltas sobre el agua azul. En la proa, un enano de barba gris con una maza al hombro os da la espalda, y a su lado un guerrero de armadura negra con un hacha de doble filo. Esperan a alguien, y no sois vosotros.
 
-**Para el máster:** No los han visto. El gato espera al trovador mirando al sur. Mientras la calavera siga volando, nadie puede cruzar por los palos sin que lo abrase: hay que quitarse de encima a los dos.
+**Para el máster:** No los han visto. El enano espera al trovador mirando al sur. Mientras el guerrero vigile el mástil, nadie puede cruzar por los palos sin que lo vea: hay que quitarse de encima a los dos.
 
 **Pregunta:** No os han visto. ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Saltamos por las tablas que flotan hasta la proa para atacar por la espalda al gato y a la calavera | Saltar por las tablas que flotan hasta la proa para atacar por la espalda al gato y a la calavera. | `pecio-espalda` | siempre | Los héroes atacan primero (sorpresa), pero las tablas flotan: quien saque 8 o menos en d20 cae al agua. |
+| 1 | Saltamos por las tablas que flotan hasta la proa para atacar por la espalda al enano y al guerrero | Saltar por las tablas que flotan hasta la proa para atacar por la espalda al enano y al guerrero. | `pecio-espalda` | siempre | Los héroes atacan primero (sorpresa), pero las tablas flotan: quien saque 8 o menos en d20 cae al agua. |
 | 2 | Bajamos sin ruido por la escotilla que hay junto al timón, a ver qué guardan en la bodega | Bajar sin ruido por la escotilla que hay junto al timón, a ver qué guardan en la bodega. | `bodega` | salvo `bodega` | Cofre oculto y la contraseña de la cocina del faro. |
 | 3 | Volvemos a la barca y remamos hacia el sur hasta la roca pelada, junto a donde entramos, a registrarla | Volver a la barca y remar hacia el sur hasta la roca pelada, junto a donde entrasteis, a registrarla. | `roca` | salvo `roca` | En la punta de la roca hay un cofre oculto. |
 
@@ -430,15 +430,15 @@ Llegan desde: `llegada`, `roca`
 Llegan desde: `popa`
 
 **Narración** (leer en voz alta):
-> Bajáis la escalera de la escotilla pisando solo los bordes. La bodega huele a salitre y está llena de toneles con un hueso pintado, el mismo aceite del almacén de Tormund. En una viga hay una nota de letra torpe: «Al subir la carga a la casa del faro, tres golpes en la puerta de la cocina y decid: el hueso no duerme. Si no, Grom, el calvo, abre a mazazos». Tras el último tonel, bajo una lona tiesa de sal, hay un cofre pequeño atrapado bajo un barril que se tambalea. A lo lejos maúlla el gato, impaciente.
+> Bajáis la escalera de la escotilla pisando solo los bordes. La bodega huele a salitre y está llena de toneles con un hueso pintado, el mismo aceite del almacén de Tormund. En una viga hay una nota de letra torpe: «Al subir la carga a la casa del faro, tres golpes en la puerta de la cocina y decid: el hueso no duerme. Si no, Grom, el de la trompa, abre a mazazos». Tras el último tonel, bajo una lona tiesa de sal, hay un cofre pequeño atrapado bajo un barril que se tambalea. A lo lejos gruñe el enano, impaciente.
 
-**Para el máster:** Cofre oculto (nivel 3): abridlo ahora en la pestaña Cofres («Gris grande»). Quien aparta el barril tira d20: con 9 o menos, le cae en la pierna y pierde 2 de vida (el cofre se salva). Además, tienen la contraseña de la cocina del faro: «El hueso no duerme» (Grom es el Coloso Calvo).
+**Para el máster:** Cofre oculto (nivel 3): abridlo ahora en la pestaña Cofres («Gris grande»). Quien aparta el barril tira d20: con 9 o menos, le cae en la pierna y pierde 2 de vida (el cofre se salva). Además, tienen la contraseña de la cocina del faro: «El hueso no duerme» (Grom es el Paquidermo Acorazado).
 
-**Pregunta:** Tenéis la contraseña y el gato no sabe que estáis aquí. ¿Qué hacéis?
+**Pregunta:** Tenéis la contraseña y el enano no sabe que estáis aquí. ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Subimos a cubierta y saltamos por las tablas que flotan hasta la proa, para atacar por la espalda al gato y a la calavera | Subir a cubierta y saltar por las tablas que flotan hasta la proa, para atacar por la espalda al gato y a la calavera. | `pecio-espalda` | siempre | Los héroes atacan primero (sorpresa), pero las tablas flotan: quien saque 8 o menos en d20 cae al agua. |
+| 1 | Subimos a cubierta y saltamos por las tablas que flotan hasta la proa, para atacar por la espalda al enano y al guerrero | Subir a cubierta y saltar por las tablas que flotan hasta la proa, para atacar por la espalda al enano y al guerrero. | `pecio-espalda` | siempre | Los héroes atacan primero (sorpresa), pero las tablas flotan: quien saque 8 o menos en d20 cae al agua. |
 | 2 | Subimos, volvemos a la barca y remamos hacia el sur hasta la roca pelada, junto a donde entramos, a registrarla | Subir, volver a la barca y remar hacia el sur hasta la roca pelada, junto a donde entrasteis, a registrarla. | `roca` | salvo `roca` | En la punta de la roca hay un cofre oculto. |
 
 ### `pecio-espalda` — Por la espalda
@@ -448,7 +448,7 @@ Llegan desde: `popa`
 Llegan desde: `bodega`, `popa`
 
 **Narración** (leer en voz alta):
-> Bajáis de la popa y cruzáis el hueco entre las dos mitades del barco saltando de tabla en tabla. Las tablas se hunden bajo vuestro peso y el agua helada os llega a los tobillos. El gato sigue mirando al sur, moviendo la cola, impaciente. Alcanzáis la proa y trepáis por la madera rota a su espalda. Ya casi podéis tocarlo cuando la calavera se gira en el aire, os ve y suelta un chillido. Demasiado tarde para ellos.
+> Bajáis de la popa y cruzáis el hueco entre las dos mitades del barco saltando de tabla en tabla. Las tablas se hunden bajo vuestro peso y el agua helada os llega a los tobillos. El enano sigue mirando al sur, golpeando impaciente el escudo con la maza. Alcanzáis la proa y trepáis por la madera rota a su espalda. Ya casi podéis tocarlo cuando el guerrero se gira, os ve y suelta un grito. Demasiado tarde para ellos.
 
 **Para el máster:** Los héroes atacan primero. Cada héroe tira d20 al cruzar las tablas; con 8 o menos cae al agua, pierde 1 de vida y empieza el combate tumbado.
 
@@ -461,12 +461,12 @@ Llegan desde: `bodega`, `popa`
 Llegan desde: `gato-charla` (sigue), `pecio-asalto` (sigue), `pecio-espalda` (sigue)
 
 **Narración** (leer en voz alta):
-> La calavera gira sobre la cubierta escupiendo chispas y el gato hace molinetes con sus dos hachas, ronroneando como quien se divierte. La madera está inclinada hacia el agua y resbala de escarcha. Este es el muelle de la Hermandad: aquí llegaba el aceite cada noche, y no van a dejar que unos extraños lo pisen.
+> El guerrero de la armadura negra hace girar su hacha de doble filo y el enano golpea la maza contra su escudo redondo, riendo como quien se divierte. La madera está inclinada hacia el agua y resbala de escarcha. Este es el muelle de la Hermandad: aquí llegaba el aceite cada noche, y no van a dejar que unos extraños lo pisen.
 
-**Combate:** Calavera Ardiente + Gato Hachero. La calavera vuela alrededor del mástil; el gato intenta tirar al agua al héroe más cercano a la borda: quien reciba un golpe tira d20 y con 8 o menos cae al agua y pierde 1 de vida. *Despliegue:* Gato junto a la base del mástil caído, en la proa; calavera sobre él. Los héroes, por donde llegaron: la borda o las tablas que vienen de la popa.
+**Combate:** Enano Corrompido + Humano Corrompido. El guerrero gira el hacha en mitad de la proa; el enano intenta tirar al agua con el escudo al héroe más cercano a la borda: quien reciba un golpe tira d20 y con 8 o menos cae al agua y pierde 1 de vida. *Despliegue:* Enano junto a la base del mástil caído, en la proa; guerrero a su lado. Los héroes, por donde llegaron: la borda o las tablas que vienen de la popa.
 
 **Tras el combate:**
-> El gato cae sobre la cubierta con un último bufido y la calavera se estrella contra el agua, que hierve y se la traga. En el centro de la proa nace el mástil caído, con una cuerda nueva colgada de poleas: por ahí pasaban los toneles. El mástil se tiende sobre el agua y se cruza con un palo largo y fino que viene de la popa y baja hasta cerca de una roca alargada, junto a la orilla. La barca no puede pasar entre tantas rocas y la pared está cortada: ese puente de palos es el único camino al faro. En la otra mitad del barco, la del timón, se ve una escotilla abierta: por ahí se baja a la bodega.
+> El enano cae sobre la cubierta con un último bufido y el guerrero se desploma contra la borda y se hunde en el agua helada, que lo traga. En el centro de la proa nace el mástil caído, con una cuerda nueva colgada de poleas: por ahí pasaban los toneles. El mástil se tiende sobre el agua y se cruza con un palo largo y fino que viene de la popa y baja hasta cerca de una roca alargada, junto a la orilla. La barca no puede pasar entre tantas rocas y la pared está cortada: ese puente de palos es el único camino al faro. En la otra mitad del barco, la del timón, se ve una escotilla abierta: por ahí se baja a la bodega.
 
 **Para el máster (tras el combate):** El camino al faro: puente de palos → roca alargada → borde del acantilado → cornisa de musgo → camino del sur → escalera de madera. Si les falta algo, pueden ir antes a la bodega de la popa o a la roca grande.
 
@@ -487,9 +487,9 @@ Llegan desde: `gato-charla` (sigue), `pecio-asalto` (sigue), `pecio-espalda` (si
 Llegan desde: `bodega-tras`, `cofre-norte`, `cornisa`, `fardo`, `mastil`, `muro-casa`, `pecio-combate`, `roca-media-sin-fardo`, `roca-media`, `roca`, `senda-sur`
 
 **Narración** (leer en voz alta):
-> Vais con la barca hasta la mitad del timón y bajáis por la escotilla. La bodega huele a salitre y está llena de toneles con un hueso pintado, el mismo aceite del almacén de Tormund. En una viga hay una nota de letra torpe: «Al subir la carga a la casa del faro, tres golpes en la puerta de la cocina y decid: el hueso no duerme. Si no, Grom, el calvo, abre a mazazos». Tras el último tonel, bajo una lona tiesa de sal, hay un cofre pequeño atrapado bajo un barril que se tambalea. Ya sabéis cómo entrar en la casa.
+> Vais con la barca hasta la mitad del timón y bajáis por la escotilla. La bodega huele a salitre y está llena de toneles con un hueso pintado, el mismo aceite del almacén de Tormund. En una viga hay una nota de letra torpe: «Al subir la carga a la casa del faro, tres golpes en la puerta de la cocina y decid: el hueso no duerme. Si no, Grom, el de la trompa, abre a mazazos». Tras el último tonel, bajo una lona tiesa de sal, hay un cofre pequeño atrapado bajo un barril que se tambalea. Ya sabéis cómo entrar en la casa.
 
-**Para el máster:** Cofre oculto (nivel 3): abridlo ahora en la pestaña Cofres («Gris grande»). Quien aparta el barril tira d20: con 9 o menos, le cae en la pierna y pierde 2 de vida (el cofre se salva). Además, tienen la contraseña de la cocina del faro: «El hueso no duerme» (Grom es el Coloso Calvo).
+**Para el máster:** Cofre oculto (nivel 3): abridlo ahora en la pestaña Cofres («Gris grande»). Quien aparta el barril tira d20: con 9 o menos, le cae en la pierna y pierde 2 de vida (el cofre se salva). Además, tienen la contraseña de la cocina del faro: «El hueso no duerme» (Grom es el Paquidermo Acorazado).
 
 **Pregunta:** ¿Qué hacéis ahora?
 
@@ -614,9 +614,9 @@ Llegan desde: `cornisa`, `muro-casa`
 Llegan desde: `cofre-norte`, `cornisa`
 
 **Narración** (leer en voz alta):
-> Avanzáis por la cornisa hasta donde las voces suenan más claras, os pegáis a la pared helada y contenéis el aliento. Al otro lado hablan dos voces: una grave y lenta, otra que suena dentro de un yelmo. «El gato se retrasa, Grom. Sal a ver si ha subido algún tonel.» «Cuando acabe el guiso.» Una cuchara rasca un cuenco. «Si la llama flojea, la de la guadaña bajará ella misma a por aceite, y no quiero estar en la torre cuando baje.» «¿Y el viejo?» «Arriba, empujando la rueda. Mientras la llama arda, el señor de la calavera lo quiere vivo.» Luego solo se oyen ruidos de comer.
+> Avanzáis por la cornisa hasta donde las voces suenan más claras, os pegáis a la pared helada y contenéis el aliento. Al otro lado hablan dos voces: una grave y lenta, otra que suena dentro de vuestra cabeza. «El enano se retrasa, Grom. Sal a ver si ha subido algún tonel.» «Cuando acabe el guiso.» Una cuchara rasca un cuenco. «Si la llama flojea, la de la guadaña bajará ella misma a por aceite, y no quiero estar en la torre cuando baje.» «¿Y el viejo?» «Arriba, empujando la rueda. Mientras la llama arda, el señor de la calavera lo quiere vivo.» Luego solo se oyen ruidos de comer.
 
-**Para el máster:** Ya saben que Tormund vive y está en la torre; que en la cocina comen Grom (el Coloso Calvo) y el de la armadura negra (Humano Corrompido); que Grom saldrá a por un tonel; y que la Parca baja a por aceite cuando la llama flojea.
+**Para el máster:** Ya saben que Tormund vive y está en la torre; que en la cocina comen Grom (el Paquidermo Acorazado) y el ilítido (Devorador de Mentes); que Grom saldrá a por un tonel; y que la Parca baja a por aceite cuando la llama flojea.
 
 **Pregunta:** Ya sabéis quién hay dentro. ¿Qué hacéis?
 
@@ -636,16 +636,16 @@ Llegan desde: `cofre-norte`, `cornisa`
 Llegan desde: `cofre-norte`, `cornisa`, `muro-casa`
 
 **Narración** (leer en voz alta):
-> Seguís la cornisa de musgo hacia el sur, pegados a la pared, con el mar rugiendo allá abajo. La cornisa baja poco a poco hasta la esquina de la casa, donde el musgo se acaba y empieza un camino de piedra clara, entre rocas y tablas sueltas. Al oeste, al final del camino, una escalera de madera sube recta hacia lo alto. Y a sus pies, entre las rocas, algo flaco y gris duerme enroscado: un ser a cuatro patas, con la cabeza lisa y alargada y una cresta de espinas de hueso en el lomo. Sin despertar, vuelve el hocico hacia la bolsa donde lleváis el amuleto de hueso. A su lado, los peldaños de la escalera se ven podridos de salitre.
+> Seguís la cornisa de musgo hacia el sur, pegados a la pared, con el mar rugiendo allá abajo. La cornisa baja poco a poco hasta la esquina de la casa, donde el musgo se acaba y empieza un camino de piedra clara, entre rocas y tablas sueltas. Al oeste, al final del camino, una escalera de madera sube recta hacia lo alto. Y a sus pies, entre las rocas, algo dorado duerme enroscado: una mujer de larga cabellera y collar de oro, con el cuerpo de una cobra de bronce amontonado entre las rocas. Sin despertar, saca la lengua hacia la bolsa donde lleváis el amuleto de hueso. A su lado, los peldaños de la escalera se ven podridos de salitre.
 
-**Para el máster:** El Engendro del Abismo guarda la escalera para la Parca: deja pasar a quien huela a hueso (los amuletos de la Hermandad) y ataca a los demás. Está dormido.
+**Para el máster:** Las Lamias Doradas guardan la escalera para la Parca: dejan pasar a quien huela a hueso (los amuletos de la Hermandad) y atacan a los demás. Están dormidas.
 
 **Pregunta:** Algo duerme al pie de la escalera. ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
 | 1 ᶜ | Nos acercamos de puntillas y atacamos a la bestia mientras duerme | Acercaros de puntillas y atacar a la bestia mientras duerme. | `engendro-sorpresa` | siempre | Los héroes atacan primero. |
-| 2 ᶜ | Subimos en fila por los peldaños podridos, con el más fuerte al final: si despierta, tendrá que pasar por él | Subir en fila por los peldaños podridos, con el más fuerte al final: si despierta, tendrá que pasar por él. | `escalera-cruje` | siempre | El engendro despierta y ataca primero, pero en la escalera solo alcanza al último de la fila. |
+| 2 ᶜ | Subimos en fila por los peldaños podridos, con el más fuerte al final: si despierta, tendrá que pasar por él | Subir en fila por los peldaños podridos, con el más fuerte al final: si despierta, tendrá que pasar por él. | `escalera-cruje` | siempre | La lamia despierta y ataca primero, pero en la escalera solo alcanza al último de la fila. |
 | 3 ᶜ | Como olfatea nuestro amuleto, uno se adelanta y se lo enseña para ver si nos deja pasar | Como olfatea vuestro amuleto, que uno se adelante y se lo enseñe para ver si os deja pasar. | `amuleto-engendro` | siempre | Deja pasar al que lleva el amuleto, pero no a los demás: el grupo empieza separado. |
 | 4 ᶜ | Volvemos atrás hasta la barca, vamos a la popa, la mitad del timón, y bajamos a registrar su bodega | Volver atrás hasta la barca, ir a la popa, la mitad del timón, y bajar a registrar su bodega. | `bodega-tras` | salvo `bodega` | Cofre oculto y la contraseña de la cocina del faro. |
 | 5 ᶜ | Volvemos atrás hasta la barca y vamos a la roca pelada del sur, junto a donde entramos, a registrarla | Volver atrás hasta la barca e ir a la roca pelada del sur, junto a donde entrasteis, a registrarla. | `roca` | salvo `roca` | En la punta de la roca hay un cofre oculto. |
@@ -674,7 +674,7 @@ Llegan desde: `senda-sur`
 **Narración** (leer en voz alta):
 > Os pegáis a la pared de roca y empezáis a subir la escalera de madera de puntillas, en fila, con el más fuerte cerrando la marcha. Un peldaño, dos, tres. El cuarto está podrido de salitre y cruje como un hueso partido. Abajo, el ser abre unos ojos sin párpados y se despliega de golpe, mucho más largo de lo que parecía, y trepa por las tablas. En la escalera estrecha solo puede llegar hasta el último de la fila, que ya se ha vuelto para recibirlo.
 
-**Para el máster:** El grupo elige quién va el último. El engendro ataca primero, pero mientras peleen en la escalera solo puede alcanzar a ese héroe; los demás atacan desde arriba.
+**Para el máster:** El grupo elige quién va el último. La lamia ataca primero, pero mientras peleen en la escalera solo puede alcanzar a ese héroe; los demás atacan desde arriba.
 
 **Sigue sin elegir →** `engendro`
 
@@ -685,7 +685,7 @@ Llegan desde: `senda-sur`
 Llegan desde: `senda-sur`
 
 **Narración** (leer en voz alta):
-> Quien lleva el amuleto del sátiro avanza despacio y lo alza ante el ser dormido. El engendro abre unos ojos sin párpados, alarga el cuello y lo olisquea. Huele el hueso y se aparta, dejándole pasar hacia la escalera. Pero cuando el siguiente de vosotros se acerca, el ser vuelve a olfatear, no encuentra hueso y enseña una boca llena de dientes finos como agujas. El que lleva el amuleto ya está en los peldaños, y el resto se queda abajo, a solas con él.
+> Quien lleva el amuleto del sátiro avanza despacio y lo alza ante el ser dormido. La lamia abre unos ojos sin párpados, alza el torso sobre sus anillos y lo olisquea con la lengua. Huele el hueso y se aparta, dejándole pasar hacia la escalera. Pero cuando el siguiente de vosotros se acerca, el ser vuelve a olfatear, no encuentra hueso y enseña unos colmillos largos como agujas. El que lleva el amuleto ya está en los peldaños, y el resto se queda abajo, a solas con él.
 
 **Para el máster:** El que lleva el amuleto empieza el combate en la escalera, separado del grupo; nadie tiene ventaja.
 
@@ -698,12 +698,12 @@ Llegan desde: `senda-sur`
 Llegan desde: `amuleto-engendro` (sigue), `engendro-sorpresa` (sigue), `escalera-cruje` (sigue)
 
 **Narración** (leer en voz alta):
-> El engendro se mueve a cuatro patas, encorvado, con la cresta de espinas erizada y la cabeza lisa ladeada, como si escuchara vuestros corazones. Es un perro guardián: nadie sube esa escalera sin pasar por encima de él. De la grieta junto a la escalera asoma otro igual, que enseña los dientes.
+> La lamia se alza sobre sus anillos de bronce, con el collar de oro brillando y la cabeza ladeada, como si escuchara vuestros corazones. Es la guardiana de la Parca: nadie sube esa escalera sin pasar por encima de ella. De la grieta junto a la escalera asoma otra igual, que enseña los colmillos.
 
-**Combate:** Engendro del Abismo + Engendro del Abismo. Abajo, entre las rocas, solo dos héroes pueden alcanzarlos a la vez; si subieron en fila por la escalera, solo pueden alcanzar al último de la fila y los demás atacan desde arriba; si pasó uno solo con el amuleto, pelean de uno en uno hasta bajar. *Despliegue:* Engendro al pie de la escalera de madera; los héroes en el camino de piedra (o en la escalera, según cómo empezó). El segundo engendro sale de la grieta junto a la escalera.
+**Combate:** Lamia Dorada + Lamia Dorada. Abajo, entre las rocas, solo dos héroes pueden alcanzarlos a la vez; si subieron en fila por la escalera, solo pueden alcanzar al último de la fila y los demás atacan desde arriba; si pasó uno solo con el amuleto, pelean de uno en uno hasta bajar. *Despliegue:* Lamia al pie de la escalera de madera; los héroes en el camino de piedra (o en la escalera, según cómo empezó). La segunda lamia sale de la grieta junto a la escalera.
 
 **Tras el combate:**
-> El segundo cae a los pies de la grieta. El engendro se retuerce una última vez y queda inmóvil entre las rocas. A su alrededor hay huesos roídos de pescado y de algo más grande, y, algo apartado entre las rocas, medio amuleto de hueso con el cordón roto: su dueño lo perdió por el camino y, sin él, la bestia no lo dejó pasar. La escalera de madera ya está libre, y a su lado se abre la grieta donde dormía la bestia. De arriba baja olor a leña y a guiso; nadie se asoma, porque el mar ha ahogado el ruido de la pelea. La luz azul de la torre late cada vez más deprisa.
+> La segunda cae a los pies de la grieta. La lamia se retuerce una última vez y queda inmóvil entre las rocas. A su alrededor hay huesos roídos de pescado y de algo más grande, y, algo apartado entre las rocas, medio amuleto de hueso con el cordón roto: su dueño lo perdió por el camino y, sin él, la bestia no lo dejó pasar. La escalera de madera ya está libre, y a su lado se abre la grieta donde dormía la bestia. De arriba baja olor a leña y a guiso; nadie se asoma, porque el mar ha ahogado el ruido de la pelea. La luz azul de la torre late cada vez más deprisa.
 
 **Pregunta:** La escalera está libre. ¿Qué hacéis?
 
@@ -719,7 +719,7 @@ Llegan desde: `amuleto-engendro` (sigue), `engendro-sorpresa` (sigue), `escalera
 Llegan desde: `engendro`
 
 **Narración** (leer en voz alta):
-> Os agacháis junto a la grieta donde dormía el engendro, bajo la escalera. Huele tan mal que os lloran los ojos. Entre los huesos roídos encontráis una bolsa de tela encerada, rasgada por fuera pero aún atada: pan duro, queso y una bota de vino aguado, lo que la bestia robaba a los que subían la carga. Al lado está la otra mitad del amuleto, con un nombre grabado a punta de cuchillo: «Hermano Ulf». Nadie vino a buscarlo.
+> Os agacháis junto a la grieta donde dormía la lamia, bajo la escalera. Huele tan mal que os lloran los ojos. Entre los huesos roídos encontráis una bolsa de tela encerada, rasgada por fuera pero aún atada: pan duro, queso y una bota de vino aguado, lo que la bestia robaba a los que subían la carga. Al lado está la otra mitad del amuleto, con un nombre grabado a punta de cuchillo: «Hermano Ulf». Nadie vino a buscarlo.
 
 **Para el máster:** Ganan 1 comida.
 
@@ -738,17 +738,17 @@ Llegan desde: `engendro`, `guarida`
 **Narración** (leer en voz alta):
 > Subís la escalera de madera, cruzáis el rellano de arriba y bajáis unos pocos peldaños hasta una estancia de tablas pegada a la roca. Hay barriles, cajas, sacos, una pila de toneles marcados con un hueso y una lona azul. Al este, la casa de piedra tiene la puerta entornada: dentro crepita un fuego, huele a guiso y dos voces hablan con la boca llena. A vuestra espalda, desde el rellano, una escalera de piedra sube abrazada a la torre redonda. Los peldaños de tablas por los que habéis bajado están helados y crujen. Arriba del todo arde la llama azul, y el amuleto late en vuestra bolsa como un corazón asustado.
 
-**Para el máster:** En la cocina comen Grom (Coloso Calvo) y el hermano de la armadura negra (Humano Corrompido). Para subir a la torre hay que volver por los peldaños de tablas, a la vista de la puerta.
+**Para el máster:** En la cocina comen Grom (Paquidermo Acorazado) y el hermano ilítido (Devorador de Mentes). Para subir a la torre hay que volver por los peldaños de tablas, a la vista de la puerta.
 
 **Pregunta:** Los hermanos están en la cocina. ¿Qué hacéis?
 
 | # | Opción (botón) | Se lee | Va a | Condición | Nota para el máster |
 |---|---|---|---|---|---|
-| 1 | Abrimos de golpe la puerta de la cocina, a la derecha, y entramos con las armas en la mano | Abrir de golpe la puerta de la cocina, a la derecha, y entrar con las armas en la mano. | `cocina-irrumpir` | siempre | Combate sin ventaja: el calvo está junto a la puerta. |
+| 1 | Abrimos de golpe la puerta de la cocina, a la derecha, y entramos con las armas en la mano | Abrir de golpe la puerta de la cocina, a la derecha, y entrar con las armas en la mano. | `cocina-irrumpir` | siempre | Combate sin ventaja: Grom está junto a la puerta. |
 | 2 | Damos tres golpes en la puerta de la cocina y decimos la contraseña de la nota | Dar tres golpes en la puerta de la cocina y decir la contraseña de la nota. | `cocina-contrasena` | si `contrasena` | Los dejan entrar: los héroes atacan primero. |
-| 3 | Llamamos a la puerta y nos hacemos pasar por gente de la Hermandad, enseñando el amuleto del sátiro | Llamar a la puerta y haceros pasar por gente de la Hermandad, enseñando el amuleto del sátiro. | `cocina-amuleto` | salvo `contrasena` | El calvo ve la sangre del sátiro en el cordón: combate sin ventaja, ya dentro. |
-| 4 | Como sabemos que el calvo saldrá a por aceite, lo esperamos escondidos bajo la lona azul, junto a los toneles | Como sabéis que el calvo saldrá a por aceite, esperarlo escondidos bajo la lona azul, junto a los toneles. | `cocina-emboscada` | si `sabe-casa` | Lo pillan solo en la estancia de tablas: los héroes atacan primero. |
-| 5 | Volvemos a los peldaños de tablas y los hacemos crujir a propósito, para que los hermanos salgan y pelear desde arriba | Volver a los peldaños de tablas y hacerlos crujir a propósito, para que los hermanos salgan y pelear desde arriba. | `cruzar-plataforma` | siempre | Sin sorpresa, pero tienen la altura: en el primer turno solo el calvo alcanza a los héroes. |
+| 3 | Llamamos a la puerta y nos hacemos pasar por gente de la Hermandad, enseñando el amuleto del sátiro | Llamar a la puerta y haceros pasar por gente de la Hermandad, enseñando el amuleto del sátiro. | `cocina-amuleto` | salvo `contrasena` | Grom ve la sangre del sátiro en el cordón: combate sin ventaja, ya dentro. |
+| 4 | Como sabemos que Grom saldrá a por aceite, lo esperamos escondidos bajo la lona azul, junto a los toneles | Como sabéis que Grom saldrá a por aceite, esperarlo escondidos bajo la lona azul, junto a los toneles. | `cocina-emboscada` | si `sabe-casa` | Lo pillan solo en la estancia de tablas: los héroes atacan primero. |
+| 5 | Volvemos a los peldaños de tablas y los hacemos crujir a propósito, para que los hermanos salgan y pelear desde arriba | Volver a los peldaños de tablas y hacerlos crujir a propósito, para que los hermanos salgan y pelear desde arriba. | `cruzar-plataforma` | siempre | Sin sorpresa, pero tienen la altura: en el primer turno solo Grom alcanza a los héroes. |
 
 ### `cocina-irrumpir` — A la fuerza
 
@@ -757,9 +757,9 @@ Llegan desde: `engendro`, `guarida`
 Llegan desde: `plataforma`
 
 **Narración** (leer en voz alta):
-> Os acercáis pegados a la pared y empujáis la puerta con el hombro. Se abre de golpe y el calor del hogar os golpea la cara. En la mesa redonda, dos hombres con amuletos de hueso al cuello levantan la vista de sus cuencos: un gigante calvo, sin camisa, que ya alarga la mano hacia su maza, y un guerrero con armadura negra y yelmo de ranura estrecha, que se levanta despacio y desengancha un hacha de doble filo.
+> Os acercáis pegados a la pared y empujáis la puerta con el hombro. Se abre de golpe y el calor del hogar os golpea la cara. En la mesa redonda, dos figuras con amuletos de hueso al cuello levantan la vista de sus cuencos: un gigante con cabeza de elefante y armadura pesada, que ya alarga la mano hacia su maza, y un ilítido de piel violeta y cabeza de pulpo, que se levanta despacio mientras los tentáculos se le erizan.
 
-**Para el máster:** Nadie tiene ventaja. El calvo es el más cercano a la puerta.
+**Para el máster:** Nadie tiene ventaja. Grom es el más cercano a la puerta.
 
 **Sigue sin elegir →** `cocina-combate`
 
@@ -770,7 +770,7 @@ Llegan desde: `plataforma`
 Llegan desde: `plataforma`
 
 **Narración** (leer en voz alta):
-> Dais tres golpes en la puerta. «¿Quién va?», gruñe una voz grave. «El hueso no duerme», contestáis. La puerta se abre y asoma un gigante calvo y sin camisa, con un cuenco de guiso en la mano. Os mira de arriba abajo, frunce el ceño y se rasca la cabeza. «¿Y el gato? Bah, pasad, que se enfría el guiso.» Os da la espalda para volver a la mesa redonda, donde un guerrero de armadura negra sigue comiendo sin quitarse el yelmo. Ninguno de los dos tiene el arma en la mano. Es vuestro momento: desenvaináis a su espalda y caéis sobre ellos antes de que lleguen a la mesa.
+> Dais tres golpes en la puerta. «¿Quién va?», gruñe una voz grave. «El hueso no duerme», contestáis. La puerta se abre y asoma un gigante con cabeza de elefante, con un cuenco de guiso en la mano. Os mira de arriba abajo, frunce el ceño y se rasca la trompa. «¿Y el enano? Bah, pasad, que se enfría el guiso.» Os da la espalda para volver a la mesa redonda, donde un ilítido de piel violeta sigue comiendo sin levantar la cabeza de pulpo. Ninguno de los dos tiene el arma en la mano. Es vuestro momento: desenvaináis a su espalda y caéis sobre ellos antes de que lleguen a la mesa.
 
 **Para el máster:** Los héroes atacan primero, ya dentro de la cocina.
 
@@ -783,9 +783,9 @@ Llegan desde: `plataforma`
 Llegan desde: `plataforma`
 
 **Narración** (leer en voz alta):
-> Llamáis a la puerta y, cuando asoma un gigante calvo y sin camisa, le enseñáis el amuleto de hueso del sátiro con toda la calma que podéis fingir. Gruñe que llegáis tarde, que la de la guadaña quiere aceite y que no le gusta esperar, y os deja pasar a la cocina caliente. Pero mientras cerráis la puerta, sus ojos vuelven al amuleto y se detienen en una mancha oscura del cordón: sangre seca. «Este es el del músico», dice despacio. En la mesa redonda, un guerrero de armadura negra deja el cuenco y agarra su hacha.
+> Llamáis a la puerta y, cuando asoma un gigante con cabeza de elefante, le enseñáis el amuleto de hueso del sátiro con toda la calma que podéis fingir. Gruñe que llegáis tarde, que la de la guadaña quiere aceite y que no le gusta esperar, y os deja pasar a la cocina caliente. Pero mientras cerráis la puerta, sus ojos vuelven al amuleto y se detienen en una mancha oscura del cordón: sangre seca. «Este es el del músico», dice despacio. En la mesa redonda, un ilítido de piel violeta deja el cuenco y se pone en pie con los tentáculos erizados.
 
-**Para el máster:** Combate sin ventaja, ya dentro de la cocina. Antes de descubrirlos, el calvo ha dejado caer que la Parca quiere aceite: la llama flojea.
+**Para el máster:** Combate sin ventaja, ya dentro de la cocina. Antes de descubrirlos, Grom ha dejado caer que la Parca quiere aceite: la llama flojea.
 
 **Sigue sin elegir →** `cocina-combate`
 
@@ -796,9 +796,9 @@ Llegan desde: `plataforma`
 Llegan desde: `plataforma`
 
 **Narración** (leer en voz alta):
-> Os escondéis entre los barriles y bajo la lona azul, junto a los toneles del hueso, y esperáis. La cena del calvo acaba pronto. La puerta se abre y sale el gigante calvo, sin camisa y bostezando, a por un tonel. Se agacha justo delante de vosotros. Cuando se da cuenta de que la lona respira, ya es tarde. Su grito hace salir de la cocina a un guerrero de armadura negra con un hacha de doble filo en las manos.
+> Os escondéis entre los barriles y bajo la lona azul, junto a los toneles del hueso, y esperáis. La cena de Grom acaba pronto. La puerta se abre y sale el gigante de la trompa, bostezando, a por un tonel. Se agacha justo delante de vosotros. Cuando se da cuenta de que la lona respira, ya es tarde. Su barrito hace salir de la cocina a un ilítido de piel violeta con los tentáculos erizados.
 
-**Para el máster:** Los héroes atacan primero al calvo, que está solo en la estancia de tablas; el de la armadura negra llega desde la puerta.
+**Para el máster:** Los héroes atacan primero a Grom, que está solo en la estancia de tablas; el ilítido llega desde la puerta.
 
 **Sigue sin elegir →** `cocina-combate`
 
@@ -809,25 +809,25 @@ Llegan desde: `plataforma`
 Llegan desde: `plataforma`
 
 **Narración** (leer en voz alta):
-> Cruzáis la estancia agachados, de barril en barril, y subís la escalerilla de tablas que lleva hacia la torre. Una vez arriba, uno de vosotros pisa con todas sus fuerzas y la madera helada cruje como un latigazo. Dentro de la cocina se hace el silencio. La puerta se abre de golpe: sale un gigante calvo y sin camisa con su maza, y tras él, un guerrero de armadura negra con un hacha de doble filo. La escalerilla es tan estrecha que solo uno puede subir a por vosotros.
+> Cruzáis la estancia agachados, de barril en barril, y subís la escalerilla de tablas que lleva hacia la torre. Una vez arriba, uno de vosotros pisa con todas sus fuerzas y la madera helada cruje como un latigazo. Dentro de la cocina se hace el silencio. La puerta se abre de golpe: sale un gigante con cabeza de elefante con su maza, y tras él, un ilítido de piel violeta. La escalerilla es tan estrecha que solo uno puede subir a por vosotros.
 
-**Para el máster:** Sin sorpresa para nadie, pero los héroes están en alto: durante el primer turno solo el calvo puede alcanzarlos; el de la armadura negra espera abajo.
+**Para el máster:** Sin sorpresa para nadie, pero los héroes están en alto: durante el primer turno solo Grom puede alcanzarlos; el ilítido espera abajo.
 
 **Sigue sin elegir →** `cocina-combate`
 
-### `cocina-combate` — Maza y hacha
+### `cocina-combate` — Maza y tentáculos
 
 *Combate* · Lugar: Cocina de la casa del faro · Posición: x 40 %, y 71 %
 
 Llegan desde: `cocina-amuleto` (sigue), `cocina-contrasena` (sigue), `cocina-emboscada` (sigue), `cocina-irrumpir` (sigue), `cruzar-plataforma` (sigue)
 
 **Narración** (leer en voz alta):
-> El gigante calvo blande su maza con una sola mano, y el de la armadura negra hace girar su hacha de dos hojas, que zumba como un enjambre. Son los hermanos que suben el aceite a la torre, y saben que si caen, nadie más guarda el paso hasta la llama.
+> Grom blande su maza con una sola mano, y el ilítido alza los tentáculos, que se agitan como un nido de serpientes. Son los hermanos que suben el aceite a la torre, y saben que si caen, nadie más guarda el paso hasta la llama.
 
-**Combate:** Humano Corrompido + Coloso Calvo. El calvo protege la puerta y golpea al que tenga más cerca; el de la armadura negra gira el hacha en mitad del grupo. *Despliegue:* Según cómo empezó: en la cocina (el calvo junto a la puerta, el de la armadura junto a la mesa redonda) o en la estancia de tablas, entre los barriles (si los hicieron salir con el crujido, los héroes en lo alto de la escalerilla y el calvo al pie).
+**Combate:** Paquidermo Acorazado + Devorador de Mentes. Grom protege la puerta y golpea al que tenga más cerca; el ilítido ataca desde el centro del grupo con la mente. *Despliegue:* Según cómo empezó: en la cocina (Grom junto a la puerta, el ilítido junto a la mesa redonda) o en la estancia de tablas, entre los barriles (si los hicieron salir con el crujido, los héroes en lo alto de la escalerilla y Grom al pie).
 
 **Tras el combate:**
-> El gigante calvo cae como un árbol talado y el de la armadura negra se desploma con estrépito. Su yelmo rueda por el suelo y deja ver una cara gris de venas azules, helada por dentro. Del cinto le cuelga una llave de hierro con una calavera con cuernos grabada. Os la guardáis. En la cocina, el guiso sigue humeando en el hogar. Arriba, en la torre, algo metálico rechina, la luz azul parpadea y una voz seca y hueca llama desde lo alto: «¿Hermanos?». Nadie contesta.
+> Grom cae como un árbol talado y el ilítido se desploma con estrépito. Su armadura de espinas se abre y deja ver una piel violeta, helada por dentro. Del cinto le cuelga una llave de hierro con una calavera con cuernos grabada. Os la guardáis. En la cocina, el guiso sigue humeando en el hogar. Arriba, en la torre, algo metálico rechina, la luz azul parpadea y una voz seca y hueca llama desde lo alto: «¿Hermanos?». Nadie contesta.
 
 **Para el máster (tras el combate):** La llave abre los grilletes de Tormund (todavía no lo saben). La Parca nota que pasa algo, pero no se aparta de la llama.
 
@@ -1063,12 +1063,12 @@ Llegan desde: `ultimas-escaleras`
 Llegan desde: `parca-camas` (sigue), `parca-carrera` (sigue), `parca-espera` (sigue), `parca-frente` (sigue)
 
 **Narración** (leer en voz alta):
-> La Parca se revuelve y la guadaña silba a ras de suelo. Cada vez que la llama azul late, su túnica se llena de escarcha. Detrás, Tormund tira de sus cadenas y os grita que tengáis cuidado con la hoja. El Hechicero la dejó aquí para que este fuego no se apagara nunca. De la llama azul se desprende además una calavera envuelta en fuego, que se pone a girar sobre vuestras cabezas.
+> La Parca se revuelve y la guadaña silba a ras de suelo. Cada vez que la llama azul late, su túnica se llena de escarcha. Detrás, Tormund tira de sus cadenas y os grita que tengáis cuidado con la hoja. El Hechicero la dejó aquí para que este fuego no se apagara nunca. Desde detrás de la rueda sale además una bruja de melena negra y capa rasgada, que alza una calavera envuelta en llamas y empieza a cantar sobre vuestras cabezas.
 
-**Combate:** La Parca + Calavera Ardiente. Se queda entre los héroes y la llama; si alguien intenta liberar a Tormund, va a por él. Si subieron corriendo, la Parca pierde su segundo turno (Tormund la traba). *Despliegue:* De frente o entre las camas: la Parca delante de la rueda. A la carrera: junto a las últimas escaleras (arriba a la izquierda). Si la esperaron: en esas escaleras, de espaldas a los héroes. Tormund sigue encadenado a la rueda. La Calavera Ardiente flota junto a la llama.
+**Combate:** La Parca + Bruja Cazacráneos. Se queda entre los héroes y la llama; si alguien intenta liberar a Tormund, va a por él. Si subieron corriendo, la Parca pierde su segundo turno (Tormund la traba). *Despliegue:* De frente o entre las camas: la Parca delante de la rueda. A la carrera: junto a las últimas escaleras (arriba a la izquierda). Si la esperaron: en esas escaleras, de espaldas a los héroes. Tormund sigue encadenado a la rueda. La Bruja Cazacráneos canta junto a la llama.
 
 **Tras el combate:**
-> La calavera ardiente se estrella contra el ladrillo y se apaga. La guadaña cae al suelo con un estruendo de hierro. La túnica se vacía y los huesos de la Parca se deshacen en escarcha. La llave de la calavera con cuernos que llevaba el de la armadura negra abre los grilletes de Tormund, y el viejo os agarra del brazo, temblando: «La llama… hay que apagarla. Guía a la dragona hasta la costa». Alrededor de la gran rueda, sobre el ladrillo, brillan runas azules en cuadrícula que alimentan el fuego. Encima de una caja, junto al muro, hay un mapa pegado por una capa de hielo que no se suelta.
+> La bruja cae contra el ladrillo y la calavera que alzaba se apaga. La guadaña cae al suelo con un estruendo de hierro. La túnica se vacía y los huesos de la Parca se deshacen en escarcha. La llave de la calavera con cuernos que llevaba el ilítido abre los grilletes de Tormund, y el viejo os agarra del brazo, temblando: «La llama… hay que apagarla. Guía a la dragona hasta la costa». Alrededor de la gran rueda, sobre el ladrillo, brillan runas azules en cuadrícula que alimentan el fuego. Encima de una caja, junto al muro, hay un mapa pegado por una capa de hielo que no se suelta.
 
 **Para el máster (tras el combate):** Tormund está libre. Para apagar la llama hay que apagar las runas (enigma). Apagar el fuego a golpes no sirve.
 
@@ -1176,7 +1176,7 @@ Llegan desde: `ofrenda-runas` (sigue)
 Llegan desde: `grabado`, `llama-apagada`, `llama-sangre`, `mirador`
 
 **Narración** (leer en voz alta):
-> Os agacháis junto al pie de la gran rueda, ahora a oscuras. En el hierro hay un grabado reciente, rayado con saña: una figura de túnica larga y máscara de calavera con cuernos que sostiene un báculo en una mano y, en la otra, una cadena atada al cuello de un dragón. Debajo, alguien ha vuelto a tallar al dragón: es todo costillas, con las alas abiertas y una cubierta de barco atada sobre el lomo. Es la misma calavera con cuernos de la llave de hierro que llevaba el de la armadura negra. El viejo la mira y escupe al suelo: «Ese. Ese es el que me trajo».
+> Os agacháis junto al pie de la gran rueda, ahora a oscuras. En el hierro hay un grabado reciente, rayado con saña: una figura de túnica larga y máscara de calavera con cuernos que sostiene un báculo en una mano y, en la otra, una cadena atada al cuello de un dragón. Debajo, alguien ha vuelto a tallar al dragón: es todo costillas, con las alas abiertas y una cubierta de barco atada sobre el lomo. Es la misma calavera con cuernos de la llave de hierro que llevaba el ilítido. El viejo la mira y escupe al suelo: «Ese. Ese es el que me trajo».
 
 **Para el máster:** Si en el capítulo I encontraron la moneda helada, es la misma calavera. Pista del villano: el Hechicero sujeta a Velgrima con una cadena de hielo y quiere usarla como nave de hueso (capítulos III y IV).
 
@@ -1349,7 +1349,7 @@ Aparece en: `pecio-combate`, `bodega-tras`, `mastil`, `roca` · Condición: si `
 Aparece en: `engendro`, `guarida` · Condición: siempre · Opción: «Alguien se esconde entre las rocas del sur: retrocedemos a ver quién es» (se lee: «Alguien se esconde entre las rocas del sur: retroceder a ver quién es.») · Posición: x 36 %, y 96 % · Empieza en `pillado`
 
 #### `zorro.pillado` — Pillado con las manos llenas (PNJ: rufo-el-zorro)
-> Dobláis hacia el ruido y os dais de bruces con un zorro de gabardina abierta que aprieta tres bolsas contra el pecho. Da un brinco. «¡Bajad la voz! Se las acabo de quitar al de la armadura negra. Si no gritáis ni me delatáis, vamos a medias. Pero abrirla os toca a vosotros».
+> Dobláis hacia el ruido y os dais de bruces con un zorro de gabardina abierta que aprieta tres bolsas contra el pecho. Da un brinco. «¡Bajad la voz! Se las acabo de quitar al ilítido de la cocina. Si no gritáis ni me delatáis, vamos a medias. Pero abrirla os toca a vosotros».
 
 **Para el máster:** Rufo no ataca. Si intentan quitarle todo, huye con las bolsas.
 
@@ -1374,7 +1374,7 @@ Aparece en: `engendro`, `guarida` · Condición: siempre · Opción: «Alguien s
 ↩ **Vuelve** a la escena de la que salieron (se puede repetir).
 
 #### `zorro.bolsas` — Tres bolsas y tres carteles
-> El zorro se agacha detrás de los tablones y alinea las tres bolsas, cada una con su cartel. «Así las marca el de la armadura negra: dos llevan trampa, y solo un cartel dice la verdad. Por eso no las he abierto». La roja dice: «La plata está aquí». La parda: «La plata no está aquí». La negra: «La plata no está en la roja».
+> El zorro se agacha detrás de los tablones y alinea las tres bolsas, cada una con su cartel. «Así las marca el ilítido: dos llevan trampa, y solo un cartel dice la verdad. Por eso no las he abierto». La roja dice: «La plata está aquí». La parda: «La plata no está aquí». La negra: «La plata no está en la roja».
 
 **Para el máster:** Respuesta (no la digáis): la parda. Es la única con la que solo un cartel dice la verdad (el de la negra). Las otras dos tienen trampa.
 

@@ -63,24 +63,174 @@
    "texto": "La calavera ardiente se estrella contra la pared y se apaga. La tarántula cae entre sus propios hilos y la casa queda en silencio. De un clavo junto a la cama, envuelto en telaraña, descolgáis el cinturón de Tormund. En el llavero falta la llave grande, marcada con un pez como su sello: la de su almacén. Recobráis el aliento en la habitación del viejo, junto a la cama de la manta azul. Al otro lado de la puerta, en la sala, la mesa redonda sigue con el taburete volcado y un montón de papeles encima, como si alguien se hubiera levantado a toda prisa."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-amuleto-engendro.mp3",
+   "id": "el-aliento-helado-2-escena-amuleto-engendro",
+   "texto": "Quien lleva el amuleto del sátiro avanza despacio y lo alza ante el ser dormido. La lamia abre unos ojos sin párpados, alza el torso sobre sus anillos y lo olisquea con la lengua. Huele el hueso y se aparta, dejándole pasar hacia la escalera. Pero cuando el siguiente de vosotros se acerca, el ser vuelve a olfatear, no encuentra hueso y enseña unos colmillos largos como agujas. El que lleva el amuleto ya está en los peldaños, y el resto se queda abajo, a solas con él."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-bodega-tras.mp3",
+   "id": "el-aliento-helado-2-escena-bodega-tras",
+   "texto": "Vais con la barca hasta la mitad del timón y bajáis por la escotilla. La bodega huele a salitre y está llena de toneles con un hueso pintado, el mismo aceite del almacén de Tormund. En una viga hay una nota de letra torpe: «Al subir la carga a la casa del faro, tres golpes en la puerta de la cocina y decid: el hueso no duerme. Si no, Grom, el de la trompa, abre a mazazos». Tras el último tonel, bajo una lona tiesa de sal, hay un cofre pequeño atrapado bajo un barril que se tambalea. Ya sabéis cómo entrar en la casa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-bodega.mp3",
+   "id": "el-aliento-helado-2-escena-bodega",
+   "texto": "Bajáis la escalera de la escotilla pisando solo los bordes. La bodega huele a salitre y está llena de toneles con un hueso pintado, el mismo aceite del almacén de Tormund. En una viga hay una nota de letra torpe: «Al subir la carga a la casa del faro, tres golpes en la puerta de la cocina y decid: el hueso no duerme. Si no, Grom, el de la trompa, abre a mazazos». Tras el último tonel, bajo una lona tiesa de sal, hay un cofre pequeño atrapado bajo un barril que se tambalea. A lo lejos gruñe el enano, impaciente."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocina-amuleto.mp3",
+   "id": "el-aliento-helado-2-escena-cocina-amuleto",
+   "texto": "Llamáis a la puerta y, cuando asoma un gigante con cabeza de elefante, le enseñáis el amuleto de hueso del sátiro con toda la calma que podéis fingir. Gruñe que llegáis tarde, que la de la guadaña quiere aceite y que no le gusta esperar, y os deja pasar a la cocina caliente. Pero mientras cerráis la puerta, sus ojos vuelven al amuleto y se detienen en una mancha oscura del cordón: sangre seca. «Este es el del músico», dice despacio. En la mesa redonda, un ilítido de piel violeta deja el cuenco y se pone en pie con los tentáculos erizados."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocina-combate-despues.mp3",
+   "id": "el-aliento-helado-2-escena-cocina-combate-despues",
+   "texto": "Grom cae como un árbol talado y el ilítido se desploma con estrépito. Su armadura de espinas se abre y deja ver una piel violeta, helada por dentro. Del cinto le cuelga una llave de hierro con una calavera con cuernos grabada. Os la guardáis. En la cocina, el guiso sigue humeando en el hogar. Arriba, en la torre, algo metálico rechina, la luz azul parpadea y una voz seca y hueca llama desde lo alto: «¿Hermanos?». Nadie contesta."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocina-combate.mp3",
+   "id": "el-aliento-helado-2-escena-cocina-combate",
+   "texto": "Grom blande su maza con una sola mano, y el ilítido alza los tentáculos, que se agitan como un nido de serpientes. Son los hermanos que suben el aceite a la torre, y saben que si caen, nadie más guarda el paso hasta la llama."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocina-contrasena.mp3",
+   "id": "el-aliento-helado-2-escena-cocina-contrasena",
+   "texto": "Dais tres golpes en la puerta. «¿Quién va?», gruñe una voz grave. «El hueso no duerme», contestáis. La puerta se abre y asoma un gigante con cabeza de elefante, con un cuenco de guiso en la mano. Os mira de arriba abajo, frunce el ceño y se rasca la trompa. «¿Y el enano? Bah, pasad, que se enfría el guiso.» Os da la espalda para volver a la mesa redonda, donde un ilítido de piel violeta sigue comiendo sin levantar la cabeza de pulpo. Ninguno de los dos tiene el arma en la mano. Es vuestro momento: desenvaináis a su espalda y caéis sobre ellos antes de que lleguen a la mesa."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocina-emboscada.mp3",
+   "id": "el-aliento-helado-2-escena-cocina-emboscada",
+   "texto": "Os escondéis entre los barriles y bajo la lona azul, junto a los toneles del hueso, y esperáis. La cena de Grom acaba pronto. La puerta se abre y sale el gigante de la trompa, bostezando, a por un tonel. Se agacha justo delante de vosotros. Cuando se da cuenta de que la lona respira, ya es tarde. Su barrito hace salir de la cocina a un ilítido de piel violeta con los tentáculos erizados."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cocina-irrumpir.mp3",
+   "id": "el-aliento-helado-2-escena-cocina-irrumpir",
+   "texto": "Os acercáis pegados a la pared y empujáis la puerta con el hombro. Se abre de golpe y el calor del hogar os golpea la cara. En la mesa redonda, dos figuras con amuletos de hueso al cuello levantan la vista de sus cuencos: un gigante con cabeza de elefante y armadura pesada, que ya alarga la mano hacia su maza, y un ilítido de piel violeta y cabeza de pulpo, que se levanta despacio mientras los tentáculos se le erizan."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-cruzar-plataforma.mp3",
+   "id": "el-aliento-helado-2-escena-cruzar-plataforma",
+   "texto": "Cruzáis la estancia agachados, de barril en barril, y subís la escalerilla de tablas que lleva hacia la torre. Una vez arriba, uno de vosotros pisa con todas sus fuerzas y la madera helada cruje como un latigazo. Dentro de la cocina se hace el silencio. La puerta se abre de golpe: sale un gigante con cabeza de elefante con su maza, y tras él, un ilítido de piel violeta. La escalerilla es tan estrecha que solo uno puede subir a por vosotros."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-engendro-despues.mp3",
    "id": "el-aliento-helado-2-escena-engendro-despues",
-   "texto": "El segundo cae a los pies de la grieta. El engendro se retuerce una última vez y queda inmóvil entre las rocas. A su alrededor hay huesos roídos de pescado y de algo más grande, y, algo apartado entre las rocas, medio amuleto de hueso con el cordón roto: su dueño lo perdió por el camino y, sin él, la bestia no lo dejó pasar. La escalera de madera ya está libre, y a su lado se abre la grieta donde dormía la bestia. De arriba baja olor a leña y a guiso; nadie se asoma, porque el mar ha ahogado el ruido de la pelea. La luz azul de la torre late cada vez más deprisa."
+   "texto": "La segunda cae a los pies de la grieta. La lamia se retuerce una última vez y queda inmóvil entre las rocas. A su alrededor hay huesos roídos de pescado y de algo más grande, y, algo apartado entre las rocas, medio amuleto de hueso con el cordón roto: su dueño lo perdió por el camino y, sin él, la bestia no lo dejó pasar. La escalera de madera ya está libre, y a su lado se abre la grieta donde dormía la bestia. De arriba baja olor a leña y a guiso; nadie se asoma, porque el mar ha ahogado el ruido de la pelea. La luz azul de la torre late cada vez más deprisa."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-engendro.mp3",
    "id": "el-aliento-helado-2-escena-engendro",
-   "texto": "El engendro se mueve a cuatro patas, encorvado, con la cresta de espinas erizada y la cabeza lisa ladeada, como si escuchara vuestros corazones. Es un perro guardián: nadie sube esa escalera sin pasar por encima de él. De la grieta junto a la escalera asoma otro igual, que enseña los dientes."
+   "texto": "La lamia se alza sobre sus anillos de bronce, con el collar de oro brillando y la cabeza ladeada, como si escuchara vuestros corazones. Es la guardiana de la Parca: nadie sube esa escalera sin pasar por encima de ella. De la grieta junto a la escalera asoma otra igual, que enseña los colmillos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-gato-charla.mp3",
+   "id": "el-aliento-helado-2-escena-gato-charla",
+   "texto": "Uno de vosotros imita la cantinela burlona del sátiro. El enano suelta la lengua mientras amarráis y subís a la cubierta: el aceite sube por las cuerdas del mástil hasta los hermanos de la casa, el de la trompa y el de los tentáculos, que lo llevan a la torre; el de la trompa, en cuanto acaba de comer, sale a por los toneles. Allí arriba, la de la guadaña obliga al viejo pescador a dar de comer a la llama azul, porque solo él sabe hacer girar la rueda de la llama. Y a las bestias de la escalera, dice, mejor no darles la espalda. Entonces el guerrero de la armadura negra se acerca a miraros de cerca y el farol os ilumina la cara. Gruñe. El enano deja de reír y alza la maza."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-grabado.mp3",
+   "id": "el-aliento-helado-2-escena-grabado",
+   "texto": "Os agacháis junto al pie de la gran rueda, ahora a oscuras. En el hierro hay un grabado reciente, rayado con saña: una figura de túnica larga y máscara de calavera con cuernos que sostiene un báculo en una mano y, en la otra, una cadena atada al cuello de un dragón. Debajo, alguien ha vuelto a tallar al dragón: es todo costillas, con las alas abiertas y una cubierta de barco atada sobre el lomo. Es la misma calavera con cuernos de la llave de hierro que llevaba el ilítido. El viejo la mira y escupe al suelo: «Ese. Ese es el que me trajo»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-guarida.mp3",
+   "id": "el-aliento-helado-2-escena-guarida",
+   "texto": "Os agacháis junto a la grieta donde dormía la lamia, bajo la escalera. Huele tan mal que os lloran los ojos. Entre los huesos roídos encontráis una bolsa de tela encerada, rasgada por fuera pero aún atada: pan duro, queso y una bota de vino aguado, lo que la bestia robaba a los que subían la carga. Al lado está la otra mitad del amuleto, con un nombre grabado a punta de cuchillo: «Hermano Ulf». Nadie vino a buscarlo."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-muro-casa.mp3",
+   "id": "el-aliento-helado-2-escena-muro-casa",
+   "texto": "Avanzáis por la cornisa hasta donde las voces suenan más claras, os pegáis a la pared helada y contenéis el aliento. Al otro lado hablan dos voces: una grave y lenta, otra que suena dentro de vuestra cabeza. «El enano se retrasa, Grom. Sal a ver si ha subido algún tonel.» «Cuando acabe el guiso.» Una cuchara rasca un cuenco. «Si la llama flojea, la de la guadaña bajará ella misma a por aceite, y no quiero estar en la torre cuando baje.» «¿Y el viejo?» «Arriba, empujando la rueda. Mientras la llama arda, el señor de la calavera lo quiere vivo.» Luego solo se oyen ruidos de comer."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-parca-despues.mp3",
    "id": "el-aliento-helado-2-escena-parca-despues",
-   "texto": "La calavera ardiente se estrella contra el ladrillo y se apaga. La guadaña cae al suelo con un estruendo de hierro. La túnica se vacía y los huesos de la Parca se deshacen en escarcha. La llave de la calavera con cuernos que llevaba el de la armadura negra abre los grilletes de Tormund, y el viejo os agarra del brazo, temblando: «La llama… hay que apagarla. Guía a la dragona hasta la costa». Alrededor de la gran rueda, sobre el ladrillo, brillan runas azules en cuadrícula que alimentan el fuego. Encima de una caja, junto al muro, hay un mapa pegado por una capa de hielo que no se suelta."
+   "texto": "La bruja cae contra el ladrillo y la calavera que alzaba se apaga. La guadaña cae al suelo con un estruendo de hierro. La túnica se vacía y los huesos de la Parca se deshacen en escarcha. La llave de la calavera con cuernos que llevaba el ilítido abre los grilletes de Tormund, y el viejo os agarra del brazo, temblando: «La llama… hay que apagarla. Guía a la dragona hasta la costa». Alrededor de la gran rueda, sobre el ladrillo, brillan runas azules en cuadrícula que alimentan el fuego. Encima de una caja, junto al muro, hay un mapa pegado por una capa de hielo que no se suelta."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-parca.mp3",
    "id": "el-aliento-helado-2-escena-parca",
-   "texto": "La Parca se revuelve y la guadaña silba a ras de suelo. Cada vez que la llama azul late, su túnica se llena de escarcha. Detrás, Tormund tira de sus cadenas y os grita que tengáis cuidado con la hoja. El Hechicero la dejó aquí para que este fuego no se apagara nunca. De la llama azul se desprende además una calavera envuelta en fuego, que se pone a girar sobre vuestras cabezas."
+   "texto": "La Parca se revuelve y la guadaña silba a ras de suelo. Cada vez que la llama azul late, su túnica se llena de escarcha. Detrás, Tormund tira de sus cadenas y os grita que tengáis cuidado con la hoja. El Hechicero la dejó aquí para que este fuego no se apagara nunca. Desde detrás de la rueda sale además una bruja de melena negra y capa rasgada, que alza una calavera envuelta en llamas y empieza a cantar sobre vuestras cabezas."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-pecio-asalto.mp3",
+   "id": "el-aliento-helado-2-escena-pecio-asalto",
+   "texto": "No le dais tiempo a mirar dos veces. La barca toca el casco y saltáis a la cubierta inclinada con las armas en la mano, agarrándoos a la borda para no resbalar hacia el agua. El enano abre mucho los ojos: «¡Tú no eres el músico!». A su lado, el guerrero de la armadura negra levanta el hacha de doble filo con un gruñido. Ya estáis encima de ellos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-pecio-combate-despues.mp3",
+   "id": "el-aliento-helado-2-escena-pecio-combate-despues",
+   "texto": "El enano cae sobre la cubierta con un último bufido y el guerrero se desploma contra la borda y se hunde en el agua helada, que lo traga. En el centro de la proa nace el mástil caído, con una cuerda nueva colgada de poleas: por ahí pasaban los toneles. El mástil se tiende sobre el agua y se cruza con un palo largo y fino que viene de la popa y baja hasta cerca de una roca alargada, junto a la orilla. La barca no puede pasar entre tantas rocas y la pared está cortada: ese puente de palos es el único camino al faro. En la otra mitad del barco, la del timón, se ve una escotilla abierta: por ahí se baja a la bodega."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-pecio-combate.mp3",
+   "id": "el-aliento-helado-2-escena-pecio-combate",
+   "texto": "El guerrero de la armadura negra hace girar su hacha de doble filo y el enano golpea la maza contra su escudo redondo, riendo como quien se divierte. La madera está inclinada hacia el agua y resbala de escarcha. Este es el muelle de la Hermandad: aquí llegaba el aceite cada noche, y no van a dejar que unos extraños lo pisen."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-pecio-espalda.mp3",
+   "id": "el-aliento-helado-2-escena-pecio-espalda",
+   "texto": "Bajáis de la popa y cruzáis el hueco entre las dos mitades del barco saltando de tabla en tabla. Las tablas se hunden bajo vuestro peso y el agua helada os llega a los tobillos. El enano sigue mirando al sur, golpeando impaciente el escudo con la maza. Alcanzáis la proa y trepáis por la madera rota a su espalda. Ya casi podéis tocarlo cuando el guerrero se gira, os ve y suelta un grito. Demasiado tarde para ellos."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-popa.mp3",
+   "id": "el-aliento-helado-2-escena-popa",
+   "texto": "Tapáis el farol rojo con una manta, remáis en la penumbra hasta la mitad de arriba del barco y trepáis por el casco hasta la cubierta del timón. La madera cruje de escarcha, y una escotilla abierta deja ver una escalera que baja a la bodega. De aquí sale un palo fino hacia el cabo, pero cruzarlo a la vista de la proa sería una locura. Entre las dos mitades flotan tablas sueltas sobre el agua azul. En la proa, un enano de barba gris con una maza al hombro os da la espalda, y a su lado un guerrero de armadura negra con un hacha de doble filo. Esperan a alguien, y no sois vosotros."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-proa-engano.mp3",
+   "id": "el-aliento-helado-2-escena-proa-engano",
+   "texto": "Remáis despacio hacia la luz. Al acercaros la distinguís bien: un farol de hierro colgado de la proa, con una llama roja que la niebla no consigue apagar. En la cubierta inclinada os espera un enano de barba gris, con armadura pesada y una maza al hombro, y a su lado un guerrero de armadura negra que hace girar un hacha de doble filo. El enano solo ve vuestro farol rojo entre la bruma. «¡Llegas tarde, músico!», gruñe. «Los hermanos llevan toda la noche esperando el aceite, y la de la guadaña está de un humor de perros.» Todavía no os ha visto la cara."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-senda-sur.mp3",
+   "id": "el-aliento-helado-2-escena-senda-sur",
+   "texto": "Seguís la cornisa de musgo hacia el sur, pegados a la pared, con el mar rugiendo allá abajo. La cornisa baja poco a poco hasta la esquina de la casa, donde el musgo se acaba y empieza un camino de piedra clara, entre rocas y tablas sueltas. Al oeste, al final del camino, una escalera de madera sube recta hacia lo alto. Y a sus pies, entre las rocas, algo dorado duerme enroscado: una mujer de larga cabellera y collar de oro, con el cuerpo de una cobra de bronce amontonado entre las rocas. Sin despertar, saca la lengua hacia la bolsa donde lleváis el amuleto de hueso. A su lado, los peldaños de la escalera se ven podridos de salitre."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-zorro-bolsas.mp3",
+   "id": "el-aliento-helado-2-escena-zorro-bolsas",
+   "texto": "El zorro se agacha detrás de los tablones y alinea las tres bolsas, cada una con su cartel. «Así las marca el ilítido: dos llevan trampa, y solo un cartel dice la verdad. Por eso no las he abierto». La roja dice: «La plata está aquí». La parda: «La plata no está aquí». La negra: «La plata no está en la roja»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-zorro-pillado.mp3",
+   "id": "el-aliento-helado-2-escena-zorro-pillado",
+   "texto": "Dobláis hacia el ruido y os dais de bruces con un zorro de gabardina abierta que aprieta tres bolsas contra el pecho. Da un brinco. «¡Bajad la voz! Se las acabo de quitar al ilítido de la cocina. Si no gritáis ni me delatáis, vamos a medias. Pero abrirla os toca a vosotros»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-como-sabeis-que-el-calvo-saldra-a-por-aceite-esperarlo-escondidos-bajo-la-lona-azul-junto.mp3",
+   "id": "el-aliento-helado-2-opcion-como-sabeis-que-el-calvo-saldra-a-por-aceite-esperarlo-escondidos-bajo-la-lona-azul-junto",
+   "texto": "Como sabéis que Grom saldrá a por aceite, esperarlo escondidos bajo la lona azul, junto a los toneles."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-haceros-pasar-por-el-trovador-para-sacarle-informacion-al-gato.mp3",
+   "id": "el-aliento-helado-2-opcion-haceros-pasar-por-el-trovador-para-sacarle-informacion-al-gato",
+   "texto": "Haceros pasar por el trovador para sacarle información al enano."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-saltar-de-la-barca-a-la-cubierta-y-atacar-antes-de-que-el-gato-os-vea-la-cara.mp3",
+   "id": "el-aliento-helado-2-opcion-saltar-de-la-barca-a-la-cubierta-y-atacar-antes-de-que-el-gato-os-vea-la-cara",
+   "texto": "Saltar de la barca a la cubierta y atacar antes de que el enano os vea la cara."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-saltar-por-las-tablas-que-flotan-hasta-la-proa-para-atacar-por-la-espalda-al-gato-y-a-la-c.mp3",
+   "id": "el-aliento-helado-2-opcion-saltar-por-las-tablas-que-flotan-hasta-la-proa-para-atacar-por-la-espalda-al-gato-y-a-la-c",
+   "texto": "Saltar por las tablas que flotan hasta la proa para atacar por la espalda al enano y al guerrero."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-subir-a-cubierta-y-saltar-por-las-tablas-que-flotan-hasta-la-proa-para-atacar-por-la-espal.mp3",
+   "id": "el-aliento-helado-2-opcion-subir-a-cubierta-y-saltar-por-las-tablas-que-flotan-hasta-la-proa-para-atacar-por-la-espal",
+   "texto": "Subir a cubierta y saltar por las tablas que flotan hasta la proa, para atacar por la espalda al enano y al guerrero."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-pregunta-el-gato-os-toma-por-el-trovador-que-haceis.mp3",
+   "id": "el-aliento-helado-2-pregunta-el-gato-os-toma-por-el-trovador-que-haceis",
+   "texto": "El enano os toma por el trovador. ¿Qué hacéis?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-pregunta-teneis-la-contrasena-y-el-gato-no-sabe-que-estais-aqui-que-haceis.mp3",
+   "id": "el-aliento-helado-2-pregunta-teneis-la-contrasena-y-el-gato-no-sabe-que-estais-aqui-que-haceis",
+   "texto": "Tenéis la contraseña y el enano no sabe que estáis aquí. ¿Qué hacéis?"
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-campamento-reparto.mp3",
