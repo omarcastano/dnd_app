@@ -280,5 +280,6 @@
   .tienda-existencias button { width: 30px; height: 30px; padding: 0; border-radius: 50%; border: 1px solid var(--oro-oscuro); background: var(--noche); color: var(--oro-claro); font-size: 18px; line-height: 1; cursor: pointer; }
   .tienda-existencias button:disabled { opacity: .35; cursor: default; }
   .tienda-existencias .card-stock { min-width: 3.2em; text-align: center; }
+  .tienda-reset { display: block; width: 100%; margin-bottom: 12px; padding: 12px; border-radius: 8px; border: 1px solid var(--sangre); background: transparent; color: var(--sangre-claro); font-family: inherit; font-size: 15px; cursor: pointer; }
   .tienda-reponer { margin-top: 10px; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--hierro); background: transparent; color: var(--texto-tenue); font-family: inherit; cursor: pointer; }
 }

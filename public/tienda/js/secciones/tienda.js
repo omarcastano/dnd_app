@@ -143,6 +143,7 @@ export function initTienda({ editable: puede = false } = {}) {
   vendidas = editable ? leerExistencias() : {};
   document.addEventListener("taberna:recargo", e => encarecerBebidas(e.detail.bebidas));
   const shop = document.getElementById("shop");
+  if (editable) shop.insertAdjacentHTML("beforeend", `<button type="button" class="tienda-reset" data-reset-todo>↺ Restablecer todas las existencias</button>`);
   groups.forEach(group => shop.appendChild(groupCard(group)));
   shop.addEventListener("click", e => {
     const boton = e.target.closest("[data-comprar]");
@@ -156,6 +157,26 @@ export function initTienda({ editable: puede = false } = {}) {
       guardarExistencias();
       caja.querySelector(".card-stock").outerHTML = stockSolo(ahora);
       caja.querySelector('[data-comprar="-1"]').disabled = ahora === 0;
+      return;
+    }
+    const todo = e.target.closest("[data-reset-todo]");
+    if (todo) {
+      // Pide un segundo toque: borra lo anotado en todas las categorías y vuelve a las existencias de fábrica
+      if (!todo.dataset.seguro) {
+        todo.dataset.seguro = "1";
+        todo.textContent = "¿Seguro? Toca otra vez para restablecer todo";
+        setTimeout(() => { delete todo.dataset.seguro; todo.textContent = "↺ Restablecer todas las existencias"; }, 4000);
+        return;
+      }
+      vendidas = {};
+      guardarExistencias();
+      shop.querySelectorAll("[data-existencia]").forEach(c => {
+        c.querySelector(".card-stock").outerHTML = stockSolo(Number(c.dataset.base));
+        c.querySelector('[data-comprar="-1"]').disabled = false;
+      });
+      delete todo.dataset.seguro;
+      todo.textContent = "✓ Existencias restablecidas";
+      setTimeout(() => { todo.textContent = "↺ Restablecer todas las existencias"; }, 2000);
       return;
     }
     const reponer = e.target.closest("[data-reponer]");

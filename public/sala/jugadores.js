@@ -5,7 +5,7 @@ import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=4';
 import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
 import { initAmbiente } from '../tienda/js/nucleo/ambiente.js';
 import { initNavegacion } from '../tienda/js/nucleo/navegacion.js?v=6';
-import { initTienda } from '../tienda/js/secciones/tienda.js?v=3';
+import { initTienda } from '../tienda/js/secciones/tienda.js?v=4';
 import { initHeroes } from '../tienda/js/secciones/heroes.js?v=9';
 import { initTablas } from '../tienda/js/secciones/tablas.js';
 import { conectarSala, guardado } from '../tienda/js/nucleo/sala.js?v=2';

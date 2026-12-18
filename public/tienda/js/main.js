@@ -1,7 +1,7 @@
 import { cargarPartes } from "./nucleo/partes.js?v=3";
 import { initAmbiente } from "./nucleo/ambiente.js";
 import { initNavegacion } from "./nucleo/navegacion.js?v=6";
-import { initTienda } from "./secciones/tienda.js?v=3";
+import { initTienda } from "./secciones/tienda.js?v=4";
 import { initCofres } from "./secciones/cofres.js?v=4";
 import { initAdmin } from "./secciones/admin.js?v=5";
 import { initHeroes } from "./secciones/heroes.js?v=9";
