@@ -23,7 +23,7 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 ## Personajes
 
 - **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No aparece: solo se le oye en el cristal, con voz hueca. *Qué sabe:* Manda sus órdenes por el cristal azul. Su nave de hueso carga al este del valle y parte mañana al anochecer.
-- **Los centinelas del acantilado** (Humano y Enano Corrompidos): Vigías de la Hermandad apostados sobre el prado. *Cómo interpretarlo:* El enano se burla: «llegáis tarde». *Qué sabe:* La nave baja mañana al anochecer, al otro lado del valle.
+- **Los centinelas del acantilado** (Bruja Cazacráneos y Lamia Dorada): Vigías de la Hermandad apostados sobre el prado. *Cómo interpretarlo:* La bruja se burla: «llegáis tarde». *Qué sabe:* La nave baja mañana al anochecer, al otro lado del valle.
 - **El guardián del riachuelo** (Paquidermo Acorazado): Guarda el paso del agua para la Hermandad. *Cómo interpretarlo:* No habla: resopla, brama y golpea el agua. *Qué sabe:* Nada que cuente.
 - **Los que cierran el paso** (Dama de Cristal y Golem de Piedra): Cierran el único camino hacia la salida. *Cómo interpretarlo:* La hechicera amenaza en susurros; el golem no habla. *Qué sabe:* Nada que cuente.
 - **El león y el de los tentáculos** (León Alado y Devorador de Mentes): La última guardia, apostada sobre la salida. *Cómo interpretarlo:* El león ruge; el de los tentáculos no pronuncia palabra. *Qué sabe:* Llevan la orden de los barriles: la nave los sube vacíos al anochecer, sin abrirlos.
@@ -125,14 +125,14 @@ flowchart TD
 Llegan desde: — (inicio)
 
 **Narración** (leer en voz alta):
-> Al alba, con el trozo de hielo del faro envuelto en una manta, salís de la taberna, donde Tormund se queda reponiéndose. Tras medio día de camino entráis por el oeste en el valle que marca el mapa de la Hermandad. Apenas habéis dado los primeros pasos por el prado nevado cuando cruje la nieve sobre vuestras cabezas. Del acantilado del sur saltan dos figuras: un guerrero de armadura negra, con un hacha de doble filo, y un enano de barba gris con una maza enorme. Caen en medio del grupo. No os da tiempo ni a desenvainar.
+> Al alba, con el trozo de hielo del faro envuelto en una manta, salís de la taberna, donde Tormund se queda reponiéndose. Tras medio día de camino entráis por el oeste en el valle que marca el mapa de la Hermandad. Apenas habéis dado los primeros pasos por el prado nevado cuando cruje la nieve sobre vuestras cabezas. Del acantilado del sur bajan dos figuras: una bruja de melena negra y capa rasgada, que alza una calavera entre llamas, y una mujer de collar de oro con el cuerpo de una cobra de bronce, que se descuelga por la roca. Caen en medio del grupo. No os da tiempo ni a desenvainar.
 
 **Para el máster:** Empieza con un combate por sorpresa: no pueden reaccionar. Objetivo obligatorio: cruzar el valle de la entrada (oeste) a la salida (este); todo lo demás es opcional.
 
-**Combate:** Humano Corrompido + Enano Corrompido. Sorpresa total: las dos bestias actúan primero. *Despliegue:* Los dos saltan desde el acantilado del sur y caen en medio del grupo, en el prado de la entrada.
+**Combate:** Bruja Cazacráneos + Lamia Dorada. Sorpresa total: las dos bestias actúan primero. *Despliegue:* La bruja salta desde el acantilado del sur y la Lamia se descuelga por la roca; las dos caen en medio del grupo, en el prado de la entrada.
 
 **Tras el combate:**
-> El guerrero de armadura negra cae en la nieve y el enano suelta su maza. Ambos llevan al cuello un broche con la calavera con cuernos: son centinelas de la Hermandad. Antes de quedarse sin aliento, el enano se ríe: «Llegáis tarde. La nave del amo viene a cargar mañana al anochecer, al otro lado del valle». Ahora sabéis que tenéis poco tiempo. El prado queda en silencio. Según el mapa de la Hermandad, la salida del valle está al este, y para llegar a ella hay que bajar hacia el sur. Pero justo por ahí, donde las orillas del riachuelo se estrechan, algo grande chapotea. Sin pelear podéis cruzar el agua hacia el norte, donde unas manchas moradas asoman en la nieve, o hacia el centro, donde algo azul destella tras un acantilado curvo, justo donde el mapa dibuja un cristal.
+> La bruja cae en la nieve y la calavera se le apaga entre las manos. Ambas llevan al cuello un broche con la calavera con cuernos: son centinelas de la Hermandad. Antes de quedarse sin aliento, la bruja se ríe: «Llegáis tarde. La nave del amo viene a cargar mañana al anochecer, al otro lado del valle». Ahora sabéis que tenéis poco tiempo. El prado queda en silencio. Según el mapa de la Hermandad, la salida del valle está al este, y para llegar a ella hay que bajar hacia el sur. Pero justo por ahí, donde las orillas del riachuelo se estrechan, algo grande chapotea. Sin pelear podéis cruzar el agua hacia el norte, donde unas manchas moradas asoman en la nieve, o hacia el centro, donde algo azul destella tras un acantilado curvo, justo donde el mapa dibuja un cristal.
 
 **Pregunta:** ¿Hacia dónde vais?
 

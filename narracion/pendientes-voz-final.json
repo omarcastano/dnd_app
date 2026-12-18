@@ -148,6 +148,16 @@
    "texto": "Contáis las diez monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-llegada-despues.mp3",
+   "id": "el-aliento-helado-3-escena-llegada-despues",
+   "texto": "La bruja cae en la nieve y la calavera se le apaga entre las manos. Ambas llevan al cuello un broche con la calavera con cuernos: son centinelas de la Hermandad. Antes de quedarse sin aliento, la bruja se ríe: «Llegáis tarde. La nave del amo viene a cargar mañana al anochecer, al otro lado del valle». Ahora sabéis que tenéis poco tiempo. El prado queda en silencio. Según el mapa de la Hermandad, la salida del valle está al este, y para llegar a ella hay que bajar hacia el sur. Pero justo por ahí, donde las orillas del riachuelo se estrechan, algo grande chapotea. Sin pelear podéis cruzar el agua hacia el norte, donde unas manchas moradas asoman en la nieve, o hacia el centro, donde algo azul destella tras un acantilado curvo, justo donde el mapa dibuja un cristal."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-llegada.mp3",
+   "id": "el-aliento-helado-3-escena-llegada",
+   "texto": "Al alba, con el trozo de hielo del faro envuelto en una manta, salís de la taberna, donde Tormund se queda reponiéndose. Tras medio día de camino entráis por el oeste en el valle que marca el mapa de la Hermandad. Apenas habéis dado los primeros pasos por el prado nevado cuando cruje la nieve sobre vuestras cabezas. Del acantilado del sur bajan dos figuras: una bruja de melena negra y capa rasgada, que alza una calavera entre llamas, y una mujer de collar de oro con el cuerpo de una cobra de bronce, que se descuelga por la roca. Caen en medio del grupo. No os da tiempo ni a desenvainar."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-momia-abierto.mp3",
    "id": "el-aliento-helado-3-escena-momia-abierto",
    "texto": "Cortáis las cuerdas y apartáis la tela. Debajo yace alguien consumido por el frío, que aprieta contra el pecho una bolsa abierta. Dentro hay un buen puñado de dados de cuatro caras: unos rojos, de ataque, y otros azules, de destreza. Despiden un vaho helado, y las letras de la sábana parecen ahora más oscuras."
