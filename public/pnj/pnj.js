@@ -2,8 +2,8 @@
 // (motor común de personajes/app/combate.js: vida 4/5/6, botín, robo del Pícaro) y los números del mismo nivel de enemigos.json.
 // Lo que les hace distintos de las bestias: una REACCIÓN (una vez por combate, la dispara algo que hace el grupo), un TRATO
 // (se les puede convencer sin pelear: d20 contra la cifra de su nivel). El panel de combate es el mismo que el de las bestias, sin nada propio.
-import { montarCatalogo } from '../personajes/app/combate.js?v=11';
-import { RAIZ_PNJ as RAIZ, cartaPnj, subtituloPnj } from './carta.js?v=5';
+import { montarCatalogo } from '../personajes/app/combate.js?v=12';
+import { RAIZ_PNJ as RAIZ, cartaPnj, subtituloPnj } from './carta.js?v=6';
 
 export async function initPnj() {
   const raiz = document.querySelector('.bestiario.pnj');

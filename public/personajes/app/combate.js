@@ -14,18 +14,19 @@ const CORAZON = '<svg viewBox="0 0 32 29" class="vida-corazon" aria-hidden="true
 // Rango del d20 de cada tipo de golpe (los mismos para todas las fichas)
 export const D20 = { basico: '3-13', fuerte: '14+' };
 // Un nivel puede adelantar el golpe fuerte con `d20: { fuerte: N }` en `niveles` (niveles 6, 7 y 8: 12+)
-export const rangoD20 = (n, golpe) => {
-  const f = n?.d20?.fuerte;
-  if (!f) return D20[golpe];
-  return golpe === 'fuerte' ? `${f}+` : `3-${f - 1}`;
+// Una ficha con `nunca_falla: true` (Elyndra) no tiene el 1-2 de fallo: el golpe básico empieza en 1
+export const rangoD20 = (n, golpe, ficha) => {
+  const f = n?.d20?.fuerte ?? 14;
+  const desde = ficha?.nunca_falla ? 1 : 3;
+  return golpe === 'fuerte' ? `${f}+` : `${desde}-${f - 1}`;
 };
 
 // Daño de un golpe: un número, o una lista [4, 5, 6 jugadores] como la vida
 export const danoDe = (n, golpe, jugadores) => (Array.isArray(n[golpe]) ? n[golpe][JUGADORES.indexOf(jugadores)] : n[golpe]);
 
 // Fila de ataque del dorso (el número lo actualiza el panel al cambiar de jugadores: data-golpe)
-export const filaAtaque = (a, n) => `<div class="fila-p fila-enemigo">
-  <div class="hex"><span><small>D20</small>${rangoD20(n, a.golpe)}</span></div>
+export const filaAtaque = (a, n, ficha) => `<div class="fila-p fila-enemigo">
+  <div class="hex"><span><small>D20</small>${rangoD20(n, a.golpe, ficha)}</span></div>
   <div class="quien"><div><b>${esc(a.nombre)}</b><em>${esc(a.subtitulo)}</em></div></div>
   <div class="valor-p" title="Daño" data-golpe="${a.golpe}">${danoDe(n, a.golpe, 4)}</div></div>`;
 

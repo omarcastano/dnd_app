@@ -94,7 +94,7 @@
           "Elyndra la Hechicera Eterna"
         ],
         "derrota": true,
-        "nota": "Nivel 10: golpes de 35 y 38. No se gana: termina cuando todos están KO.",
+        "nota": "Nivel 10: golpes de 35 y 38; nunca falla (con cualquier tirada golpea). No se gana: termina cuando todos están KO.",
         "despliegue": "Los héroes llegan por el puente de tablas, abajo. Elyndra espera en el patio, frente al porche de la cabaña."
       },
       "despues": "El último de vosotros cae sobre la hierba y todo se queda en silencio. Las runas rojas giran un momento sobre vuestras cabezas y se apagan. Lo último que oís es el crujido de la madera y la voz de Elyndra: «Quietos. Ya habéis hecho bastante».",
@@ -310,7 +310,7 @@
         "enemigos": [
           "Elyndra la Hechicera Eterna"
         ],
-        "nota": "Nivel 10: golpes de 35 y 38. Su reacción «Eco del tiempo» está en su carta.",
+        "nota": "Nivel 10: golpes de 35 y 38; nunca falla (con cualquier tirada golpea). Su reacción «Eco del tiempo» está en su carta.",
         "despliegue": "Los héroes están en el patio, frente al porche. Elyndra se aparta unos pasos y alza el báculo."
       },
       "despues": "Elyndra cae de rodillas y el báculo rueda por la hierba. «Basta», jadea. Os mira un buen rato. «Sois duros de cabeza, pero no sois malos. Las maldiciones son vuestras: yo no las quito a quien se ríe de mí. Marchaos antes de que me arrepienta».",
@@ -330,7 +330,7 @@
         "enemigos": [
           "Elyndra la Hechicera Eterna"
         ],
-        "nota": "Nivel 10: golpes de 35 y 38. Su reacción «Eco del tiempo» está en su carta.",
+        "nota": "Nivel 10: golpes de 35 y 38; nunca falla (con cualquier tirada golpea). Su reacción «Eco del tiempo» está en su carta.",
         "despliegue": "Los héroes están en el patio, frente al porche. Elyndra se coloca junto al tocón."
       },
       "despues": "Elyndra cae de rodillas y se echa a reír, una risa seca y larga. «Mil años y alguien por fin me gana por derecho». Se incorpora con esfuerzo y toca el suelo con el báculo: un viento tibio recorre el claro y se lleva los males que os pesaban. «Hecho. La bendición no, que no habéis contestado a mi pregunta».",
