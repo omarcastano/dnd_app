@@ -1,12 +1,16 @@
 {
  "mapas": [
   {
-   "id": "el-aliento-helado-3-opcion-pagarle-un-asiento-en-el-trineo-por-diez-monedas",
-   "descripcion": "Pagarle un asiento en el trineo por diez monedas."
+   "id": "el-aliento-helado-3-escena-cristal-resuelto",
+   "descripcion": "La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. En la proa de esa nave viva hay un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos hacia la colina del cementerio». El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído."
   },
   {
-   "id": "el-aliento-helado-3-escena-herrera-pagado",
-   "descripcion": "Contáis las diez monedas. La enana se echa el yunque al hombro como si no pesara nada. «Os espero en el trineo, a la entrada del valle. Y cuando lleguemos, traedme esas armas, que da pena verlas». Se marcha hacia el oeste, silbando."
+   "id": "el-aliento-helado-3-escena-salida-despues",
+   "descripcion": "El león pliega las alas para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo con el aliento de la dragona y se llevan al cementerio de la colina, donde el amo abrirá la puerta». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás."
+  },
+  {
+   "id": "el-aliento-helado-3-escena-fin",
+   "descripcion": "Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos y se lo contáis todo a Tormund y a Marena. Al oír «cementerio de la colina», Marena palidece: «Mi abuela hablaba de una puerta bajo la estatua de ese cementerio, la puerta del abismo. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes. Pero si la fuerzan sin ellas, sube todo lo que hay abajo. Dos piedras están en la colina y las otras tres, tras unas puertas que se abren al final de los caminos». El plan está claro: mañana, antes del anochecer, subir a la colina antes que la nave, reunir las cinco piedras y abrir la puerta vosotros."
   }
  ]
 }

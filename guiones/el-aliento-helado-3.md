@@ -4,7 +4,7 @@
 > **Fuente única:** `public/mapas/guiones/el-aliento-helado-3.json` (la app la carga tal cual). Esquema y flujo de trabajo: `guiones/LEEME.md`.
 > Mapa: `public/mapas/imagenes/estribaciones.webp` · Validar: `make validar-guion CAMPANA=el-aliento-helado CAPITULO=3`
 
-**Objetivo:** Cruzar el valle de oeste a este siguiendo el mapa de la Hermandad, para alcanzar el lugar donde carga la nave de hueso.
+**Objetivo:** Cruzar el valle de oeste a este siguiendo el mapa de la Hermandad, hasta el llano donde se carga la nave de hueso, y averiguar adónde va.
 
 **Cómo es el mapa:** Valle nevado visto desde arriba. Un riachuelo de agua azul, poco hondo (se cruza caminando), baja de norte a sur haciendo curvas. OESTE: se entra por un prado (izquierda, arriba); al sur del prado hay un acantilado desde cuyo borde saltan las bestias. Entre ese acantilado y el agua la orilla se estrecha: es el paso que guarda el Paquidermo. Desde el prado se puede cruzar al norte (hongos morados y cristal) sin pelear; para ir al sur hay que vencerlo. Abajo a la izquierda, un llano de nieve con la pala y el cofre enterrado. ESTE DEL RIACHUELO: arriba, junto al agua, los hongos morados. Un acantilado curvo en forma de C rodea el centro; por su punta norte se llega al cristal azul, cerca de dos pinos. Abajo, junto al agua, los hongos rojos. Entre los acantilados del centro y las peñas del sur corre hacia el este el paso que lleva a la SALIDA (derecha, un poco abajo del centro). Abajo a la derecha, un rincón entre peñas con el cuerpo amortajado. Sobre la salida, al norte, el acantilado desde el que saltan las últimas bestias. Solo en los eventos opcionales: una carreta de armas de la Hermandad al norte del prado; el campamento de los centinelas, donde un jabalí parte barriles a mazazos, en lo alto del acantilado del oeste; un goblin escondido al este de los dos pinos y, unos pasos más allá, los restos enterrados de una cabaña quemada; al pie de la peña del suroeste, una herrera desertora con su trineo roto; en lo alto de la peña, un cofre; un tronco cortado con monedas y huellas descalzas a la entrada del paso del este, y una arquera herida sobre la roca redonda del sudeste.
 
@@ -22,11 +22,11 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 
 ## Personajes
 
-- **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No aparece: solo se le oye en el cristal, con voz hueca. *Qué sabe:* Manda sus órdenes por el cristal azul. Su nave de hueso carga al este del valle y parte mañana al anochecer.
+- **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No aparece: solo se le oye en el cristal, con voz hueca. *Qué sabe:* Manda sus órdenes por el cristal azul. Su nave de hueso carga al este del valle y parte mañana al anochecer hacia la colina del cementerio, donde quiere abrir la puerta de su mundo.
 - **Los centinelas del acantilado** (Bruja Cazacráneos y Lamia Dorada): Vigías de la Hermandad apostados sobre el prado. *Cómo interpretarlo:* La bruja se burla: «llegáis tarde». *Qué sabe:* La nave baja mañana al anochecer, al otro lado del valle.
 - **El guardián del riachuelo** (Paquidermo Acorazado): Guarda el paso del agua para la Hermandad. *Cómo interpretarlo:* No habla: resopla, brama y golpea el agua. *Qué sabe:* Nada que cuente.
 - **Los que cierran el paso** (Dama de Cristal y Golem de Piedra): Cierran el único camino hacia la salida. *Cómo interpretarlo:* La hechicera amenaza en susurros; el golem no habla. *Qué sabe:* Nada que cuente.
-- **El león y el de los tentáculos** (León Alado y Devorador de Mentes): La última guardia, apostada sobre la salida. *Cómo interpretarlo:* El león ruge; el de los tentáculos no pronuncia palabra. *Qué sabe:* Llevan la orden de los barriles: la nave los sube vacíos al anochecer, sin abrirlos.
+- **El león y el de los tentáculos** (León Alado y Devorador de Mentes): La última guardia, apostada sobre la salida. *Cómo interpretarlo:* El león ruge; el de los tentáculos no pronuncia palabra. *Qué sabe:* Llevan la orden de los barriles: la nave los sube vacíos al anochecer y los llena con el aliento de la dragona.
 - **Gruñón el Jabalí** (PNJ): Guerrero jabalí que cargaba barriles a sueldo para la Hermandad. No le han pagado y está ajustando cuentas con el campamento de los centinelas. *Cómo interpretarlo:* Resopla y embiste antes de pensar; sentimental con su abuela. *Qué sabe:* La carreta de armas del prado está maldita: cada pieza que se coge cuesta más vida que la anterior. La herrera plantó a la Hermandad y anda varada por el suroeste.
 - **Pimpo el Erudito** (PNJ): Goblin cronista que entró en el valle para apuntar cómo carga la nave de hueso y lleva dos días escondido al este de los dos pinos. *Cómo interpretarlo:* Susurra, desconfía de todos y lo apunta todo; solo se fía de quien piensa. *Qué sabe:* Que la Hermandad enterró una caja bajo las tablas de una cabaña, la quemó encima y vendrá a por ella mañana.
 - **Hilda Yunquefuerte** (PNJ): Herrera enana contratada por la Hermandad para forjar los anclajes de una cubierta de barco. Al saber que iban clavados en el lomo de la dragona se marchó; su trineo se rompió al pie de la peña del suroeste y quiere volver a la taberna. *Cómo interpretarlo:* Seca y malhablada, orgullosa de su oficio; le duele ver un arma mal cuidada. *Qué sabe:* Una arquera venía siguiendo su trineo.
@@ -226,7 +226,7 @@ Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada
 Llegan desde: `cristal-runas`
 
 **Narración** (leer en voz alta):
-> La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. En la proa de esa nave viva hay un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos». El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído.
+> La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. En la proa de esa nave viva hay un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos hacia la colina del cementerio». El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído.
 
 **Para el máster:** Quien resolvió el enigma gana 2 monedas.
 
@@ -306,7 +306,7 @@ Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada
 **Combate:** Devorador de Mentes + León Alado. Emboscada: las dos bestias actúan primero. *Despliegue:* Los dos caen desde el acantilado del norte sobre el camino, entre los héroes y la salida.
 
 **Tras el combate:**
-> El león pliega las alas para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás.
+> El león pliega las alas para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo con el aliento de la dragona y se llevan al cementerio de la colina, donde el amo abrirá la puerta». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás.
 
 **Para el máster (tras el combate):** Si queda algo sin mirar, pueden volver antes de salir.
 
@@ -330,7 +330,7 @@ Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada
 Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada`, `paquidermo`, `salida`
 
 **Narración** (leer en voz alta):
-> Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos, coméis, descansáis y se lo contáis todo a Tormund. El plan está claro: como la nave sube los barriles sin abrirlos, mañana antes del anochecer volveréis, os meteréis dentro de los vacíos y dejaréis que la propia Hermandad os suba a bordo.
+> Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos y se lo contáis todo a Tormund y a Marena. Al oír «cementerio de la colina», Marena palidece: «Mi abuela hablaba de una puerta bajo la estatua de ese cementerio, la puerta del abismo. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes. Pero si la fuerzan sin ellas, sube todo lo que hay abajo. Dos piedras están en la colina y las otras tres, tras unas puertas que se abren al final de los caminos». El plan está claro: mañana, antes del anochecer, subir a la colina antes que la nave, reunir las cinco piedras y abrir la puerta vosotros.
 
 **Fin del capítulo** (la carta añade la vuelta a la taberna: resumen del botín y compras; en la taberna no se dan monedas).
 
