@@ -9,6 +9,23 @@ function stockClass(n) {
   return "stock-high";
 }
 
+// Existencias: en la mesa del máster (editable) cada objeto lleva − y + para anotar lo que se compra; se guardan en este
+// dispositivo (clave taberna:existencias) y no se comparten con los jugadores.
+const CLAVE_EXISTENCIAS = "taberna:existencias";
+let editable = false;
+let vendidas = {};
+const leerExistencias = () => { try { return JSON.parse(localStorage.getItem(CLAVE_EXISTENCIAS)) ?? {}; } catch { return {}; } };
+const guardarExistencias = () => { try { localStorage.setItem(CLAVE_EXISTENCIAS, JSON.stringify(vendidas)); } catch {} };
+const claveFila = (grupo, nombre) => `${grupo}|${limpio(nombre)}`;
+const quedan = (grupo, nombre, base) => Math.max(0, base + (vendidas[claveFila(grupo, nombre)] ?? 0));
+
+const stockSolo = (n) => n ? `<span class="card-stock ${stockClass(n)}">×${n}</span>` : `<span class="card-stock stock-low">Agotado</span>`;
+const stockCelda = (grupo, nombre, base) => {
+  const n = quedan(grupo, nombre, base);
+  if (!editable) return stock(base);
+  return `<span class="tienda-existencias" data-existencia="${claveFila(grupo, nombre).replace(/"/g, "&quot;")}" data-base="${base}">
+    <button type="button" data-comprar="-1" aria-label="Se compró uno" ${n ? "" : "disabled"}>−</button>${stockSolo(n)}<button type="button" data-comprar="1" aria-label="Devolver uno">+</button></span>`;
+};
 const stock = (n) => `<span class="card-stock ${stockClass(n)}">×${n}</span>`;
 const precio = (n) => `<span class="tienda-precio">${n} ${MONEDA}</span>`;
 
@@ -40,7 +57,7 @@ function tablaHtml(group) {
       <tbody>
         ${group.table.map(row => `
           <tr>${row.map((v, i) => i
-            ? `<td class="num-cell">${(FORMATO[group.headers[i]] || String)(v)}</td>`
+            ? `<td class="num-cell">${group.headers[i] === "Unidades" ? stockCelda(group.name, row[0], v) : (FORMATO[group.headers[i]] || String)(v)}</td>`
             : `<td class="loot-cell">${v}</td>`).join("")}</tr>`).join("")}
       </tbody>
     </table>`;
@@ -77,7 +94,7 @@ function dadosHtml(group) {
           return `
             <tr>
               <td class="loot-cell"><span class="tienda-dado-nombre">${dadoSvg(caras, tipoDe(nombre)?.color)}${limpio(nombre)}</span></td>
-              <td class="num-cell">${stock(unidades)}</td>
+              <td class="num-cell">${stockCelda(group.name, nombre, unidades)}</td>
               <td class="num-cell">${precio(coste)}</td>
             </tr>`;
         }).join("")}
@@ -104,6 +121,7 @@ function groupCard(group) {
         ${group.lema ? `<p class="tienda-lema">${group.lema}</p>` : ""}
         ${reglasHtml(group.reglas)}
         ${group.vista === "dados" ? dadosHtml(group) : tablaHtml(group)}
+        ${editable && group.table.some(f => typeof f[1] === "number") && group.headers.includes("Unidades") ? `<button type="button" class="tienda-reponer" data-reponer="${group.name}">Reponer existencias de ${group.name.toLowerCase()}</button>` : ""}
       </div>
     </div>`;
   return card;
@@ -120,11 +138,37 @@ function encarecerBebidas(extra) {
   if (extra) card.querySelector(".card-content").insertAdjacentHTML("afterbegin", `<p class="tienda-escasez">💀 Escasez en la taberna: cada bebida cuesta ${extra} monedas más.</p>`);
 }
 
-export function initTienda() {
+export function initTienda({ editable: puede = false } = {}) {
+  editable = puede;
+  vendidas = editable ? leerExistencias() : {};
   document.addEventListener("taberna:recargo", e => encarecerBebidas(e.detail.bebidas));
   const shop = document.getElementById("shop");
   groups.forEach(group => shop.appendChild(groupCard(group)));
   shop.addEventListener("click", e => {
+    const boton = e.target.closest("[data-comprar]");
+    if (boton) {
+      const caja = boton.closest("[data-existencia]");
+      const clave = caja.dataset.existencia;
+      const base = Number(caja.dataset.base);
+      const ahora = Math.max(0, base + (vendidas[clave] ?? 0) + Number(boton.dataset.comprar));
+      const delta = ahora - base;
+      if (delta) vendidas[clave] = delta; else delete vendidas[clave];
+      guardarExistencias();
+      caja.querySelector(".card-stock").outerHTML = stockSolo(ahora);
+      caja.querySelector('[data-comprar="-1"]').disabled = ahora === 0;
+      return;
+    }
+    const reponer = e.target.closest("[data-reponer]");
+    if (reponer) {
+      for (const k of Object.keys(vendidas)) if (k.startsWith(`${reponer.dataset.reponer}|`)) delete vendidas[k];
+      guardarExistencias();
+      const card = reponer.closest(".group-card");
+      card.querySelectorAll("[data-existencia]").forEach(c => {
+        c.querySelector(".card-stock").outerHTML = stockSolo(Number(c.dataset.base));
+        c.querySelector('[data-comprar="-1"]').disabled = false;
+      });
+      return;
+    }
     const cabecera = e.target.closest("[data-alternar-tarjeta]");
     if (cabecera) cabecera.parentElement.classList.toggle("open");
   });

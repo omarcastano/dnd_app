@@ -273,3 +273,12 @@
 
   .tienda-escasez { margin: 0 0 10px; padding: 8px 10px; border: 1px solid var(--sangre); border-radius: 8px; text-align: center; }
 }
+
+/* Existencias editables (solo en la mesa del máster): − y + junto a las unidades */
+:where(#tab-shop) {
+  .tienda-existencias { display: inline-flex; align-items: center; gap: 6px; }
+  .tienda-existencias button { width: 30px; height: 30px; padding: 0; border-radius: 50%; border: 1px solid var(--oro-oscuro); background: var(--noche); color: var(--oro-claro); font-size: 18px; line-height: 1; cursor: pointer; }
+  .tienda-existencias button:disabled { opacity: .35; cursor: default; }
+  .tienda-existencias .card-stock { min-width: 3.2em; text-align: center; }
+  .tienda-reponer { margin-top: 10px; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--hierro); background: transparent; color: var(--texto-tenue); font-family: inherit; cursor: pointer; }
+}

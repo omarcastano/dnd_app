@@ -1,7 +1,7 @@
 import { cargarPartes } from "./nucleo/partes.js?v=3";
 import { initAmbiente } from "./nucleo/ambiente.js";
 import { initNavegacion } from "./nucleo/navegacion.js?v=6";
-import { initTienda } from "./secciones/tienda.js?v=2";
+import { initTienda } from "./secciones/tienda.js?v=3";
 import { initCofres } from "./secciones/cofres.js?v=4";
 import { initAdmin } from "./secciones/admin.js?v=5";
 import { initHeroes } from "./secciones/heroes.js?v=9";
@@ -20,7 +20,7 @@ import { initPolvora } from "./puzzles/polvora.js?v=2";
 // Se ejecutan en orden una vez cargadas las partes HTML. initTablas va al final: envuelve las tablas ya generadas.
 const MODULOS = [
   initAmbiente, initNavegacion,
-  initTienda, initTabernaPnj, initCofres, initAdmin, initHeroes, initBestiario, initPnj, initMapas,
+  () => initTienda({ editable: true }), initTabernaPnj, initCofres, initAdmin, initHeroes, initBestiario, initPnj, initMapas,
   initMenu, initLightsOut, initCipher, initHitori, initPolvora,
   initTablas, initSala
 ];
