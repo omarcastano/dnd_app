@@ -1,6 +1,6 @@
 {
   "reglas": {
-    "d20": "Cada enemigo tira un d20 en su turno: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (con su habilidad). En los niveles 5, 6 y 7 el fuerte sale con 11+ (el básico, 3-10) y los de nivel 7 nunca fallan (básico 1-10); en los niveles 8 y 10 el fuerte sale con 12+ (el básico, 3-11).",
+    "d20": "Cada enemigo tira un d20 en su turno: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (con su habilidad). En los niveles 5, 6 y 7 el fuerte sale con 11+ (el básico, 3-10); del nivel 7 en adelante nunca fallan (básico desde 1): en el 7 el fuerte sale con 11+ (básico 1-10) y en el 8 y el 10 con 12+ (básico 1-11).",
     "ataques_por_ronda": [
       "4 jugadores: 1 ataque por ronda.",
       "5 jugadores: 1 ataque por ronda y un segundo ataque cada 3 rondas.",
@@ -313,7 +313,7 @@
     {
       "nivel": 8,
       "nombre": "Jefe supremo",
-      "d20": {"fuerte": 12},
+      "d20": {"fuerte": 12, "nunca_falla": true},
       "vida": [
         106,
         146,
@@ -355,7 +355,7 @@
     {
       "nivel": 10,
       "nombre": "Poder eterno",
-      "d20": {"fuerte": 12},
+      "d20": {"fuerte": 12, "nunca_falla": true},
       "vida": [
         170,
         234,
