@@ -60,6 +60,7 @@ export function initSala() {
     <input name="motivo" maxlength="60" placeholder="Motivo (opcional): moneda negra, espada maldita…" aria-label="Motivo">
     <button type="button" class="sala-maldecir-boton" data-sala="maldecir:${h.id}" data-puntos="${nueva.puntos}" ${nueva.puntos < 1 ? 'disabled' : ''}>☠ Maldecir a ${esc(h.nombre.split(' ')[0])}</button>
   </div>`;
+  const piezasArmadura = (h) => h.armaduras ?? (h.armadura ? [h.armadura] : []);
   const equipoFila = (h, x, texto) => `<li class="sala-pieza"><span><b>${esc(x.nombre)}</b> <small>${texto}</small></span><button type="button" data-sala="desequipar:${h.id}:${x.id}">Quitar</button></li>`;
   const formaEquipo = (h) => {
     const manos = (h.armas ?? []).reduce((t, x) => t + x.manos, 0);
@@ -70,11 +71,11 @@ export function initSala() {
       ${avisos.map((a) => `<p class="sala-aviso">⚠ ${a}</p>`).join('')}
       <select data-equipar="arma:${h.id}" aria-label="Añadir arma"><option value="">＋ Añadir arma…</option>${ARMAS.map((a, i) => `<option value="${i}">${esc(a.nombre)} (+${a.valor}, ${a.manos}M)</option>`).join('')}</select>
       <h4>🛡 Armadura</h4>
-      ${h.armadura ? `<ul class="sala-piezas">${equipoFila(h, h.armadura, `−${h.armadura.valor} por golpe`)}</ul>` : '<p class="sala-ayuda">Sin armadura anotada.</p>'}
-      <select data-equipar="armadura:${h.id}" aria-label="${h.armadura ? 'Cambiar armadura' : 'Añadir armadura'}"><option value="">${h.armadura ? '⇄ Cambiar armadura…' : '＋ Añadir armadura…'}</option>${ARMADURAS.map((a, i) => `<option value="${i}">${esc(a.nombre)} (−${a.valor})</option>`).join('')}</select>
+      ${piezasArmadura(h).length ? `<ul class="sala-piezas">${piezasArmadura(h).map((x) => equipoFila(h, x, `−${x.valor} por golpe`)).join('')}</ul><p class="sala-ayuda">Total: −${piezasArmadura(h).reduce((t, x) => t + x.valor, 0)} por golpe</p>` : '<p class="sala-ayuda">Sin armadura anotada.</p>'}
+      <select data-equipar="armadura:${h.id}" aria-label="Añadir armadura"><option value="">＋ Añadir pieza de armadura…</option>${ARMADURAS.filter((a) => !piezasArmadura(h).some((x) => x.nombre === a.nombre)).map((a) => `<option value="${ARMADURAS.indexOf(a)}">${esc(a.nombre)} (−${a.valor})</option>`).join('')}</select>
     </div>`;
   };
-  const resumenEquipo = (h) => [...(h.armas ?? []).map((x) => `⚔ ${esc(x.nombre)}`), h.armadura ? `🛡 ${esc(h.armadura.nombre)}` : ''].filter(Boolean).join(' · ');
+  const resumenEquipo = (h) => [...(h.armas ?? []).map((x) => `⚔ ${esc(x.nombre)}`), ...piezasArmadura(h).map((x) => `🛡 ${esc(x.nombre)}`)].filter(Boolean).join(' · ');
   const heroe = (h) => {
     const abierta = abierto === h.id;
     const atacar = suma(h, 'ataque');

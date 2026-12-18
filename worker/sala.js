@@ -13,7 +13,8 @@ const texto24 = (t) => String(t ?? '').trim().slice(0, 24);
 const MAX_MENSAJE = 64 * 1024;
 const MAX_MALDICIONES = 12;
 const TIPOS_MALDICION = ['vida', 'ataque'];
-const MAX_ARMAS = 4; // el máster solo registra lo que lleva cada héroe: no cambia ninguna cifra
+const MAX_ARMAS = 4;
+const MAX_ARMADURAS = 4; // el máster solo registra lo que lleva cada héroe: no cambia ninguna cifra
 
 // Maldiciones de un héroe: «vida» quita vida máxima, «ataque» quita daño a cada ataque. Duran para siempre o hasta la
 // próxima taberna. La vida máxima real = la del nivel − las maldiciones de vida (nunca menos de 1).
@@ -124,11 +125,18 @@ export class Sala extends DurableObject {
         h.armas ??= [];
         if (h.armas.length >= MAX_ARMAS) return;
         h.armas.push({ ...pieza, manos: m.manos === 2 ? 2 : 1 });
-      } else h.armadura = pieza;
+      } else {
+        // Varias piezas a la vez (casco, pechera, escudo…), pero no la misma dos veces
+        if (h.armadura) { h.armaduras ??= [h.armadura]; h.armadura = null; }
+        h.armaduras ??= [];
+        if (h.armaduras.length >= MAX_ARMADURAS || h.armaduras.some((x) => x.nombre === nombre)) return;
+        h.armaduras.push(pieza);
+      }
     } else if (m.t === 'desequipar') {
       const h = Object.values(g.heroes).find((x) => x.id === m.id);
       if (!h) return;
-      if (h.armadura?.id === m.eid) h.armadura = null;
+      if (h.armadura) { h.armaduras ??= [h.armadura]; h.armadura = null; } // dato de la versión de una sola armadura
+      if (h.armaduras?.some((x) => x.id === m.eid)) h.armaduras = h.armaduras.filter((x) => x.id !== m.eid);
       else h.armas = (h.armas ?? []).filter((x) => x.id !== m.eid);
     }
     else if (m.t === 'renombrar') g.nombre = texto24(m.nombre) || g.nombre;
@@ -253,13 +261,14 @@ export class Sala extends DurableObject {
     // Las maldiciones y el equipo son de quien juega: si cambia de héroe, se los lleva
     const maldiciones = g.heroes[token]?.maldiciones ?? [];
     const armas = g.heroes[token]?.armas ?? [];
-    const armadura = g.heroes[token]?.armadura ?? null;
+    const prev = g.heroes[token];
+    const armaduras = prev?.armaduras ?? (prev?.armadura ? [prev.armadura] : []);
     g.heroes[token] = {
       id: g.heroes[token]?.id ?? crypto.randomUUID(), jugador,
       clase: m.clase, claseNombre: datos.clase?.nombre ?? m.clase, personaje: m.personaje, nombre: carta.nombre,
       imagen: `personajes/clases/${m.clase}/${carta.imagen ?? `imagenes/${carta.id}.webp`}`,
       poder: m.poder, poderNombre: poder.etiqueta, don: m.don, donNombre: don.etiqueta,
-      nivel: 1, max1, max2: poder.vida_nivel_2 ?? max1, max: max1, vida: max1, maldiciones, armas, armadura,
+      nivel: 1, max1, max2: poder.vida_nivel_2 ?? max1, max: max1, vida: max1, maldiciones, armas, armaduras,
     };
     ajustarMax(g.heroes[token]);
     return true;
