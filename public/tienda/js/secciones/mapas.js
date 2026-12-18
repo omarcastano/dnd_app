@@ -4,7 +4,7 @@
 import { MEDALLON } from '../../../personajes/app/cartas.js';
 import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
 import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=7';
-import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=6';
+import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=7';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=4';
 import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=4';
 import { montarTaberna, olvidarVisita, registrarPelea } from '../../../personajes/app/taberna-pnj.js?v=17';

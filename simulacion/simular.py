@@ -222,6 +222,7 @@ class Enemigo:
         self.reptil = bool(re.search(r"drag[oó]n|serpient|cobra|lagart|hidra|reptil", (datos["nombre"] + " " + datos["descripcion"]).lower()))   # Cazadora de reptiles: +2
         self.pvmax = self.pv = nv["vida"][{4: 0, 5: 1, 6: 2}[jugadores]]   # la tabla del bestiario da la vida para 4, 5 y 6 jugadores
         col = {4: 0, 5: 1, 6: 2}[jugadores]
+        self.umbral_fuerte = nv.get("d20", {}).get("fuerte", 14)   # d20 desde el que la bestia pega fuerte (niveles 6 y 7: 12)
         self.basico, self.fuerte = (nv[k][col] if isinstance(nv[k], list) else nv[k] for k in ("basico", "fuerte"))   # número o lista [4, 5, 6 jugadores]
         sub = datos["ataques"][1]["subtitulo"].lower()
         desc = datos["habilidades"][0]["descripcion"].lower() if datos.get("habilidades") else ""
@@ -443,7 +444,7 @@ class Partida:
             objetivo = self.rng.choice(self.vivos())
         t = self.d20()
         if t > 2:
-            dano, fuerte = (e.fuerte if t >= 14 else e.basico), t >= 14
+            dano, fuerte = (e.fuerte if t >= e.umbral_fuerte else e.basico), t >= e.umbral_fuerte
             if e.partido:
                 dano = max(1, dano - 1)                        # Quiebracolmillos: pega 1 menos (mín. 1)
             paladin = e.cubierto_por
