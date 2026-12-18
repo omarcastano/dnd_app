@@ -20,5 +20,5 @@ export function estadisticasHtml(h) {
     h.armas?.length ? `⚔ <b>+${dano}</b> de daño por ataque${forja ? ` (${forja} de la forja)` : ''}` : '',
     piezasArmadura(h).length ? `🛡 <b>−${mitiga}</b> por golpe recibido` : ''
   ].filter(Boolean);
-  return partes.length ? `<span class="equipo-total sala-equipo-total">${partes.join(' · ')}</span>` : '';
+  return partes.length ? `<span class="equipo-total">${partes.join(' · ')}</span>` : '';
 }
