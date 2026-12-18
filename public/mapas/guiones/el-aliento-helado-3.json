@@ -176,7 +176,7 @@
       "icono": "skull"
     },
     "libro-mago": {
-      "texto": "Un héroe lleva el libro del mago: +4 de daño, a cambio de un sacrificio",
+      "texto": "Un héroe lleva el libro del mago, que es de Elyndra: +4 de daño, a cambio de un sacrificio",
       "icono": "book"
     },
     "sabe-carreta": {
@@ -1317,8 +1317,8 @@
         "tocon": {
           "titulo": "El libro del tronco cortado",
           "lugar": "Tronco cortado a la boca del paso del este",
-          "narracion": "Os acercáis al tronco cortado. Encima, sin un solo copo de nieve, descansa un libro grueso de tapas negras y cierres de hierro. Perteneció a un mago muy poderoso. En la madera alguien arañó, con trazos torcidos: «Su poder es grande, pero siempre pide un sacrificio».",
-          "master": "El libro empieza en +4 de daño, pero su poder va acompañado de un sacrificio: explícalo tú.",
+          "narracion": "Os acercáis al tronco cortado. Encima, sin un solo copo de nieve, descansa un libro grueso de tapas negras y cierres de hierro. En la tapa brilla una hoja de plata y, debajo, unas runas que ninguno sabe leer. Perteneció a alguien muy poderoso. En la madera alguien arañó, con trazos torcidos: «Su poder es grande, pero siempre pide un sacrificio».",
+          "master": "El libro empieza en +4 de daño, pero su poder va acompañado de un sacrificio: explícalo tú. En verdad es de Elyndra la Hechicera Eterna (la hoja de plata es su sello): si el grupo lo lleva cuando llegue a ella, Elyndra lo reconocerá y atacará creyendo que lo han robado.",
           "pregunta": "¿Cogéis el libro?",
           "opciones": [
             {
@@ -1341,7 +1341,7 @@
           "titulo": "El libro del mago",
           "lugar": "Tronco cortado a la boca del paso del este",
           "narracion": "Cogéis el libro del tronco. Pesa más de lo que parece y los cierres se abren solos. Las páginas pasan deprisa, sin que sople el viento, y quien lo sostiene siente en las manos un poder enorme que espera algo a cambio.",
-          "master": "Anota quién lleva el libro: +4 de daño. Explica ahora el sacrificio.",
+          "master": "Anota quién lleva el libro: +4 de daño. Explica ahora el sacrificio. Recuerda que es el libro de Elyndra: quien lo lleve ante ella la hará atacar.",
           "marca": [
             "libro-mago"
           ],
@@ -1358,7 +1358,7 @@
         }
       },
       "audio": "narraciones/el-aliento-helado-3-opcion-algo-brilla-sobre-un-tronco-cortado-a-la-entrada-del-paso-del-este-ir-a-verlo.mp3",
-      "resumen": "El libro de un mago muy poderoso: +4 de daño a cambio de un sacrificio que explica el máster.",
+      "resumen": "El libro de Elyndra la Hechicera Eterna: +4 de daño a cambio de un sacrificio que explica el máster. Si lo llevan ante ella, los ataca creyendo que lo robaron.",
       "vuelta": {
         "opcion": "Volvemos al tronco cortado con el libro, a la entrada del paso del este",
         "lectura": "Volver al tronco cortado con el libro, a la entrada del paso del este.",

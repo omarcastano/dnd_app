@@ -697,9 +697,9 @@ Aparece en: `paquidermo`, `este` · Condición: siempre · Opción: «Un cofre a
 Aparece en: `paquidermo`, `este` · Condición: siempre · Opción: «Algo brilla sobre un tronco cortado, a la entrada del paso del este: vamos a verlo» (se lee: «Algo brilla sobre un tronco cortado, a la entrada del paso del este: ir a verlo.») · Posición: x 54 %, y 67 % · Empieza en `tocon`
 
 #### `tocon.tocon` — El libro del tronco cortado
-> Os acercáis al tronco cortado. Encima, sin un solo copo de nieve, descansa un libro grueso de tapas negras y cierres de hierro. Perteneció a un mago muy poderoso. En la madera alguien arañó, con trazos torcidos: «Su poder es grande, pero siempre pide un sacrificio».
+> Os acercáis al tronco cortado. Encima, sin un solo copo de nieve, descansa un libro grueso de tapas negras y cierres de hierro. En la tapa brilla una hoja de plata y, debajo, unas runas que ninguno sabe leer. Perteneció a alguien muy poderoso. En la madera alguien arañó, con trazos torcidos: «Su poder es grande, pero siempre pide un sacrificio».
 
-**Para el máster:** El libro empieza en +4 de daño, pero su poder va acompañado de un sacrificio: explícalo tú.
+**Para el máster:** El libro empieza en +4 de daño, pero su poder va acompañado de un sacrificio: explícalo tú. En verdad es de Elyndra la Hechicera Eterna (la hoja de plata es su sello): si el grupo lo lleva cuando llegue a ella, Elyndra lo reconocerá y atacará creyendo que lo han robado.
 
 **Pregunta:** ¿Cogéis el libro?
 
@@ -711,7 +711,7 @@ Aparece en: `paquidermo`, `este` · Condición: siempre · Opción: «Algo brill
 #### `tocon.libro` — El libro del mago (marca `libro-mago`)
 > Cogéis el libro del tronco. Pesa más de lo que parece y los cierres se abren solos. Las páginas pasan deprisa, sin que sople el viento, y quien lo sostiene siente en las manos un poder enorme que espera algo a cambio.
 
-**Para el máster:** Anota quién lleva el libro: +4 de daño. Explica ahora el sacrificio.
+**Para el máster:** Anota quién lleva el libro: +4 de daño. Explica ahora el sacrificio. Recuerda que es el libro de Elyndra: quien lo lleve ante ella la hará atacar.
 
 ↩ **Vuelve** a la escena de la que salieron.
 

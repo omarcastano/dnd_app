@@ -46,6 +46,11 @@
    "texto": "El león pliega las alas para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo con el aliento de la dragona y se llevan al cementerio de la colina, donde el amo abrirá la puerta». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-tocon-tocon.mp3",
+   "id": "el-aliento-helado-3-escena-tocon-tocon",
+   "texto": "Os acercáis al tronco cortado. Encima, sin un solo copo de nieve, descansa un libro grueso de tapas negras y cierres de hierro. En la tapa brilla una hoja de plata y, debajo, unas runas que ninguno sabe leer. Perteneció a alguien muy poderoso. En la madera alguien arañó, con trazos torcidos: «Su poder es grande, pero siempre pide un sacrificio»."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-abismo-despues.mp3",
    "id": "el-aliento-helado-4-escena-abismo-despues",
    "texto": "Cae el último Devorador y la escalera se hunde con un trueno. El ángel gira de vuelta y las cinco piedras se enfrían y se deshacen en polvo entre vuestros dedos. La puerta del abismo queda cerrada para siempre. Entonces llega sobre la colina la nave de hueso, con el aliento helado de la dragona en sus barriles. Ya no hay nadie que la guíe: la cadena de hielo azul se parte con un chasquido, la cubierta cae hecha astillas y Velgrima, libre, se aleja hacia los glaciares con un rugido que casi suena a gratitud. Entre la ceniza del líder queda la máscara con cuernos del Hechicero Demoníaco. Las campanas dejan de sonar."
@@ -198,7 +203,7 @@
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-entreacto-3-elyndra.mp3",
    "id": "el-aliento-helado-entreacto-3-elyndra",
-   "texto": "Tormund, con la manta sobre los hombros, os mira un buen rato antes de hablar. «Antes de subir a esa colina, escuchadme. Allí no os van a hacer solo rasguños, y hay males que no se curan con pan ni con sueño: las maldiciones. Si alguno de vosotros carga con una, no conviene que suba así. Hay una mujer que sabe quitarlas. Se llama Elyndra, la Hechicera Eterna. Es una elfa de pelo rubio y ojos azules, con una capa de plata y un báculo de cristal, y dicen que lleva mil años viva. Mi abuelo ya hablaba de ella». El viejo pescador dibuja en el aire un tocón enorme. «La encontraréis en la Arboleda: un árbol milenario cortado, tan ancho como una torre, con un altar de piedra al pie, sobre un círculo de arena dorada. No hay nadie más allí, ni bestias ni Hermandad. Pero cuidado: no es mansa. Le gusta la gente sincera y no soporta las burlas. Si la tratáis bien, os curará. Si no, os recibirá con su báculo»."
+   "texto": "Tormund, con la manta sobre los hombros, os mira un buen rato antes de hablar. «Antes de subir a esa colina, escuchadme. Allí no os van a hacer solo rasguños, y hay males que no se curan con pan ni con sueño: las maldiciones. Si alguno de vosotros carga con una, no conviene que suba así. Hay una mujer que sabe quitarlas. Se llama Elyndra, la Hechicera Eterna. Es una elfa de pelo rubio y ojos azules, con una capa de plata y un báculo de cristal, y dicen que lleva mil años viva. Mi abuelo ya hablaba de ella. Hace tiempo perdió su libro de hechizos, uno grueso, de tapas negras y cierres de hierro, con una hoja de plata en la tapa. Lo busca desde entonces, y ay de quien se lo encuentre encima: no escucha, ataca». El viejo pescador dibuja en el aire un tocón enorme. «La encontraréis en la Arboleda: un árbol milenario cortado, tan ancho como una torre, con un altar de piedra al pie, sobre un círculo de arena dorada. No hay nadie más allí, ni bestias ni Hermandad. Pero cuidado: no es mansa. Le gusta la gente sincera y no soporta las burlas. Si la tratáis bien, os curará. Si no, os recibirá con su báculo»."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-entreacto-3-recuento.mp3",
