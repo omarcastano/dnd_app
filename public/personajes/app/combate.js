@@ -13,7 +13,7 @@ const CORAZON = '<svg viewBox="0 0 32 29" class="vida-corazon" aria-hidden="true
 
 // Rango del d20 de cada tipo de golpe (los mismos para todas las fichas)
 export const D20 = { basico: '3-13', fuerte: '14+' };
-// Un nivel puede adelantar el golpe fuerte con `d20: { fuerte: N }` en `niveles` (niveles 5, 6 y 7: 11+; 8 y 10: 12+) y `nunca_falla: true` (niveles 7, 8 y 10)
+// Un nivel puede adelantar el golpe fuerte con `d20: { fuerte: N }` en `niveles` (del nivel 5 en adelante: 11+) y `nunca_falla: true` (niveles 7, 8 y 10)
 // Una ficha con `nunca_falla: true` (Elyndra) no tiene el 1-2 de fallo: el golpe básico empieza en 1
 export const rangoD20 = (n, golpe, ficha) => {
   const f = n?.d20?.fuerte ?? 14;
