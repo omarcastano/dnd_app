@@ -13,6 +13,10 @@ const suma = sumaMaldicion;
 // Catálogo de la tienda: [nombre, daño|reduce, manos] (las armaduras traen un icono en el nombre: se le quita)
 const sinHtml = (t) => String(t).replace(/<[^>]*>/g, '').trim();
 const catalogo = (grupo) => (groups.find((x) => x.name === grupo)?.table ?? []).map((f) => ({ nombre: sinHtml(f[0]), valor: f[3], manos: f[4] ?? 1 }));
+// Dados: clave «ataque-d4»… y su nombre corto
+const DADOS = ['ataque', 'sanacion', 'destreza'].flatMap((t) => ['d4', 'd6'].map((d) => ({ clave: `${t}-${d}`, tipo: t, dado: d })));
+const TIPO_DADO = { ataque: ['⚔', 'Ataque'], sanacion: ['💚', 'Sanación'], destreza: ['🤲', 'Destreza'] };
+const totalDados = (h) => Object.values(h.dados ?? {}).reduce((t, n) => t + n, 0);
 const ARMAS = catalogo('Armas'), ARMADURAS = catalogo('Armaduras');
 
 export function initSala() {
@@ -75,7 +79,13 @@ export function initSala() {
       <select data-equipar="armadura:${h.id}" aria-label="Añadir armadura"><option value="">＋ Añadir pieza de armadura…</option>${ARMADURAS.filter((a) => !piezasArmadura(h).some((x) => x.nombre === a.nombre)).map((a) => `<option value="${ARMADURAS.indexOf(a)}">${esc(a.nombre)} (−${a.valor})</option>`).join('')}</select>
     </div>`;
   };
-  const resumenEquipo = (h) => [...(h.armas ?? []).map((x) => `⚔ ${esc(x.nombre)}`), ...piezasArmadura(h).map((x) => `🛡 ${esc(x.nombre)}`)].filter(Boolean).join(' · ');
+  const formaDados = (h) => `<div class="sala-equipo">
+      <h4>🎲 Dados (${totalDados(h)})</h4>
+      <ul class="sala-piezas">${DADOS.map((d) => { const n = h.dados?.[d.clave] ?? 0; return `<li class="sala-pieza sala-dado${n ? ' sala-tiene' : ''}"><span><b>${TIPO_DADO[d.tipo][0]} ${TIPO_DADO[d.tipo][1]} ${d.dado}</b></span>
+        <span class="sala-puntos"><button type="button" data-sala="dado:${h.id}:${d.clave}:-1" aria-label="Quitar uno" ${n ? '' : 'disabled'}>−</button><b>${n}</b><button type="button" data-sala="dado:${h.id}:${d.clave}:1" aria-label="Añadir uno" ${n >= 9 ? 'disabled' : ''}>+</button></span></li>`; }).join('')}</ul>
+    </div>`;
+  const resumenDados = (h) => DADOS.filter((d) => h.dados?.[d.clave]).map((d) => `${h.dados[d.clave]}× ${TIPO_DADO[d.tipo][0]}${d.dado}`).join(' ');
+  const resumenEquipo = (h) => [...(h.armas ?? []).map((x) => `⚔ ${esc(x.nombre)}`), ...piezasArmadura(h).map((x) => `🛡 ${esc(x.nombre)}`), resumenDados(h) ? `🎲 ${resumenDados(h)}` : ''].filter(Boolean).join(' · ');
   const heroe = (h) => {
     const abierta = abierto === h.id;
     const atacar = suma(h, 'ataque');
@@ -91,6 +101,7 @@ export function initSala() {
         <p class="sala-ayuda">${esc(h.poderNombre)} · ${esc(h.donNombre)}${atacar ? ` · cada ataque hace ${atacar} menos de daño` : ''}</p>
         ${h.maldiciones?.length ? `<ul class="sala-maldiciones">${h.maldiciones.map((x) => maldicion(h, x)).join('')}</ul>` : '<p class="sala-ayuda">Sin maldiciones.</p>'}
         ${formaEquipo(h)}
+        ${formaDados(h)}
         ${formaMaldicion(h)}
         <div class="sala-zona">${peligro(`liberar:${h.id}`, 'Quitar héroe')}${h.pid ? peligro(`expulsar:${h.pid}`, 'Expulsar al jugador') : ''}</div>
       </div>` : ''}
@@ -175,7 +186,7 @@ export function initSala() {
     const b = e.target.closest('[data-sala]');
     if (!b) return;
     const accion = b.dataset.sala;
-    const [que, id, otro] = accion.split(':');
+    const [que, id, otro, delta] = accion.split(':');
     if (que === 'cerrar') return panel.close();
     if (que === 'salir') return salirDeMaster();
     if (que === 'iniciar') {
@@ -195,6 +206,7 @@ export function initSala() {
     if (que === 'ver') { confirmar = null; copiado = false; abierto = null; return verGrupo(id); }
     if (que === 'entrada') return ordenMaster({ t: 'entrada', cerrado: !estado.cerrado });
     if (que === 'readmitir') return ordenMaster({ t: 'readmitir', pid: id });
+    if (que === 'dado') return ordenMaster({ t: 'dado', id, clave: otro, delta: Number(delta) });
     if (que === 'desequipar') return ordenMaster({ t: 'desequipar', id, eid: otro });
     if (que === 'levantar') return ordenMaster({ t: 'levantar', id, mid: otro });
     if (que === 'maldecir') {
