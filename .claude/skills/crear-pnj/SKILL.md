@@ -14,7 +14,7 @@ Esta skill es hermana de `crear-enemigo`: **léela para todo lo que aquí se rem
 ## 0. Cómo funciona un PNJ (y en qué se diferencia de una bestia)
 - **Números = los del Bestiario.** Un PNJ de nivel N tiene la vida (4/5/6 jugadores), el daño básico/fuerte, el botín y el robo del Pícaro de la fila N de `niveles` en `public/enemigos/enemigos.json`. **No hay tabla propia ni números inventados**; si el usuario cambia esa tabla, cambia para bestias y PNJ a la vez.
 - **Frente** de la carta: retrato, nombre, medallón ▶ de la narración y «Oficio ◆ Nivel II».
-- **Dorso**: descripción → **Reacción** → **Trato** → **Ataques** (básico d20 5-15 y fuerte 16+).
+- **Dorso**: descripción → **Reacción** → **Trato** → **Ataques** (básico d20 3-13 y fuerte 14+).
 - **Lo especial (la variación frente a las bestias)**. Las bestias meten su habilidad (DOT, miedo, aturdir…) en el golpe fuerte. Los PNJ no: su golpe fuerte es solo daño y lo especial es lo que hace a una persona distinta de un monstruo. Sale de cómo D&D 5e construye a sus PNJ (apéndice de PNJ del *Monster Manual*: *Parry* del Capitán bandido o del Noble, *Leadership* del Caballero, *Cunning Action* del Espía, *Brave* del Gladiador, *Pack Tactics* del Matón):
   1. **Reacción** (`reaccion`): **una vez por combate**, **fuera de su turno**, cuando el **grupo** hace algo concreto (falla un ataque contra él, cura a alguien, se le acercan dos, ataca al más débil, intenta huir, usa magia…). La dispara el grupo, no su d20. Es su recurso de combate.
   2. **Trato** (`trato`): se le puede ganar **sin pelear**. Dos formas (varíalas entre PNJ):

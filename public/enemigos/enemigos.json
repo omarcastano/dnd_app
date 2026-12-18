@@ -1,6 +1,6 @@
 {
   "reglas": {
-    "d20": "Cada enemigo tira un d20 en su turno: 1-4 falla; 5-15 golpe básico; 16+ golpe fuerte (con su habilidad).",
+    "d20": "Cada enemigo tira un d20 en su turno: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (con su habilidad).",
     "ataques_por_ronda": [
       "4 jugadores: 1 ataque por ronda.",
       "5 jugadores: 1 ataque por ronda y un segundo ataque cada 3 rondas.",
@@ -1182,7 +1182,7 @@
         },
         {
           "nombre": "Escudo en alto",
-          "descripcion": "Si su d20 falla (1-4), alza el escudo: hasta su siguiente turno recibe 3 menos de daño por ataque (mínimo 1). No se acumula."
+          "descripcion": "Si su d20 falla (1-2), alza el escudo: hasta su siguiente turno recibe 3 menos de daño por ataque (mínimo 1). No se acumula."
         }
       ]
     },
@@ -1222,7 +1222,7 @@
         },
         {
           "nombre": "Espectro devoto",
-          "descripcion": "Al empezar invoca un espectro: el siguiente golpe que reciba el Hechicero lo absorbe el espectro (0 de daño). Si su d20 falla (1-4), invoca otro. Solo hay uno a la vez."
+          "descripcion": "Al empezar invoca un espectro: el siguiente golpe que reciba el Hechicero lo absorbe el espectro (0 de daño). Si su d20 falla (1-2), invoca otro. Solo hay uno a la vez."
         }
       ]
     },
@@ -1302,7 +1302,7 @@
         },
         {
           "nombre": "Vuelo rasante",
-          "descripcion": "Tras un golpe fuerte (d20 16+) la Gárgola vuela hasta su siguiente turno: los ataques cuerpo a cuerpo contra ella fallan. Los ataques a distancia y los conjuros sí la alcanzan."
+          "descripcion": "Tras un golpe fuerte (d20 14+) la Gárgola vuela hasta su siguiente turno: los ataques cuerpo a cuerpo contra ella fallan. Los ataques a distancia y los conjuros sí la alcanzan."
         }
       ]
     },
@@ -1342,7 +1342,7 @@
         },
         {
           "nombre": "Calor acumulado",
-          "descripcion": "Cada golpe básico (d20 de 5-15) del Señor suma 1 de calor. Al llegar a 3, estalla: 4 de daño a todos los jugadores que ignora la armadura y el calor vuelve a 0."
+          "descripcion": "Cada golpe básico (d20 de 3-13) del Señor suma 1 de calor. Al llegar a 3, estalla: 4 de daño a todos los jugadores que ignora la armadura y el calor vuelve a 0."
         }
       ]
     },

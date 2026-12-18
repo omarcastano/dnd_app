@@ -442,8 +442,8 @@ class Partida:
         else:
             objetivo = self.rng.choice(self.vivos())
         t = self.d20()
-        if t > 4:
-            dano, fuerte = (e.fuerte if t >= 16 else e.basico), t >= 16
+        if t > 2:
+            dano, fuerte = (e.fuerte if t >= 14 else e.basico), t >= 14
             if e.partido:
                 dano = max(1, dano - 1)                        # Quiebracolmillos: pega 1 menos (mín. 1)
             paladin = e.cubierto_por

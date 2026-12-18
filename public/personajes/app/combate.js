@@ -12,7 +12,7 @@ export const JUGADORES = [4, 5, 6];
 const CORAZON = '<svg viewBox="0 0 32 29" class="vida-corazon" aria-hidden="true"><path d="M16 28C6 20 1 15 1 9a7.5 7.5 0 0 1 15-2 7.5 7.5 0 0 1 15 2c0 6-5 11-15 19z"/></svg>';
 
 // Rango del d20 de cada tipo de golpe (los mismos para todas las fichas)
-export const D20 = { basico: '5-15', fuerte: '16+' };
+export const D20 = { basico: '3-13', fuerte: '14+' };
 
 // Daño de un golpe: un número, o una lista [4, 5, 6 jugadores] como la vida
 export const danoDe = (n, golpe, jugadores) => (Array.isArray(n[golpe]) ? n[golpe][JUGADORES.indexOf(jugadores)] : n[golpe]);

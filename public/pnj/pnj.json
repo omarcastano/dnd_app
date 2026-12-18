@@ -1,7 +1,7 @@
 {
   "reglas": {
     "niveles": "Vida, daño, botín y robo del Pícaro salen de la tabla `niveles` de ../enemigos/enemigos.json: un PNJ de nivel N pelea como una bestia de nivel N.",
-    "d20": "Si pelea, el PNJ tira un d20 en su turno como las bestias: 1-4 falla; 5-15 golpe básico; 16+ golpe fuerte. Su golpe fuerte no tiene habilidad: lo especial es su reacción.",
+    "d20": "Si pelea, el PNJ tira un d20 en su turno como las bestias: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte. Su golpe fuerte no tiene habilidad: lo especial es su reacción.",
     "reaccion": "Una vez por combate, cuando ocurre lo que dice su reacción (algo que hace el grupo), el PNJ reacciona al momento, fuera de su turno.",
     "trato": "Un jugador puede intentar el trato de la carta cuando haya ocasión (también en plena pelea). Si pide tirada, tira un d20 y lo consigue con la cifra de su nivel o más; si no (contar un chiste, invitarle a una ronda…), decide el máster según lo bien que lo haga el grupo. Si falla, ese PNJ no acepta más tratos en este encuentro. El trato da algo concreto (comida, bebida, un descuento, una ventaja para el siguiente combate), nunca rumores ni secretos.",
     "trato_cd": {
