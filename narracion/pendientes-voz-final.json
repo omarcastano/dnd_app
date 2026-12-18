@@ -206,6 +206,11 @@
    "texto": "Elyndra asiente despacio. «Eso es lo que hace falta». Levanta el báculo y una luz dorada cae sobre el claro. Las heridas se cierran y los males que os pesaban desaparecen uno a uno."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-despiertan.mp3",
+   "id": "el-aliento-helado-elyndra-escena-despiertan",
+   "texto": "Despertáis con la cabeza dando vueltas, atados de espaldas al tronco de un árbol enorme, al borde del claro. Unas raíces finas os rodean las muñecas y se aprietan si tiráis. Elyndra está sentada frente a vosotros, sobre un tocón, con el libro cerrado sobre las rodillas y el báculo apoyado a su lado. Os mira sin prisa. «Ya estáis despiertos. Bien. Ahora vais a hablar, y vais a decir la verdad. ¿De dónde sacasteis mi libro?»"
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-devuelven.mp3",
    "id": "el-aliento-helado-elyndra-escena-devuelven",
    "texto": "Elyndra recoge el libro y lo aprieta contra el pecho. Las runas vuelven a ser azules. «Mil años, y nunca me alegré tanto de que me trajeran algo, aunque lo hicierais de la peor manera». Toca el suelo con la punta del báculo y un viento tibio recorre el claro. Todo lo que os pesaba, los males que ningún pan cura, se va con él."
@@ -219,6 +224,16 @@
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-llegada.mp3",
    "id": "el-aliento-helado-elyndra-escena-llegada",
    "texto": "Cruzáis el puente de tablas sobre el arroyo y llegáis a un claro donde se alza una cabaña de troncos con el tejado cubierto de musgo. De la chimenea no sale humo, pero el aire huele a leña. Hay un huerto a un lado, tocones y un hacha clavada en el porche. Los pájaros han dejado de cantar. Sentada en los escalones del porche, una elfa de pelo rubio y capa de plata os mira sin moverse, con un báculo de cristal y unas runas que flotan en el aire a su alrededor."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-oferta.mp3",
+   "id": "el-aliento-helado-elyndra-escena-oferta",
+   "texto": "Elyndra cierra el libro y calla un buen rato. «Lo que pide el libro ya os lo ha cobrado: veo la maldición en cada uno de vosotros. Puedo quitarla, a todos». Levanta un dedo. «Pero no es gratis. Primero: no robaréis ni mataréis a quien no sea hostil. Los que viven en paz, los que trabajan, los que solo piden que los dejen tranquilos, no se tocan». Levanta otro. «Segundo: no dejaréis que la codicia se apodere de vosotros otra vez, ni por un libro ni por una bolsa de monedas». Su voz baja. «Prometedlo. Y si lo prometéis y lo rompéis, os caerá una maldición peor que esta, y esa no la quitaré yo»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pacto.mp3",
+   "id": "el-aliento-helado-elyndra-escena-pacto",
+   "texto": "Uno por uno, juráis. Elyndra os toca la frente y el aire se vuelve tibio. Las raíces se aflojan y se deshacen. Algo que no sabíais que pesaba se va de vuestro pecho. «Recordad lo que habéis prometido», dice, y su voz ya no es fría. «Yo lo sabré»."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pelea-burla-despues.mp3",
@@ -243,12 +258,12 @@
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pelea-libro-despues.mp3",
    "id": "el-aliento-helado-elyndra-escena-pelea-libro-despues",
-   "texto": "Elyndra cae de rodillas y el báculo rueda por la hierba. Las runas se apagan una a una. Quien lleva el libro lo deja sobre el escalón del porche, despacio, sin soltar la mirada. Ella lo contempla sin tocarlo. «Si fuerais ladrones habríais huido con él en vez de dejarlo ahí», dice con la voz cansada. «Os creo»."
+   "texto": "El último de vosotros cae sobre la hierba y todo se queda en silencio. Las runas rojas giran un momento sobre vuestras cabezas y se apagan. Lo último que oís es el crujido de la madera y la voz de Elyndra: «Quietos. Ya habéis hecho bastante»."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pelea-libro.mp3",
    "id": "el-aliento-helado-elyndra-escena-pelea-libro",
-   "texto": "Elyndra golpea el suelo con el báculo y las runas se encienden a su alrededor. «Lo devolveréis con vuestra sangre», dice sin levantar la voz. El aire se enfría y las tablas del porche crujen como un avispero."
+   "texto": "Elyndra golpea el suelo con el báculo y las runas se encienden a su alrededor. El aire se enfría y las tablas del porche crujen como un avispero. No hay palabras: solo luz roja y el zumbido de los hechizos."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-pregunta-trato.mp3",
@@ -256,9 +271,14 @@
    "texto": "Elyndra escucha sin interrumpir. Cuando termináis, clava sus ojos azules en cada uno de vosotros. «Os haré una sola pregunta, a cada uno: ¿qué dejaríais atrás para salvar a vuestros compañeros? Contestad con una frase, y sin burlas»."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-rechazo.mp3",
+   "id": "el-aliento-helado-elyndra-escena-rechazo",
+   "texto": "Elyndra asiente sin enfadarse. «Es vuestra decisión». Con un gesto, las raíces se sueltan. Recoge el libro y el báculo y se levanta. «Las maldiciones son vuestras. Si algún día queréis prometerlo, sabréis dónde encontrarme. Hasta entonces, no os acerquéis a mi cabaña»."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-reconoce.mp3",
    "id": "el-aliento-helado-elyndra-escena-reconoce",
-   "texto": "Elyndra se levanta de golpe. No mira vuestras caras: mira el libro de tapas negras y cierres de hierro, con la hoja de plata en la tapa, que lleva uno de vosotros. «Mi libro», susurra, y las runas que flotan a su alrededor se ponen rojas. «Llevo meses buscándolo y lo traéis colgado del cinto. Ladrones. Os arrepentiréis de haber nacido»."
+   "texto": "Elyndra se levanta de golpe. No mira vuestras caras: mira el libro de tapas negras y cierres de hierro, con la hoja de plata en la tapa, que lleva uno de vosotros. «Mi libro», susurra, y las runas que flotan a su alrededor se ponen rojas. No os deja abrir la boca. «Ladrones», dice, y levanta el báculo."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-saludo.mp3",
@@ -266,14 +286,34 @@
    "texto": "Elyndra se levanta sin prisa. «Mil años he vivido, y mil héroes han caído ante mí. Arrodillaos y quizá os deje marchar. Si no, seréis polvo de estrellas». Os mira uno por uno y, de pronto, sonríe apenas. «Pero nadie sube hasta aquí sin un motivo. Decidme el vuestro»."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-uso.mp3",
+   "id": "el-aliento-helado-elyndra-escena-uso",
+   "texto": "Elyndra abre el libro y pasa las páginas despacio. Se detiene en una con el borde quemado. «Están calientes. Alguien lo ha usado», dice. «No era para vosotros. Cada vez que se usa, pide algo a cambio, y se queda con vuestra suerte». Os mira a los ojos, uno por uno. «Decidme ahora por qué lo cogisteis y por qué lo usasteis»."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-aceptar-las-promesas-prometerlo-todos.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-aceptar-las-promesas-prometerlo-todos",
+   "texto": "Aceptar las promesas: prometerlo todos."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-acercarse-despacio-con-las-manos-a-la-vista-a-hablar-con-elyndra.mp3",
    "id": "el-aliento-helado-elyndra-opcion-acercarse-despacio-con-las-manos-a-la-vista-a-hablar-con-elyndra",
    "texto": "Acercarse despacio, con las manos a la vista, a hablar con Elyndra."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-admitir-que-lo-usasteis-el-camino-era-duro-y-necesitabais-el-dano-extra.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-admitir-que-lo-usasteis-el-camino-era-duro-y-necesitabais-el-dano-extra",
+   "texto": "Admitir que lo usasteis: el camino era duro y necesitabais el daño extra."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-burlarse-de-la-pregunta-o-repetir-lo-que-dijo-otro.mp3",
    "id": "el-aliento-helado-elyndra-opcion-burlarse-de-la-pregunta-o-repetir-lo-que-dijo-otro",
    "texto": "Burlarse de la pregunta o repetir lo que dijo otro."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-contarle-la-verdad-lo-encontrasteis-sobre-un-tronco-cortado-a-la-entrada-del-paso-del-este-y-lo-cogisteis.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-contarle-la-verdad-lo-encontrasteis-sobre-un-tronco-cortado-a-la-entrada-del-paso-del-este-y-lo-cogisteis",
+   "texto": "Contarle la verdad: lo encontrasteis sobre un tronco cortado, a la entrada del paso del este, y lo cogisteis."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-contarle-la-verdad-tormund-os-hablo-de-ella-y-venis-a-que-quite-las-maldiciones.mp3",
@@ -284,6 +324,16 @@
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-contestar-todos-con-una-frase-sincera-y-distinta.mp3",
    "id": "el-aliento-helado-elyndra-opcion-contestar-todos-con-una-frase-sincera-y-distinta",
    "texto": "Contestar todos con una frase sincera y distinta."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-decir-que-lo-usasteis-sin-saber-lo-que-haciais.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-decir-que-lo-usasteis-sin-saber-lo-que-haciais",
+   "texto": "Decir que lo usasteis sin saber lo que hacíais."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-decirle-que-lo-encontrasteis-tirado-y-que-no-sabiais-de-quien-era.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-decirle-que-lo-encontrasteis-tirado-y-que-no-sabiais-de-quien-era",
+   "texto": "Decirle que lo encontrasteis tirado y que no sabíais de quién era."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-desafiarla-quereis-las-maldiciones-fuera-y-su-bolsita-de-plata-por-la-fuerza.mp3",
@@ -301,6 +351,11 @@
    "texto": "Ponerse en guardia antes de que levante el báculo."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-rechazar-el-pacto-querer-poder-robar-y-no-atarse-a-nada.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-rechazar-el-pacto-querer-poder-robar-y-no-atarse-a-nada",
+   "texto": "Rechazar el pacto: querer poder robar y no atarse a nada."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-pregunta-como-contestan.mp3",
    "id": "el-aliento-helado-elyndra-pregunta-como-contestan",
    "texto": "¿Cómo contestan?"
@@ -314,6 +369,11 @@
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-pregunta-que-haceis.mp3",
    "id": "el-aliento-helado-elyndra-pregunta-que-haceis",
    "texto": "¿Qué hacéis?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-pregunta-que-le-contais.mp3",
+   "id": "el-aliento-helado-elyndra-pregunta-que-le-contais",
+   "texto": "¿Qué le contáis?"
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-pregunta-que-le-contestais.mp3",

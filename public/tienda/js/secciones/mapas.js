@@ -20,7 +20,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=116';
+const V = '?v=117';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -847,7 +847,8 @@ export async function initMapas() {
           ${s.combate.nota ? `<p>${esc(s.combate.nota)}</p>` : ''}
           ${s.combate.despliegue ? `<p><i class="fa-solid fa-chess-board"></i> <b>Despliegue:</b> ${esc(s.combate.despliegue)}</p>` : ''}
           <p class="aventura-mesa-aviso"><i class="fa-solid fa-arrow-down"></i> Debajo del mapa tenéis las cartas de ${s.combate.enemigos.length > 1 ? 'las bestias' : 'la bestia'}: vida, botín y lo que se puede robar.</p>
-          <button type="button" class="aventura-ganado" data-av-ganado><i class="fa-solid fa-trophy"></i> Combate ganado: ¿qué pasa después?</button>
+          ${s.combate.derrota ? '<p class="aventura-mesa-aviso"><i class="fa-solid fa-skull"></i> Este combate no se puede ganar: termina cuando todos los héroes están KO.</p>' : ''}
+          <button type="button" class="aventura-ganado" data-av-ganado>${s.combate.derrota ? '<i class="fa-solid fa-bed"></i> Todos caídos (KO): ¿qué pasa después?' : '<i class="fa-solid fa-trophy"></i> Combate ganado: ¿qué pasa después?'}</button>
         </div>`;
     } else {
       const decision = s.fin && e.excursion
@@ -876,7 +877,7 @@ export async function initMapas() {
             ${extrasHtml(extras.filter(([o]) => o.recordado), 'clock-rotate-left', 'Lugares que dejasteis pendientes (podéis volver)')}
             ${ofrecerRobo ? `<div class="aventura-opciones aventura-robar">${botonRobar(robo, letraRobo)}</div>` : ''}`;
       cuerpo = `${regreso ? `<p class="aventura-tras"><i class="fa-solid fa-rotate-left"></i> Estáis de vuelta aquí. ¿Qué hacéis ahora?</p>`
-        : s.combate ? `<p class="aventura-tras"><i class="fa-solid fa-trophy"></i> Tras el combate</p>${lectura(s.despues, s.audio_despues)}${nota(s.master_despues)}`
+        : s.combate ? `<p class="aventura-tras"><i class="fa-solid fa-${s.combate.derrota ? 'bed' : 'trophy'}"></i> ${s.combate.derrota ? 'Todos caídos' : 'Tras el combate'}</p>${lectura(s.despues, s.audio_despues)}${nota(s.master_despues)}`
         : `${lectura(s.narracion, s.audio)}${pnjHtml(s)}${botinHtml(e, s)}${nota(s.master)}`}
         ${s.enigma ? `<div class="aventura-enigma"><p><i class="fa-solid fa-puzzle-piece"></i> <b>Enigma${s.enigma.opcional ? ' opcional' : ''}: ${esc(s.enigma.titulo ?? nombreEnigma(s.enigma.id))}</b> <small>(${esc(nombreEnigma(s.enigma.id) || s.enigma.id)})</small></p>
           ${botonEnigma(s.enigma.id, `data-enigma-escena="${esc(sid)}"`)}</div>` : ''}

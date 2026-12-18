@@ -1,5 +1,5 @@
 {
-  "_acerca": "Guion de la visita a Elyndra, tras el capítulo III de «El Aliento Helado» (entreacto 3, botón «Ir a la cabaña de Elyndra»). Es una excursión, no un capítulo: no cuenta para la ruta ni tiene cofres ni eventos. Hereda la marca `libro-mago` del capítulo III. Un único combate por camino, contra Elyndra (nivel 10).",
+  "_acerca": "Guion de la visita a Elyndra, tras el capítulo III de «El Aliento Helado» (entreacto 3, botón «Ir a la cabaña de Elyndra»). Es una excursión, no un capítulo: no cuenta para la ruta ni tiene cofres ni eventos. Hereda la marca `libro-mago` del capítulo III. Un único combate por camino, contra Elyndra (nivel 10); con el libro el combate es una derrota obligada (KO) seguida de un interrogatorio y un pacto.",
   "objetivo": "Llegar a la cabaña de Elyndra, hablar con Elyndra la Hechicera Eterna y conseguir que quite las maldiciones del grupo.",
   "geografia": "Cabaña de troncos vista desde arriba. Arriba, la cabaña de tejado de musgo con su porche de madera y la puerta, y a la derecha un cobertizo. Delante, un patio de hierba con un sendero de tierra, un huerto a la derecha y un tocón. Abajo, un arroyo que se cruza por un puente de tablas: por ahí se entra. Elyndra espera en el patio. No hay nadie más.",
   "personajes": [
@@ -13,12 +13,16 @@
   ],
   "inicio": "llegada",
   "estados": {
+    "pacto-elyndra": {
+      "texto": "Prometieron a Elyndra no robar ni matar a quien no sea hostil, ni dejarse dominar por la codicia: romperlo trae una maldición peor",
+      "icono": "handshake"
+    },
     "libro-mago": {
       "texto": "Llevan el libro de Elyndra (+4 de daño)",
       "icono": "book"
     },
     "libro-devuelto": {
-      "texto": "Elyndra ya tiene su libro",
+      "texto": "Elyndra recuperó su libro: se acabó el +4 de daño",
       "icono": "book"
     }
   },
@@ -49,6 +53,7 @@
           "opcion": "Nos acercamos despacio, con las manos a la vista, a hablar con Elyndra",
           "lectura": "Acercarse despacio, con las manos a la vista, a hablar con Elyndra.",
           "va_a": "reconoce",
+          "nota": "Elyndra os ve venir con su libro.",
           "si": [
             "libro-mago"
           ],
@@ -62,57 +67,149 @@
       "lugar": "Patio de la cabaña",
       "x": 48,
       "y": 66,
-      "narracion": "Elyndra se levanta de golpe. No mira vuestras caras: mira el libro de tapas negras y cierres de hierro, con la hoja de plata en la tapa, que lleva uno de vosotros. «Mi libro», susurra, y las runas que flotan a su alrededor se ponen rojas. «Llevo meses buscándolo y lo traéis colgado del cinto. Ladrones. Os arrepentiréis de haber nacido».",
-      "master": "Elyndra no escucha: cree de verdad que lo han robado. Quien lleve el libro sigue con su +4 de daño durante el combate.",
+      "narracion": "Elyndra se levanta de golpe. No mira vuestras caras: mira el libro de tapas negras y cierres de hierro, con la hoja de plata en la tapa, que lleva uno de vosotros. «Mi libro», susurra, y las runas que flotan a su alrededor se ponen rojas. No os deja abrir la boca. «Ladrones», dice, y levanta el báculo.",
+      "master": "Elyndra no deja hablar a nadie: ataca de inmediato. Quien lleve el libro sigue con su +4 de daño durante el combate.",
       "pnj": [
         "elyndra-la-hechicera-eterna"
       ],
-      "audio": "narraciones/el-aliento-helado-elyndra-escena-reconoce.mp3",
-      "pregunta": "¿Qué hacéis?",
-      "opciones": [
-        {
-          "opcion": "Levantamos las manos y gritamos que lo encontramos sobre un tronco cortado",
-          "lectura": "Levantar las manos y gritar que lo encontrasteis sobre un tronco cortado.",
-          "va_a": "pelea-libro",
-          "nota": "Elyndra no escucha: ataca ella primero, antes de que nadie pueda hablar.",
-          "audio": "narraciones/el-aliento-helado-elyndra-opcion-levantar-las-manos-y-gritar-que-lo-encontrasteis-sobre-un-tronco-cortado.mp3"
-        },
-        {
-          "opcion": "Nos ponemos en guardia antes de que levante el báculo",
-          "lectura": "Ponerse en guardia antes de que levante el báculo.",
-          "va_a": "pelea-libro",
-          "nota": "Los héroes atacan primero: ella todavía tiene el báculo bajado.",
-          "audio": "narraciones/el-aliento-helado-elyndra-opcion-ponerse-en-guardia-antes-de-que-levante-el-baculo.mp3"
-        }
-      ],
-      "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-que-haceis.mp3"
+      "sigue": "pelea-libro",
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-reconoce.mp3"
     },
     "pelea-libro": {
       "titulo": "La Hechicera Eterna",
       "lugar": "Patio de la cabaña, frente al porche",
       "x": 50,
       "y": 68,
-      "narracion": "Elyndra golpea el suelo con el báculo y las runas se encienden a su alrededor. «Lo devolveréis con vuestra sangre», dice sin levantar la voz. El aire se enfría y las tablas del porche crujen como un avispero.",
-      "master": "Elyndra es de nivel 10 y pelea para recuperar su libro, no para matar: cuando llegue a 0 de vida no muere, cae de rodillas. Mientras dure el combate, el libro sigue sumando +4 a quien lo lleve.",
+      "narracion": "Elyndra golpea el suelo con el báculo y las runas se encienden a su alrededor. El aire se enfría y las tablas del porche crujen como un avispero. No hay palabras: solo luz roja y el zumbido de los hechizos.",
+      "master": "ESTE COMBATE NO SE GANA. Elyndra es de nivel 10 y los héroes no pueden vencerla. Juega el combate normal con su carta: va derribando a los héroes de uno en uno, y cada héroe que llega a 0 de vida queda KO (inconsciente), no muere. Que se vean en apuros, que intenten resistir y que sientan que no tienen opción. Termina cuando el último héroe cae.",
       "combate": {
         "enemigos": [
           "Elyndra la Hechicera Eterna"
         ],
-        "nota": "Nivel 10: golpes de 35 y 38. Su reacción «Eco del tiempo» está en su carta.",
+        "derrota": true,
+        "nota": "Nivel 10: golpes de 35 y 38. No se gana: termina cuando todos están KO.",
         "despliegue": "Los héroes llegan por el puente de tablas, abajo. Elyndra espera en el patio, frente al porche de la cabaña."
       },
-      "despues": "Elyndra cae de rodillas y el báculo rueda por la hierba. Las runas se apagan una a una. Quien lleva el libro lo deja sobre el escalón del porche, despacio, sin soltar la mirada. Ella lo contempla sin tocarlo. «Si fuerais ladrones habríais huido con él en vez de dejarlo ahí», dice con la voz cansada. «Os creo».",
-      "sigue": "devuelven",
+      "despues": "El último de vosotros cae sobre la hierba y todo se queda en silencio. Las runas rojas giran un momento sobre vuestras cabezas y se apagan. Lo último que oís es el crujido de la madera y la voz de Elyndra: «Quietos. Ya habéis hecho bastante».",
+      "sigue": "despiertan",
       "audio": "narraciones/el-aliento-helado-elyndra-escena-pelea-libro.mp3",
-      "audio_despues": "narraciones/el-aliento-helado-elyndra-escena-pelea-libro-despues.mp3"
+      "audio_despues": "narraciones/el-aliento-helado-elyndra-escena-pelea-libro-despues.mp3",
+      "master_despues": "Todos los héroes quedan KO (inconscientes). Ninguno muere."
     },
-    "devuelven": {
-      "titulo": "El libro vuelve a su dueña",
-      "lugar": "Porche de la cabaña",
-      "x": 48,
-      "y": 56,
-      "narracion": "Elyndra recoge el libro y lo aprieta contra el pecho. Las runas vuelven a ser azules. «Mil años, y nunca me alegré tanto de que me trajeran algo, aunque lo hicierais de la peor manera». Toca el suelo con la punta del báculo y un viento tibio recorre el claro. Todo lo que os pesaba, los males que ningún pan cura, se va con él.",
-      "master": "El libro vuelve a Elyndra: el héroe que lo llevaba pierde el +4 de daño. Levanta ahora todas las maldiciones del grupo, también las de «para siempre» (panel Mesa, ficha de cada héroe). Su pelea ya cuenta: no hay trato ni bendición.",
+    "despiertan": {
+      "titulo": "Atados al árbol",
+      "lugar": "Árbol grande, al borde del claro",
+      "x": 84,
+      "y": 24,
+      "narracion": "Despertáis con la cabeza dando vueltas, atados de espaldas al tronco de un árbol enorme, al borde del claro. Unas raíces finas os rodean las muñecas y se aprietan si tiráis. Elyndra está sentada frente a vosotros, sobre un tocón, con el libro cerrado sobre las rodillas y el báculo apoyado a su lado. Os mira sin prisa. «Ya estáis despiertos. Bien. Ahora vais a hablar, y vais a decir la verdad. ¿De dónde sacasteis mi libro?»",
+      "master": "Al despertar, cada héroe tiene 1 de vida. Conservan sus cosas, salvo el libro. Ya no es un combate: es un interrogatorio.",
+      "pnj": [
+        "elyndra-la-hechicera-eterna"
+      ],
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-despiertan.mp3",
+      "pregunta": "¿Qué le contáis?",
+      "opciones": [
+        {
+          "opcion": "Le contamos la verdad: lo encontramos sobre un tronco cortado, a la entrada del paso del este, y lo cogimos",
+          "lectura": "Contarle la verdad: lo encontrasteis sobre un tronco cortado, a la entrada del paso del este, y lo cogisteis.",
+          "va_a": "uso",
+          "nota": "Es la verdad: Elyndra la respeta.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-contarle-la-verdad-lo-encontrasteis-sobre-un-tronco-cortado-a-la-entrada-del-paso-del-este-y-lo-cogisteis.mp3"
+        },
+        {
+          "opcion": "Le decimos que lo encontramos tirado y que no sabíamos de quién era",
+          "lectura": "Decirle que lo encontrasteis tirado y que no sabíais de quién era.",
+          "va_a": "uso",
+          "nota": "Elyndra frunce el ceño: no le gustan las medias verdades, pero sigue.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-decirle-que-lo-encontrasteis-tirado-y-que-no-sabiais-de-quien-era.mp3"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-que-le-contais.mp3"
+    },
+    "uso": {
+      "titulo": "Las páginas calientes",
+      "lugar": "Árbol grande, al borde del claro",
+      "x": 84,
+      "y": 24,
+      "narracion": "Elyndra abre el libro y pasa las páginas despacio. Se detiene en una con el borde quemado. «Están calientes. Alguien lo ha usado», dice. «No era para vosotros. Cada vez que se usa, pide algo a cambio, y se queda con vuestra suerte». Os mira a los ojos, uno por uno. «Decidme ahora por qué lo cogisteis y por qué lo usasteis».",
+      "master": "Cada héroe lleva una maldición por haber usado el libro (la que pusiste tú al explicarles el sacrificio). Elyndra la ve en ellos.",
+      "pnj": [
+        "elyndra-la-hechicera-eterna"
+      ],
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-uso.mp3",
+      "pregunta": "¿Qué le contestáis?",
+      "opciones": [
+        {
+          "opcion": "Admitimos que lo usamos: el camino era duro y necesitábamos el daño extra",
+          "lectura": "Admitir que lo usasteis: el camino era duro y necesitabais el daño extra.",
+          "va_a": "oferta",
+          "nota": "Es la verdad y Elyndra lo respeta.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-admitir-que-lo-usasteis-el-camino-era-duro-y-necesitabais-el-dano-extra.mp3"
+        },
+        {
+          "opcion": "Decimos que lo usamos sin saber lo que hacíamos",
+          "lectura": "Decir que lo usasteis sin saber lo que hacíais.",
+          "va_a": "oferta",
+          "nota": "Elyndra cree la mitad, pero ve la maldición en cada uno y decide dar una oportunidad.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-decir-que-lo-usasteis-sin-saber-lo-que-haciais.mp3"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-que-le-contestais.mp3"
+    },
+    "oferta": {
+      "titulo": "La oferta de Elyndra",
+      "lugar": "Árbol grande, al borde del claro",
+      "x": 84,
+      "y": 24,
+      "narracion": "Elyndra cierra el libro y calla un buen rato. «Lo que pide el libro ya os lo ha cobrado: veo la maldición en cada uno de vosotros. Puedo quitarla, a todos». Levanta un dedo. «Pero no es gratis. Primero: no robaréis ni mataréis a quien no sea hostil. Los que viven en paz, los que trabajan, los que solo piden que los dejen tranquilos, no se tocan». Levanta otro. «Segundo: no dejaréis que la codicia se apodere de vosotros otra vez, ni por un libro ni por una bolsa de monedas». Su voz baja. «Prometedlo. Y si lo prometéis y lo rompéis, os caerá una maldición peor que esta, y esa no la quitaré yo».",
+      "master": "EL PACTO: no robar ni matar a personajes que no sean hostiles (los PNJ neutrales, por ejemplo) y no dejar que la codicia los domine otra vez. Quien lo rompa recibe una maldición peor, que pones tú.",
+      "pnj": [
+        "elyndra-la-hechicera-eterna"
+      ],
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-oferta.mp3",
+      "pregunta": "¿Qué hacéis?",
+      "opciones": [
+        {
+          "opcion": "Aceptamos las promesas: todos prometemos",
+          "lectura": "Aceptar las promesas: prometerlo todos.",
+          "va_a": "pacto",
+          "nota": "Se quitan las maldiciones, pero el pacto ata: romperlo trae una maldición peor.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-aceptar-las-promesas-prometerlo-todos.mp3"
+        },
+        {
+          "opcion": "Rechazamos el pacto: queremos poder robar y no atarnos a nada",
+          "lectura": "Rechazar el pacto: querer poder robar y no atarse a nada.",
+          "va_a": "rechazo",
+          "nota": "Las maldiciones se quedan, pero conservan toda su libertad.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-rechazar-el-pacto-querer-poder-robar-y-no-atarse-a-nada.mp3"
+        }
+      ],
+      "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-que-haceis.mp3"
+    },
+    "pacto": {
+      "titulo": "La promesa",
+      "lugar": "Árbol grande, al borde del claro",
+      "x": 84,
+      "y": 24,
+      "narracion": "Uno por uno, juráis. Elyndra os toca la frente y el aire se vuelve tibio. Las raíces se aflojan y se deshacen. Algo que no sabíais que pesaba se va de vuestro pecho. «Recordad lo que habéis prometido», dice, y su voz ya no es fría. «Yo lo sabré».",
+      "master": "Levanta todas las maldiciones del grupo, también las de «para siempre» (panel Mesa, ficha de cada héroe). Anota el PACTO DE ELYNDRA: si algún héroe roba o mata a un personaje que no sea hostil, o se deja dominar por la codicia, cae sobre él una maldición peor.",
+      "marca": [
+        "pacto-elyndra",
+        "libro-devuelto"
+      ],
+      "pnj": [
+        "elyndra-la-hechicera-eterna"
+      ],
+      "sigue": "fin",
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-pacto.mp3"
+    },
+    "rechazo": {
+      "titulo": "Sin promesas",
+      "lugar": "Árbol grande, al borde del claro",
+      "x": 84,
+      "y": 24,
+      "narracion": "Elyndra asiente sin enfadarse. «Es vuestra decisión». Con un gesto, las raíces se sueltan. Recoge el libro y el báculo y se levanta. «Las maldiciones son vuestras. Si algún día queréis prometerlo, sabréis dónde encontrarme. Hasta entonces, no os acerquéis a mi cabaña».",
+      "master": "Las maldiciones del grupo se quedan. No hay pacto: no tienen límites con los PNJ.",
       "marca": [
         "libro-devuelto"
       ],
@@ -120,7 +217,7 @@
         "elyndra-la-hechicera-eterna"
       ],
       "sigue": "fin",
-      "audio": "narraciones/el-aliento-helado-elyndra-escena-devuelven.mp3"
+      "audio": "narraciones/el-aliento-helado-elyndra-escena-rechazo.mp3"
     },
     "saludo": {
       "titulo": "La hechicera eterna",
