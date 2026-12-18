@@ -127,7 +127,7 @@ export class Sala extends DurableObject {
       if (m.tipo === 'arma') {
         h.armas ??= [];
         if (h.armas.length >= MAX_ARMAS) return;
-        h.armas.push({ ...pieza, manos: m.manos === 2 ? 2 : 1 });
+        h.armas.push({ ...pieza, base: valor, nivel: 1, manos: m.manos === 2 ? 2 : 1 }); // valor = daño actual (base + niveles de la forja)
       } else {
         // Varias piezas a la vez (casco, pechera, escudo…), pero no la misma dos veces
         if (h.armadura) { h.armaduras ??= [h.armadura]; h.armadura = null; }
@@ -135,6 +135,14 @@ export class Sala extends DurableObject {
         if (h.armaduras.length >= MAX_ARMADURAS || h.armaduras.some((x) => x.nombre === nombre)) return;
         h.armaduras.push(pieza);
       }
+    } else if (m.t === 'forjar') {
+      // La herrera sube (o baja, si se anotó mal) un arma de nivel: nivel 1-3, cada nivel suma +1 de daño
+      const h = Object.values(g.heroes).find((x) => x.id === m.id);
+      const arma = h?.armas?.find((x) => x.id === m.eid);
+      if (!arma || ![1, -1].includes(m.delta)) return;
+      arma.nivel ??= 1; arma.base ??= arma.valor - (arma.nivel - 1);
+      arma.nivel = Math.min(3, Math.max(1, arma.nivel + m.delta));
+      arma.valor = arma.base + arma.nivel - 1;
     } else if (m.t === 'dado') {
       const h = Object.values(g.heroes).find((x) => x.id === m.id);
       if (!h || !DADOS.includes(m.clave) || ![1, -1].includes(m.delta)) return;

@@ -5,6 +5,7 @@
 // · Grupo: nombre, enlace, entrada, vaciar y borrar.
 import { groups } from '../datos/tienda.js';
 import { esc } from '../../../personajes/app/util.js';
+import { NIVELES_FORJA, nivelArma, piezasArmadura, totalesEquipo, estadisticasHtml } from '../../../personajes/app/equipo.js';
 import { MALDICION, HASTA, sumaMaldicion } from '../../../personajes/app/maldiciones.js';
 import { salaDisponible, suscribirSala, entrarComoMaster, salirDeMaster, ordenMaster, verGrupo, capituloEnMesa, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
@@ -64,14 +65,15 @@ export function initSala() {
     <input name="motivo" maxlength="60" placeholder="Motivo (opcional): moneda negra, espada maldita…" aria-label="Motivo">
     <button type="button" class="sala-maldecir-boton" data-sala="maldecir:${h.id}" data-puntos="${nueva.puntos}" ${nueva.puntos < 1 ? 'disabled' : ''}>☠ Maldecir a ${esc(h.nombre.split(' ')[0])}</button>
   </div>`;
-  const piezasArmadura = (h) => h.armaduras ?? (h.armadura ? [h.armadura] : []);
-  const equipoFila = (h, x, texto) => `<li class="sala-pieza"><span><b>${esc(x.nombre)}</b> <small>${texto}</small></span><button type="button" data-sala="desequipar:${h.id}:${x.id}">Quitar</button></li>`;
+  const forjaControl = (h, x) => `<span class="sala-puntos" title="Nivel de la forja de Hilda"><button type="button" data-sala="forjar:${h.id}:${x.id}:-1" aria-label="Bajar nivel" ${nivelArma(x) <= 1 ? 'disabled' : ''}>−</button><b>Niv. ${nivelArma(x)}</b><button type="button" data-sala="forjar:${h.id}:${x.id}:1" aria-label="Subir nivel (forja)" ${nivelArma(x) >= NIVELES_FORJA ? 'disabled' : ''}>+</button></span>`;
+  const equipoFila = (h, x, texto, extra = '') => `<li class="sala-pieza"><span><b>${esc(x.nombre)}</b> <small>${texto}</small></span>${extra}<button type="button" data-sala="desequipar:${h.id}:${x.id}">Quitar</button></li>`;
   const formaEquipo = (h) => {
     const manos = (h.armas ?? []).reduce((t, x) => t + x.manos, 0);
     const avisos = [manos > 2 ? `Lleva ${manos} manos de armas (solo hay 2).` : '', (h.armas ?? []).length >= 4 ? 'Máximo 4 armas anotadas.' : ''].filter(Boolean);
     return `<div class="sala-equipo">
       <h4>⚔ Armas</h4>
-      ${h.armas?.length ? `<ul class="sala-piezas">${h.armas.map((x) => equipoFila(h, x, `+${x.valor} de daño · ${x.manos} ${x.manos === 1 ? 'mano' : 'manos'}`)).join('')}</ul>` : '<p class="sala-ayuda">Sin armas anotadas.</p>'}
+      ${h.armas?.length ? `<ul class="sala-piezas">${h.armas.map((x) => equipoFila(h, x, `+${x.valor} de daño · ${x.manos} ${x.manos === 1 ? 'mano' : 'manos'}`, forjaControl(h, x))).join('')}</ul>` : '<p class="sala-ayuda">Sin armas anotadas.</p>'}
+      ${h.armas?.length ? `<p class="sala-ayuda">Total: +${totalesEquipo(h).dano} de daño extra por ataque${totalesEquipo(h).forja ? ` (${totalesEquipo(h).forja} de la forja)` : ''}</p>` : ''}
       ${avisos.map((a) => `<p class="sala-aviso">⚠ ${a}</p>`).join('')}
       <select data-equipar="arma:${h.id}" aria-label="Añadir arma"><option value="">＋ Añadir arma…</option>${ARMAS.map((a, i) => `<option value="${i}">${esc(a.nombre)} (+${a.valor}, ${a.manos}M)</option>`).join('')}</select>
       <h4>🛡 Armadura</h4>
@@ -85,7 +87,7 @@ export function initSala() {
         <span class="sala-puntos"><button type="button" data-sala="dado:${h.id}:${d.clave}:-1" aria-label="Quitar uno" ${n ? '' : 'disabled'}>−</button><b>${n}</b><button type="button" data-sala="dado:${h.id}:${d.clave}:1" aria-label="Añadir uno" ${n >= 9 ? 'disabled' : ''}>+</button></span></li>`; }).join('')}</ul>
     </div>`;
   const resumenDados = (h) => DADOS.filter((d) => h.dados?.[d.clave]).map((d) => `${h.dados[d.clave]}× ${TIPO_DADO[d.tipo][0]}${d.dado}`).join(' ');
-  const resumenEquipo = (h) => [...(h.armas ?? []).map((x) => `⚔ ${esc(x.nombre)}`), ...piezasArmadura(h).map((x) => `🛡 ${esc(x.nombre)}`), resumenDados(h) ? `🎲 ${resumenDados(h)}` : ''].filter(Boolean).join(' · ');
+  const resumenEquipo = (h) => [...(h.armas ?? []).map((x) => `⚔ ${esc(x.nombre)} +${x.valor}`), ...piezasArmadura(h).map((x) => `🛡 ${esc(x.nombre)} −${x.valor}`), resumenDados(h) ? `🎲 ${resumenDados(h)}` : ''].filter(Boolean).join(' · ') + estadisticasHtml(h);
   const heroe = (h) => {
     const abierta = abierto === h.id;
     const atacar = suma(h, 'ataque');
@@ -207,6 +209,7 @@ export function initSala() {
     if (que === 'entrada') return ordenMaster({ t: 'entrada', cerrado: !estado.cerrado });
     if (que === 'readmitir') return ordenMaster({ t: 'readmitir', pid: id });
     if (que === 'dado') return ordenMaster({ t: 'dado', id, clave: otro, delta: Number(delta) });
+    if (que === 'forjar') return ordenMaster({ t: 'forjar', id, eid: otro, delta: Number(delta) });
     if (que === 'desequipar') return ordenMaster({ t: 'desequipar', id, eid: otro });
     if (que === 'levantar') return ordenMaster({ t: 'levantar', id, mid: otro });
     if (que === 'maldecir') {

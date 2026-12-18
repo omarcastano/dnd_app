@@ -106,3 +106,4 @@
   .sala-pieza small { display: block; opacity: .8; }
   .sala-aviso { margin: 0; font-size: 13px; color: #ffd58a; }
 }
+.sala-resumen .sala-sala-equipo-total { display: block; margin-top: 3px; color: var(--hielo); }
