@@ -11,6 +11,13 @@
       "que_sabe": "Perdió su libro de hechizos hace meses. Puede quitar maldiciones. No soporta las burlas ni a los ladrones."
     }
   ],
+  "cofres": [
+    {
+      "id": "pacto",
+      "nivel": 5,
+      "texto": "Cofre café que Elyndra da a quien acepta el pacto"
+    }
+  ],
   "inicio": "llegada",
   "estados": {
     "pacto-elyndra": {
@@ -173,7 +180,7 @@
           "opcion": "Aceptamos las condiciones: entregamos el libro y todos prometemos",
           "lectura": "Aceptar las condiciones: entregar el libro y prometerlo todos.",
           "va_a": "pacto",
-          "nota": "Se quitan las maldiciones, pero pierden el libro (+4 de daño) y el pacto ata: romperlo trae una maldición peor.",
+          "nota": "Se quitan las maldiciones y Elyndra les da un cofre café de nivel 5, pero pierden el libro (+4 de daño) y el pacto ata: romperlo trae una maldición peor.",
           "audio": "narraciones/el-aliento-helado-elyndra-opcion-aceptar-las-condiciones-entregar-el-libro-y-prometerlo-todos.mp3"
         },
         {
@@ -191,12 +198,13 @@
       "lugar": "Árbol grande, al borde del claro",
       "x": 84,
       "y": 24,
-      "narracion": "Quien lleva el libro se lo tiende y ella lo recoge con las dos manos, como a algo vivo. Uno por uno, juráis. Elyndra os toca la frente y el aire se vuelve tibio. Las raíces se aflojan y se deshacen. Algo que no sabíais que pesaba se va de vuestro pecho. «Recordad lo que habéis prometido», dice, y su voz ya no es fría. «Yo lo sabré».",
-      "master": "El libro vuelve a Elyndra: el héroe que lo llevaba pierde el +4 de daño. Levanta todas las maldiciones del grupo, también las de «para siempre» (panel Mesa, ficha de cada héroe). Anota el PACTO DE ELYNDRA: si algún héroe roba o mata a un personaje que no sea hostil, o se deja dominar por la codicia, cae sobre él una maldición peor.",
+      "narracion": "Quien lleva el libro se lo tiende y ella lo recoge con las dos manos, como a algo vivo. Uno por uno, juráis. Elyndra os toca la frente y el aire se vuelve tibio. Las raíces se aflojan y se deshacen. Algo que no sabíais que pesaba se va de vuestro pecho. «Recordad lo que habéis prometido», dice, y su voz ya no es fría. «Yo lo sabré». Mete la mano bajo la capa y deja a vuestros pies un cofre de madera oscura, de tapa curva. «Esto es por la promesa. Que os ayude a cumplirla».",
+      "master": "El libro vuelve a Elyndra: el héroe que lo llevaba pierde el +4 de daño. Levanta todas las maldiciones del grupo, también las de «para siempre» (panel Mesa, ficha de cada héroe). Les da un cofre café de nivel 5: abridlo ahora en la pestaña Cofres. Anota el PACTO DE ELYNDRA: si algún héroe roba o mata a un personaje que no sea hostil, o se deja dominar por la codicia, cae sobre él una maldición peor.",
       "marca": [
         "pacto-elyndra",
         "libro-devuelto"
       ],
+      "cofre": "pacto",
       "pnj": [
         "elyndra-la-hechicera-eterna"
       ],
@@ -209,7 +217,7 @@
       "x": 84,
       "y": 24,
       "narracion": "Elyndra asiente sin enfadarse. «Es vuestra decisión». Con un gesto, las raíces se sueltan. Se acerca al libro y lo recoge ella misma. «Esto nunca fue vuestro. Las condiciones eran un favor, y los favores no se imponen». Recoge el báculo y se levanta. «Las maldiciones son vuestras. Si algún día queréis prometerlo, sabréis dónde encontrarme. Hasta entonces, no os acerquéis a mi cabaña».",
-      "master": "Elyndra se lleva el libro igualmente: el héroe que lo llevaba pierde el +4 de daño. Las maldiciones del grupo se quedan. No hay pacto: no tienen límites con los PNJ.",
+      "master": "Elyndra se lleva el libro igualmente: el héroe que lo llevaba pierde el +4 de daño. Las maldiciones del grupo se quedan y no hay cofre. No hay pacto: no tienen límites con los PNJ.",
       "marca": [
         "libro-devuelto"
       ],

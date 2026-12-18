@@ -20,7 +20,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=119';
+const V = '?v=120';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -151,7 +151,7 @@ function capasPlano(e, { capa = 'general', detalle = true, camino = null, extra 
 // de si el grupo lo ve (👁️) o está escondido (⛏️)
 const COFRE = '<svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 9V7a5 5 0 0 1 5-5h10a5 5 0 0 1 5 5v2z" fill="#b5762f"/><path d="M2 9h20v9H2z" fill="#8a5424"/><path d="M2 9h20M7 2.5V18M17 2.5V18" stroke="#f2c94c" stroke-width="1.6"/><rect x="10" y="7.5" width="4" height="5" rx="1" fill="#ffe066"/></svg>';
 const claseCofre = (c, abiertos) => `${c.visible === true ? ' cofre-visible' : c.visible === false ? ' cofre-escondido' : ''}${abiertos?.has(c.id) ? ' cofre-abierto' : ''}`;
-const nombreCofre = (c) => (c.visible === true ? 'Cofre a la vista' : 'Cofre oculto');
+const nombreCofre = (c) => (c.visible === true ? 'Cofre a la vista' : c.visible === false ? 'Cofre oculto' : 'Cofre');
 const senaCofre = (c) => (c.visible === true ? '<em aria-hidden="true">👁️</em>' : c.visible === false ? '<em aria-hidden="true">⛏️</em>' : '');
 const cofresHtml = (e, abiertos) => (e.cofres ?? []).filter(enEl).map((c) => `<span class="plano-cofre${claseCofre(c, abiertos)}" style="${pos(c)}" title="${nombreCofre(c)}: ${esc(c.texto ?? '')}${c.nivel ? ` (nivel ${esc(c.nivel)})` : ''}${abiertos?.has(c.id) ? ' · ya abierto' : ''}">${COFRE}${c.nivel ? `<b>${esc(c.nivel)}</b>` : ''}${senaCofre(c)}</span>`).join('');
 
