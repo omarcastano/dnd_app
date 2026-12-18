@@ -77,9 +77,9 @@ export function initSala() {
       ${h.armas?.length ? `<ul class="sala-piezas">${h.armas.map((x) => equipoFila(h, x, origenArma(x), `+${x.valor}`, forjaControl(h, x))).join('')}</ul>` : '<p class="sala-ayuda">Sin armas anotadas.</p>'}
       ${avisos.map((a) => `<p class="sala-aviso">⚠ ${a}</p>`).join('')}
       <select data-equipar="arma:${h.id}" aria-label="Añadir arma"><option value="">＋ Añadir arma…</option>${ARMAS.map((a, i) => `<option value="${i}">${esc(a.nombre)} (+${a.valor}, ${a.manos}M)</option>`).join('')}</select>
-      <h4>🛡 Armadura <span class="eq-total">${arm.length ? `Total −${mitiga} por golpe recibido` : ''}</span></h4>
-      ${arm.length ? `<ul class="sala-piezas">${arm.map((x) => equipoFila(h, x, 'Se resta a cada golpe', `−${x.valor}`)).join('')}</ul>` : '<p class="sala-ayuda">Sin armadura anotada.</p>'}
-      <select data-equipar="armadura:${h.id}" aria-label="Añadir armadura"><option value="">＋ Añadir pieza de armadura…</option>${ARMADURAS.filter((a) => !arm.some((x) => x.nombre === a.nombre)).map((a) => `<option value="${ARMADURAS.indexOf(a)}">${esc(a.nombre)} (−${a.valor})</option>`).join('')}</select>
+      <h4>🛡 Armadura <span class="eq-total">${arm.length ? `Total +${mitiga} de armadura (quita ${mitiga} por golpe)` : ''}</span></h4>
+      ${arm.length ? `<ul class="sala-piezas">${arm.map((x) => equipoFila(h, x, 'Se resta a cada golpe', `+${x.valor}`)).join('')}</ul>` : '<p class="sala-ayuda">Sin armadura anotada.</p>'}
+      <select data-equipar="armadura:${h.id}" aria-label="Añadir armadura"><option value="">＋ Añadir pieza de armadura…</option>${ARMADURAS.filter((a) => !arm.some((x) => x.nombre === a.nombre)).map((a) => `<option value="${ARMADURAS.indexOf(a)}">${esc(a.nombre)} (+${a.valor})</option>`).join('')}</select>
     </div>`;
   };
   const formaDados = (h) => `<div class="sala-equipo">

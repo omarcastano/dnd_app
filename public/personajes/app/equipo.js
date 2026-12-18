@@ -21,12 +21,12 @@ export const origenArma = (x) => {
   return `${x.manos} ${x.manos === 1 ? 'mano' : 'manos'}${f ? ` · base +${x.valor - f} · forja +${f}` : ''}`;
 };
 
-// Dos etiquetas con el resultado final: «⚔ +3 daño» y «🛡 −7 armadura»
+// Dos etiquetas con el resultado final: «⚔ +3 daño» y «🛡 +7 armadura»
 export function chipsHtml(h, extra = '') {
   const { dano, mitiga } = totalesEquipo(h);
   const chips = [
     h.armas?.length ? `<span class="eq-chip eq-arma" title="Daño extra que suman las armas a cada ataque que acierta">⚔ +${dano} daño</span>` : '',
-    piezasArmadura(h).length ? `<span class="eq-chip eq-armadura" title="Daño que se quita de cada golpe recibido (un golpe siempre hace al menos 1)">🛡 −${mitiga} armadura</span>` : '',
+    piezasArmadura(h).length ? `<span class="eq-chip eq-armadura" title="Cada punto quita 1 de daño a cada golpe recibido (un golpe siempre hace al menos 1)">🛡 +${mitiga} armadura</span>` : '',
     extra
   ].filter(Boolean);
   return chips.length ? `<span class="eq-chips">${chips.join('')}</span>` : '';
@@ -41,6 +41,6 @@ export function listaHtml(h) {
   const grupo = (titulo, filas, total) => `<div class="eq-grupo"><p class="eq-titulo"><span>${titulo}</span><span class="eq-total">${total}</span></p><ul>${filas}</ul></div>`;
   return `<div class="eq-lista">
     ${h.armas?.length ? grupo('⚔ Armas', h.armas.map((x) => fila(x.nombre, origenArma(x) + (nivelArma(x) > 1 ? ` · nivel ${nivelArma(x)}` : ''), `+${x.valor}`)).join(''), `Total +${dano} daño por ataque`) : ''}
-    ${arm.length ? grupo('🛡 Armadura', arm.map((x) => fila(x.nombre, '', `−${x.valor}`)).join(''), `Total −${mitiga} por golpe recibido`) : ''}
+    ${arm.length ? grupo('🛡 Armadura', arm.map((x) => fila(x.nombre, '', `+${x.valor}`)).join(''), `Total +${mitiga} de armadura (quita ${mitiga} por golpe)`) : ''}
   </div>`;
 }
