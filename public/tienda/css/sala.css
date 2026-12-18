@@ -99,11 +99,18 @@
 .sala-panel {
   .sala-resumen { display: block; margin-top: 4px; color: var(--texto-tenue); font-size: 12px; }
   .sala-equipo { display: grid; gap: 6px; }
-  .sala-equipo h4 { margin: 6px 0 0; }
+  .sala-equipo h4 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin: 10px 0 0; padding-bottom: 3px; border-bottom: 1px solid var(--oro-oscuro); }
+  .sala-equipo h4 .eq-total { font-family: var(--fuente-texto); font-size: 13px; }
   .sala-equipo select { font-family: inherit; padding: 9px 11px; border-radius: 8px; border: 1px solid var(--hierro); background: var(--noche); color: var(--texto); font-size: 16px; }
   .sala-piezas { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-  .sala-pieza { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 10px; background: #0005; border-left: 3px solid var(--hielo); }
+  .sala-pieza { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 10px; background: #0005; border-left: 3px solid var(--hielo); }
   .sala-pieza small { display: block; opacity: .8; }
   .sala-aviso { margin: 0; font-size: 13px; color: #ffd58a; }
 }
-:where(.sala-resumen) .equipo-total { display: block; margin-top: 3px; color: var(--hielo); }
+
+:where(.sala-panel) .sala-pieza .eq-n { flex: 1; min-width: 120px; }
+:where(.sala-panel) .sala-quitar { width: 30px; height: 30px; padding: 0; border-color: var(--hierro); color: var(--texto-tenue); font-size: 13px; }
+:where(.sala-panel) .sala-forja { flex-basis: 100%; display: flex; align-items: center; gap: 8px; font-size: 13px; }
+:where(.sala-panel) .sala-forja small { flex: 1; }
+:where(.sala-panel) .sala-forja button { width: 30px; height: 30px; padding: 0; font-size: 16px; }
+:where(.sala-panel) .sala-forja b { min-width: 34px; text-align: center; }

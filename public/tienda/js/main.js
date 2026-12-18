@@ -10,7 +10,7 @@ import { initPnj } from "./secciones/pnj.js?v=11";
 import { initMapas } from "./secciones/mapas.js?v=154";
 import { initTabernaPnj } from "./secciones/taberna-pnj.js?v=24";
 import { initTablas } from "./secciones/tablas.js";
-import { initSala } from "./secciones/sala.js?v=21";
+import { initSala } from "./secciones/sala.js?v=22";
 import { initMenu } from "./puzzles/menu.js?v=5";
 import { initLightsOut } from "./puzzles/lightsout.js?v=4";
 import { initCipher } from "./puzzles/cifrado.js?v=6";
