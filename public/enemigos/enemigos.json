@@ -18,8 +18,8 @@
         11,
         14
       ],
-      "basico": 1,
-      "fuerte": 2,
+      "basico": 2,
+      "fuerte": 3,
       "habilidades": 1,
       "efecto": 2,
       "botin": {
@@ -61,8 +61,8 @@
         14,
         18
       ],
-      "basico": 1,
-      "fuerte": 3,
+      "basico": 3,
+      "fuerte": 5,
       "habilidades": 1,
       "efecto": 2,
       "botin": {
@@ -104,8 +104,8 @@
         22,
         28
       ],
-      "basico": 3,
-      "fuerte": 5,
+      "basico": 4,
+      "fuerte": 6,
       "habilidades": 1,
       "efecto": 2,
       "botin": {
@@ -332,7 +332,7 @@
       "habilidades": [
         {
           "nombre": "Sangrado",
-          "descripcion": "Si el Desgarro espinoso acierta, la víctima sangra: pierde 1 punto de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el sangrado no se acumula."
+          "descripcion": "Si el Desgarro espinoso acierta, la víctima sangra: pierde 2 puntos de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el sangrado no se acumula."
         }
       ],
       "robo": {
@@ -369,7 +369,7 @@
       "habilidades": [
         {
           "nombre": "Veneno",
-          "descripcion": "Si los Colmillos venenosos aciertan, la víctima se envenena: pierde 1 punto de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el veneno no se acumula."
+          "descripcion": "Si los Colmillos venenosos aciertan, la víctima se envenena: pierde 2 puntos de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el veneno no se acumula."
         }
       ],
       "robo": {
@@ -490,7 +490,7 @@
       "habilidades": [
         {
           "nombre": "Herida abierta",
-          "descripcion": "Si el Virote dentado acierta, la víctima sangra: pierde 1 punto de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el sangrado no se acumula."
+          "descripcion": "Si el Virote dentado acierta, la víctima sangra: pierde 2 puntos de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el sangrado no se acumula."
         }
       ]
     },
@@ -564,7 +564,7 @@
       "habilidades": [
         {
           "nombre": "Fuego fatuo",
-          "descripcion": "Si la Llamarada espectral acierta, la víctima se quema: sufre 1 de daño al inicio de cada uno de sus 2 siguientes turnos. La armadura no reduce este daño y la quemadura no se acumula. Los dracónidos son inmunes."
+          "descripcion": "Si la Llamarada espectral acierta, la víctima se quema: sufre 3 de daño al inicio de cada uno de sus 2 siguientes turnos. La armadura no reduce este daño y la quemadura no se acumula. Los dracónidos son inmunes."
         }
       ]
     },
@@ -601,7 +601,7 @@
       "habilidades": [
         {
           "nombre": "Frenesí felino",
-          "descripcion": "Si el Doble hachazo acierta, la víctima sangra: sufre 1 de daño al inicio de cada uno de sus 2 siguientes turnos. La armadura no reduce este daño y el sangrado no se acumula."
+          "descripcion": "Si el Doble hachazo acierta, la víctima sangra: sufre 3 de daño al inicio de cada uno de sus 2 siguientes turnos. La armadura no reduce este daño y el sangrado no se acumula."
         }
       ]
     },
@@ -675,7 +675,7 @@
       "habilidades": [
         {
           "nombre": "Filo corrupto",
-          "descripcion": "Si el Hachazo corrupto acierta, ignora 2 puntos de la armadura de la víctima, que recibe ese daño extra aunque la armadura lo reduzca. No se acumula."
+          "descripcion": "Si el Hachazo corrupto acierta, ignora 3 puntos de la armadura de la víctima, que recibe ese daño extra aunque la armadura lo reduzca. No se acumula."
         }
       ]
     },
@@ -747,7 +747,7 @@
       "habilidades": [
         {
           "nombre": "Marca de presa",
-          "descripcion": "Si la Embestida de espinas acierta, la víctima queda marcada durante 2 rondas: cada ataque del Engendro que le acierte le hace 1 de daño extra. La armadura no reduce este daño y la marca no se acumula."
+          "descripcion": "Si la Embestida de espinas acierta, la víctima queda marcada durante 2 rondas: cada ataque del Engendro que le acierte le hace 3 de daño extra. La armadura no reduce este daño y la marca no se acumula."
         }
       ],
       "sonido": "sonidos/engendro-del-abismo-rugido.wav",
@@ -971,7 +971,7 @@
       "habilidades": [
         {
           "nombre": "Hora marcada",
-          "descripcion": "Si la Siega final acierta, la víctima queda con la hora marcada: si en su siguiente turno no ataca a La Parca, pierde 2 de vida al terminarlo. La armadura no reduce este daño y la marca no se acumula."
+          "descripcion": "Si la Siega final acierta, la víctima queda con la hora marcada: si en su siguiente turno no ataca a La Parca, pierde 3 de vida al terminarlo. La armadura no reduce este daño y la marca no se acumula."
         }
       ]
     },
