@@ -395,7 +395,7 @@ export async function initMapas() {
   const entreactoDe = (c, p) => c?.entreactos?.[p];
   const indice = (c) => `<ol class="libro-indice">${['Prólogo', ...c.escenarios.map((e, i) => `${nombreCap(c, i)}. ${e.titulo}`), 'Epílogo']
     .map((t, i) => {
-      const enEntreacto = enTabernaCap() && entreactoDe(c, pagina);
+      const enEntreacto = (enTabernaCap() || enExcursion()) && entreactoDe(c, pagina); // la visita también es del entreacto
       const marca = (activo) => (activo ? ' class="actual" aria-current="page"' : '');
       const extra = entreactoDe(c, i) ? `<li><button type="button" data-entreacto="${i}"${marca(enEntreacto && i === pagina)}>Entreacto</button></li>` : '';
       return `<li><button type="button" data-pagina="${i}"${marca(i === pagina && !enEntreacto)}>${esc(t)}</button></li>${extra}`;
