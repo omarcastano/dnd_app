@@ -90,11 +90,11 @@
         "nota": "Nivel 10: golpes de 35 y 38. No se gana: termina cuando todos están KO.",
         "despliegue": "Los héroes llegan por el puente de tablas, abajo. Elyndra espera en el patio, frente al porche de la cabaña."
       },
-      "despues": "El último de vosotros cae sobre la hierba y todo se queda en silencio. Las runas rojas giran un momento sobre vuestras cabezas y se apagan. Lo último que oís es el crujido de la madera y la voz de Elyndra: «Quietos. Ya habéis hecho bastante».",
+      "despues": "El último de vosotros cae sobre la hierba y todo se queda en silencio. Las runas rojas giran un momento sobre vuestras cabezas y se apagan. Lo último que oís es el crujido de la madera y la voz de Elyndra: «Quietos. Ya habéis hecho bastante». Unos dedos fríos buscan el libro de tapas negras, se lo quitan a quien lo llevaba y se alejan.",
       "sigue": "despiertan",
       "audio": "narraciones/el-aliento-helado-elyndra-escena-pelea-libro.mp3",
       "audio_despues": "narraciones/el-aliento-helado-elyndra-escena-pelea-libro-despues.mp3",
-      "master_despues": "Todos los héroes quedan KO (inconscientes). Ninguno muere."
+      "master_despues": "Todos los héroes quedan KO (inconscientes). Ninguno muere. Elyndra le quita el libro a quien lo llevaba: desde ahora ese héroe pierde el +4 de daño."
     },
     "despiertan": {
       "titulo": "Atados al árbol",
@@ -102,7 +102,10 @@
       "x": 84,
       "y": 24,
       "narracion": "Despertáis con la cabeza dando vueltas, atados de espaldas al tronco de un árbol enorme, al borde del claro. Unas raíces finas os rodean las muñecas y se aprietan si tiráis. Elyndra está sentada frente a vosotros, sobre un tocón, con el libro cerrado sobre las rodillas y el báculo apoyado a su lado. Os mira sin prisa. «Ya estáis despiertos. Bien. Ahora vais a hablar, y vais a decir la verdad. ¿De dónde sacasteis mi libro?»",
-      "master": "Al despertar, cada héroe tiene 1 de vida. Conservan sus cosas, salvo el libro. Ya no es un combate: es un interrogatorio.",
+      "master": "Al despertar, cada héroe tiene 1 de vida. Conservan sus cosas, salvo el libro, que Elyndra ya tiene. Ya no es un combate: es un interrogatorio.",
+      "marca": [
+        "libro-devuelto"
+      ],
       "pnj": [
         "elyndra-la-hechicera-eterna"
       ],
