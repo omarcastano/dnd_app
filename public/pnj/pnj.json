@@ -1,7 +1,7 @@
 {
   "reglas": {
     "niveles": "Vida, daño, botín y robo del Pícaro salen de la tabla `niveles` de ../enemigos/enemigos.json: un PNJ de nivel N pelea como una bestia de nivel N.",
-    "d20": "Si pelea, el PNJ tira un d20 en su turno como las bestias: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (en los niveles 6 y 7, 12+). Su golpe fuerte no tiene habilidad: lo especial es su reacción.",
+    "d20": "Si pelea, el PNJ tira un d20 en su turno como las bestias: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (en los niveles 6 a 10, 12+). Su golpe fuerte no tiene habilidad: lo especial es su reacción.",
     "reaccion": "Una vez por combate, cuando ocurre lo que dice su reacción (algo que hace el grupo), el PNJ reacciona al momento, fuera de su turno.",
     "trato": "Un jugador puede intentar el trato de la carta cuando haya ocasión (también en plena pelea). Si pide tirada, tira un d20 y lo consigue con la cifra de su nivel o más; si no (contar un chiste, invitarle a una ronda…), decide el máster según lo bien que lo haga el grupo. Si falla, ese PNJ no acepta más tratos en este encuentro. El trato da algo concreto (comida, bebida, un descuento, una ventaja para el siguiente combate), nunca rumores ni secretos.",
     "trato_cd": {
@@ -11,7 +11,8 @@
       "4": 13,
       "5": 14,
       "6": 16,
-      "7": 18
+      "7": 18,
+      "10": 20
     },
     "robo": "A un PNJ tranquilo se le puede robar una vez: solo si está cerca y el grupo ya ha tratado con él. Quien lo intenta tira un d20 de verdad, suma sus dados de destreza (tope 20) y lo consigue con la cifra de su nivel o más: se lleva lo que salga (más cuanto más alto el nivel). Si falla, le pillan y empieza la pelea.",
     "robo_cd": {
@@ -21,7 +22,8 @@
       "4": 13,
       "5": 15,
       "6": 17,
-      "7": 19
+      "7": 19,
+      "10": 20
     },
     "robo_objetos": {
       "1": {
@@ -52,6 +54,10 @@
       "7": {
         "4": 60,
         "5": 40
+      },
+      "10": {
+        "5": 60,
+        "6": 40
       }
     }
   },
@@ -1278,7 +1284,7 @@
     {
       "id": "elyndra-la-hechicera-eterna",
       "nombre": "Elyndra la Hechicera Eterna",
-      "nivel": 7,
+      "nivel": 10,
       "oficio": "Hechicera",
       "descripcion": "Elfa rubia de ojos azules, capa plateada y báculo de cristal entre runas flotantes. Ha vivido mil años.",
       "narracion": "narraciones/elyndra-la-hechicera-eterna.mp3",

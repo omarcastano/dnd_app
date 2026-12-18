@@ -350,6 +350,48 @@
           "2": 90
         }
       }
+    },
+    {
+      "nivel": 10,
+      "nombre": "Poder eterno",
+      "d20": {"fuerte": 12},
+      "vida": [
+        170,
+        234,
+        298
+      ],
+      "basico": 35,
+      "fuerte": 38,
+      "habilidades": 4,
+      "botin": {
+        "pesos": {
+          "nada": 40,
+          "monedas": 15,
+          "comida": 8,
+          "bebida": 7,
+          "dado": 10,
+          "arma": 10,
+          "armadura": 10
+        },
+        "monedas": [
+          3,
+          5
+        ]
+      },
+      "robo": {
+        "pesos": {
+          "monedas": 15,
+          "comida": 48,
+          "bebida": 7,
+          "dado": 10,
+          "arma": 10,
+          "armadura": 10
+        },
+        "objetos": {
+          "1": 10,
+          "2": 90
+        }
+      }
     }
   ],
   "enemigos": [
