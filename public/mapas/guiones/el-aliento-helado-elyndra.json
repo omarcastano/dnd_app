@@ -90,22 +90,19 @@
         "nota": "Nivel 10: golpes de 35 y 38. No se gana: termina cuando todos están KO.",
         "despliegue": "Los héroes llegan por el puente de tablas, abajo. Elyndra espera en el patio, frente al porche de la cabaña."
       },
-      "despues": "El último de vosotros cae sobre la hierba y todo se queda en silencio. Las runas rojas giran un momento sobre vuestras cabezas y se apagan. Lo último que oís es el crujido de la madera y la voz de Elyndra: «Quietos. Ya habéis hecho bastante». Unos dedos fríos buscan el libro de tapas negras, se lo quitan a quien lo llevaba y se alejan.",
+      "despues": "El último de vosotros cae sobre la hierba y todo se queda en silencio. Las runas rojas giran un momento sobre vuestras cabezas y se apagan. Lo último que oís es el crujido de la madera y la voz de Elyndra: «Quietos. Ya habéis hecho bastante».",
       "sigue": "despiertan",
       "audio": "narraciones/el-aliento-helado-elyndra-escena-pelea-libro.mp3",
       "audio_despues": "narraciones/el-aliento-helado-elyndra-escena-pelea-libro-despues.mp3",
-      "master_despues": "Todos los héroes quedan KO (inconscientes). Ninguno muere. Elyndra le quita el libro a quien lo llevaba: desde ahora ese héroe pierde el +4 de daño."
+      "master_despues": "Todos los héroes quedan KO (inconscientes). Ninguno muere."
     },
     "despiertan": {
       "titulo": "Atados al árbol",
       "lugar": "Árbol grande, al borde del claro",
       "x": 84,
       "y": 24,
-      "narracion": "Despertáis con la cabeza dando vueltas, atados de espaldas al tronco de un árbol enorme, al borde del claro. Unas raíces finas os rodean las muñecas y se aprietan si tiráis. Elyndra está sentada frente a vosotros, sobre un tocón, con el libro cerrado sobre las rodillas y el báculo apoyado a su lado. Os mira sin prisa. «Ya estáis despiertos. Bien. Ahora vais a hablar, y vais a decir la verdad. ¿De dónde sacasteis mi libro?»",
-      "master": "Al despertar, cada héroe tiene 1 de vida. Conservan sus cosas, salvo el libro, que Elyndra ya tiene. Ya no es un combate: es un interrogatorio.",
-      "marca": [
-        "libro-devuelto"
-      ],
+      "narracion": "Despertáis con la cabeza dando vueltas, atados de espaldas al tronco de un árbol enorme, al borde del claro. Unas raíces finas os rodean las muñecas y se aprietan si tiráis. Elyndra está sentada frente a vosotros, sobre un tocón, con el báculo apoyado a su lado. El libro de tapas negras yace en la hierba, a medio camino entre ella y vosotros, y todavía no lo ha tocado. Os mira sin prisa. «Ya estáis despiertos. Bien. Ahora vais a hablar, y vais a decir la verdad. ¿De dónde sacasteis mi libro?»",
+      "master": "Al despertar, cada héroe tiene 1 de vida y conservan sus cosas. El libro sigue siendo del grupo (+4 de daño) hasta que acabe el interrogatorio. Ya no es un combate: es un interrogatorio.",
       "pnj": [
         "elyndra-la-hechicera-eterna"
       ],
@@ -134,7 +131,7 @@
       "lugar": "Árbol grande, al borde del claro",
       "x": 84,
       "y": 24,
-      "narracion": "Elyndra abre el libro y pasa las páginas despacio. Se detiene en una con el borde quemado. «Están calientes. Alguien lo ha usado», dice. «No era para vosotros. Cada vez que se usa, pide algo a cambio, y se queda con vuestra suerte». Os mira a los ojos, uno por uno. «Decidme ahora por qué lo cogisteis y por qué lo usasteis».",
+      "narracion": "Elyndra señala el libro con el báculo y las páginas se abren solas, pasan despacio y se detienen en una con el borde quemado. «Están calientes. Alguien lo ha usado», dice. «No era para vosotros. Cada vez que se usa, pide algo a cambio, y se queda con vuestra suerte». Os mira a los ojos, uno por uno. «Decidme ahora por qué lo cogisteis y por qué lo usasteis».",
       "master": "Cada héroe lleva una maldición por haber usado el libro (la que pusiste tú al explicarles el sacrificio). Elyndra la ve en ellos.",
       "pnj": [
         "elyndra-la-hechicera-eterna"
@@ -164,8 +161,8 @@
       "lugar": "Árbol grande, al borde del claro",
       "x": 84,
       "y": 24,
-      "narracion": "Elyndra cierra el libro y calla un buen rato. «Lo que pide el libro ya os lo ha cobrado: veo la maldición en cada uno de vosotros. Puedo quitarla, a todos». Levanta un dedo. «Pero no es gratis. Primero: no robaréis ni mataréis a quien no sea hostil. Los que viven en paz, los que trabajan, los que solo piden que los dejen tranquilos, no se tocan». Levanta otro. «Segundo: no dejaréis que la codicia se apodere de vosotros otra vez, ni por un libro ni por una bolsa de monedas». Su voz baja. «Prometedlo. Y si lo prometéis y lo rompéis, os caerá una maldición peor que esta, y esa no la quitaré yo».",
-      "master": "EL PACTO: no robar ni matar a personajes que no sean hostiles (los PNJ neutrales, por ejemplo) y no dejar que la codicia los domine otra vez. Quien lo rompa recibe una maldición peor, que pones tú.",
+      "narracion": "Elyndra cierra el libro con un gesto y calla un buen rato. «Lo que pide el libro ya os lo ha cobrado: veo la maldición en cada uno de vosotros. Puedo quitarla, a todos». Levanta un dedo. «Pero no es gratis. Primero: me devolveréis mi libro. Es mío y lo recuperaré de todos modos, pero si lo entregáis vosotros será un gesto, no un robo». Levanta otro. «Segundo: no robaréis ni mataréis a quien no sea hostil. Los que viven en paz, los que trabajan, los que solo piden que los dejen tranquilos, no se tocan». Levanta un tercero. «Tercero: no dejaréis que la codicia se apodere de vosotros otra vez, ni por un libro ni por una bolsa de monedas». Su voz baja. «Prometedlo. Y si lo prometéis y lo rompéis, os caerá una maldición peor que esta, y esa no la quitaré yo».",
+      "master": "LAS TRES CONDICIONES: entregar el libro (pierden el +4 de daño; Elyndra se lo queda igualmente aunque rechacen), no robar ni matar a personajes que no sean hostiles (los PNJ neutrales, por ejemplo) y no dejar que la codicia los domine otra vez. Quien rompa el pacto recibe una maldición peor, que pones tú.",
       "pnj": [
         "elyndra-la-hechicera-eterna"
       ],
@@ -173,18 +170,18 @@
       "pregunta": "¿Qué hacéis?",
       "opciones": [
         {
-          "opcion": "Aceptamos las promesas: todos prometemos",
-          "lectura": "Aceptar las promesas: prometerlo todos.",
+          "opcion": "Aceptamos las condiciones: entregamos el libro y todos prometemos",
+          "lectura": "Aceptar las condiciones: entregar el libro y prometerlo todos.",
           "va_a": "pacto",
-          "nota": "Se quitan las maldiciones, pero el pacto ata: romperlo trae una maldición peor.",
-          "audio": "narraciones/el-aliento-helado-elyndra-opcion-aceptar-las-promesas-prometerlo-todos.mp3"
+          "nota": "Se quitan las maldiciones, pero pierden el libro (+4 de daño) y el pacto ata: romperlo trae una maldición peor.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-aceptar-las-condiciones-entregar-el-libro-y-prometerlo-todos.mp3"
         },
         {
-          "opcion": "Rechazamos el pacto: queremos poder robar y no atarnos a nada",
-          "lectura": "Rechazar el pacto: querer poder robar y no atarse a nada.",
+          "opcion": "Rechazamos las condiciones: no prometemos nada ni entregamos el libro por nuestra voluntad",
+          "lectura": "Rechazar las condiciones: no prometer nada ni entregar el libro por vuestra voluntad.",
           "va_a": "rechazo",
-          "nota": "Las maldiciones se quedan, pero conservan toda su libertad.",
-          "audio": "narraciones/el-aliento-helado-elyndra-opcion-rechazar-el-pacto-querer-poder-robar-y-no-atarse-a-nada.mp3"
+          "nota": "Elyndra se queda con el libro igualmente y las maldiciones se quedan, pero conservan toda su libertad.",
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-rechazar-las-condiciones-no-prometer-nada-ni-entregar-el-libro-por-vuestra-voluntad.mp3"
         }
       ],
       "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-que-haceis.mp3"
@@ -194,8 +191,8 @@
       "lugar": "Árbol grande, al borde del claro",
       "x": 84,
       "y": 24,
-      "narracion": "Uno por uno, juráis. Elyndra os toca la frente y el aire se vuelve tibio. Las raíces se aflojan y se deshacen. Algo que no sabíais que pesaba se va de vuestro pecho. «Recordad lo que habéis prometido», dice, y su voz ya no es fría. «Yo lo sabré».",
-      "master": "Levanta todas las maldiciones del grupo, también las de «para siempre» (panel Mesa, ficha de cada héroe). Anota el PACTO DE ELYNDRA: si algún héroe roba o mata a un personaje que no sea hostil, o se deja dominar por la codicia, cae sobre él una maldición peor.",
+      "narracion": "Quien lleva el libro se lo tiende y ella lo recoge con las dos manos, como a algo vivo. Uno por uno, juráis. Elyndra os toca la frente y el aire se vuelve tibio. Las raíces se aflojan y se deshacen. Algo que no sabíais que pesaba se va de vuestro pecho. «Recordad lo que habéis prometido», dice, y su voz ya no es fría. «Yo lo sabré».",
+      "master": "El libro vuelve a Elyndra: el héroe que lo llevaba pierde el +4 de daño. Levanta todas las maldiciones del grupo, también las de «para siempre» (panel Mesa, ficha de cada héroe). Anota el PACTO DE ELYNDRA: si algún héroe roba o mata a un personaje que no sea hostil, o se deja dominar por la codicia, cae sobre él una maldición peor.",
       "marca": [
         "pacto-elyndra",
         "libro-devuelto"
@@ -211,8 +208,8 @@
       "lugar": "Árbol grande, al borde del claro",
       "x": 84,
       "y": 24,
-      "narracion": "Elyndra asiente sin enfadarse. «Es vuestra decisión». Con un gesto, las raíces se sueltan. Recoge el libro y el báculo y se levanta. «Las maldiciones son vuestras. Si algún día queréis prometerlo, sabréis dónde encontrarme. Hasta entonces, no os acerquéis a mi cabaña».",
-      "master": "Las maldiciones del grupo se quedan. No hay pacto: no tienen límites con los PNJ.",
+      "narracion": "Elyndra asiente sin enfadarse. «Es vuestra decisión». Con un gesto, las raíces se sueltan. Se acerca al libro y lo recoge ella misma. «Esto nunca fue vuestro. Las condiciones eran un favor, y los favores no se imponen». Recoge el báculo y se levanta. «Las maldiciones son vuestras. Si algún día queréis prometerlo, sabréis dónde encontrarme. Hasta entonces, no os acerquéis a mi cabaña».",
+      "master": "Elyndra se lleva el libro igualmente: el héroe que lo llevaba pierde el +4 de daño. Las maldiciones del grupo se quedan. No hay pacto: no tienen límites con los PNJ.",
       "marca": [
         "libro-devuelto"
       ],
