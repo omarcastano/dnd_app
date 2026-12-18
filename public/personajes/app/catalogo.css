@@ -213,6 +213,12 @@
   /* Don en el visor: el título siempre arriba y el texto debajo (fuera de .carta-p.ilustrada el bloque sería una fila) */
   .visor-caja .bloque.desc { flex-direction: column; align-items: center; justify-content: flex-start; gap: 12px; }
   .visor-caja .bloque.desc > * { margin-block: 0; }
+  /* Dorso de bestias y PNJ en el visor (sus estilos normales viven bajo #tab-bestiario) */
+  .visor-caja .bloque.desc-e .desc-p { font-size: 14px; }
+  .visor-caja .nota-e { margin: 4px 0 0; font-size: 12px; font-style: italic; text-align: center; color: var(--tinta-suave); }
+  .visor-caja .habilidad-e b { display: block; font-family: var(--titulo); font-size: 13px; color: #8e2a2a; text-align: center; letter-spacing: .06em; }
+  .visor-caja .habilidad-e p { margin: 2px 0 0; font-size: 13px; line-height: 1.25; text-align: center; color: var(--tinta); }
+  .visor-caja .habilidad-e + .habilidad-e { margin-top: 6px; padding-top: 6px; border-top: 1px dashed #a98a4a88; }
 }
 body.visor-abierto { overflow: hidden; }
 /* ===== Móvil: una sola carta a la vez, grande y centrada (sin asomar la siguiente) ===== */

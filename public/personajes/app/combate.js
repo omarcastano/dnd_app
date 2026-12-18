@@ -29,6 +29,19 @@ export const filaAtaque = (a, n) => `<div class="fila-p fila-enemigo">
   <div class="quien"><div><b>${esc(a.nombre)}</b><em>${esc(a.subtitulo)}</em></div></div>
   <div class="valor-p" title="Daño" data-golpe="${a.golpe}">${danoDe(n, a.golpe, 4)}</div></div>`;
 
+// Ventana con el texto completo del dorso (cuelga de <body>; sus estilos están en catalogo.css, bajo .visor)
+function abrirVisorTexto(cuerpo) {
+  const visor = document.createElement('div');
+  visor.className = 'visor';
+  visor.innerHTML = `<div class="visor-caja ${cuerpo.className}">${cuerpo.innerHTML}</div><button class="btn-pri visor-cerrar" type="button">Cerrar</button>`;
+  const cerrar = () => { visor.remove(); document.body.classList.remove('visor-abierto'); removeEventListener('keydown', tecla); };
+  const tecla = (ev) => { if (ev.key === 'Escape') cerrar(); };
+  visor.addEventListener('click', (ev) => { if (ev.target === visor || ev.target.closest('.visor-cerrar')) cerrar(); });
+  addEventListener('keydown', tecla);
+  document.body.classList.add('visor-abierto');
+  document.body.append(visor);
+}
+
 // Carta que se voltea al tocarla: frente y dorso los pone cada pestaña
 export const cartaVolteable = (nombre, frente, dorso, claseDorso = 'enemigo') => `<div class="carta-sel volteo gira" role="button" tabindex="0" aria-label="Voltear la carta de ${esc(nombre)}">
   <div class="volteo-in"><div class="cara"><article class="carta-p personaje">${frente}</article></div>
@@ -191,6 +204,9 @@ function abrirFicha(zona, d, e, o) {
     else if (v) { vida = Math.min(maximo(), Math.max(0, vida + Number(v.dataset.vida))); guardar(claveVida(jugadores), vida); }
     else if (ev.target.closest('[data-reiniciar]')) { vida = maximo(); if (cabezas) { olvidar(claveVida(jugadores)); cargarVida(); } else guardar(claveVida(jugadores), vida); olvidar(claveBotin(jugadores)); robo = null; olvidar(claveRobo); }
     else {
+      // Texto del dorso que no cabe: al tocarlo se abre completo y ampliado (como en la pestaña Héroes)
+      const texto = ev.target.closest('.dorso .cuerpo-p');
+      if (texto) return abrirVisorTexto(texto);
       const c = ev.target.closest('.volteo.gira');
       if (c) { const giro = Number(c.dataset.giro ?? 0) + 1; c.dataset.giro = giro; c.style.setProperty('--giro', giro); }
       return;
