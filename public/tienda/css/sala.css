@@ -109,8 +109,11 @@
 }
 
 :where(.sala-panel) .sala-pieza .eq-n { flex: 1; min-width: 120px; }
-:where(.sala-panel) .sala-quitar { width: 30px; height: 30px; padding: 0; border-color: var(--hierro); color: var(--texto-tenue); font-size: 13px; }
+:where(.sala-panel) button.sala-quitar { display: grid; place-items: center; line-height: 1; min-width: 0; width: 30px; height: 30px; padding: 0; border-color: var(--hierro); color: var(--texto-tenue); font-size: 13px; }
 :where(.sala-panel) .sala-forja { flex-basis: 100%; display: flex; align-items: center; gap: 8px; font-size: 13px; }
 :where(.sala-panel) .sala-forja small { flex: 1; }
-:where(.sala-panel) .sala-forja button { width: 30px; height: 30px; padding: 0; font-size: 16px; }
-:where(.sala-panel) .sala-forja b { min-width: 34px; text-align: center; }
+:where(.sala-panel) .sala-forja button { min-width: 0; display: grid; place-items: center; line-height: 1; width: 30px; height: 30px; padding: 0; font-size: 16px; }
+:where(.sala-panel) .sala-forja b { font-size: 15px; min-width: 34px; text-align: center; }
+:where(.sala-panel) .sala-pieza .eq-n { font-size: 15px; }
+:where(.sala-panel) .sala-pieza .eq-sub { font-size: 12px; }
+:where(.sala-panel) .sala-pieza .eq-val { font-size: 16px; color: #fff; }
