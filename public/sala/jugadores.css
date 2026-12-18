@@ -105,3 +105,15 @@ body.visor-abierto .jug-volver { display: none; }
 .jug-maldito-vida[hidden] { display: none; }
 @keyframes jug-maldito-latido { 50% { transform: scale(1.12); } }
 @media (prefers-reduced-motion: reduce) { .jug-maldito-calavera { animation: none; } }
+
+/* Hub de la Taberna de los jugadores */
+:where(#tab-shop) {
+  .taberna-menu { list-style: none; margin: 12px 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+  .taberna-menu button { width: 100%; height: 100%; display: grid; grid-template-columns: 34px 1fr; column-gap: 10px; align-items: center; text-align: left; padding: 12px; border: 1px solid var(--oro-oscuro); border-radius: 10px; background: var(--noche); color: var(--texto-tenue); cursor: pointer; }
+  .taberna-menu button i { grid-row: span 2; font-size: 1.5rem; color: var(--oro-claro); text-align: center; }
+  .taberna-menu button b { font-family: var(--fuente-encabezado); color: var(--oro-claro); }
+  .taberna-menu button small { line-height: 1.25; }
+  .taberna-volver { margin-bottom: 8px; padding: 6px 12px; border: 1px solid var(--oro-oscuro); border-radius: 999px; background: transparent; color: var(--oro-claro); cursor: pointer; }
+  .jug-lugar-titulo { text-align: center; font-family: var(--fuente-encabezado); color: var(--oro-claro); font-size: 1.1rem; margin-bottom: 10px; }
+  [hidden] { display: none !important; }
+}

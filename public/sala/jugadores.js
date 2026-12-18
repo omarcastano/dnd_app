@@ -47,14 +47,37 @@ const roboJug = (r) => (r ? `<div class="jug-robo jug-robo-${esc(r.estado)}"><h3
 const personajeJug = (q) => `<li><img src="${url(q.imagen)}" alt="${esc(q.nombre)}"><div><b>${esc(q.nombre)}</b><small>${esc(q.oficio)} · Nivel ${q.nivel}</small>
   ${q.trato ? `<p class="jug-trato"><i class="fa-solid fa-handshake"></i> <b>Trato:</b> ${esc(q.trato.via)}${q.trato.cifra ? ` · d20 ${q.trato.cifra}+` : ''}. ${esc(q.trato.texto)}</p>` : ''}</div></li>`;
 const decisionJug = (pregunta, opciones) => (opciones.length ? `<div class="jug-decision"><h2>${esc(pregunta)}</h2><ol>${opciones.map((o) => `<li><span>${esc(o.letra)}</span>${esc(o.texto)}</li>`).join('')}</ol><p>Decídanlo y díganselo al máster.</p></div>` : '');
-// Quién está en la taberna, con quién hablan, el intento de robo y la pelea si les pillan (en Historia y en su Taberna)
-const genteHtml = (t) => (t ? `<div class="jug-gente"><h3>Quién está en la taberna</h3><ul class="jug-bestias jug-personajes">${t.personajes.map(personajeJug).join('')}</ul>
-  ${decisionJug('En la taberna, ¿qué hacéis?', t.opciones)}${roboJug(t.robo)}
-  ${t.pelea ? `<ul class="jug-bestias">${bestia(t.pelea)}</ul>` : ''}${(t.muertos ?? []).map((n) => `<p>💀 <b>${esc(n)}</b> ha muerto.</p>`).join('')}${t.forja ? forjaHtml() : ''}${buscadosJugadoresHtml(t.buscados, url)}</div>` : '');
+// La Taberna de los jugadores es un hub como la del máster: un menú de lugares y cada uno es su propia pantalla
+const LUGARES = {
+  barra: { icono: 'beer-mug-empty', nombre: 'La barra', nota: 'Comprar y vender con el tabernero' },
+  gente: { icono: 'users', nombre: 'La gente', nota: 'Quién está y con quién tratar' },
+  buscados: { icono: 'scroll', nombre: 'Se busca', nota: 'El tablón de cazas con recompensa' },
+  forja: { icono: 'hammer', nombre: 'La forja de Hilda', nota: 'Subir de nivel las armas' },
+};
+let lugarJug = null; // null = el menú; cada jugador navega por su cuenta
+const lugaresDe = (t) => ['barra', t && 'gente', t?.buscados && 'buscados', t?.forja && 'forja'].filter(Boolean);
+const menuJug = (t) => `<ul class="taberna-menu">${lugaresDe(t).map((id) => { const l = LUGARES[id];
+  const pasa = id === 'gente' && (t.robo || t.pelea);
+  return `<li><button type="button" data-jug-lugar="${id}"><i class="fa-solid fa-${l.icono}"></i><b>${esc(l.nombre)}</b><small>${pasa ? '¡Algo está pasando!' : esc(l.nota)}</small></button></li>`; }).join('')}</ul>`;
+const lugarJugHtml = (id, t) => {
+  const cabeza = `<button type="button" class="taberna-volver" data-jug-lugar=""><i class="fa-solid fa-arrow-left"></i> La taberna</button><h3 class="jug-lugar-titulo"><i class="fa-solid fa-${LUGARES[id].icono}"></i> ${esc(LUGARES[id].nombre)}</h3>`;
+  if (id === 'gente') return `<div class="jug-gente">${cabeza}<ul class="jug-bestias jug-personajes">${t.personajes.map(personajeJug).join('')}</ul>
+    ${decisionJug('En la taberna, ¿qué hacéis?', t.opciones)}${roboJug(t.robo)}
+    ${t.pelea ? `<ul class="jug-bestias">${bestia(t.pelea)}</ul>` : ''}${(t.muertos ?? []).map((n) => `<p>💀 <b>${esc(n)}</b> ha muerto.</p>`).join('')}</div>`;
+  if (id === 'forja') return `<div class="jug-gente">${cabeza}${forjaHtml()}</div>`;
+  if (id === 'buscados') return `<div class="jug-gente">${cabeza}${buscadosJugadoresHtml(t.buscados, url)}</div>`;
+  return cabeza;
+};
 const gente = () => {
   const t = estado?.vista?.enTaberna;
   document.dispatchEvent(new CustomEvent('taberna:recargo', { detail: { bebidas: t?.recargo ?? 0 } }));
-  poner('taberna-pnj', genteHtml(t));
+  if (!lugaresDe(t).includes(lugarJug)) lugarJug = null;
+  // Solo se ve lo del lugar: la tienda y su imagen, en la barra y el menú; lo demás, en su pantalla
+  const tienda = lugarJug === 'barra';
+  const [escena, aviso, caja, pie] = ['.tienda-escena', '.sell-banner', '#shop', '#tab-shop .tab-footer'].map((q) => document.querySelector(q));
+  if (escena) escena.hidden = lugarJug !== null;
+  [aviso, caja, pie].forEach((x) => { if (x) x.hidden = !tienda; });
+  poner('taberna-pnj', lugarJug === null ? menuJug(t) : tienda ? lugarJugHtml('barra', t) : lugarJugHtml(lugarJug, t));
 };
 const marca = (q, clase) => `<span class="${clase}" style="left:${q.x}%;top:${q.y}%"></span>`;
 // Letras donde las puso el mapa del máster; las que se apartaron llevan una línea hasta su sitio real
@@ -69,6 +92,7 @@ function taberna() {
   const abierta = Boolean(estado?.vista?.taberna);
   const pestana = document.querySelector('.tabs [data-tab="shop"]');
   pestana.hidden = !abierta;
+  if (!abierta) lugarJug = null;
   if (!abierta && $('tab-shop').classList.contains('active')) irA('historia');
   if (abierta && !tabernaAntes) avisar('🍺 ¡La taberna está abierta!');
   tabernaAntes = abierta;
@@ -89,7 +113,6 @@ function historia() {
     ${v.bestias.length ? `<ul class="jug-bestias">${v.bestias.map(bestia).join('')}</ul>` : ''}
     ${v.narracion ? `<details class="jug-leer"${narracionAbierta.has(v.narracion.slice(0, 60)) ? ' open' : ''} data-leer="${esc(v.narracion.slice(0, 60))}"><summary><i class="fa-solid fa-scroll"></i> Lo que ocurre <i class="jug-flecha fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p class="jug-narracion">${esc(v.narracion)}</p></details>` : ''}
     ${botonEnigma(v.enigma)}
-    ${genteHtml(v.enTaberna)}
     ${decisionJug(v.pregunta, v.opciones)}
     ${v.fin ? '<p class="jug-enigma">🏁 Fin del capítulo</p>' : ''}`);
 }
@@ -184,6 +207,8 @@ async function iniciar() {
   document.addEventListener('click', (e) => {
     if (e.target.closest('[data-abrir-enigma]') && estado?.vista?.enigma) enigmas.abrir(estado.vista.enigma);
     if (e.target.closest('#jug-volver')) volverAHistoria();
+    const lugar = e.target.closest('[data-jug-lugar]');
+    if (lugar) { lugarJug = lugar.dataset.jugLugar || null; gente(); $('tab-shop').scrollIntoView({ block: 'start' }); }
     if (e.target.closest('[data-ir-taberna]')) { irA('shop'); document.querySelector('.tabs').scrollIntoView({ block: 'start' }); }
   });
   pintar();
