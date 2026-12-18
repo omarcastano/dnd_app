@@ -8,7 +8,7 @@ import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=9';
 import { cartaPnj, subtituloPnj, RAIZ_PNJ as RAIZ_CARTA_PNJ } from '../../../pnj/carta.js?v=6';
 import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=9';
-import { montarTaberna, olvidarVisita, registrarPelea } from '../../../personajes/app/taberna-pnj.js?v=22';
+import { montarTaberna, olvidarVisita, registrarPelea, lugaresTaberna } from '../../../personajes/app/taberna-pnj.js?v=23';
 import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
@@ -400,11 +400,45 @@ export async function initMapas() {
       const extra = entreactoDe(c, i) ? `<li><button type="button" data-entreacto="${i}"${marca(enEntreacto && i === pagina)}>Entreacto</button></li>` : '';
       return `<li><button type="button" data-pagina="${i}"${marca(i === pagina && !enEntreacto)}>${esc(t)}</button></li>${extra}`;
     }).join('')}</ol>`;
-  const entreactoHtml = (q) => (q ? `<h4>${esc(q.titulo)}</h4>${lectura(q.recuento, q.audio_recuento, 'La historia hasta aquí')}
-    ${q.cobro ? `${lectura(q.cobro.narracion, q.cobro.audio, 'Lo que toca ahora')}<p class="aventura-nota"><i class="fa-solid fa-coins"></i> ${esc(q.cobro.master)}</p>` : ''}
-    ${q.encuentro ? `${lectura(q.encuentro.narracion, q.encuentro.audio, 'Lo que cuenta Tormund')}<p class="aventura-nota"><i class="fa-solid fa-wand-sparkles"></i> ${esc(q.encuentro.master)}</p>` : ''}
-    ${q.visita ? `<div class="aventura-fin"><button type="button" class="aventura-ganado" data-av-excursion><i class="fa-solid fa-tree"></i> ${esc(q.visita.boton)}</button></div>` : ''}` : '');
-
+  // La taberna de después de cada capítulo es un hub: un menú de lugares y cada uno es su propia pantalla (volver con «‹ La taberna»)
+  const claveSala = () => `${raizCap()}:aventura${delGrupo()}:sala`;
+  const salaActual = () => leerGuardado(claveSala());
+  const LUGARES = {
+    historia: { icono: 'book-open', nombre: 'La historia hasta aquí', nota: 'Lo que sabéis y lo que toca ahora' },
+    encuentro: { icono: 'wand-sparkles', nombre: 'Lo que cuenta Tormund', nota: 'Una historia junto al fuego' },
+    barra: { icono: 'beer-mug-empty', nombre: 'La barra', nota: 'Comprar y vender con el tabernero' },
+    gente: { icono: 'users', nombre: 'La gente', nota: 'Quién está, hablar con ellos y robarles' },
+    buscados: { icono: 'scroll', nombre: 'Se busca', nota: 'El tablón de cazas con recompensa', oculto: true },
+    forja: { icono: 'hammer', nombre: 'La forja de Hilda', nota: 'Subir de nivel las armas', oculto: true },
+  };
+  const lugaresDe = (q) => [q && 'historia', q?.encuentro && 'encuentro', 'barra', 'gente', 'buscados', 'forja'].filter(Boolean);
+  const menuTaberna = (q) => `<ul class="taberna-menu">${lugaresDe(q).map((id) => { const l = LUGARES[id];
+      return `<li${l.oculto ? ' hidden' : ''} data-lugar="${id}"><button type="button" data-sala="${id}"><i class="fa-solid fa-${l.icono}"></i><b>${esc(l.nombre)}</b><small>${esc(l.nota)}</small></button></li>`; }).join('')}
+    ${q?.visita ? `<li><button type="button" data-av-excursion><i class="fa-solid fa-tree"></i><b>${esc(q.visita.boton)}</b><small>Una excursión fuera de la taberna</small></button></li>` : ''}</ul>`;
+  const lugarHtml = (id, q) => {
+    const l = LUGARES[id];
+    const cabeza = `<button type="button" class="taberna-volver" data-sala=""><i class="fa-solid fa-arrow-left"></i> La taberna</button><h4><i class="fa-solid fa-${l.icono}"></i> ${esc(l.nombre)}</h4>`;
+    if (id === 'historia') return `${cabeza}<p class="capitulo-num">${esc(q.titulo)}</p>${lectura(q.recuento, q.audio_recuento, 'La historia hasta aquí')}
+      ${q.cobro ? `${lectura(q.cobro.narracion, q.cobro.audio, 'Lo que toca ahora')}<p class="aventura-nota"><i class="fa-solid fa-coins"></i> ${esc(q.cobro.master)}</p>` : ''}`;
+    if (id === 'encuentro') return `${cabeza}${lectura(q.encuentro.narracion, q.encuentro.audio, 'Lo que cuenta Tormund')}<p class="aventura-nota"><i class="fa-solid fa-wand-sparkles"></i> ${esc(q.encuentro.master)}</p>`;
+    if (id === 'barra') return `${cabeza}<p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> ${esc(resumenTaberna())}</p><div data-barra></div><div data-taberna-pnj data-tpnj-seccion="barra"></div>`;
+    return `${cabeza}<div data-taberna-pnj data-tpnj-seccion="${id}"></div>`;
+  };
+  // El tablón y la forja solo salen cuando existen en ese momento de la campaña
+  const revelarLugares = () => {
+    const menu = zonaLibro.querySelector('.taberna-menu');
+    if (menu) lugaresTaberna(visitaDe()).then((h) => menu.querySelectorAll('li[hidden]').forEach((li) => { if (h[li.dataset.lugar]) li.hidden = false; }));
+  };
+  // La tienda es una sola: cuando se abre «La barra» se traslada aquí y, al salir, vuelve a la pestaña Taberna
+  const barraAlHogar = () => {
+    const [tienda, aviso, pie] = [document.getElementById('shop'), document.querySelector('.sell-banner'), document.querySelector('#tab-shop .tab-footer')];
+    if (!tienda || !pie) return;
+    [aviso, tienda].forEach((x) => { if (x && x.parentNode !== pie.parentNode) pie.parentNode.insertBefore(x, pie); });
+  };
+  const barraAlLibro = () => {
+    const hueco = zonaLibro.querySelector('[data-barra]');
+    if (hueco) hueco.append(document.querySelector('.sell-banner'), document.getElementById('shop'));
+  };
   const fichaFinal = (c) => `<ul class="capitulo-ficha">
     <li><i class="fa-solid fa-lock"></i><b>Requisito</b><span>${esc(c.requisito ?? 'Completar las cinco campañas')}</span></li>
     <li><i class="fa-solid fa-dragon"></i><b>Jefe final</b><span><span class="nivel nivel-7">Nivel 7</span></span></li>
@@ -728,7 +762,9 @@ export async function initMapas() {
     const c = campanas[campana];
     if (c && enTabernaCap()) {
       const q = entreactoDe(c, pagina);
-      return { campana: c, titulo: q?.titulo ?? 'La taberna', texto: q ? [q.recuento, q.cobro?.narracion, q.encuentro?.narracion].filter(Boolean).join(' ') : resumenTaberna() };
+      const sala = salaActual();
+      const texto = sala === 'historia' ? [q?.recuento, q?.cobro?.narracion] : sala === 'encuentro' ? [q?.encuentro?.narracion] : [resumenTaberna()];
+      return { campana: c, titulo: LUGARES[sala]?.nombre ?? 'La taberna', texto: texto.filter(Boolean).join(' ') };
     }
     if (!c || (pagina !== 0 && pagina !== ultima(c))) return null;
     return { campana: c, titulo: pagina === 0 ? 'Prólogo' : 'Epílogo', texto: pagina === 0 ? c.introduccion : c.epilogo };
@@ -934,7 +970,7 @@ export async function initMapas() {
   // La taberna de después de cada capítulo es su propia página (sin mapa ni escenas): cada una es una visita aparte
   const baseVisita = () => `${campanas[campana]?.id ?? campana}:${pagina}`;
   const visitaDe = () => `${baseVisita()}${enExcursion() ? ':visita' : enTabernaCap() ? ':taberna' : ''}`;
-  const abrirTaberna = () => { const hueco = zonaLibro.querySelector('[data-taberna-pnj]'); if (hueco) montarTaberna(hueco, visitaDe()); };
+  const abrirTaberna = () => zonaLibro.querySelectorAll('[data-taberna-pnj]').forEach((hueco) => montarTaberna(hueco, visitaDe()));
 
   let direccion = 'adelante';
   // Quienes se encuentran por el camino y acaban bien (`taberna` del evento: escenas de «los salvan», «los ayudan»…) pasan a la
@@ -1046,17 +1082,21 @@ export async function initMapas() {
       ? `De vuelta en la taberna. En este mapa habéis sacado ${b.monedas} monedas de eventos y ${b.cofres.size} de ${e.cofres.length} cofres. Aquí no se regala nada. Los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.`
       : 'De vuelta en la taberna. Los caídos vuelven con 1 PV y cada héroe compra al tabernero. La vida solo se recupera comiendo.';
   };
-  const paginaTaberna = (c, i) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina"><i class="fa-solid fa-beer-mug-empty"></i> La taberna</h3>
+  const paginaTaberna = (c, i) => {
+    const q = entreactoDe(c, pagina);
+    const sala = lugaresDe(q).includes(salaActual()) ? salaActual() : null;
+    return `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina"><i class="fa-solid fa-beer-mug-empty"></i> La taberna</h3>
     <p class="capitulo-num">Después del capítulo ${ROMANOS[i]} · ${esc(c.escenarios[i].titulo)}</p><div data-en-vivo>${paginaEnVivo()}</div>
-    ${entreactoHtml(entreactoDe(c, pagina))}
-    <p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> ${esc(resumenTaberna())}</p>${HUECO_TABERNA}
+    ${sala ? lugarHtml(sala, q) : `<p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> ${esc(resumenTaberna())}</p>${menuTaberna(q)}
     <div class="aventura-fin"><button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>
-      <button type="button" class="aventura-boton" data-av-sin-taberna><i class="fa-solid fa-arrow-left"></i> Volver al capítulo</button></div></section>`;
+      <button type="button" class="aventura-boton" data-av-sin-taberna><i class="fa-solid fa-arrow-left"></i> Volver al capítulo</button></div>`}</section>`;
+  };
   const epilogo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Epílogo</h3><div data-en-vivo>${paginaEnVivo()}</div>${lectura(c.epilogo, c.audio_epilogo)}${HUECO_TABERNA}</section>`;
 
   const etiquetaPagina = (c, i) => (i === 0 ? 'Prólogo' : i === ultima(c) ? 'Epílogo' : c.final ? 'Gran final' : `Capítulo ${ROMANOS[i - 1]}`);
 
   function dibujarLibro() {
+    barraAlHogar();
     if (campana === null) { zonaLibro.innerHTML = portada(); return; }
     const c = campanas[campana];
     const cuerpo = pagina === 0 ? prologo(c) : pagina === ultima(c) ? epilogo(c) : enExcursion() ? capitulo(c, pagina - 1, escenarioActual()) : enTabernaCap() ? paginaTaberna(c, pagina - 1) : capitulo(c, pagina - 1);
@@ -1073,6 +1113,8 @@ export async function initMapas() {
     direccion = 'adelante';
     dibujarAventura();
     programarPublicacion();
+    barraAlLibro();
+    revelarLugares();
     abrirTaberna();
   }
 
@@ -1295,12 +1337,17 @@ export async function initMapas() {
   }
 
   // ---------- Eventos ----------
+  // La tienda viaja entre la pestaña Taberna y «La barra» del libro según la pestaña que se mire
+  document.addEventListener('click', (ev) => {
+    const t = ev.target.closest('.tabs [data-tab]');
+    if (t) setTimeout(() => (t.dataset.tab === 'mapas' ? barraAlLibro() : barraAlHogar()), 0);
+  });
   const mostrarVista = (v) => {
     raiz.querySelectorAll('[data-vista-mapas]').forEach((b) => b.classList.toggle('activa', b.dataset.vistaMapas === v));
     raiz.querySelectorAll('.mapas-vista').forEach((s) => { s.hidden = s.dataset.vista !== v; });
     if (v === 'campanas') abrirTaberna();
   };
-  const irA = (ci, p) => { if (campana !== null) { olvidar(claveTaberna()); olvidar(claveExcursion()); } campana = ci; pagina = p; dibujarLibro(); mostrarVista('campanas'); zonaLibro.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  const irA = (ci, p) => { if (campana !== null) { olvidar(claveTaberna()); olvidar(claveExcursion()); olvidar(claveSala()); } campana = ci; pagina = p; dibujarLibro(); mostrarVista('campanas'); zonaLibro.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
 
   raiz.addEventListener('click', (ev) => {
     if (atenderNarracion(ev)) return;
@@ -1311,6 +1358,11 @@ export async function initMapas() {
     if (b.hasAttribute('data-cerrar-campana')) { campana = null; return dibujarLibro(); }
     if (b.dataset.pagina !== undefined) return irA(campana, Number(b.dataset.pagina));
     if (b.dataset.entreacto !== undefined) { irA(campana, Number(b.dataset.entreacto)); guardar(claveTaberna(), true); return dibujarLibro(); }
+    if (b.dataset.sala !== undefined) {
+      if (b.dataset.sala) guardar(claveSala(), b.dataset.sala); else olvidar(claveSala());
+      dibujarLibro();
+      return zonaLibro.scrollIntoView({ behavior: sinMovimiento() ? 'auto' : 'smooth', block: 'start' });
+    }
     if (b.dataset.filtro) { filtro = b.dataset.filtro; return dibujarCatalogo(); }
     if (b.dataset.verMapa) return verMapa(b.dataset.verMapa);
     if (b.dataset.verPaso !== undefined) return verPlano(capaDe(b.dataset.verPaso), b.dataset.verRef);
@@ -1322,6 +1374,7 @@ export async function initMapas() {
       return zonaLibro.scrollIntoView({ behavior: sinMovimiento() ? 'auto' : 'smooth', block: 'start' });
     }
     if (b.dataset.avTaberna !== undefined || b.dataset.avSinTaberna !== undefined) {
+      olvidar(claveSala());
       if (b.dataset.avTaberna !== undefined) guardar(claveTaberna(), true); else olvidar(claveTaberna());
       dibujarLibro();
       return zonaLibro.scrollIntoView({ behavior: sinMovimiento() ? 'auto' : 'smooth', block: 'start' });

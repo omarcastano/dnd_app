@@ -1,5 +1,5 @@
 /* Tarjetas de la taberna: cuero oscuro con filo dorado */
-:where(#tab-shop) {
+:where(#tab-shop, [data-barra]) {
   .tienda-escena { display: block; width: 100%; height: auto; margin-bottom: 16px; border: 2px solid var(--oro-oscuro); border-radius: 10px; box-shadow: var(--sombra-carta); }
 
   .card {
@@ -275,7 +275,7 @@
 }
 
 /* Existencias editables (solo en la mesa del máster): − y + junto a las unidades */
-:where(#tab-shop) {
+:where(#tab-shop, [data-barra]) {
   .tienda-existencias { display: inline-flex; align-items: center; gap: 6px; }
   .tienda-existencias button { width: 30px; height: 30px; padding: 0; border-radius: 50%; border: 1px solid var(--oro-oscuro); background: var(--noche); color: var(--oro-claro); font-size: 18px; line-height: 1; cursor: pointer; }
   .tienda-existencias button:disabled { opacity: .35; cursor: default; }

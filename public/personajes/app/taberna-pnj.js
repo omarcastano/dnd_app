@@ -146,12 +146,16 @@ function pintar(zona, todo) {
   encarecer(recargoDe(todo, l));
   const caidos = caidosEn(l).map((x) => `<p class="robo-pnj-caido">💀 <b>${esc(x.nombre)}</b> ha muerto. ${esc(alMorir[x.id]?.texto ?? '')}
     <button type="button" class="robo-pnj-boton" data-tpnj-revivir="${esc(x.id)}">Sigue vivo</button></p>`).join('');
-  zona.innerHTML = `<section class="robo-pnj-taberna"><h3><i class="fa-solid fa-users"></i> Quién está en la taberna</h3>
+  // `data-tpnj-seccion`: dentro del hub de la taberna cada lugar pinta solo lo suyo (gente, forja, buscados, barra); sin él, todo junto
+  const sec = zona.dataset.tpnjSeccion;
+  const quiere = (x) => !sec || sec === x;
+  const gente = `<section class="robo-pnj-taberna"><h3><i class="fa-solid fa-users"></i> Quién está en la taberna</h3>
     <ul class="robo-pnj-gente">${presentes.map(opcion).join('')}</ul>${caidos}${panel}
     ${reg?.estado === 'pillado' ? '<div data-tpnj-pelea></div>' : ''}
-    ${Object.keys(st.robos).length ? `<button type="button" class="robo-pnj-boton robo-pnj-nueva" data-tpnj-nueva><i class="fa-solid fa-door-open"></i> ${repetirVisita ? '¿Seguro? Toca otra vez' : 'Nueva visita a la taberna'}</button>` : ''}</section>${presentes.some((x) => x.id === HERRERA) ? forjaHtml() : ''}${buscadosHtml(todo.buscados, todo.enemigos, l, delGrupo())}`;
+    ${Object.keys(st.robos).length ? `<button type="button" class="robo-pnj-boton robo-pnj-nueva" data-tpnj-nueva><i class="fa-solid fa-door-open"></i> ${repetirVisita ? '¿Seguro? Toca otra vez' : 'Nueva visita a la taberna'}</button>` : ''}</section>`;
+  zona.innerHTML = `${quiere('gente') ? gente : ''}${quiere('forja') && presentes.some((x) => x.id === HERRERA) ? forjaHtml() : ''}${quiere('buscados') ? buscadosHtml(todo.buscados, todo.enemigos, l, delGrupo()) : ''}`;
   montarCaza(zona, todo.buscados, todo.enemigos, delGrupo(), { alCambiar: publicar, alCazar: dibujar });
-  if (reg?.estado === 'pillado') {
+  if (quiere('gente') && reg?.estado === 'pillado') {
     const p = prefijo(q.id, l);
     montarPelea(zona.querySelector('[data-tpnj-pelea]'), d, q, { prefijo: p, alPintar: (v) => { peleas.set(p, v); registrarPelea(q.id, l, v); publicar(); } });
   }
@@ -208,6 +212,12 @@ export function olvidarVisita(l, revivir = true) {
   if (revivir) guardado.escribir(claveMuertos(), JSON.stringify(Object.fromEntries(Object.entries(marcados()).filter(([, x]) => x.l !== l))));
   olvidarPelea(`taberna:tienda:pelea:${l}${delGrupo()}`);
   [...peleas.keys()].filter((k) => k.startsWith(`taberna:tienda:pelea:${l}${delGrupo()}:`)).forEach((k) => peleas.delete(k));
+}
+
+/** Qué lugares extra tiene la taberna en ese momento (para el menú del libro): el tablón y la forja */
+export async function lugaresTaberna(l) {
+  const todo = await cargar();
+  return { buscados: Boolean(vistaBuscados(todo.buscados, todo.enemigos, l, delGrupo())), forja: todo.presentesEn(l).some((x) => x.id === HERRERA) };
 }
 
 let enganchado = false;
