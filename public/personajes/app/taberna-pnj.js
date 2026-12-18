@@ -21,10 +21,14 @@ const cargar = () => (datos ??= Promise.all([leerJson('../../pnj/pnj.json'), lee
   // `taberna_desde`: quien se queda en la taberna desde una página del libro en adelante (Tormund, tras rescatarlo en el II)
   alMorir: pnj.al_morir ?? {},
   caidosEn: (l) => pnj.pnj.filter((q) => estaMuerto(q.id, l)),
-  presentesEn: (l) => [...new Set([...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? []), ...quedadosEn(pnj.taberna_desde, l), ...encontradosHasta(l)])].filter((id) => cumple(pnj.taberna_si?.[id]) && !estaMuerto(id, l)).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
+  presentesEn: (l) => [...new Set([...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? []), ...quedadosEn(pnj.taberna_desde, l), ...encontradosHasta(l), ...extrasDe(l)])].filter((id) => cumple(pnj.taberna_si?.[id]) && !estaMuerto(id, l)).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
 })));
 
 const zonas = new Set();
+// Añadidos a mano por el máster en esa visita (para probar o por si algo falla): ids de PNJ
+const claveExtras = (l) => `taberna:tienda:extras:${l}${delGrupo()}`;
+const extrasDe = (l) => { try { return JSON.parse(guardado.leer(claveExtras(l))) ?? []; } catch { return []; } };
+const guardarExtras = (l, ids) => guardado.escribir(claveExtras(l), ids.length ? JSON.stringify(ids) : null);
 // `l` = «campaña:página[:taberna]»
 function quedadosEn(desde = {}, l) {
   const m = /^(.+):(\d+)(?::taberna)?$/.exec(l ?? '');
@@ -149,10 +153,17 @@ function pintar(zona, todo) {
   // `data-tpnj-seccion`: dentro del hub de la taberna cada lugar pinta solo lo suyo (gente, forja, buscados, barra); sin él, todo junto
   const sec = zona.dataset.tpnjSeccion;
   const quiere = (x) => !sec || sec === x;
+  const ids = new Set(presentes.map((x) => x.id));
+  const extras = extrasDe(l);
+  const faltan = d.pnj.filter((x) => !ids.has(x.id));
+  const anadir = `<details class="robo-pnj-anadir"${extras.length ? " open" : ""}><summary><i class="fa-solid fa-user-plus"></i> Añadir a alguien a la taberna</summary>
+    ${faltan.length ? `<div><select data-tpnj-elegir>${faltan.map((x) => `<option value="${esc(x.id)}">${esc(x.nombre)} · ${esc(x.oficio)}</option>`).join('')}</select>
+      <button type="button" class="robo-pnj-boton" data-tpnj-anadir><i class="fa-solid fa-plus"></i> Añadir</button></div>` : '<p>Ya están todos.</p>'}
+    ${extras.length ? `<ul>${extras.map((id) => `<li>${esc(d.pnj.find((x) => x.id === id)?.nombre ?? id)} <button type="button" class="robo-pnj-boton" data-tpnj-quitar="${esc(id)}">Quitar</button></li>`).join('')}</ul>` : ''}</details>`;
   const gente = `<section class="robo-pnj-taberna"><h3><i class="fa-solid fa-users"></i> Quién está en la taberna</h3>
     <ul class="robo-pnj-gente">${presentes.map(opcion).join('')}</ul>${caidos}${panel}
     ${reg?.estado === 'pillado' ? '<div data-tpnj-pelea></div>' : ''}
-    ${Object.keys(st.robos).length ? `<button type="button" class="robo-pnj-boton robo-pnj-nueva" data-tpnj-nueva><i class="fa-solid fa-door-open"></i> ${repetirVisita ? '¿Seguro? Toca otra vez' : 'Nueva visita a la taberna'}</button>` : ''}</section>`;
+    ${Object.keys(st.robos).length ? `<button type="button" class="robo-pnj-boton robo-pnj-nueva" data-tpnj-nueva><i class="fa-solid fa-door-open"></i> ${repetirVisita ? '¿Seguro? Toca otra vez' : 'Nueva visita a la taberna'}</button>` : ''}${anadir}</section>`;
   zona.innerHTML = `${quiere('gente') ? gente : ''}${quiere('forja') && presentes.some((x) => x.id === HERRERA) ? forjaHtml() : ''}${quiere('buscados') ? buscadosHtml(todo.buscados, todo.enemigos, l, delGrupo()) : ''}`;
   montarCaza(zona, todo.buscados, todo.enemigos, delGrupo(), { alCambiar: publicar, alCazar: dibujar });
   if (quiere('gente') && reg?.estado === 'pillado') {
@@ -180,6 +191,12 @@ function atender(ev, zona, { d, presentesEn }) {
   const { st, q } = actual(presentesEn(l), l);
   const p = presentesEn(l);
   if (atenderBuscados(b, delGrupo())) return dibujar();
+  if (b.dataset.tpnjAnadir !== undefined) {
+    const id = zona.querySelector('[data-tpnj-elegir]')?.value;
+    if (id) guardarExtras(l, [...new Set([...extrasDe(l), id])]);
+    return dibujar();
+  }
+  if (b.dataset.tpnjQuitar) { guardarExtras(l, extrasDe(l).filter((x) => x !== b.dataset.tpnjQuitar)); return dibujar(); }
   if (b.dataset.tpnjMurio) {
     // Se pide un segundo toque: borra a alguien de la taberna
     if (b.dataset.seguro === undefined) { b.dataset.seguro = ''; b.textContent = '¿Seguro? Toca otra vez'; return; }

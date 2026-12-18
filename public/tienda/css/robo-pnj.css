@@ -57,3 +57,13 @@
   .robo-pnj-ficha .carta-sel { zoom: var(--escala-bestiario, 1); }
   .robo-pnj-ficha.derrotado .carta-p.personaje .retrato-p img { filter: grayscale(1) brightness(.6); }
 }
+
+/* Añadir a mano a alguien a la taberna (pruebas del máster) */
+:where(#tab-shop, #tab-mapas, .mapas-zona) {
+  .robo-pnj-anadir { margin-top: 14px; padding: 8px 10px; border: 1px dashed var(--oro-oscuro); border-radius: 8px; }
+  .robo-pnj-anadir summary { cursor: pointer; color: var(--oro-claro); }
+  .robo-pnj-anadir div { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .robo-pnj-anadir select { flex: 1 1 200px; padding: 6px; border-radius: 6px; }
+  .robo-pnj-anadir ul { list-style: none; padding: 0; margin: 8px 0 0; }
+  .robo-pnj-anadir li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 4px 0; }
+}
