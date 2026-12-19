@@ -63,9 +63,9 @@
       "mapa": "campamento-de-guerra",
       "lugar": "Campamento de guerra",
       "cartel": "Robaron la taberna y secuestraron a tres.",
-      "narracion": "Llegáis al viejo campamento de guerra al caer la tarde. Hay una hoguera encendida, barriles de Bartolo abiertos, migas de pan por el suelo y vuestras mochilas revueltas entre las tiendas. Atados y amordazados junto al fuego están Isolda, Brunilda Barbacobre y Tobías, que tiembla de pies a cabeza. En círculo, repartiéndose las monedas de la caja, están los cinco: el ogro con su bate de clavos, el oso de las rastas, el samurái de los cuernitos, la elfa de la capa y la hiena, que se ríe sin parar. La hiena os ve primero y ríe más fuerte. «¡Mirad, nos traen la cena!»",
+      "narracion": "Llegáis al viejo campamento de guerra al caer la tarde. Hay una hoguera encendida, barriles de Bartolo abiertos, migas de pan por el suelo y sacos de comida y bebida de la taberna entre las tiendas. Atados y amordazados junto al fuego están Isolda, Brunilda Barbacobre y Tobías, que tiembla de pies a cabeza. En círculo, repartiéndose las monedas de la caja, están los cinco: el ogro con su bate de clavos, el oso de las rastas, el samurái de los cuernitos, la elfa de la capa y la hiena, que se ríe sin parar. La hiena os ve primero y ríe más fuerte. «¡Mirad, nos traen la cena!»",
       "audio": "narraciones/buscado-banda-del-fiado.mp3",
-      "al_cazar": "Isolda, Brunilda y Tobías vuelven a la taberna y recuperáis todo lo que os habían robado."
+      "al_cazar": "Isolda, Brunilda y Tobías vuelven a la taberna y Bartolo recupera lo que le robaron."
     }
   ]
 }
