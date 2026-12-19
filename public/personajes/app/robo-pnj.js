@@ -4,8 +4,8 @@
 // Datos: d = { niveles (enemigos.json), reglas y pnj (pnj.json) }.
 import { esc } from './util.js';
 import { MEDALLON } from './cartas.js';
-import { montarFicha, botinRobado, botinHtml, golpesVista, habilidadesVista, JUGADORES, CLAVE_JUGADORES } from './combate.js?v=21';
-import { RAIZ_PNJ, cartaPnj, subtituloPnj } from '../../pnj/carta.js?v=9';
+import { montarFicha, botinRobado, botinHtml, golpesVista, habilidadesVista, JUGADORES, CLAVE_JUGADORES } from './combate.js?v=22';
+import { RAIZ_PNJ, cartaPnj, subtituloPnj } from '../../pnj/carta.js?v=10';
 
 export const TEXTOS_ROBO = {
   pregunta: '¿Qué hacéis antes de separaros?',
