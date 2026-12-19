@@ -1,6 +1,6 @@
 {
   "reglas": {
-    "area": "Del nivel 5 en adelante, los golpes de las bestias, básicos y fuertes, además de dañar al objetivo hacen daño de área a los demás jugadores, fijo y que ignora la armadura (el círculo pequeño junto al daño de cada ataque): básico 2 / 3 / 4 / 5 y fuerte 3 / 4 / 5 / 6 en los niveles 5 / 6 / 7 / 8. El objetivo recibe el golpe con su armadura; así la armadura reduce el daño, pero nunca lo anula del todo para el grupo.",
+    "area": "Del nivel 5 en adelante, los golpes de las bestias, básicos y fuertes, además de dañar al objetivo hacen daño de área a los demás jugadores, fijo y que ignora la armadura (el círculo pequeño junto al daño de cada ataque): siempre 1 en el básico y 2 en el fuerte, sin escalar con el nivel (niveles 5 a 8). El objetivo recibe el golpe con su armadura; así la armadura reduce el daño, pero nunca lo anula del todo para el grupo.",
     "d20": "Cada enemigo tira un d20 en su turno: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (con su habilidad). Del nivel 5 en adelante el fuerte sale con 11+ (el básico, 3-10); del nivel 7 en adelante nunca fallan (básico desde 1): el fuerte sale con 11+ (básico 1-10).",
     "ataques_por_ronda": [
       "4 jugadores: 1 ataque por ronda.",
@@ -194,7 +194,7 @@
       ],
       "basico": 11,
       "fuerte": 14,
-      "area": {"basico": 2, "fuerte": 3},
+      "area": {"basico": 1, "fuerte": 2},
       "habilidades": 1,
       "efecto": 2,
       "botin": {
@@ -239,7 +239,7 @@
       ],
       "basico": 15,
       "fuerte": 18,
-      "area": {"basico": 3, "fuerte": 4},
+      "area": {"basico": 1, "fuerte": 2},
       "habilidades": 2,
       "botin": {
         "pesos": {
@@ -282,7 +282,7 @@
       ],
       "basico": 20,
       "fuerte": 23,
-      "area": {"basico": 4, "fuerte": 5},
+      "area": {"basico": 1, "fuerte": 2},
       "habilidades": 3,
       "botin": {
         "pesos": {
@@ -325,7 +325,7 @@
       ],
       "basico": 25,
       "fuerte": 28,
-      "area": {"basico": 5, "fuerte": 6},
+      "area": {"basico": 1, "fuerte": 2},
       "habilidades": 4,
       "botin": {
         "pesos": {
