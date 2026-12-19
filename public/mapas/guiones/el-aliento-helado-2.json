@@ -76,7 +76,7 @@
     {
       "nombre": "Rufo",
       "rol": "PNJ",
-      "quien": "Zorro contrabandista que subió a vender queso a la casa y, aprovechando el jaleo, huye con tres bolsas del hermano ilítido.",
+      "quien": "Zorro contrabandista que subió a vender queso a la casa y, aprovechando el jaleo, huye con tres bolsas del ilítido vigilante.",
       "como_interpretarlo": "Susurra deprisa, mira por encima del hombro y regatea hasta corriendo.",
       "que_sabe": "El ilítido marca sus bolsas con carteles y pone trampas en las falsas."
     },
@@ -971,7 +971,7 @@
       "x": 22,
       "y": 72,
       "narracion": "Subís la escalera de madera, cruzáis el rellano de arriba y bajáis unos pocos peldaños hasta una estancia de tablas pegada a la roca. Hay barriles, cajas, sacos, una pila de toneles marcados con un hueso y una lona azul. Al este, la casa de piedra tiene la puerta entornada: dentro crepita un fuego, huele a guiso y dos voces hablan con la boca llena. A vuestra espalda, desde el rellano, una escalera de piedra sube abrazada a la torre redonda. Los peldaños de tablas por los que habéis bajado están helados y crujen. Arriba del todo arde la llama azul, y el amuleto late en vuestra bolsa como un corazón asustado.",
-      "master": "En la cocina comen Grom (Paquidermo Acorazado) y el hermano ilítido (Devorador de Mentes). Para subir a la torre hay que volver por los peldaños de tablas, a la vista de la puerta.",
+      "master": "En la cocina comen Grom (Paquidermo Acorazado) y el ilítido vigilante (Devorador de Mentes). Para subir a la torre hay que volver por los peldaños de tablas, a la vista de la puerta.",
       "pregunta": "Los hermanos están en la cocina. ¿Qué hacéis?",
       "opciones": [
         {

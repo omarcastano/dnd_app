@@ -36,7 +36,7 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 - **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No se le ve: al apagarse la llama solo se oye su carcajada seca y hueca, que se corta a la mitad: teme a quien lo vigila. *Qué sabe:* Desde que se apaga el faro, sabe quiénes son los héroes.
 - **Velgrima** (víctima): Vieja dragona de hueso y alas grises de los glaciares, encadenada con hielo azul a la voluntad del Hechicero. La Hermandad quiere montarle una cubierta sobre el lomo y usarla como nave. *Cómo interpretarlo:* Solo se oye su rugido lejano cuando se apaga la llama (y se la ve a lo lejos desde lo alto del faro). *Qué sabe:* El grabado de la rueda muestra a una figura con máscara de calavera que la sujeta con una cadena al cuello.
 - **Barbanegra** (PNJ): Corsario dueño del barco partido. La Hermandad lo echó a la roca grande del norte para cargar el aceite en su barco; no se mueve de allí sin su venganza. *Cómo interpretarlo:* Vozarrón, teatral, orgulloso de su lengua. Respeta a quien le contesta con gracia. *Qué sabe:* Hace unas noches vio un círculo negro en lo alto del faro, y desde entonces oye toser a un viejo.
-- **Rufo** (PNJ): Zorro contrabandista que subió a vender queso a la casa y, aprovechando el jaleo, huye con tres bolsas del hermano ilítido. *Cómo interpretarlo:* Susurra deprisa, mira por encima del hombro y regatea hasta corriendo. *Qué sabe:* El ilítido marca sus bolsas con carteles y pone trampas en las falsas.
+- **Rufo** (PNJ): Zorro contrabandista que subió a vender queso a la casa y, aprovechando el jaleo, huye con tres bolsas del ilítido vigilante. *Cómo interpretarlo:* Susurra deprisa, mira por encima del hombro y regatea hasta corriendo. *Qué sabe:* El ilítido marca sus bolsas con carteles y pone trampas en las falsas.
 - **Ramiro** (PNJ): Cocinero del barco partido, traído a guisar para los hermanos. Al empezar la pelea se metió en un saco de harina y no se fía de nadie. *Cómo interpretarlo:* Muy deprisa, con el cucharón en alto. Adora los trabalenguas. *Qué sabe:* Grom escondía sus ahorros en el saco de la harina.
 
 ## Diagrama
@@ -738,7 +738,7 @@ Llegan desde: `engendro`, `guarida`
 **Narración** (leer en voz alta):
 > Subís la escalera de madera, cruzáis el rellano de arriba y bajáis unos pocos peldaños hasta una estancia de tablas pegada a la roca. Hay barriles, cajas, sacos, una pila de toneles marcados con un hueso y una lona azul. Al este, la casa de piedra tiene la puerta entornada: dentro crepita un fuego, huele a guiso y dos voces hablan con la boca llena. A vuestra espalda, desde el rellano, una escalera de piedra sube abrazada a la torre redonda. Los peldaños de tablas por los que habéis bajado están helados y crujen. Arriba del todo arde la llama azul, y el amuleto late en vuestra bolsa como un corazón asustado.
 
-**Para el máster:** En la cocina comen Grom (Paquidermo Acorazado) y el hermano ilítido (Devorador de Mentes). Para subir a la torre hay que volver por los peldaños de tablas, a la vista de la puerta.
+**Para el máster:** En la cocina comen Grom (Paquidermo Acorazado) y el ilítido vigilante (Devorador de Mentes). Para subir a la torre hay que volver por los peldaños de tablas, a la vista de la puerta.
 
 **Pregunta:** Los hermanos están en la cocina. ¿Qué hacéis?
 
