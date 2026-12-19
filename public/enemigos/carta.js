@@ -2,7 +2,7 @@
 // y las escenas de combate del libro de campañas (Mapas), para que la bestia se vea igual en los dos sitios.
 import { esc } from '../personajes/app/util.js';
 import { MEDALLON } from '../personajes/app/cartas.js';
-import { ROMANOS, ESQUINAS, filaAtaque, cartaVolteable } from '../personajes/app/combate.js?v=20';
+import { ROMANOS, ESQUINAS, filaAtaque, cartaVolteable } from '../personajes/app/combate.js?v=21';
 
 export const RAIZ_ENEMIGOS = new URL('./', import.meta.url);
 
@@ -16,7 +16,7 @@ const dorso = (e, n) => `${ESQUINAS}
   <div class="cuerpo-p">
     <div class="bloque desc-e"><p class="desc-p">${esc(e.descripcion)}</p></div>
     <div class="bloque"><h5>${e.habilidades.length > 1 ? 'Habilidades' : 'Habilidad'}</h5>${e.habilidades.map((h) => `<div class="habilidad-e"><b>${esc(h.nombre)}</b><p>${esc(h.descripcion)}</p></div>`).join('')}</div>
-    <div class="bloque"><h5>Ataques</h5>${e.ataques.map((a) => filaAtaque(a, n)).join('')}<p class="nota-e">${n.d20?.nunca_falla ? 'Nunca falla: con cualquier tirada golpea.' : 'Con 1-2 el enemigo falla.'}</p>${n.area ? '<p class="nota-e">Círculo rojo: daño de área a los demás (ignora la armadura).</p>' : ''}</div>
+    <div class="bloque"><h5>Ataques</h5>${e.ataques.map((a) => filaAtaque(a, n)).join('')}<p class="nota-e">${n.d20?.nunca_falla ? 'Nunca falla: con cualquier tirada golpea.' : 'Con 1-2 el enemigo falla.'}</p>${n.area ? `<p class="nota-e">Círculo rojo: daño de área a los demás (ignora la armadura).</p>${e.area_causa ? `<div class="habilidad-e"><b>${esc(e.area_causa.nombre)}</b><p>${esc(e.area_causa.descripcion)}</p></div>` : ''}` : ''}</div>
   </div>`;
 
 // Carta volteable completa (n = fila de `niveles` del enemigo)

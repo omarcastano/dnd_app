@@ -3,7 +3,7 @@
 import { chipsHtml, listaHtml } from '../personajes/app/equipo.js';
 import { chipsPociones } from '../personajes/app/accesorios.js';
 import { forjaHtml } from '../personajes/app/forja.js';
-import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=16';
+import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=17';
 import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
 import { initAmbiente } from '../tienda/js/nucleo/ambiente.js';
 import { initNavegacion } from '../tienda/js/nucleo/navegacion.js?v=6';
@@ -19,7 +19,7 @@ import { initCipher } from '../tienda/js/puzzles/cifrado.js?v=6';
 import { initHitori } from '../tienda/js/puzzles/hitori.js?v=3';
 import { initPolvora } from '../tienda/js/puzzles/polvora.js?v=2';
 import { botonEnigma, crearEnigmas } from './enigmas.js?v=1';
-import { ICONOS_BOTIN } from '../personajes/app/combate.js?v=20';
+import { ICONOS_BOTIN } from '../personajes/app/combate.js?v=21';
 
 const SITIO = new URL('../', import.meta.url);
 const GRUPO = new URLSearchParams(location.search).get('g') ?? undefined; // cada grupo tiene su enlace
@@ -42,7 +42,7 @@ const objeto = (o) => { const [icono, color] = ICONOS_BOTIN[o.tipo] ?? ICONOS_BO
 const bestia = (b) => `<li${b.vida === 0 ? ' class="jug-caida"' : ''}>
   ${b.imagen ? `<img src="${url(b.imagen)}" alt="">` : ''}<div><b>${esc(b.nombre)}</b>${b.nivel ? `<small>Nivel ${b.nivel}${b.vida === 0 ? ' · 💀 Derrotado' : ''}</small>` : ''}${b.max ? barra(b.vida, b.max) : ''}</div>
   ${b.dano ? `<p class="jug-dano"><b>Daño que hace:</b> ${b.dano.basico} en el golpe básico y ${b.dano.fuerte} en el fuerte (la armadura lo reduce al objetivo).</p>` : ''}
-  ${b.area ? `<p class="jug-area"><b>Daño de área:</b> además de golpear a su objetivo, cada golpe básico (${b.area.basico}) o fuerte (${b.area.fuerte}) daña a todos los demás jugadores, y la armadura no lo reduce.</p>` : ''}
+  ${b.area ? `<p class="jug-area"><b>Daño de área:</b> además de golpear a su objetivo, cada golpe básico (${b.area.basico}) o fuerte (${b.area.fuerte}) daña a todos los demás jugadores, y la armadura no lo reduce.${b.areaCausa ? ` <b>${esc(b.areaCausa.nombre)}:</b> ${esc(b.areaCausa.descripcion)}` : ''}</p>` : ''}
   ${b.habilidades ? `<details class="jug-habilidades"${narracionAbierta.has(`hab:${b.nombre}`) || !narracionCerrada.has(`hab:${b.nombre}`) ? ' open' : ''} data-leer="hab:${esc(b.nombre)}"><summary><i class="fa-solid fa-wand-sparkles"></i> Habilidades especiales (${b.habilidades.length}) <i class="jug-flecha fa-solid fa-chevron-down"></i></summary>${b.habilidades.map((h) => `<p><b>${esc(h.nombre)}.</b> ${esc(h.descripcion)}</p>`).join('')}</details>` : ''}
   ${b.botin ? `<div class="jug-botin"><h4>Botín que deja</h4>${objeto(b.botin)}</div>` : ''}
   ${b.lleva ? `<div class="jug-botin"><h4>Lo que lleva encima</h4>${b.lleva.length ? b.lleva.map(objeto).join('') : '<span class="jug-objeto">No lleva nada</span>'}</div>` : ''}</li>`;

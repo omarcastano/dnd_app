@@ -30,11 +30,11 @@ export const habilidadesVista = (f) => {
   const l = f?.habilidades?.length ? f.habilidades : f?.reaccion ? [f.reaccion] : [];
   return l.length ? l.map((h) => ({ nombre: h.nombre, descripcion: h.descripcion })) : null;
 };
-export const golpesVista = (n, ficha) => {
+export const golpesVista = (n, ficha, e = ficha) => {
   let cuantos = 4;
   try { cuantos = Number(JSON.parse(localStorage.getItem(CLAVE_JUGADORES))) || 4; } catch {}
   if (!JUGADORES.includes(cuantos)) cuantos = 4;
-  return { dano: { basico: danoDe(n, 'basico', cuantos), fuerte: danoDe(n, 'fuerte', cuantos) }, area: (ficha ? ficha.area : n.area) ?? null };
+  return { dano: { basico: danoDe(n, 'basico', cuantos), fuerte: danoDe(n, 'fuerte', cuantos) }, area: (ficha ? ficha.area : n.area) ?? null, areaCausa: e?.area_causa ?? null };
 };
 
 // Fila de ataque del dorso (el número lo actualiza el panel al cambiar de jugadores: data-golpe)

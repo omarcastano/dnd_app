@@ -539,7 +539,11 @@
         "texto": "Entre el musgo y las raíces de su espalda quedan enredados los restos de quienes se perdieron en el bosque."
       },
       "sonido": "sonidos/wendigo-del-musgo-grunido.wav",
-      "sonido_muerte": "sonidos/wendigo-del-musgo-muerte.mp3"
+      "sonido_muerte": "sonidos/wendigo-del-musgo-muerte.mp3",
+      "area_causa": {
+        "nombre": "Nube de esporas",
+        "descripcion": "Del musgo de su cuerpo se desprende una nube de esporas que se respira y quema por dentro."
+      }
     },
     {
       "id": "diablillo-del-fogon",
@@ -909,7 +913,11 @@
           "nombre": "Control mental",
           "descripcion": "Si la habilidad Succión mental acierta, el Devorador toma el control de la víctima: en su siguiente turno solo puede hacer una tirada de ataque y está forzada a hacerla, y su golpe cae sobre un aliado que elige el enemigo. Solo controla a un jugador a la vez."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Onda mental",
+        "descripcion": "Cada golpe suelta una onda que retumba en la cabeza de todos los que están cerca. La armadura no protege la mente."
+      }
     },
     {
       "id": "bruja-cazacraneos",
@@ -946,7 +954,11 @@
           "nombre": "Silencio del cráneo",
           "descripcion": "Si la habilidad Grito del cráneo acierta, la víctima queda silenciada: en su siguiente turno no puede usar habilidades y solo puede hacer su ataque básico. No se acumula y la armadura no lo reduce. El Aliento Purificador lo limpia."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Chispas de los cráneos",
+        "descripcion": "Las llamas que la rodean saltan en chispas ardientes que se cuelan por las juntas de las armaduras."
+      }
     },
     {
       "id": "lamia-dorada",
@@ -983,7 +995,11 @@
           "nombre": "Presa de anillos",
           "descripcion": "Si la habilidad Abrazo constrictor acierta, la víctima queda atrapada entre sus anillos: no puede atacar ni usar habilidades. En cada uno de sus turnos tira un dado de 20 (d20) para liberarse: con 11 o más se libera; si no, sigue atrapada, hasta que lo consiga o termine la batalla. Solo atrapa a un jugador a la vez."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Vaho de ponzoña",
+        "descripcion": "Su cuerpo de cobra suelta un vaho venenoso que se respira: la armadura no lo detiene."
+      }
     },
     {
       "id": "paquidermo-acorazado",
@@ -1020,7 +1036,11 @@
           "nombre": "Onda de choque",
           "descripcion": "Si la habilidad Mazazo sísmico acierta, el suelo tiembla y la onda alcanza a un segundo jugador que elige el enemigo: sufre 2 de daño que la armadura no reduce. No se acumula."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Temblor del suelo",
+        "descripcion": "Cada trompazo y mazazo sacude la tierra y hace tambalear a todos, por muy blindados que vayan."
+      }
     },
     {
       "id": "dama-de-cristal",
@@ -1057,7 +1077,11 @@
         }
       ],
       "sonido": "sonidos/dama-de-cristal-cristales.wav",
-      "sonido_muerte": "sonidos/dama-de-cristal-muerte.mp3"
+      "sonido_muerte": "sonidos/dama-de-cristal-muerte.mp3",
+      "area_causa": {
+        "nombre": "Lluvia de esquirlas",
+        "descripcion": "Al golpear salta una nube de esquirlas finas como agujas que penetran entre las placas de la armadura."
+      }
     },
     {
       "id": "la-parca",
@@ -1131,7 +1155,11 @@
           "nombre": "Piedra rebotante",
           "descripcion": "Si la habilidad Runa de eco acierta, las runas del Golem se encienden hasta el inicio de su siguiente turno: el primer ataque que le acierte rebota y hace 4 de daño al atacante, que la armadura no reduce. Solo se activa una vez y no se acumula."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Piedras que rebotan",
+        "descripcion": "Al golpear salta una lluvia de lascas de roca que rebota y se cuela entre las placas de la armadura."
+      }
     },
     {
       "id": "soldado-canonero",
@@ -1168,7 +1196,11 @@
           "nombre": "Mecha encendida",
           "descripcion": "Si la habilidad Cañonazo acierta, la víctima queda con una mecha encendida. Al inicio del siguiente turno del Soldado, la mecha estalla: la víctima sufre 4 de daño que la armadura no reduce y otro jugador que elige el enemigo sufre 4 más. Cualquier jugador puede apagarla antes renunciando a su ataque en su turno. No se acumula."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Metralla y humo",
+        "descripcion": "Cada disparo esparce metralla y un humo picante que atraviesa la armadura."
+      }
     },
     {
       "id": "pajaron-coloso",
@@ -1205,7 +1237,11 @@
           "nombre": "Huevo guardián",
           "descripcion": "Si la habilidad Graznido ensordecedor acierta, el Pajarón pone un huevo gigante delante de él. El siguiente ataque de un jugador contra el Pajarón golpea al huevo: el huevo se rompe y ese ataque no le quita vida. Solo puede haber un huevo a la vez y no se acumula."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Plumas cortantes",
+        "descripcion": "Sus plumas rojas, duras como cuchillas, salen despedidas con cada aleteo y se clavan en todos."
+      }
     },
     {
       "id": "hidra-de-cinco-cabezas",
@@ -1265,7 +1301,11 @@
           "nombre": "Cuellos furiosos",
           "descripcion": "Bajo la mitad: regenera 2 cabezas/turno."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Vapor venenoso",
+        "descripcion": "De los cuellos cortados sale un vapor venenoso que se respira y cubre a todo el grupo."
+      }
     },
     {
       "id": "guerrero-del-inframundo",
@@ -1305,7 +1345,11 @@
           "nombre": "Escudo en alto",
           "descripcion": "Si su d20 falla (1-2), alza el escudo: hasta su siguiente turno recibe 3 menos de daño por ataque (mínimo 1). No se acumula."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Ceniza del inframundo",
+        "descripcion": "Sus golpes abren grietas de las que sale ceniza ardiente que se mete bajo la armadura."
+      }
     },
     {
       "id": "hechicero-demoniaco",
@@ -1345,7 +1389,11 @@
           "nombre": "Espectro devoto",
           "descripcion": "Al empezar invoca un espectro: el siguiente golpe que reciba el Hechicero lo absorbe el espectro (0 de daño). Si su d20 falla (1-2), invoca otro. Solo hay uno a la vez."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Maldición que salta",
+        "descripcion": "La energía infernal de cada hechizo salta de uno a otro, sin importar la armadura."
+      }
     },
     {
       "id": "gloton-tragaalmas",
@@ -1385,7 +1433,11 @@
           "nombre": "Panza hambrienta",
           "descripcion": "Cada vez que la Lengua del vientre acierta, recupera 5 de vida (sin superar su máximo), haya robado arma o no."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Vaho del vientre",
+        "descripcion": "De la boca de su vientre sale un vaho ácido y apestoso que corroe por las juntas de la armadura."
+      }
     },
     {
       "id": "gargola-alabardera",
@@ -1425,7 +1477,11 @@
           "nombre": "Vuelo rasante",
           "descripcion": "Tras un golpe fuerte (d20 12+) la Gárgola vuela hasta su siguiente turno: los ataques cuerpo a cuerpo contra ella fallan. Los ataques a distancia y los conjuros sí la alcanzan."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Lluvia de roca",
+        "descripcion": "Al lanzarse en picado se le desprenden pedazos de piedra y el viento de sus alas los lanza contra todos."
+      }
     },
     {
       "id": "senor-de-las-brasas",
@@ -1465,7 +1521,11 @@
           "nombre": "Calor acumulado",
           "descripcion": "Cada golpe básico (d20 de 3-11) del Señor suma 1 de calor. Al llegar a 3, estalla: 4 de daño a todos los jugadores que ignora la armadura y el calor vuelve a 0."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Calor abrasador",
+        "descripcion": "Su cuerpo de lava calienta el aire; el metal de las armaduras se pone al rojo y quema a quien lo lleva."
+      }
     },
     {
       "id": "ogro-de-la-maza",
@@ -1505,7 +1565,11 @@
           "nombre": "Maza giratoria",
           "descripcion": "Con menos de la mitad de vida, su golpe básico da además 7 de daño a otro jugador. La armadura lo reduce."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Astillas voladoras",
+        "descripcion": "Cada mazazo del tronco lo astilla y las astillas vuelan como flechas y se meten entre las placas."
+      }
     },
     {
       "id": "leon-alado",
@@ -1542,7 +1606,11 @@
           "nombre": "Vendaval de alas",
           "descripcion": "Si la habilidad Caída del rey acierta, el León bate las alas: hasta su siguiente turno nadie puede curar, comer ni beber. No se acumula."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Vendaval de alas",
+        "descripcion": "El batir de sus alas levanta un remolino de polvo y grava que corta por las rendijas de la armadura."
+      }
     },
     {
       "id": "devorador-soberano",
@@ -1590,7 +1658,11 @@
           "nombre": "Furia del abismo",
           "descripcion": "Cuando baja de la mitad de su vida, su Latigazo mental hace 5 de daño más hasta el final del combate."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Grito del abismo",
+        "descripcion": "Sus tentáculos sueltan un grito mental que retumba en todos; la mente no lleva armadura."
+      }
     },
     {
       "id": "devorador-hechicero",
@@ -1630,7 +1702,11 @@
           "nombre": "Silencio mental",
           "descripcion": "Si la habilidad Descarga encadenada acierta, la víctima no puede usar habilidades en su siguiente turno: solo ataque básico."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Chispazos encadenados",
+        "descripcion": "La descarga del cristal verde salta de uno a otro y atraviesa la armadura."
+      }
     },
     {
       "id": "devorador-tentacular",
@@ -1670,7 +1746,11 @@
           "nombre": "Carne que se cierra",
           "descripcion": "Al empezar su turno recupera 3 de vida (sin superar su máximo)."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Baba corrosiva",
+        "descripcion": "Su tentáculo salpica una baba que corroe el metal y se filtra por las juntas de la armadura."
+      }
     },
     {
       "id": "devorador-acorazado",
@@ -1710,7 +1790,11 @@
           "nombre": "Armadura de acero",
           "descripcion": "Resta 3 al daño de cada ataque que recibe (un golpe acertado hace siempre al menos 1)."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Choque de acero",
+        "descripcion": "Cada embestida suelta un estruendo y esquirlas de acero que hieren a todos, aunque estén protegidos."
+      }
     },
     {
       "id": "gorila-cornudo",
@@ -1750,7 +1834,11 @@
           "nombre": "Furia de simio",
           "descripcion": "Cuando baja de la mitad de su vida, se golpea el pecho y ruge: hasta el final del combate su Puñetazo aplastante hace 4 de daño más."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Golpe en el suelo",
+        "descripcion": "Cuando golpea el suelo con los puños, la tierra tiembla y el temblor sacude a todos, armaduras incluidas."
+      }
     },
     {
       "id": "ogro-machaclavos",
@@ -1787,7 +1875,11 @@
         }
       ],
       "sonido": "sonidos/ogro-machaclavos-voz.wav",
-      "sonido_muerte": "sonidos/ogro-machaclavos-muerte.mp3"
+      "sonido_muerte": "sonidos/ogro-machaclavos-muerte.mp3",
+      "area_causa": {
+        "nombre": "Clavos sueltos",
+        "descripcion": "Cada batazo arranca clavos que salen disparados y se clavan en quien esté cerca, atravesando el cuero y la tela."
+      }
     },
     {
       "id": "oso-rastapardo",
@@ -1824,7 +1916,11 @@
         }
       ],
       "sonido": "sonidos/oso-rastapardo-voz.wav",
-      "sonido_muerte": "sonidos/oso-rastapardo-muerte.mp3"
+      "sonido_muerte": "sonidos/oso-rastapardo-muerte.mp3",
+      "area_causa": {
+        "nombre": "Polvo y piedras",
+        "descripcion": "El hachazo se clava en el suelo y lanza tierra y piedras afiladas a todos, a la altura de las juntas de la armadura."
+      }
     },
     {
       "id": "samurai-cuernonegro",
@@ -1861,7 +1957,11 @@
         }
       ],
       "sonido": "sonidos/samurai-cuernonegro-voz.wav",
-      "sonido_muerte": "sonidos/samurai-cuernonegro-muerte.mp3"
+      "sonido_muerte": "sonidos/samurai-cuernonegro-muerte.mp3",
+      "area_causa": {
+        "nombre": "Onda cortante",
+        "descripcion": "Cada tajo lanza una onda de aire afilada que corta más allá de su katana y pasa entre las placas."
+      }
     },
     {
       "id": "elfa-dedoslargos",
@@ -1898,7 +1998,11 @@
         }
       ],
       "sonido": "sonidos/elfa-dedoslargos-voz.wav",
-      "sonido_muerte": "sonidos/elfa-dedoslargos-muerte.mp3"
+      "sonido_muerte": "sonidos/elfa-dedoslargos-muerte.mp3",
+      "area_causa": {
+        "nombre": "Hojas envenenadas",
+        "descripcion": "Sus dagas van untadas en veneno y cada corte salpica gotas que se cuelan por las rendijas de la armadura."
+      }
     },
     {
       "id": "hiena-lanzarisas",
@@ -1935,7 +2039,11 @@
         }
       ],
       "sonido": "sonidos/hiena-lanzarisas-voz.wav",
-      "sonido_muerte": "sonidos/hiena-lanzarisas-muerte.mp3"
+      "sonido_muerte": "sonidos/hiena-lanzarisas-muerte.mp3",
+      "area_causa": {
+        "nombre": "Risa que taladra",
+        "descripcion": "Su risa aguda y enloquecedora taladra los oídos de todos; el hierro no tapa el sonido."
+      }
     }
   ]
 }
