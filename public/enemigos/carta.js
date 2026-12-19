@@ -15,8 +15,8 @@ const dorso = (e, n) => `${ESQUINAS}
   <div class="placa"><h3>${esc(e.nombre)}</h3><div class="nivel-p">Nivel ${ROMANOS[e.nivel]}</div></div>
   <div class="cuerpo-p">
     <div class="bloque desc-e"><p class="desc-p">${esc(e.descripcion)}</p></div>
-    <div class="bloque"><h5>${e.habilidades.length > 1 ? 'Habilidades' : 'Habilidad'}</h5>${e.habilidades.map((h) => `<div class="habilidad-e"><b>${esc(h.nombre)}</b><p>${esc(h.descripcion)}</p></div>`).join('')}</div>
-    <div class="bloque"><h5>Ataques</h5>${e.ataques.map((a) => filaAtaque(a, n)).join('')}<p class="nota-e">${n.d20?.nunca_falla ? 'Nunca falla: con cualquier tirada golpea.' : 'Con 1-2 el enemigo falla.'}</p>${n.area ? `<p class="nota-e">Círculo rojo: daño de área a los demás (ignora la armadura).</p>${e.area_causa ? `<div class="habilidad-e"><b>${esc(e.area_causa.nombre)}</b><p>${esc(e.area_causa.descripcion)}</p></div>` : ''}` : ''}</div>
+    <div class="bloque"><h5>${e.habilidades.length + (n.area && e.area_causa ? 1 : 0) > 1 ? 'Habilidades' : 'Habilidad'}</h5>${n.area && e.area_causa ? `<div class="habilidad-e"><b>${esc(e.area_causa.nombre)}</b><p>${esc(e.area_causa.descripcion)}</p></div>` : ''}${e.habilidades.map((h) => `<div class="habilidad-e"><b>${esc(h.nombre)}</b><p>${esc(h.descripcion)}</p></div>`).join('')}</div>
+    <div class="bloque"><h5>Ataques</h5>${e.ataques.map((a) => filaAtaque(a, n)).join('')}${n.d20?.nunca_falla ? '<p class="nota-e">Nunca falla: con cualquier tirada golpea.</p>' : ''}</div>
   </div>`;
 
 // Carta volteable completa (n = fila de `niveles` del enemigo)
