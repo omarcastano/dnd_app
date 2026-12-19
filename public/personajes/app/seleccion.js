@@ -6,6 +6,7 @@ import { activarContador, ajustarEscala } from './carrusel.js?v=9';
 import { reproducirEfecto, temaDe, ponerAmbiente } from './efectos.js';
 import { partida } from './partida.js';
 import { MALDICION, HASTA } from './maldiciones.js';
+import { ACCESORIOS, tieneAccesorio } from './accesorios.js';
 
 // Portada de una opción con niveles (Forma Salvaje, Sanación): retrato + nombre + descripción. Es la primera cara del volteo.
 const portada = (o, cartas = []) => `<article class="carta-p portada"><i class="esquina a"></i><i class="esquina b"></i><i class="esquina c"></i><i class="esquina d"></i>
@@ -171,6 +172,7 @@ export function iniciarSeleccion(contenedor, datos) {
         <button type="button" class="btn-sec" data-reiniciar>Elegir de nuevo</button>
       </div>
       <div class="heroe-maldiciones" hidden></div>
+      <div class="heroe-accesorios" hidden></div>
       <div class="contador"></div>
       <div class="opciones">${sel.map((o, k) => tarjetaOpcion(o, k, caras[k], false, companero(o))).join('')}</div>`;
     const h0 = miHeroe();
@@ -224,7 +226,16 @@ export function iniciarSeleccion(contenedor, datos) {
       malEl.innerHTML = lista.length ? `<h4>☠ Maldiciones</h4><ul>${lista.map((x) => `<li class="heroe-maldicion-${esc(x.tipo)}"><span>${MALDICION[x.tipo]?.icono ?? '☠'}</span><div><b>${esc(MALDICION[x.tipo]?.texto(x.puntos) ?? '')}</b><small>${esc(HASTA[x.hasta] ?? '')}${x.motivo ? ` · ${esc(x.motivo)}` : ''}</small></div></li>`).join('')}</ul>` : '';
     };
     pintarMaldiciones(h0?.maldiciones);
-    refrescar = (h) => { vida = h.vida; tope = h.max; pintarVida(); pintarMaldiciones(h.maldiciones); };
+    // Joyas que el máster anotó en este héroe: el collar enciende las bolitas verdes de cura en área de las cartas
+    const accEl = contenedor.querySelector('.heroe-accesorios');
+    const pintarAccesorios = (h) => {
+      const lista = (h?.accesorios ?? []).filter((k) => ACCESORIOS[k]);
+      contenedor.classList.toggle('con-collar', tieneAccesorio(h, 'collar-sanador'));
+      accEl.hidden = !lista.length;
+      accEl.innerHTML = lista.length ? `<h4>💎 Joyas</h4><ul>${lista.map((k) => `<li><span>${ACCESORIOS[k].icono}</span><div><b>${esc(ACCESORIOS[k].nombre)}</b><small>${esc(ACCESORIOS[k].texto)}</small></div></li>`).join('')}</ul>` : '';
+    };
+    pintarAccesorios(h0);
+    refrescar = (h) => { vida = h.vida; tope = h.max; pintarVida(); pintarMaldiciones(h.maldiciones); pintarAccesorios(h); };
     await esperarImagenes(opciones);
     if (desplazar) contenedor.querySelector('.contador')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); // las pestañas y el título quedan arriba; el foco es la carta
   }

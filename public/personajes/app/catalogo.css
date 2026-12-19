@@ -66,6 +66,13 @@
   .heroe-maldiciones li > span { font-size: 20px; }
   .heroe-maldiciones b { display: block; color: #fff; font-size: 15px; }
   .heroe-maldiciones small { display: block; color: #e8c9c4; font-size: 12px; }
+  .heroe-accesorios { margin: 10px 16px 0; padding: 10px 12px; border-radius: 12px; border: 1px solid #2f8f5c; background: #0d2a1acc; text-align: left; }
+  .heroe-accesorios h4 { font-family: "Cinzel", Georgia, serif; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #8fe0b0; margin-bottom: 6px; }
+  .heroe-accesorios ul { list-style: none; display: grid; gap: 6px; }
+  .heroe-accesorios li { display: flex; gap: 10px; align-items: center; }
+  .heroe-accesorios li > span { font-size: 20px; }
+  .heroe-accesorios b { display: block; color: #fff; font-size: 15px; }
+  .heroe-accesorios small { display: block; color: #c9e8d4; font-size: 12px; }
 }
 :where(#tab-heroes, #tab-bestiario, #tab-pnj, .mapas-mesa, .robo-pnj-mesa) {
   .vida { display: inline-flex; align-items: center; gap: 4px; padding: 3px; border: 1px solid #d4af5a; border-radius: 999px; background: #d4af5a14; }

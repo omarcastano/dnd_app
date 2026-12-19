@@ -17,6 +17,7 @@ const MAX_ARMAS = 4;
 const MAX_ARMADURAS = 4;
 // Dados que lleva cada héroe (solo registro): cuántos de cada tipo
 const DADOS = ['ataque-d4', 'ataque-d6', 'sanacion-d4', 'sanacion-d6', 'destreza-d4', 'destreza-d6'];
+const ACCESORIOS = ['collar-sanador']; // joyas de la tienda que el máster anota en cada héroe
 const MAX_DADOS = 9; // el máster solo registra lo que lleva cada héroe: no cambia ninguna cifra
 
 // Maldiciones de un héroe: «vida» quita vida máxima, «ataque» quita daño a cada ataque. Duran para siempre o hasta la
@@ -149,6 +150,11 @@ export class Sala extends DurableObject {
       h.dados ??= {};
       const n = Math.min(MAX_DADOS, Math.max(0, (h.dados[m.clave] ?? 0) + m.delta));
       if (n) h.dados[m.clave] = n; else delete h.dados[m.clave];
+    } else if (m.t === 'accesorio') {
+      const h = Object.values(g.heroes).find((x) => x.id === m.id);
+      if (!h || !ACCESORIOS.includes(m.clave)) return;
+      h.accesorios = (h.accesorios ?? []).filter((x) => x !== m.clave);
+      if (m.puesto) h.accesorios.push(m.clave);
     } else if (m.t === 'desequipar') {
       const h = Object.values(g.heroes).find((x) => x.id === m.id);
       if (!h) return;
@@ -280,13 +286,14 @@ export class Sala extends DurableObject {
     const armas = g.heroes[token]?.armas ?? [];
     const prev = g.heroes[token];
     const dados = prev?.dados ?? {};
+    const accesorios = prev?.accesorios ?? [];
     const armaduras = prev?.armaduras ?? (prev?.armadura ? [prev.armadura] : []);
     g.heroes[token] = {
       id: g.heroes[token]?.id ?? crypto.randomUUID(), jugador,
       clase: m.clase, claseNombre: datos.clase?.nombre ?? m.clase, personaje: m.personaje, nombre: carta.nombre,
       imagen: `personajes/clases/${m.clase}/${carta.imagen ?? `imagenes/${carta.id}.webp`}`,
       poder: m.poder, poderNombre: poder.etiqueta, don: m.don, donNombre: don.etiqueta,
-      nivel: 1, max1, max2: poder.vida_nivel_2 ?? max1, max: max1, vida: max1, maldiciones, armas, armaduras, dados,
+      nivel: 1, max1, max2: poder.vida_nivel_2 ?? max1, max: max1, vida: max1, maldiciones, armas, armaduras, dados, accesorios,
     };
     ajustarMax(g.heroes[token]);
     return true;

@@ -93,6 +93,9 @@
 .valor-caja { position: relative; width: 38px; justify-self: center; }
 .area-p { position: absolute; right: -9px; bottom: -6px; width: 17px; height: 17px; border-radius: 50%; display: grid; place-items: center; font-family: var(--titulo); font-weight: 900; font-size: 10px; line-height: 1;
   color: #fff7e6; background: radial-gradient(circle at 35% 30%, #e0806a, #b5452f); box-shadow: 0 0 0 1px var(--pergamino), 0 0 0 2px var(--oro-oscuro); }
+.cura-area-p { display: none; position: absolute; right: -9px; bottom: -6px; width: 17px; height: 17px; border-radius: 50%; place-items: center; font-family: var(--titulo); font-weight: 900; font-size: 10px; line-height: 1;
+  color: #fff7e6; background: radial-gradient(circle at 35% 30%, #7fd1a0, #2f8f5c); box-shadow: 0 0 0 1px var(--pergamino), 0 0 0 2px var(--oro-oscuro); }
+.con-collar .cura-area-p { display: grid; }
 .fila-p.nulo-p .quien { font-style: italic; color: var(--tinta-suave); font-size: 14px; }
 .fila-p.nulo-p .hex { filter: saturate(.4) brightness(.95); }
 .fila-p.sin-valor { grid-template-columns: 54px 1fr; }

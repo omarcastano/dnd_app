@@ -84,6 +84,21 @@ export const groups = [
     items: []
   },
   {
+    name: "Joyería",
+    icon: '<i class="fa-solid fa-gem" style="color:var(--esmeralda)"></i>',
+    nuevo: true,
+    lema: "Collares, anillos, aretes y abalorios: objetos que no pegan ni protegen, pero cambian cómo funcionan tus habilidades.",
+    reglas: [
+      { icono: "ring", titulo: "Se llevan puestos", texto: "Una joya funciona mientras la lleves puesta. La compras en la barra y el máster la anota en tu héroe." },
+      { icono: "heart-pulse", titulo: "Solo sanadores", tono: "aviso", texto: "El collar solo sirve a quien tiene habilidades de sanación en su carta (druida, paladín, chamana)." }
+    ],
+    headers: ["Joya", "Unidades", "Precio", "Efecto"],
+    table: [
+      ['<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><path d="M32 56C12 42 6 32 6 22a13 13 0 0 1 26-4 13 13 0 0 1 26 4c0 10-6 20-26 34z" fill="none" stroke="#2f9e6b" stroke-width="4" stroke-linejoin="round"/><path d="M18 30q14-14 28 0q-14 14-28 0z" fill="none" stroke="#c9a24b" stroke-width="3"/><circle cx="32" cy="30" r="4.5" fill="#2f9e6b"/></svg> Collar del Ojo Sanador <span class="tienda-nuevo">NUEVO</span>', 2, 6, "Tus curas también curan a los demás aliados, la mitad (redondeado hacia abajo)"]
+    ],
+    items: []
+  },
+  {
     name: "Dados",
     icon: '<i class="fa-solid fa-dice" style="color:var(--rubi)"></i>',
     vista: "dados",

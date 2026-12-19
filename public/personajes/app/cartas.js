@@ -17,12 +17,21 @@ const rol = (r, cls = 'rol') => (ICONOS_ROL[r] ? `<svg class="${cls} rol-${r}" v
 const lista = (xs) => `<ul>${xs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
 const img = (src, alt = '') => (src ? `<img src="${src}" alt="${esc(alt)}">` : '');
 
+// Curas con número (Conjuro de sanación): llevan una bolita verde oculta con la mitad (hacia abajo) que cura en área el
+// Collar del Ojo Sanador; solo se ve cuando el héroe lo lleva (.con-collar, lo pone seleccion.js desde la sala).
+export const curaEnArea = (f) => (f.subtitulo === 'Conjuro de sanación' && Number.isInteger(f.valor) ? Math.floor(f.valor / 2) : 0);
+function valorHtml(f) {
+  const v = `<div class="valor-p${typeof f.valor === 'string' ? ' valor-texto' : ''}">${esc(f.valor)}</div>`;
+  const area = curaEnArea(f);
+  return area ? `<div class="valor-caja">${v}<span class="cura-area-p" title="Con el Collar del Ojo Sanador, esta cura también da ${area} de vida a cada uno de los demás aliados">${area}</span></div>` : v;
+}
+
 function fila(f, et) {
   const hex = `<div class="hex"><span><small>${esc(et.dado)}</small>${esc(f.rango_d20)}</span></div>`;
   if (!f.nombre) return `<div class="fila-p nulo-p sin-valor">${hex}<div class="quien">${esc(f.resultado)}</div></div>`;
   return `<div class="fila-p">${hex}
     <div class="quien"><span class="ico-p">${img(f.icono)}</span><div><b>${esc(f.nombre)}</b><em>${esc(f.subtitulo ?? '')}</em></div></div>
-    <div class="valor-p${typeof f.valor === 'string' ? ' valor-texto' : ''}">${esc(f.valor)}</div></div>`;
+    ${valorHtml(f)}</div>`;
 }
 
 const linaje = (c) => `${esc(c.raza)}<b>◆</b>${esc(c.clase)}`;

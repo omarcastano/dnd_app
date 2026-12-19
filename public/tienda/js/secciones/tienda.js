@@ -1,7 +1,7 @@
 import { groups } from "../datos/tienda.js";
 
 const MONEDA = '<i class="fa-solid fa-coins tienda-moneda" aria-hidden="true"></i>';
-const limpio = (t) => String(t).replace(/<[^>]*>/g, "").trim();
+const limpio = (t) => String(t).replace(/<span class="tienda-nuevo">.*?<\/span>/g, "").replace(/<[^>]*>/g, "").trim();
 
 function stockClass(n) {
   if (n <= 2) return "stock-low";
@@ -35,6 +35,7 @@ const FORMATO = {
   Precio: precio,
   Cura: (v) => typeof v === "number" ? `<span class="tienda-valor tienda-cura">+${v}</span>` : `<span class="tienda-valor tienda-misterio">?</span>`,
   Daño: (v) => `<span class="tienda-valor tienda-dano">+${v}</span>`,
+  Efecto: (v) => `<span class="tienda-efecto">${v}</span>`,
   Reduce: (v) => `<span class="tienda-valor tienda-reduce">−${v}</span>`,
   Manos: (v) => `<span class="tienda-manos" title="${v === 1 ? "1 mano" : `${v} manos`}">${'<i class="fa-solid fa-hand"></i>'.repeat(v)}</span>`
 };
@@ -110,7 +111,7 @@ function groupCard(group) {
     <div class="card-header" data-alternar-tarjeta>
       <div class="card-title-group">
         <span class="card-icon">${group.icon}</span>
-        <span class="card-name">${group.name}</span>
+        <span class="card-name">${group.name}</span>${group.nuevo ? '<span class="tienda-nuevo">NUEVO</span>' : ""}
       </div>
       <div class="card-meta">
         <span class="expand-icon"><i class="fa-solid fa-chevron-down"></i></span>

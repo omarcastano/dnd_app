@@ -12,3 +12,4 @@
 .eq-n { display: block; min-width: 0; }
 .eq-sub { display: block; font-size: 12px; opacity: .7; }
 .eq-val { flex: none; font-weight: 700; font-size: 16px; }
+.eq-joya { border-color: #2f8f5c88; }
