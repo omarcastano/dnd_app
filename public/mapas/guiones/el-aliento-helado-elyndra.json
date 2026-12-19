@@ -39,33 +39,13 @@
       "lugar": "Puente sobre el arroyo",
       "x": 43,
       "y": 88,
-      "narracion": "Cruzáis el puente de tablas sobre el arroyo y llegáis a un claro donde se alza una cabaña de troncos con el tejado cubierto de musgo. De la chimenea no sale humo, pero el aire huele a leña. Hay un huerto a un lado, tocones y un hacha clavada en el porche. Los pájaros han dejado de cantar. Sentada en los escalones del porche, una elfa de pelo rubio y capa de plata os mira sin moverse, con un báculo de cristal y unas runas que flotan en el aire a su alrededor.",
-      "master": "Elyndra está sola en este mapa. Se da por hecho que el grupo lleva el libro del tronco cortado (cap. III): al verlo, los ataca. Solo si no lo cogieron, la opción B les da el saludo tranquilo.",
+      "narracion": "Cruzáis el puente de tablas sobre el arroyo y llegáis a un claro donde se alza una cabaña de troncos con el tejado cubierto de musgo. De la chimenea no sale humo, pero el aire huele a leña. Hay un huerto a un lado, tocones y un hacha clavada en el porche. Los pájaros han dejado de cantar. Sentada en los escalones del porche, una elfa de pelo rubio y capa de plata os mira sin moverse, con un báculo de cristal y unas runas que flotan en el aire a su alrededor. Se levanta de golpe y mira el libro de tapas negras y cierres de hierro, con la hoja de plata en la tapa, que lleva uno de vosotros. Las runas se ponen rojas. «¿De dónde habéis sacado ese libro? Ese libro me pertenece. Devolvédmelo». No os deja abrir la boca. «Ladrones», dice, y levanta el báculo.",
+      "master": "Elyndra está sola en este mapa. Se da por hecho que el grupo lleva el libro del tronco cortado (cap. III): los ataca nada más verlo, sin dejarlos hablar ni elegir nada.",
       "pnj": [
         "elyndra-la-hechicera-eterna"
       ],
       "audio": "narraciones/el-aliento-helado-elyndra-escena-llegada.mp3",
-      "pregunta": "¿Cómo os acercáis?",
-      "opciones": [
-        {
-          "opcion": "Nos acercamos al claro, con el libro del tronco cortado que llevamos",
-          "lectura": "Acercaros al claro con el libro del tronco cortado que lleváis.",
-          "va_a": "reconoce",
-          "nota": "Elyndra reconoce su libro y os ataca sin dejaros hablar.",
-          "audio": "narraciones/el-aliento-helado-elyndra-opcion-acercaros-al-claro-con-el-libro-del-tronco-cortado-que-llevais.mp3"
-        },
-        {
-          "opcion": "Si no cogimos el libro: nos acercamos despacio, con las manos a la vista, a hablar con Elyndra",
-          "lectura": "Si no cogisteis el libro, acercaros despacio, con las manos a la vista, a hablar con Elyndra.",
-          "va_a": "saludo",
-          "salvo": [
-            "libro-mago"
-          ],
-          "nota": "Solo si el grupo no se llevó el libro.",
-          "audio": "narraciones/el-aliento-helado-elyndra-opcion-si-no-cogisteis-el-libro-acercaros-despacio-con-las-manos-a-la-vista-a-hablar-con-elyndra.mp3"
-        }
-      ],
-      "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-como-os-acercais.mp3"
+      "sigue": "pelea-libro"
     },
     "reconoce": {
       "titulo": "Mi libro",
