@@ -26,6 +26,10 @@ export const danoDe = (n, golpe, jugadores) => (Array.isArray(n[golpe]) ? n[golp
 
 // Lo que ven los jugadores de cualquier enemigo en combate: su daño (según cuántos jugadores hay en la mesa) y su daño de área.
 // `ficha` es la del PNJ: solo lleva área si la trae su propia ficha (Elyndra); las bestias usan la del nivel
+export const habilidadesVista = (f) => {
+  const l = f?.habilidades?.length ? f.habilidades : f?.reaccion ? [f.reaccion] : [];
+  return l.length ? l.map((h) => ({ nombre: h.nombre, descripcion: h.descripcion })) : null;
+};
 export const golpesVista = (n, ficha) => {
   let cuantos = 4;
   try { cuantos = Number(JSON.parse(localStorage.getItem(CLAVE_JUGADORES))) || 4; } catch {}

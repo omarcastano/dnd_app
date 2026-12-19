@@ -3,8 +3,8 @@
 // (taberna-pnj.js), así que lo ven el máster y los jugadores.
 import { esc } from './util.js';
 import { MEDALLON } from './cartas.js';
-import { montarFicha, botinHtml, golpesVista, JUGADORES, CLAVE_JUGADORES, ROMANOS } from './combate.js?v=19';
-import { olvidarPelea } from './robo-pnj.js?v=11';
+import { montarFicha, botinHtml, golpesVista, JUGADORES, CLAVE_JUGADORES, ROMANOS } from './combate.js?v=20';
+import { olvidarPelea } from './robo-pnj.js?v=12';
 import { cartaEnemigo, subtituloEnemigo, RAIZ_ENEMIGOS } from '../../enemigos/carta.js';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 

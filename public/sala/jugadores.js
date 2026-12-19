@@ -3,7 +3,7 @@
 import { chipsHtml, listaHtml } from '../personajes/app/equipo.js';
 import { chipsPociones } from '../personajes/app/accesorios.js';
 import { forjaHtml } from '../personajes/app/forja.js';
-import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=15';
+import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=16';
 import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
 import { initAmbiente } from '../tienda/js/nucleo/ambiente.js';
 import { initNavegacion } from '../tienda/js/nucleo/navegacion.js?v=6';
@@ -19,7 +19,7 @@ import { initCipher } from '../tienda/js/puzzles/cifrado.js?v=6';
 import { initHitori } from '../tienda/js/puzzles/hitori.js?v=3';
 import { initPolvora } from '../tienda/js/puzzles/polvora.js?v=2';
 import { botonEnigma, crearEnigmas } from './enigmas.js?v=1';
-import { ICONOS_BOTIN } from '../personajes/app/combate.js?v=19';
+import { ICONOS_BOTIN } from '../personajes/app/combate.js?v=20';
 
 const SITIO = new URL('../', import.meta.url);
 const GRUPO = new URLSearchParams(location.search).get('g') ?? undefined; // cada grupo tiene su enlace
@@ -43,7 +43,7 @@ const bestia = (b) => `<li${b.vida === 0 ? ' class="jug-caida"' : ''}>
   ${b.imagen ? `<img src="${url(b.imagen)}" alt="">` : ''}<div><b>${esc(b.nombre)}</b>${b.nivel ? `<small>Nivel ${b.nivel}${b.vida === 0 ? ' · 💀 Derrotado' : ''}</small>` : ''}${b.max ? barra(b.vida, b.max) : ''}</div>
   ${b.dano ? `<p class="jug-dano"><b>Daño que hace:</b> ${b.dano.basico} en el golpe básico y ${b.dano.fuerte} en el fuerte (la armadura lo reduce al objetivo).</p>` : ''}
   ${b.area ? `<p class="jug-area"><b>Daño de área:</b> además de golpear a su objetivo, cada golpe básico (${b.area.basico}) o fuerte (${b.area.fuerte}) daña a todos los demás jugadores, y la armadura no lo reduce.</p>` : ''}
-  ${b.habilidades ? `<details class="jug-habilidades"${narracionAbierta.has(`hab:${b.nombre}`) ? ' open' : ''} data-leer="hab:${esc(b.nombre)}"><summary><i class="fa-solid fa-wand-sparkles"></i> Habilidades especiales (${b.habilidades.length}) <i class="jug-flecha fa-solid fa-chevron-down"></i></summary>${b.habilidades.map((h) => `<p><b>${esc(h.nombre)}.</b> ${esc(h.descripcion)}</p>`).join('')}</details>` : ''}
+  ${b.habilidades ? `<details class="jug-habilidades"${narracionAbierta.has(`hab:${b.nombre}`) || !narracionCerrada.has(`hab:${b.nombre}`) ? ' open' : ''} data-leer="hab:${esc(b.nombre)}"><summary><i class="fa-solid fa-wand-sparkles"></i> Habilidades especiales (${b.habilidades.length}) <i class="jug-flecha fa-solid fa-chevron-down"></i></summary>${b.habilidades.map((h) => `<p><b>${esc(h.nombre)}.</b> ${esc(h.descripcion)}</p>`).join('')}</details>` : ''}
   ${b.botin ? `<div class="jug-botin"><h4>Botín que deja</h4>${objeto(b.botin)}</div>` : ''}
   ${b.lleva ? `<div class="jug-botin"><h4>Lo que lleva encima</h4>${b.lleva.length ? b.lleva.map(objeto).join('') : '<span class="jug-objeto">No lleva nada</span>'}</div>` : ''}</li>`;
 // Intento de robo a un PNJ: la cifra del dado, lo que se llevan o que les han pillado
@@ -103,8 +103,8 @@ function taberna() {
   tabernaAntes = abierta;
 }
 // La narración va plegada; se recuerda cuáles se abrieron para que cada actualización no las cierre
-const narracionAbierta = new Set();
-document.addEventListener('toggle', (ev) => { const k = ev.target.dataset?.leer; if (k !== undefined) (ev.target.open ? narracionAbierta.add(k) : narracionAbierta.delete(k)); }, true);
+const narracionAbierta = new Set(), narracionCerrada = new Set(); // las habilidades salen abiertas salvo que el jugador las cierre
+document.addEventListener('toggle', (ev) => { const k = ev.target.dataset?.leer; if (k === undefined) return; if (ev.target.open) { narracionAbierta.add(k); narracionCerrada.delete(k); } else { narracionAbierta.delete(k); narracionCerrada.add(k); } }, true);
 function historia() {
   const v = estado?.vista;
   if (!v) return poner('jug-historia', `${invitacionTaberna()}<p class="jug-espera">${estado ? 'El máster todavía no ha iniciado la partida.' : 'Entrando en la taberna…'}</p>`);
