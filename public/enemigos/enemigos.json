@@ -424,7 +424,7 @@
       "habilidades": [
         {
           "nombre": "Sangrado",
-          "descripcion": "Si el Desgarro espinoso acierta, la víctima sangra: pierde 2 puntos de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el sangrado no se acumula."
+          "descripcion": "Si la habilidad Desgarro espinoso acierta, la víctima sangra: pierde 2 puntos de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el sangrado no se acumula."
         }
       ],
       "robo": {
@@ -461,7 +461,7 @@
       "habilidades": [
         {
           "nombre": "Veneno",
-          "descripcion": "Si los Colmillos venenosos aciertan, la víctima se envenena: pierde 2 puntos de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el veneno no se acumula."
+          "descripcion": "Si la habilidad Colmillos venenosos acierta, la víctima se envenena: pierde 2 puntos de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el veneno no se acumula."
         }
       ],
       "robo": {
@@ -498,7 +498,7 @@
       "habilidades": [
         {
           "nombre": "Terror del bosque",
-          "descripcion": "Si la Mirada vacía acierta, la víctima sufre miedo: tiene −2 a sus tiradas de ataque durante sus 2 siguientes turnos. La armadura no reduce este efecto y el miedo no se acumula. El Aliento Purificador lo limpia."
+          "descripcion": "Si la habilidad Mirada vacía acierta, la víctima sufre miedo: tiene −2 a sus tiradas de ataque durante sus 2 siguientes turnos. La armadura no reduce este efecto y el miedo no se acumula. El Aliento Purificador lo limpia."
         }
       ],
       "robo": {
@@ -545,7 +545,7 @@
       "habilidades": [
         {
           "nombre": "Maleficio de ceniza",
-          "descripcion": "Si la Ceniza maldita acierta, la víctima sufre miedo: tiene −1 a sus tiradas de ataque durante sus 2 siguientes turnos. La armadura no reduce este efecto y el miedo no se acumula. El Aliento Purificador lo limpia."
+          "descripcion": "Si la habilidad Ceniza maldita acierta, la víctima sufre miedo: tiene −1 a sus tiradas de ataque durante sus 2 siguientes turnos. La armadura no reduce este efecto y el miedo no se acumula. El Aliento Purificador lo limpia."
         }
       ]
     },
@@ -582,7 +582,7 @@
       "habilidades": [
         {
           "nombre": "Herida abierta",
-          "descripcion": "Si el Virote dentado acierta, la víctima sangra: pierde 2 puntos de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el sangrado no se acumula."
+          "descripcion": "Si la habilidad Virote dentado acierta, la víctima sangra: pierde 2 puntos de vida al inicio de cada una de sus 2 siguientes rondas. La armadura no reduce este daño y el sangrado no se acumula."
         }
       ]
     },
@@ -619,7 +619,7 @@
       "habilidades": [
         {
           "nombre": "Canto del bosque",
-          "descripcion": "Si la Melodía enloquecedora acierta, la víctima sufre miedo: tiene −1 a sus tiradas de ataque durante sus 2 siguientes turnos. La armadura no reduce este efecto y el miedo no se acumula. El Aliento Purificador lo limpia."
+          "descripcion": "Si la habilidad Melodía enloquecedora acierta, la víctima sufre miedo: tiene −1 a sus tiradas de ataque durante sus 2 siguientes turnos. La armadura no reduce este efecto y el miedo no se acumula. El Aliento Purificador lo limpia."
         }
       ]
     },
@@ -656,7 +656,7 @@
       "habilidades": [
         {
           "nombre": "Fuego fatuo",
-          "descripcion": "Si la Llamarada espectral acierta, la víctima se quema: sufre 3 de daño al inicio de cada uno de sus 2 siguientes turnos. La armadura no reduce este daño y la quemadura no se acumula. Los dracónidos son inmunes."
+          "descripcion": "Si la habilidad Llamarada espectral acierta, la víctima se quema: sufre 3 de daño al inicio de cada uno de sus 2 siguientes turnos. La armadura no reduce este daño y la quemadura no se acumula. Los dracónidos son inmunes."
         }
       ]
     },
@@ -693,7 +693,7 @@
       "habilidades": [
         {
           "nombre": "Frenesí felino",
-          "descripcion": "Si el Doble hachazo acierta, la víctima sangra: sufre 3 de daño al inicio de cada uno de sus 2 siguientes turnos. La armadura no reduce este daño y el sangrado no se acumula."
+          "descripcion": "Si la habilidad Doble hachazo acierta, la víctima sangra: sufre 3 de daño al inicio de cada uno de sus 2 siguientes turnos. La armadura no reduce este daño y el sangrado no se acumula."
         }
       ]
     },
@@ -730,7 +730,7 @@
       "habilidades": [
         {
           "nombre": "Golpe aturdidor",
-          "descripcion": "Si el Mazazo sombrío acierta, la víctima queda aturdida y pierde su siguiente turno. No se acumula. Los taurent son inmunes."
+          "descripcion": "Si la habilidad Mazazo sombrío acierta, la víctima queda aturdida y pierde su siguiente turno. No se acumula. Los taurent son inmunes."
         }
       ]
     },
@@ -767,7 +767,7 @@
       "habilidades": [
         {
           "nombre": "Filo corrupto",
-          "descripcion": "Si el Hachazo corrupto acierta, ignora 3 puntos de la armadura de la víctima, que recibe ese daño extra aunque la armadura lo reduzca. No se acumula."
+          "descripcion": "Si la habilidad Hachazo corrupto acierta, ignora 3 puntos de la armadura de la víctima, que recibe ese daño extra aunque la armadura lo reduzca. No se acumula."
         }
       ]
     },
@@ -804,7 +804,7 @@
       "habilidades": [
         {
           "nombre": "Golpe atronador",
-          "descripcion": "Si el Mazazo aplastante acierta, la víctima queda aturdida y pierde su siguiente turno. No se acumula. Los taurent son inmunes."
+          "descripcion": "Si la habilidad Mazazo aplastante acierta, la víctima queda aturdida y pierde su siguiente turno. No se acumula. Los taurent son inmunes."
         }
       ]
     },
@@ -839,7 +839,7 @@
       "habilidades": [
         {
           "nombre": "Marca de presa",
-          "descripcion": "Si la Embestida de espinas acierta, la víctima queda marcada durante 2 rondas: cada ataque del Engendro que le acierte le hace 3 de daño extra. La armadura no reduce este daño y la marca no se acumula."
+          "descripcion": "Si la habilidad Embestida de espinas acierta, la víctima queda marcada durante 2 rondas: cada ataque del Engendro que le acierte le hace 3 de daño extra. La armadura no reduce este daño y la marca no se acumula."
         }
       ],
       "sonido": "sonidos/engendro-del-abismo-rugido.wav",
@@ -878,7 +878,7 @@
       "habilidades": [
         {
           "nombre": "Control mental",
-          "descripcion": "Si la Succión mental acierta, el Devorador toma el control de la víctima: en su siguiente turno solo puede hacer una tirada de ataque y está forzada a hacerla, y su golpe cae sobre un aliado que elige el enemigo. Solo controla a un jugador a la vez."
+          "descripcion": "Si la habilidad Succión mental acierta, el Devorador toma el control de la víctima: en su siguiente turno solo puede hacer una tirada de ataque y está forzada a hacerla, y su golpe cae sobre un aliado que elige el enemigo. Solo controla a un jugador a la vez."
         }
       ]
     },
@@ -915,7 +915,7 @@
       "habilidades": [
         {
           "nombre": "Silencio del cráneo",
-          "descripcion": "Si el Grito del cráneo acierta, la víctima queda silenciada: en su siguiente turno no puede usar habilidades y solo puede hacer su ataque básico. No se acumula y la armadura no lo reduce. El Aliento Purificador lo limpia."
+          "descripcion": "Si la habilidad Grito del cráneo acierta, la víctima queda silenciada: en su siguiente turno no puede usar habilidades y solo puede hacer su ataque básico. No se acumula y la armadura no lo reduce. El Aliento Purificador lo limpia."
         }
       ]
     },
@@ -952,7 +952,7 @@
       "habilidades": [
         {
           "nombre": "Presa de anillos",
-          "descripcion": "Si el Abrazo constrictor acierta, la víctima queda atrapada entre sus anillos: no puede atacar ni usar habilidades. En cada uno de sus turnos tira un dado de 20 (d20) para liberarse: con 11 o más se libera; si no, sigue atrapada, hasta que lo consiga o termine la batalla. Solo atrapa a un jugador a la vez."
+          "descripcion": "Si la habilidad Abrazo constrictor acierta, la víctima queda atrapada entre sus anillos: no puede atacar ni usar habilidades. En cada uno de sus turnos tira un dado de 20 (d20) para liberarse: con 11 o más se libera; si no, sigue atrapada, hasta que lo consiga o termine la batalla. Solo atrapa a un jugador a la vez."
         }
       ]
     },
@@ -989,7 +989,7 @@
       "habilidades": [
         {
           "nombre": "Onda de choque",
-          "descripcion": "Si el Mazazo sísmico acierta, el suelo tiembla y la onda alcanza a un segundo jugador que elige el enemigo: sufre 2 de daño que la armadura no reduce. No se acumula."
+          "descripcion": "Si la habilidad Mazazo sísmico acierta, el suelo tiembla y la onda alcanza a un segundo jugador que elige el enemigo: sufre 2 de daño que la armadura no reduce. No se acumula."
         }
       ]
     },
@@ -1024,7 +1024,7 @@
       "habilidades": [
         {
           "nombre": "Raíces de cristal",
-          "descripcion": "Si el Brote de cristales acierta, unas raíces de cristal inmovilizan a la víctima: en su siguiente turno no puede usar habilidades ni objetos, solo hacer su ataque básico. No se acumula."
+          "descripcion": "Si la habilidad Brote de cristales acierta, unas raíces de cristal inmovilizan a la víctima: en su siguiente turno no puede usar habilidades ni objetos, solo hacer su ataque básico. No se acumula."
         }
       ],
       "sonido": "sonidos/dama-de-cristal-cristales.wav",
@@ -1063,7 +1063,7 @@
       "habilidades": [
         {
           "nombre": "Hora marcada",
-          "descripcion": "Si la Siega final acierta, la víctima queda con la hora marcada: si en su siguiente turno no ataca a La Parca, pierde 3 de vida al terminarlo. La armadura no reduce este daño y la marca no se acumula."
+          "descripcion": "Si la habilidad Siega final acierta, la víctima queda con la hora marcada: si en su siguiente turno no ataca a La Parca, pierde 3 de vida al terminarlo. La armadura no reduce este daño y la marca no se acumula."
         }
       ]
     },
@@ -1100,7 +1100,7 @@
       "habilidades": [
         {
           "nombre": "Piedra rebotante",
-          "descripcion": "Si la Runa de eco acierta, las runas del Golem se encienden hasta el inicio de su siguiente turno: el primer ataque que le acierte rebota y hace 4 de daño al atacante, que la armadura no reduce. Solo se activa una vez y no se acumula."
+          "descripcion": "Si la habilidad Runa de eco acierta, las runas del Golem se encienden hasta el inicio de su siguiente turno: el primer ataque que le acierte rebota y hace 4 de daño al atacante, que la armadura no reduce. Solo se activa una vez y no se acumula."
         }
       ]
     },
@@ -1137,7 +1137,7 @@
       "habilidades": [
         {
           "nombre": "Mecha encendida",
-          "descripcion": "Si el Cañonazo acierta, la víctima queda con una mecha encendida. Al inicio del siguiente turno del Soldado, la mecha estalla: la víctima sufre 4 de daño que la armadura no reduce y otro jugador que elige el enemigo sufre 4 más. Cualquier jugador puede apagarla antes renunciando a su ataque en su turno. No se acumula."
+          "descripcion": "Si la habilidad Cañonazo acierta, la víctima queda con una mecha encendida. Al inicio del siguiente turno del Soldado, la mecha estalla: la víctima sufre 4 de daño que la armadura no reduce y otro jugador que elige el enemigo sufre 4 más. Cualquier jugador puede apagarla antes renunciando a su ataque en su turno. No se acumula."
         }
       ]
     },
@@ -1174,7 +1174,7 @@
       "habilidades": [
         {
           "nombre": "Huevo guardián",
-          "descripcion": "Si el Graznido ensordecedor acierta, el Pajarón pone un huevo gigante delante de él. El siguiente ataque de un jugador contra el Pajarón golpea al huevo: el huevo se rompe y ese ataque no le quita vida. Solo puede haber un huevo a la vez y no se acumula."
+          "descripcion": "Si la habilidad Graznido ensordecedor acierta, el Pajarón pone un huevo gigante delante de él. El siguiente ataque de un jugador contra el Pajarón golpea al huevo: el huevo se rompe y ese ataque no le quita vida. Solo puede haber un huevo a la vez y no se acumula."
         }
       ]
     },
@@ -1270,7 +1270,7 @@
       "habilidades": [
         {
           "nombre": "Armadura quebrada",
-          "descripcion": "Si el Mazazo quebrantador acierta, la armadura total de la víctima baja 2 puntos hasta el final del combate. Se acumula."
+          "descripcion": "Si la habilidad Mazazo quebrantador acierta, la armadura total de la víctima baja 2 puntos hasta el final del combate. Se acumula."
         },
         {
           "nombre": "Escudo en alto",
@@ -1310,7 +1310,7 @@
       "habilidades": [
         {
           "nombre": "Sello de condena",
-          "descripcion": "Si el Rayo infernal acierta, sella a la víctima: la próxima vez que ataque al Hechicero sufre 5 de daño que ignora la armadura y el sello se rompe. Solo un sello a la vez."
+          "descripcion": "Si la habilidad Rayo infernal acierta, sella a la víctima: la próxima vez que ataque al Hechicero sufre 5 de daño que ignora la armadura y el sello se rompe. Solo un sello a la vez."
         },
         {
           "nombre": "Espectro devoto",
@@ -1350,7 +1350,7 @@
       "habilidades": [
         {
           "nombre": "Lengua ladrona",
-          "descripcion": "Si la Lengua del vientre acierta, se traga el arma equipada de la víctima: no puede usarla. Solo guarda una. Se recupera si un solo ataque le hace 10 o más de daño, o al derrotarlo."
+          "descripcion": "Si la habilidad Lengua del vientre acierta, se traga el arma equipada de la víctima: no puede usarla. Solo guarda una. Se recupera si un solo ataque le hace 10 o más de daño, o al derrotarlo."
         },
         {
           "nombre": "Panza hambrienta",
@@ -1390,7 +1390,7 @@
       "habilidades": [
         {
           "nombre": "Caída libre",
-          "descripcion": "Si la Presa en picado acierta, agarra a la víctima y la suelta desde lo alto al empezar su siguiente turno: sufre 5 de daño que ignora la armadura. Solo agarra a un jugador a la vez."
+          "descripcion": "Si la habilidad Presa en picado acierta, agarra a la víctima y la suelta desde lo alto al empezar su siguiente turno: sufre 5 de daño que ignora la armadura. Solo agarra a un jugador a la vez."
         },
         {
           "nombre": "Vuelo rasante",
@@ -1430,7 +1430,7 @@
       "habilidades": [
         {
           "nombre": "Metal al rojo",
-          "descripcion": "Si el Pilar de llamas acierta, el arma de la víctima se pone al rojo: en su siguiente turno su arma no da bonus de daño. Si no lleva arma, no pasa nada. No se acumula."
+          "descripcion": "Si la habilidad Pilar de llamas acierta, el arma de la víctima se pone al rojo: en su siguiente turno su arma no da bonus de daño. Si no lleva arma, no pasa nada. No se acumula."
         },
         {
           "nombre": "Calor acumulado",
@@ -1511,7 +1511,7 @@
       "habilidades": [
         {
           "nombre": "Vendaval de alas",
-          "descripcion": "Si la Caída del rey acierta, el León bate las alas: hasta su siguiente turno nadie puede curar, comer ni beber. No se acumula."
+          "descripcion": "Si la habilidad Caída del rey acierta, el León bate las alas: hasta su siguiente turno nadie puede curar, comer ni beber. No se acumula."
         }
       ]
     },
@@ -1547,7 +1547,7 @@
       "habilidades": [
         {
           "nombre": "Mirada paralizante",
-          "descripcion": "Si la Mirada vacía acierta, la víctima pierde su siguiente turno. Solo paraliza a un jugador a la vez."
+          "descripcion": "Si la habilidad Mirada vacía acierta, la víctima pierde su siguiente turno. Solo paraliza a un jugador a la vez."
         },
         {
           "nombre": "Hambre compartida",
@@ -1595,11 +1595,11 @@
       "habilidades": [
         {
           "nombre": "Salto de la descarga",
-          "descripcion": "Si la Descarga encadenada acierta, otro jugador (a elección del enemigo) sufre también 5 de daño que ignora la armadura."
+          "descripcion": "Si la habilidad Descarga encadenada acierta, otro jugador (a elección del enemigo) sufre también 5 de daño que ignora la armadura."
         },
         {
           "nombre": "Silencio mental",
-          "descripcion": "Si la Descarga encadenada acierta, la víctima no puede usar habilidades en su siguiente turno: solo ataque básico."
+          "descripcion": "Si la habilidad Descarga encadenada acierta, la víctima no puede usar habilidades en su siguiente turno: solo ataque básico."
         }
       ]
     },
@@ -1635,7 +1635,7 @@
       "habilidades": [
         {
           "nombre": "Presa de ventosas",
-          "descripcion": "Si el Tentáculo aferrado acierta, agarra a la víctima: en su turno solo puede atacar al Devorador. Se suelta si le hace 10 o más de daño en un solo turno o si el Devorador cae. Solo agarra a un jugador a la vez."
+          "descripcion": "Si la habilidad Tentáculo aferrado acierta, agarra a la víctima: en su turno solo puede atacar al Devorador. Se suelta si le hace 10 o más de daño en un solo turno o si el Devorador cae. Solo agarra a un jugador a la vez."
         },
         {
           "nombre": "Carne que se cierra",
@@ -1675,7 +1675,7 @@
       "habilidades": [
         {
           "nombre": "Derribo",
-          "descripcion": "Si la Embestida de escudo acierta, la víctima cae al suelo: en su siguiente turno ataca con −3."
+          "descripcion": "Si la habilidad Embestida de escudo acierta, la víctima cae al suelo: en su siguiente turno ataca con −3."
         },
         {
           "nombre": "Armadura de acero",
@@ -1715,7 +1715,7 @@
       "habilidades": [
         {
           "nombre": "Cuernos clavados",
-          "descripcion": "Si la Embestida de cuernos acierta, la víctima queda ensartada y sufre 5 de daño que ignora la armadura al empezar el siguiente turno del gorila. Solo ensarta a un jugador a la vez."
+          "descripcion": "Si la habilidad Embestida de cuernos acierta, la víctima queda ensartada y sufre 5 de daño que ignora la armadura al empezar el siguiente turno del gorila. Solo ensarta a un jugador a la vez."
         },
         {
           "nombre": "Furia de simio",
