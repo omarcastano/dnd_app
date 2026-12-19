@@ -23,6 +23,10 @@
   /* Vista del enemigo */
   .volver { all: unset; cursor: pointer; display: inline-block; margin: 8px 0 0; padding: 8px 14px; border: 1px solid #d4af5a; border-radius: 999px; color: #f2dc9b; font-size: 13px; }
   .volver:active { background: #d4af5a33; }
+  .ficha-nav { display: flex; justify-content: center; align-items: center; gap: 10px; }
+  .ficha-nav .volver { margin: 8px 0 0; }
+  .ficha-nav .ficha-flecha { min-width: 38px; box-sizing: border-box; text-align: center; font-size: 20px; line-height: 1; padding: 6px 14px; }
+  .ficha-nav .ficha-flecha:disabled { opacity: .3; cursor: default; }
   .titulo-enemigo { font-family: "Cinzel", Georgia, serif; font-size: 22px; letter-spacing: .1em; color: #f2dc9b; text-align: center; margin: 12px 0 8px; }
   .titulo-enemigo small { display: block; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: #d4af5a; margin-top: 2px; }
 

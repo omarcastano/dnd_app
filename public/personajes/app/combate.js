@@ -133,7 +133,11 @@ function abrirFicha(zona, d, e, o) {
   const claveVida = (jugadores) => `${o.prefijo}:${e.id}:vida:${jugadores}`;
   const claveRobo = `${o.prefijo}:${e.id}:robo`;
   const claveBotin = (jugadores) => `${o.prefijo}:${e.id}:botin:${jugadores}`;
-  zona.innerHTML = `${o.volver ? `<button type="button" class="volver" data-volver>${esc(o.volver)}</button>` : ''}
+  // En el catálogo (con «Volver») hay flechas para pasar a la bestia/PNJ anterior o siguiente de la lista, sin salir de la ficha
+  const orden = [...d.fichas].sort((a, b) => a.nivel - b.nivel);
+  const pos = orden.findIndex((x) => x.id === e.id);
+  const flecha = (dir, texto) => `<button type="button" class="volver ficha-flecha" data-vecina="${dir}"${orden[pos + dir] ? ` aria-label="${esc(orden[pos + dir].nombre)}" title="${esc(orden[pos + dir].nombre)}"` : ' disabled'}>${texto}</button>`;
+  zona.innerHTML = `${o.volver ? `<div class="ficha-nav">${flecha(-1, '‹')}<button type="button" class="volver" data-volver>${esc(o.volver)}</button>${flecha(1, '›')}</div>` : ''}
     <h2 class="titulo-enemigo">${esc(e.nombre)} <small>${esc(o.subtitulo(e, n))}</small></h2>
     ${panelVida(e, o)}<div class="rejilla-enemigos">${o.carta(e, n)}</div>`;
   const q = (s) => zona.querySelector(s);
@@ -193,6 +197,8 @@ function abrirFicha(zona, d, e, o) {
   zona.onclick = (ev) => {
     if (atenderNarracion(ev)) return;
     if (o.volver && ev.target.closest('[data-volver]')) return mostrarLista(zona, d, o);
+    const vecina = o.volver && ev.target.closest('[data-vecina]');
+    if (vecina) { const sig = orden[pos + Number(vecina.dataset.vecina)]; if (sig) abrirFicha(zona, d, sig, o); return; }
     const antes = vida;
     const j = ev.target.closest('[data-jugadores]');
     const rb = ev.target.closest('[data-robar]');
