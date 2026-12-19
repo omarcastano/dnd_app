@@ -110,7 +110,7 @@ export const groups = [
     ],
     headers: ["Consumible", "Unidades", "Precio", "Efecto"],
     table: [
-      ['<i class="fa-solid fa-flask" style="color:var(--rubi)"></i> Poción de curación <span class="tienda-nuevo">NUEVO</span>', 11, 6, "Cura 5 de vida"],
+      ['<i class="fa-solid fa-flask" style="color:var(--rubi)"></i> Poción de curación <span class="tienda-nuevo">NUEVO</span>', 11, 6, "Cura de 0 a 8 de vida, según la suerte del dado"],
       ['<i class="fa-solid fa-scroll" style="color:var(--oro)"></i> Pergamino de resurrección <span class="tienda-nuevo">NUEVO</span>', 2, 10, "Revive a un aliado caído con 3 de vida"],
       ['<i class="fa-solid fa-heart-circle-plus" style="color:var(--sangre)"></i> Poción de vida máxima extendida <span class="tienda-nuevo">NUEVO</span>', 1, 15, "+10 de vida máxima, para siempre"],
       ['<i class="fa-solid fa-hand-fist" style="color:var(--rubi)"></i> Poción de daño <span class="tienda-nuevo">NUEVO</span>', 1, 15, "+2 de daño en todas tus habilidades, para siempre"]
