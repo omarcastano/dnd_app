@@ -44,7 +44,7 @@ const bestia = (b) => `<li${b.vida === 0 ? ' class="jug-caida"' : ''}>
   ${b.dano || b.area ? `<details class="jug-habilidades jug-danos"${narracionAbierta.has(`dano:${b.nombre}`) ? ' open' : ''} data-leer="dano:${esc(b.nombre)}"><summary><i class="fa-solid fa-burst"></i> Daño que hace${b.dano ? ` <small>${b.dano.basico} · ${b.dano.fuerte}${b.area ? ' + área' : ''}</small>` : ''} <i class="jug-flecha fa-solid fa-chevron-down"></i></summary>
     ${b.dano ? `<div class="jug-golpes"><span class="jug-golpe"><small>Golpe básico</small><b>${b.dano.basico}</b></span><span class="jug-golpe jug-golpe-fuerte"><small>Golpe fuerte</small><b>${b.dano.fuerte}</b></span><em>La armadura reduce el daño al objetivo</em></div>` : ''}
     ${b.area ? `<div class="jug-area"><h4><i class="fa-solid fa-burst"></i> ${esc(b.areaCausa?.nombre ?? 'Daño en área')} <span>en área</span></h4><p>${b.areaCausa ? `${esc(b.areaCausa.descripcion)} ` : ''}Cada golpe básico hace además <b>${b.area.basico}</b> y cada golpe fuerte <b>${b.area.fuerte}</b> de daño a todos los demás jugadores, y la armadura no lo reduce.</p></div>` : ''}</details>` : ''}
-  ${b.habilidades ? `<details class="jug-habilidades"${narracionAbierta.has(`hab:${b.nombre}`) || !narracionCerrada.has(`hab:${b.nombre}`) ? ' open' : ''} data-leer="hab:${esc(b.nombre)}"><summary><i class="fa-solid fa-wand-sparkles"></i> Habilidades especiales (${b.habilidades.length}) <i class="jug-flecha fa-solid fa-chevron-down"></i></summary>${b.habilidades.map((h) => `<p><b>${esc(h.nombre)}.</b> ${esc(h.descripcion)}</p>`).join('')}</details>` : ''}
+  ${b.habilidades ? `<details class="jug-habilidades"${narracionAbierta.has(`hab:${b.nombre}`) ? ' open' : ''} data-leer="hab:${esc(b.nombre)}"><summary><i class="fa-solid fa-wand-sparkles"></i> Habilidades especiales (${b.habilidades.length}) <i class="jug-flecha fa-solid fa-chevron-down"></i></summary>${b.habilidades.map((h) => `<p><b>${esc(h.nombre)}.</b> ${esc(h.descripcion)}</p>`).join('')}</details>` : ''}
   ${b.botin ? `<div class="jug-botin"><h4>Botín que deja</h4>${objeto(b.botin)}</div>` : ''}
   ${b.lleva ? `<div class="jug-botin"><h4>Lo que lleva encima</h4>${b.lleva.length ? b.lleva.map(objeto).join('') : '<span class="jug-objeto">No lleva nada</span>'}</div>` : ''}</li>`;
 // Intento de robo a un PNJ: la cifra del dado, lo que se llevan o que les han pillado
@@ -104,7 +104,7 @@ function taberna() {
   tabernaAntes = abierta;
 }
 // La narración va plegada; se recuerda cuáles se abrieron para que cada actualización no las cierre
-const narracionAbierta = new Set(), narracionCerrada = new Set(); // las habilidades salen abiertas salvo que el jugador las cierre
+const narracionAbierta = new Set(), narracionCerrada = new Set();
 document.addEventListener('toggle', (ev) => { const k = ev.target.dataset?.leer; if (k === undefined) return; if (ev.target.open) { narracionAbierta.add(k); narracionCerrada.delete(k); } else { narracionAbierta.delete(k); narracionCerrada.add(k); } }, true);
 function historia() {
   const v = estado?.vista;
