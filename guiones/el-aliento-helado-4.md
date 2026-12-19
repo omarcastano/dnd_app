@@ -35,7 +35,7 @@ Flecha continua = opción (con su condición); discontinua = `sigue` (sin elecci
 
 ```mermaid
 flowchart TD
-  llegada["El cementerio de la colina"]
+  llegada["El cementerio"]
   plaza["La plaza del ángel"]
   portal_arco["El portal del arco"]
   arco(["⚔ La iglesia sin tiempo"])
@@ -102,14 +102,14 @@ flowchart TD
 
 ## Escenas
 
-### `llegada` — El cementerio de la colina
+### `llegada` — El cementerio
 
 *Escena* · Lugar: Entrada sur del cementerio · Posición: x 49 %, y 92 %
 
 Llegan desde: — (inicio)
 
 **Narración** (leer en voz alta):
-> La tarde cae sobre la colina y subís al cementerio por el camino de piedra del sur, con el tiempo justo: la nave de hueso llegará al anochecer con el aliento de la dragona. La niebla se arrastra entre las lápidas torcidas y, donde se cruzan los caminos, se alza un ángel de piedra con las alas abiertas. Las campanas de una capilla que no veis suenan solas. Al final de los tres caminos que parten hacia el norte, el este y el oeste, el aire tiembla como sobre una hoguera: allí hay algo que no estaba. Como dijo Marena, la puerta del abismo está bajo la estatua y la tenéis que abrir vosotros, con las cinco piedras, antes de que el aliento de la dragona rompa el sello.
+> La tarde cae y entráis al cementerio por el camino de piedra del sur, con el tiempo justo: la nave de hueso llegará al anochecer con el aliento de la dragona. La niebla se arrastra entre las lápidas torcidas y, donde se cruzan los caminos, se alza un ángel de piedra con las alas abiertas. Las campanas de una capilla que no veis suenan solas. Al final de los tres caminos que parten hacia el norte, el este y el oeste, el aire tiembla como sobre una hoguera: allí hay algo que no estaba. Como dijo Marena, la puerta del abismo está bajo la estatua y la tenéis que abrir vosotros, con las cinco piedras, antes de que el aliento de la dragona rompa el sello.
 
 **Para el máster:** Capítulo final. Lo que saben por Marena (taberna): la puerta del abismo, bajo la estatua, la guarda Velgrima: su aliento helado es el sello que la mantiene cerrada. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes; si rompen el sello (con el aliento robado de la dragona, al anochecer), sube todo lo que hay abajo. Dos piedras están en el centro; las otras tres, tras los portales del norte, el este y el oeste; cada portal acaba en un combate (una bestia de nivel 6 y dos de nivel 5). Con las cinco, acertijo físico y batalla final contra cuatro Devoradores. Todo en el orden que quieran.
 

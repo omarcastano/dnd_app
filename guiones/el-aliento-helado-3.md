@@ -22,7 +22,7 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 
 ## Personajes
 
-- **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No aparece: solo se le oye en el cristal, con voz hueca, y al final le ruega a alguien que no se ve. *Qué sabe:* Manda sus órdenes por el cristal azul. Su nave de hueso carga al este del valle y sube mañana al anochecer a la colina del cementerio, sujeta por su cadena; él va delante, donde quiere abrir la puerta de su mundo.
+- **El Hechicero Demoníaco** (villano): Brujo de túnica larga y máscara de calavera con pequeños cuernos, que encadenó a la dragona Velgrima y manda la Hermandad del Hueso. *Cómo interpretarlo:* No aparece: solo se le oye en el cristal, con voz hueca, y al final le ruega a alguien que no se ve. *Qué sabe:* Manda sus órdenes por el cristal azul. Su nave de hueso carga al este del valle y sube mañana al anochecer al cementerio, sujeta por su cadena; él va delante, donde quiere abrir la puerta de su mundo.
 - **Los centinelas del acantilado** (Bruja Cazacráneos y Lamia Dorada): Vigías de la Hermandad apostados sobre el prado. *Cómo interpretarlo:* La bruja se burla: «llegáis tarde». *Qué sabe:* La nave baja mañana al anochecer, al otro lado del valle.
 - **El guardián del riachuelo** (Paquidermo Acorazado): Guarda el paso del agua para la Hermandad. *Cómo interpretarlo:* No habla: resopla, brama y golpea el agua. *Qué sabe:* Nada que cuente.
 - **Los que cierran el paso** (Dama de Cristal y Golem de Piedra): Cierran el único camino hacia la salida. *Cómo interpretarlo:* La hechicera amenaza en susurros; el golem no habla. *Qué sabe:* Nada que cuente.
@@ -226,7 +226,7 @@ Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada
 Llegan desde: `cristal-runas`
 
 **Narración** (leer en voz alta):
-> La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. Del cuello de la dragona sale una cadena de hielo azul que sube hasta una mano de guante negro, fuera de la imagen. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, la nave sube a la colina del cementerio. Yo iré delante, a abrir». Y luego, más bajo, casi en un ruego, a alguien que no se ve: «Decidles que llegaré a tiempo. Decidles que ya casi está». Nadie contesta. El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído.
+> La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. Del cuello de la dragona sale una cadena de hielo azul que sube hasta una mano de guante negro, fuera de la imagen. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, la nave sube al cementerio. Yo iré delante, a abrir». Y luego, más bajo, casi en un ruego, a alguien que no se ve: «Decidles que llegaré a tiempo. Decidles que ya casi está». Nadie contesta. El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído.
 
 **Para el máster:** Quien resolvió el enigma gana 2 monedas.
 
@@ -306,7 +306,7 @@ Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada
 **Combate:** Devorador de Mentes + León Alado. Emboscada: las dos bestias actúan primero. *Despliegue:* Los dos caen desde el acantilado del norte sobre el camino, entre los héroes y la salida.
 
 **Tras el combate:**
-> El león pliega las alas para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con un ojo de pulpo grabado, no la calavera: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo con el aliento de la dragona y se llevan al cementerio de la colina, donde el amo abrirá la puerta. Que no falle: los de abajo no perdonan». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás.
+> El león pliega las alas para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con un ojo de pulpo grabado, no la calavera: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo con el aliento de la dragona y se llevan al cementerio, donde el amo abrirá la puerta. Que no falle: los de abajo no perdonan». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás.
 
 **Para el máster (tras el combate):** Si queda algo sin mirar, pueden volver antes de salir.
 
@@ -330,7 +330,7 @@ Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada
 Llegan desde: `cristal-fallado`, `cristal-resuelto`, `cristal`, `este`, `llegada`, `paquidermo`, `salida`
 
 **Narración** (leer en voz alta):
-> Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos y se lo contáis todo a Tormund y a Marena. Al oír «cementerio de la colina», Marena palidece: «Mi abuela hablaba de una puerta bajo la estatua de ese cementerio, la puerta del abismo. Decía que Velgrima la guarda desde siempre: su aliento helado es el sello que la mantiene cerrada. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes. Pero si rompen el sello con el aliento robado, sube todo lo que hay abajo. Dos piedras están en la colina y las otras tres, tras unas puertas que se abren al final de los caminos».
+> Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos y se lo contáis todo a Tormund y a Marena. Al oír «cementerio», Marena palidece: «Mi abuela hablaba de una puerta bajo la estatua de ese cementerio, la puerta del abismo. Decía que Velgrima la guarda desde siempre: su aliento helado es el sello que la mantiene cerrada. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes. Pero si rompen el sello con el aliento robado, sube todo lo que hay abajo. Dos piedras están en el cementerio y las otras tres, tras unas puertas que se abren al final de los caminos».
 
 **Fin del capítulo** (la carta añade la vuelta a la taberna: resumen del botín y compras; en la taberna no se dan monedas).
 
