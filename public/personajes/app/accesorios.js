@@ -3,7 +3,7 @@
 export const ACCESORIOS = {
   'collar-sanador': {
     icono: '💚', nombre: 'Collar del Ojo Sanador',
-    texto: 'Tus curas también curan a los demás aliados la mitad (redondeado hacia abajo). Mira la bolita verde junto a cada cura.',
+    texto: 'Puede curar en área',
   },
 };
 export const tieneAccesorio = (h, clave) => Boolean(h?.accesorios?.includes(clave));
