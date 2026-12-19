@@ -1,8 +1,12 @@
 {
- "mapas": [
-  {
-   "id": "el-aliento-helado-entreacto-2-cobro",
-   "descripcion": "Tormund, todavía envuelto en una manta, extiende sobre la mesa el mapa de la Hermandad. «Escuchad bien, que esto es lo que toca ahora», os dice, y pone el dedo en un valle entre las montañas. «Mientras me tenían atado en el faro, les oí hablar. Todo lo que la Hermandad manda a la nave de hueso pasa por este valle, de oeste a este. Y al otro lado es donde la cargan. Cuando terminen, el hechicero se montará en Velgrima y se la llevará volando, y entonces ya no habrá quien lo alcance. Así que tenéis que entrar por el oeste, cruzar el valle y salir por el este, hasta ver dónde cargan esa nave. Ojo con el cristal azul que marca el mapa: por él les llegan las órdenes. El valle está lejos, y a pie, con esta nieve, llegaríais tarde. Conozco a un trinero con perros fuertes: os deja en la entrada del valle, os espera allí y os trae de vuelta. Pero no se mueve por menos de veinte monedas, y las quiere hoy». Fuera, los perros ya ladran. El trinero os promete que, con el viaje pagado, habrá un pan para cada uno."
-  }
- ]
+  "mapas": [
+    {
+      "id": "el-aliento-helado-entreacto-2-cobro",
+      "descripcion": "Tormund, todavía envuelto en una manta, extiende sobre la mesa el mapa de la Hermandad. «Escuchad bien, que esto es lo que toca ahora», os dice, y pone el dedo en un valle entre las montañas. «Mientras me tenían atado en el faro, les oí hablar. Todo lo que la Hermandad manda a la nave de hueso pasa por este valle, de oeste a este. Y al otro lado es donde la cargan. Cuando terminen, el hechicero se montará en Velgrima y se la llevará volando, y entonces ya no habrá quien lo alcance. Así que tenéis que entrar por el oeste, cruzar el valle y salir por el este, hasta ver dónde cargan esa nave. Ojo con el cristal azul que marca el mapa: por él les llegan las órdenes. El valle está lejos, y a pie, con esta nieve, llegaríais tarde. Conozco a un trinero con perros fuertes: os deja en la entrada del valle, os espera allí y os trae de vuelta. Pero no se mueve por menos de veinte monedas, y las quiere hoy». Fuera, los perros ya ladran. El trinero os promete que, con el viaje pagado, habrá un pan para cada uno."
+    },
+    {
+      "id": "el-aliento-helado-entreacto-3-denuncia",
+      "descripcion": "Cuando entráis en la taberna, Bartolo golpea la barra con el rodillo de amasar, rojo de rabia y con el delantal torcido. «¡Por fin! Tengo que contaros lo que me han hecho. Anoche, mientras yo estaba en la cocina, me desvalijaron. Se llevaron la caja con todas las monedas, tres hogazas, medio queso, el cordero de hoy y dos barriles de mi mejor cerveza. ¡Y sin pagar ni un cobre!» Resopla y señala la ventana rota. «Los vi escapar por ahí, riéndose. Eran cinco: un ogro con armadura y un bate lleno de clavos, un oso con rastas y un hacha, un samurái con cuernitos, una elfa con capa y una daga en cada mano, y una hiena con dos lanzas. Se hacen llamar la Banda del Fiado Eterno, porque jamás pagan nada. Se han escondido en el viejo campamento bandido, al borde del camino. Veinticuatro monedas os doy a quien me los traiga a cuentas. Ya he clavado el cartel en el tablón de Se busca.»"
+    }
+  ]
 }

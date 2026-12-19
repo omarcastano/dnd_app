@@ -46,6 +46,25 @@
       "cartel": "Cinco cabezas en el lago de la cueva. Por cada una que cortan, vuelve otra.",
       "narracion": "Bajáis a la cueva por las pasarelas de madera, con las antorchas en alto. El lago de abajo está negro y quieto, lleno de armaduras hundidas. El agua empieza a moverse. Sale una cabeza, luego otra, y otra más, hasta que cinco pares de ojos os miran desde arriba.",
       "audio": "narraciones/buscado-hidra.mp3"
+    },
+    {
+      "id": "banda-del-fiado",
+      "nombre": "La Banda del Fiado Eterno",
+      "enemigos": [
+        "ogro-machaclavos",
+        "oso-rastapardo",
+        "samurai-cuernonegro",
+        "elfa-dedoslargos",
+        "hiena-lanzarisas"
+      ],
+      "nivel": 5,
+      "recompensa": 24,
+      "desde_pagina": 3,
+      "mapa": "campamento-bandido",
+      "lugar": "Campamento bandido",
+      "cartel": "Han vaciado la caja, la despensa y los barriles de la taberna de Bartolo, y nunca pagan nada. Son cinco y van juntos.",
+      "narracion": "Llegáis al viejo campamento bandido al caer la tarde. Hay una hoguera encendida, barriles de Bartolo abiertos, migas de pan por el suelo y huesos de cordero tirados entre las tiendas. En círculo, repartiéndose las monedas de la caja, están los cinco: el ogro con su bate de clavos, el oso de las rastas, el samurái de los cuernitos, la elfa de la capa y la hiena, que se ríe sin parar. La hiena os ve primero y ríe más fuerte. «¡Mirad, nos traen la cena!»",
+      "audio": "narraciones/buscado-banda-del-fiado.mp3"
     }
   ]
 }

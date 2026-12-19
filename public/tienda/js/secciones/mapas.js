@@ -8,7 +8,7 @@ import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=12';
 import { cartaPnj, subtituloPnj, RAIZ_PNJ as RAIZ_CARTA_PNJ } from '../../../pnj/carta.js?v=7';
 import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=10';
-import { montarTaberna, olvidarVisita, registrarPelea, lugaresTaberna } from '../../../personajes/app/taberna-pnj.js?v=24';
+import { montarTaberna, olvidarVisita, registrarPelea, lugaresTaberna } from '../../../personajes/app/taberna-pnj.js?v=25';
 import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
@@ -405,13 +405,14 @@ export async function initMapas() {
   const salaActual = () => leerGuardado(claveSala());
   const LUGARES = {
     historia: { icono: 'book-open', nombre: 'La historia hasta aquí', nota: 'Lo que sabéis y lo que toca ahora' },
+    denuncia: { icono: 'user-ninja', nombre: 'Lo que cuenta Bartolo', nota: 'Le han robado en la taberna' },
     encuentro: { icono: 'wand-sparkles', nombre: 'Lo que cuenta Tormund', nota: 'Una historia junto al fuego' },
     barra: { icono: 'beer-mug-empty', nombre: 'La barra', nota: 'Comprar y vender con el tabernero' },
     gente: { icono: 'users', nombre: 'La gente', nota: 'Quién está, hablar con ellos y robarles' },
     buscados: { icono: 'scroll', nombre: 'Se busca', nota: 'El tablón de cazas con recompensa', oculto: true },
     forja: { icono: 'hammer', nombre: 'La forja de Hilda', nota: 'Subir de nivel las armas', oculto: true },
   };
-  const lugaresDe = (q) => [q && 'historia', q?.encuentro && 'encuentro', 'barra', 'gente', 'buscados', 'forja'].filter(Boolean);
+  const lugaresDe = (q) => [q && 'historia', q?.denuncia && 'denuncia', q?.encuentro && 'encuentro', 'barra', 'gente', 'buscados', 'forja'].filter(Boolean);
   const menuTaberna = (q) => `<ul class="taberna-menu">${lugaresDe(q).map((id) => { const l = LUGARES[id];
       return `<li${l.oculto ? ' hidden' : ''} data-lugar="${id}"><button type="button" data-sala="${id}"><i class="fa-solid fa-${l.icono}"></i><b>${esc(l.nombre)}</b><small>${esc(l.nota)}</small></button></li>`; }).join('')}
     ${q?.visita ? `<li><button type="button" data-av-excursion><i class="fa-solid fa-tree"></i><b>${esc(q.visita.boton)}</b><small>Una excursión fuera de la taberna</small></button></li>` : ''}</ul>`;
@@ -420,6 +421,7 @@ export async function initMapas() {
     const cabeza = `<button type="button" class="taberna-volver" data-sala=""><i class="fa-solid fa-arrow-left"></i> La taberna</button><h4><i class="fa-solid fa-${l.icono}"></i> ${esc(l.nombre)}</h4>`;
     if (id === 'historia') return `${cabeza}<p class="capitulo-num">${esc(q.titulo)}</p>${lectura(q.recuento, q.audio_recuento, 'La historia hasta aquí')}
       ${q.cobro ? `${lectura(q.cobro.narracion, q.cobro.audio, 'Lo que toca ahora')}<p class="aventura-nota"><i class="fa-solid fa-coins"></i> ${esc(q.cobro.master)}</p>` : ''}`;
+    if (id === 'denuncia') return `${cabeza}${lectura(q.denuncia.narracion, q.denuncia.audio, 'Lo que cuenta Bartolo')}<p class="aventura-nota"><i class="fa-solid fa-user-ninja"></i> ${esc(q.denuncia.master)}</p>`;
     if (id === 'encuentro') return `${cabeza}${lectura(q.encuentro.narracion, q.encuentro.audio, 'Lo que cuenta Tormund')}<p class="aventura-nota"><i class="fa-solid fa-wand-sparkles"></i> ${esc(q.encuentro.master)}</p>`;
     if (id === 'barra') return `${cabeza}<p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> ${esc(resumenTaberna())}</p><div data-barra></div><div data-taberna-pnj data-tpnj-seccion="barra"></div>`;
     return `${cabeza}<div data-taberna-pnj data-tpnj-seccion="${id}"></div>`;
@@ -766,7 +768,7 @@ export async function initMapas() {
     if (c && enTabernaCap()) {
       const q = entreactoDe(c, pagina);
       const sala = salaActual();
-      const texto = sala === 'historia' ? [q?.recuento, q?.cobro?.narracion] : sala === 'encuentro' ? [q?.encuentro?.narracion] : [resumenTaberna()];
+      const texto = sala === 'historia' ? [q?.recuento, q?.cobro?.narracion] : sala === 'encuentro' ? [q?.encuentro?.narracion] : sala === 'denuncia' ? [q?.denuncia?.narracion] : [resumenTaberna()];
       return { campana: c, titulo: LUGARES[sala]?.nombre ?? 'La taberna', texto: texto.filter(Boolean).join(' ') };
     }
     if (!c || (pagina !== 0 && pagina !== ultima(c))) return null;
