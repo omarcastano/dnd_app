@@ -3,7 +3,7 @@
 import { chipsHtml, listaHtml } from '../personajes/app/equipo.js';
 import { chipsPociones } from '../personajes/app/accesorios.js';
 import { forjaHtml } from '../personajes/app/forja.js';
-import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=11';
+import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=12';
 import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
 import { initAmbiente } from '../tienda/js/nucleo/ambiente.js';
 import { initNavegacion } from '../tienda/js/nucleo/navegacion.js?v=6';

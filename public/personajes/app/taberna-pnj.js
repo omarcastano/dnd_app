@@ -5,7 +5,7 @@
 import { esc } from './util.js';
 import { atenderNarracion } from './narracion.js?v=2';
 import { forjaHtml, HERRERA } from './forja.js';
-import { cargarBuscados, buscadosHtml, atenderBuscados, montarCaza, vistaBuscados } from './buscados.js?v=11';
+import { estaCazada, cargarBuscados, buscadosHtml, atenderBuscados, montarCaza, vistaBuscados } from './buscados.js?v=12';
 import { fichaPnj, atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=10';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 import { hayMaster, grupoActivo, suscribirSala, publicarEnTaberna, visitaEnVivo, PRINCIPAL } from '../../tienda/js/nucleo/sala-master.js?v=6';
@@ -21,7 +21,7 @@ const cargar = () => (datos ??= Promise.all([leerJson('../../pnj/pnj.json'), lee
   // `taberna_desde`: quien se queda en la taberna desde una página del libro en adelante (Tormund, tras rescatarlo en el II)
   alMorir: pnj.al_morir ?? {},
   caidosEn: (l) => pnj.pnj.filter((q) => estaMuerto(q.id, l)),
-  presentesEn: (l) => [...new Set([...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? []), ...quedadosEn(pnj.taberna_desde, l), ...encontradosHasta(l), ...extrasDe(l)])].filter((id) => cumple(pnj.taberna_si?.[id]) && !estaMuerto(id, l)).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
+  presentesEn: (l) => [...new Set([...pnj.taberna, ...(pnj.taberna_extra?.[l] ?? []), ...quedadosEn(pnj.taberna_desde, l), ...encontradosHasta(l), ...extrasDe(l)])].filter((id) => cumple(pnj.taberna_si?.[id]) && !estaMuerto(id, l) && !secuestrado(pnj.secuestrados, id, l)).map((id) => pnj.pnj.find((q) => q.id === id)).filter(Boolean),
 })));
 
 const zonas = new Set();
@@ -33,6 +33,11 @@ const guardarExtras = (l, ids) => guardado.escribir(claveExtras(l), ids.length ?
 function quedadosEn(desde = {}, l) {
   const m = /^(.+):(\d+)(?::taberna)?$/.exec(l ?? '');
   return m ? Object.keys(desde).filter((id) => desde[id].campana === m[1] && Number(m[2]) >= desde[id].pagina) : [];
+}
+// `secuestrados`: quien no está en la taberna desde una página porque se lo llevó una banda, hasta que el grupo la caza (Se busca)
+function secuestrado(lista = {}, id, l) {
+  const m = /^(.+):(\d+)(?::taberna)?$/.exec(l ?? '');
+  return Boolean(m) && Object.entries(lista).some(([caza, s]) => s.ids.includes(id) && s.campana === m[1] && Number(m[2]) >= s.pagina && !estaCazada(caza, delGrupo()));
 }
 // Quienes encontraron por el camino y acabaron bien (los guarda el libro por capítulo): están en la taberna tras ese capítulo
 // y en el epílogo. `l` = «campaña:página[:taberna]»; en el prólogo no hay nadie todavía

@@ -9,6 +9,8 @@ import { cartaEnemigo, subtituloEnemigo, RAIZ_ENEMIGOS } from '../../enemigos/ca
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 
 const leerJson = async (r) => (await fetch(new URL(r, import.meta.url), { cache: 'no-cache' })).json();
+/** ¿Está cazada esa caza en este grupo? */
+export const estaCazada = (id, g) => Boolean(estado(g).cazadas[id]);
 export const cargarBuscados = () => leerJson('../../enemigos/buscados.json').catch(() => null);
 
 const imagenBestia = (id) => `enemigos/imagenes/${id}.webp`;
@@ -54,7 +56,7 @@ export function buscadosHtml(b, enemigos, l, g) {
   const caza = activa ? `<div class="buscado-caza"><h4>${esc(activa.lugar)}</h4>
     <img class="buscado-mapa" src="${sitio(imagenMapa(activa.mapa))}" alt="Mapa: ${esc(activa.lugar)}">
     <div class="buscado-lectura"><p>${esc(activa.narracion)}</p>${MEDALLON(sitio(`enemigos/${activa.audio}`))}</div>
-    ${st.cazadas[activa.id] ? `<p class="buscado-premio">💰 ¡Cazada! Cobrad <b>${activa.recompensa} monedas</b> entre todos.</p>` : ''}
+    ${st.cazadas[activa.id] ? `<p class="buscado-premio">💰 ¡Cazada! Cobrad <b>${activa.recompensa} monedas</b> entre todos.${activa.al_cazar ? ` ${esc(activa.al_cazar)}` : ''}</p>` : ''}
     <div data-caza-mesa></div>
     <button type="button" data-caza-salir><i class="fa-solid fa-beer-mug-empty"></i> Volver a la taberna</button></div>` : '';
   return `<section class="buscado-tablon"><h3><i class="fa-solid fa-scroll"></i> Se busca</h3>
@@ -124,7 +126,7 @@ export function vistaBuscados(b, enemigos, l, g) {
     carteles: visibles(b, l).map((y) => ({ texto: y.cartel, activa: x?.id === y.id, dificultad: y.nivel - 3, nombre: completa(enemigos, y) ? nombreDe(enemigos, y) : 'Por anunciar', nivel: ROMANOS[y.nivel], imagenes: completa(enemigos, y) ? bestiasDe(enemigos, y).map((e) => imagenBestia(e.id)) : [],
       recompensa: y.recompensa, cazada: Boolean(st.cazadas[y.id]) })),
     // Cada bestia con la misma forma que en los combates del mapa: así los jugadores la ven igual (vida, área, habilidades, botín)
-    caza: x ? { nombre: nombreDe(enemigos, x), lugar: x.lugar, mapa: imagenMapa(x.mapa), narracion: x.narracion, cazada: Boolean(st.cazadas[x.id]), recompensa: x.recompensa,
+    caza: x ? { nombre: nombreDe(enemigos, x), lugar: x.lugar, mapa: imagenMapa(x.mapa), narracion: x.narracion, cazada: Boolean(st.cazadas[x.id]), recompensa: x.recompensa, alCazar: x.al_cazar ?? null,
       bestias: bs.map((e, i) => ({ nombre: e.nombre, nivel: e.nivel, imagen: imagenBestia(e.id), vida: vs[i]?.vida ?? null, max: vs[i]?.maximo ?? null,
         botin: vs[i]?.botin ? objeto(vs[i].botin) : null, lleva: vs[i]?.robo ? vs[i].robo.map(objeto) : null,
         area: enemigos.niveles.find((n) => n.nivel === e.nivel)?.area ?? null,
@@ -151,5 +153,5 @@ export function buscadosJugadoresHtml(t, url, bestia) {
     ${c ? `<div class="buscado-caza"><h4>${esc(c.lugar)}: ${esc(c.nombre)}</h4><img class="buscado-mapa" src="${url(c.mapa)}" alt="Mapa: ${esc(c.lugar)}">
       <div class="buscado-lectura"><p>${esc(c.narracion)}</p></div>
       <ul class="jug-bestias">${c.bestias.map(bestia).join('')}</ul>
-      ${c.cazada ? `<p class="buscado-premio">💰 ¡Cazada! Cobráis ${c.recompensa} monedas entre todos.</p>` : ''}</div>` : ''}</section>`;
+      ${c.cazada ? `<p class="buscado-premio">💰 ¡Cazada! Cobráis ${c.recompensa} monedas entre todos.${c.alCazar ? ` ${esc(c.alCazar)}` : ''}</p>` : ''}</div>` : ''}</section>`;
 }

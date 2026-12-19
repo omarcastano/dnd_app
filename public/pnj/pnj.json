@@ -1318,5 +1318,17 @@
       "sonido": "sonidos/elyndra-la-hechicera-eterna-voz.wav",
       "sonido_muerte": "sonidos/elyndra-la-hechicera-eterna-muerte.mp3"
     }
-  ]
+  ],
+  "secuestrados": {
+    "banda-del-fiado": {
+      "campana": "el-aliento-helado",
+      "pagina": 3,
+      "ids": [
+        "isolda-la-mesera",
+        "brunilda-barbacobre",
+        "tobias-el-asustadizo"
+      ],
+      "por_que": "La Banda del Fiado los secuestró mientras el grupo estaba en el valle del cap. III: no están en la taberna hasta que cazan a la banda"
+    }
+  }
 }

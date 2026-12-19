@@ -3,7 +3,7 @@
   {
    "ruta": "public/enemigos/narraciones/buscado-banda-del-fiado.mp3",
    "id": "buscado-banda-del-fiado",
-   "texto": "Llegáis al viejo campamento de guerra al caer la tarde. Hay una hoguera encendida, barriles de Bartolo abiertos, migas de pan por el suelo y huesos de cordero tirados entre las tiendas. En círculo, repartiéndose las monedas de la caja, están los cinco: el ogro con su bate de clavos, el oso de las rastas, el samurái de los cuernitos, la elfa de la capa y la hiena, que se ríe sin parar. La hiena os ve primero y ríe más fuerte. «¡Mirad, nos traen la cena!»"
+   "texto": "Llegáis al viejo campamento de guerra al caer la tarde. Hay una hoguera encendida, barriles de Bartolo abiertos, migas de pan por el suelo y vuestras mochilas revueltas entre las tiendas. Atados y amordazados junto al fuego están Isolda, Brunilda Barbacobre y Tobías, que tiembla de pies a cabeza. En círculo, repartiéndose las monedas de la caja, están los cinco: el ogro con su bate de clavos, el oso de las rastas, el samurái de los cuernitos, la elfa de la capa y la hiena, que se ríe sin parar. La hiena os ve primero y ríe más fuerte. «¡Mirad, nos traen la cena!»"
   },
   {
    "ruta": "public/enemigos/narraciones/devorador-acorazado.mp3",
@@ -453,7 +453,7 @@
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-entreacto-3-denuncia.mp3",
    "id": "el-aliento-helado-entreacto-3-denuncia",
-   "texto": "Cuando entráis en la taberna, Bartolo golpea la barra con el rodillo de amasar, rojo de rabia y con el delantal torcido. «¡Por fin! Tengo que contaros lo que me han hecho. Anoche, mientras yo estaba en la cocina, me desvalijaron. Se llevaron la caja con todas las monedas, tres hogazas, medio queso, el cordero de hoy y dos barriles de mi mejor cerveza. ¡Y sin pagar ni un cobre!» Resopla y señala la ventana rota. «Los vi escapar por ahí, riéndose. Eran cinco: un ogro con armadura y un bate lleno de clavos, un oso con rastas y un hacha, un samurái con cuernitos, una elfa con capa y una daga en cada mano, y una hiena con dos lanzas. Se hacen llamar la Banda del Fiado Eterno, porque jamás pagan nada. Se han escondido en el viejo campamento de guerra, al borde del camino. Veinticuatro monedas os doy a quien me los traiga a cuentas. Ya he clavado el cartel en el tablón de Se busca.»"
+   "texto": "Cuando volvéis a la taberna, está revuelta: mesas volcadas, platos rotos y Bartolo sentado en el suelo, con el rodillo en la mano y los ojos rojos. «¡Por fin! Mientras vosotros estabais allá, en la nieve, cayeron aquí cinco bandidos. Se llevaron la caja con las monedas, la despensa, los barriles y todas las cosas que os pertenecían. Y se llevaron a Isolda, a Brunilda Barbacobre y al pobre Tobías, que temblaba como una hoja. Los ataron y se los llevaron a empujones.» Resopla y señala la puerta rota. «Eran cinco: un ogro con armadura y un bate lleno de clavos, un oso con rastas y un hacha, un samurái con cuernitos, una elfa con capa y una daga en cada mano, y una hiena con dos lanzas. Se hacen llamar la Banda del Fiado Eterno, porque jamás pagan nada. Se han escondido en el viejo campamento de guerra, al borde del camino. Traedme de vuelta a los tres y todo lo que robaron, y os pago veinticuatro monedas. El cartel ya está en el tablón de Se busca.»"
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-entreacto-3-elyndra.mp3",
