@@ -18,6 +18,8 @@ const MAX_ARMADURAS = 4;
 // Dados que lleva cada héroe (solo registro): cuántos de cada tipo
 const DADOS = ['ataque-d4', 'ataque-d6', 'sanacion-d4', 'sanacion-d6', 'destreza-d4', 'destreza-d6'];
 const ACCESORIOS = ['collar-sanador']; // joyas de la tienda que el máster anota en cada héroe
+const POCIONES = { vida: 10, dano: 2 }; // pociones permanentes: lo que suma cada una
+const MAX_POCIONES = 5;
 const MAX_DADOS = 9; // el máster solo registra lo que lleva cada héroe: no cambia ninguna cifra
 
 // Maldiciones de un héroe: «vida» quita vida máxima, «ataque» quita daño a cada ataque. Duran para siempre o hasta la
@@ -25,7 +27,7 @@ const MAX_DADOS = 9; // el máster solo registra lo que lleva cada héroe: no ca
 const castigo = (h, tipo) => (h.maldiciones ?? []).filter((x) => x.tipo === tipo).reduce((t, x) => t + x.puntos, 0);
 function ajustarMax(h) {
   h.maldiciones ??= [];
-  h.max = Math.max(1, (h.nivel === 2 ? h.max2 : h.max1) - castigo(h, 'vida'));
+  h.max = Math.max(1, (h.nivel === 2 ? h.max2 : h.max1) + POCIONES.vida * (h.pociones?.vida ?? 0) - castigo(h, 'vida'));
   h.vida = Math.min(h.max, h.vida);
 }
 
@@ -150,6 +152,17 @@ export class Sala extends DurableObject {
       h.dados ??= {};
       const n = Math.min(MAX_DADOS, Math.max(0, (h.dados[m.clave] ?? 0) + m.delta));
       if (n) h.dados[m.clave] = n; else delete h.dados[m.clave];
+    } else if (m.t === 'pocion') {
+      const h = Object.values(g.heroes).find((x) => x.id === m.id);
+      if (!h || !(m.clave in POCIONES) || ![1, -1].includes(m.delta)) return;
+      h.pociones ??= {};
+      const antes = h.pociones[m.clave] ?? 0;
+      const n = Math.min(MAX_POCIONES, Math.max(0, antes + m.delta));
+      if (n === antes) return;
+      if (n) h.pociones[m.clave] = n; else delete h.pociones[m.clave];
+      ajustarMax(h);
+      // Al tomarla, la vida sube lo mismo que el máximo; al deshacerla, la vida se recorta sola al nuevo máximo
+      if (m.clave === 'vida' && m.delta === 1) h.vida = Math.min(h.max, h.vida + POCIONES.vida);
     } else if (m.t === 'accesorio') {
       const h = Object.values(g.heroes).find((x) => x.id === m.id);
       if (!h || !ACCESORIOS.includes(m.clave)) return;
@@ -287,13 +300,14 @@ export class Sala extends DurableObject {
     const prev = g.heroes[token];
     const dados = prev?.dados ?? {};
     const accesorios = prev?.accesorios ?? [];
+    const pociones = prev?.pociones ?? {};
     const armaduras = prev?.armaduras ?? (prev?.armadura ? [prev.armadura] : []);
     g.heroes[token] = {
       id: g.heroes[token]?.id ?? crypto.randomUUID(), jugador,
       clase: m.clase, claseNombre: datos.clase?.nombre ?? m.clase, personaje: m.personaje, nombre: carta.nombre,
       imagen: `personajes/clases/${m.clase}/${carta.imagen ?? `imagenes/${carta.id}.webp`}`,
       poder: m.poder, poderNombre: poder.etiqueta, don: m.don, donNombre: don.etiqueta,
-      nivel: 1, max1, max2: poder.vida_nivel_2 ?? max1, max: max1, vida: max1, maldiciones, armas, armaduras, dados, accesorios,
+      nivel: 1, max1, max2: poder.vida_nivel_2 ?? max1, max: max1, vida: max1, maldiciones, armas, armaduras, dados, accesorios, pociones,
     };
     ajustarMax(g.heroes[token]);
     return true;

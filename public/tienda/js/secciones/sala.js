@@ -5,7 +5,7 @@
 // · Grupo: nombre, enlace, entrada, vaciar y borrar.
 import { groups } from '../datos/tienda.js';
 import { esc } from '../../../personajes/app/util.js';
-import { ACCESORIOS, tieneAccesorio } from '../../../personajes/app/accesorios.js';
+import { ACCESORIOS, tieneAccesorio, POCIONES, nPociones, chipsPociones } from '../../../personajes/app/accesorios.js';
 import { NIVELES_FORJA, nivelArma, piezasArmadura, totalesEquipo, origenArma, chipsHtml } from '../../../personajes/app/equipo.js';
 import { MALDICION, HASTA, sumaMaldicion } from '../../../personajes/app/maldiciones.js';
 import { salaDisponible, suscribirSala, entrarComoMaster, salirDeMaster, ordenMaster, verGrupo, capituloEnMesa, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
@@ -93,9 +93,14 @@ export function initSala() {
       <ul class="sala-piezas">${Object.entries(ACCESORIOS).map(([k, a]) => { const puesto = tieneAccesorio(h, k); return `<li class="sala-pieza${puesto ? ' sala-tiene' : ''}"><span class="eq-n"><b>${a.icono} ${esc(a.nombre)}</b><span class="eq-sub">${esc(a.texto)}</span></span>
         <button type="button" data-sala="accesorio:${h.id}:${k}:${puesto ? 0 : 1}" aria-pressed="${puesto}">${puesto ? 'Quitar' : 'Poner'}</button></li>`; }).join('')}</ul>
     </div>`;
+  const formaPociones = (h) => `<div class="sala-equipo">
+      <h4>🧪 Pociones permanentes</h4>
+      <ul class="sala-piezas">${Object.entries(POCIONES).map(([k, p]) => { const n = nPociones(h, k); return `<li class="sala-pieza sala-dado${n ? ' sala-tiene' : ''}"><span class="eq-n"><b>${p.icono} ${esc(p.nombre)}</b><span class="eq-sub">${n ? `Lleva ${n}: ${p.texto(n)}` : `Cada una: ${p.texto(1)}`}</span></span>
+        <span class="sala-puntos"><button type="button" data-sala="pocion:${h.id}:${k}:-1" aria-label="Deshacer una" ${n ? '' : 'disabled'}>−</button><b>${n}</b><button type="button" data-sala="pocion:${h.id}:${k}:1" aria-label="Se la tomó" ${n >= 5 ? 'disabled' : ''}>+</button></span></li>`; }).join('')}</ul>
+    </div>`;
   const resumenDados = (h) => DADOS.filter((d) => h.dados?.[d.clave]).map((d) => `${h.dados[d.clave]}× ${TIPO_DADO[d.tipo][0]}${d.dado}`).join(' ');
   const joyasChip = (h) => ((h.accesorios ?? []).filter((k) => ACCESORIOS[k]).map((k) => `<span class="eq-chip eq-joya" title="${esc(ACCESORIOS[k].nombre)}">${ACCESORIOS[k].icono}</span>`).join(''));
-  const resumenEquipo = (h) => chipsHtml(h, joyasChip(h) + (totalDados(h) ? `<span class="eq-chip eq-dado" title="${esc(resumenDados(h))}">🎲 ${totalDados(h)} ${totalDados(h) === 1 ? 'dado' : 'dados'}</span>` : ''));
+  const resumenEquipo = (h) => chipsHtml(h, chipsPociones(h) + joyasChip(h) + (totalDados(h) ? `<span class="eq-chip eq-dado" title="${esc(resumenDados(h))}">🎲 ${totalDados(h)} ${totalDados(h) === 1 ? 'dado' : 'dados'}</span>` : ''));
   const heroe = (h) => {
     const abierta = abierto === h.id;
     const atacar = suma(h, 'ataque');
@@ -113,6 +118,7 @@ export function initSala() {
         ${formaEquipo(h)}
         ${formaDados(h)}
         ${formaJoyas(h)}
+        ${formaPociones(h)}
         ${formaMaldicion(h)}
         <div class="sala-zona">${peligro(`liberar:${h.id}`, 'Quitar héroe')}${h.pid ? peligro(`expulsar:${h.pid}`, 'Expulsar al jugador') : ''}</div>
       </div>` : ''}
@@ -217,6 +223,7 @@ export function initSala() {
     if (que === 'ver') { confirmar = null; copiado = false; abierto = null; return verGrupo(id); }
     if (que === 'entrada') return ordenMaster({ t: 'entrada', cerrado: !estado.cerrado });
     if (que === 'readmitir') return ordenMaster({ t: 'readmitir', pid: id });
+    if (que === 'pocion') return ordenMaster({ t: 'pocion', id, clave: otro, delta: Number(delta) });
     if (que === 'accesorio') return ordenMaster({ t: 'accesorio', id, clave: otro, puesto: Number(delta) === 1 });
     if (que === 'dado') return ordenMaster({ t: 'dado', id, clave: otro, delta: Number(delta) });
     if (que === 'forjar') return ordenMaster({ t: 'forjar', id, eid: otro, delta: Number(delta) });

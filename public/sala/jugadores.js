@@ -1,6 +1,7 @@
 // Página de los jugadores: la historia que lleva el máster, la Taberna y la pestaña Héroes de siempre (cartas, efectos y
 // zoom incluidos), conectada a la sala para que cada uno reclame su héroe y maneje su vida. Sin notas del máster.
 import { chipsHtml, listaHtml } from '../personajes/app/equipo.js';
+import { chipsPociones } from '../personajes/app/accesorios.js';
 import { forjaHtml } from '../personajes/app/forja.js';
 import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=9';
 import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
@@ -147,7 +148,7 @@ function revisarMaldiciones() {
 function grupo() {
   const hs = estado?.heroes ?? [];
   poner('jug-grupo', `<div class="tab-subtitle"><h2><i class="fa-solid fa-user-group"></i> ${esc(estado?.nombreGrupo ?? 'El grupo')}</h2></div>${hs.length ? `<ul class="jug-bestias">${hs.map((h) => `<li${h.vida === 0 ? ' class="jug-caida"' : ''}><img src="${url(h.imagen)}" alt="">
-    <div><b>${esc(h.nombre)}${h.mio ? ' (tú)' : ''}</b><small><i class="jug-punto${h.conectado ? ' jug-si' : ''}"></i> ${esc(h.jugador)} · ${esc(h.claseNombre)} nivel ${h.nivel}<br>${esc(h.poderNombre)} · ${esc(h.donNombre)}</small>${barra(h.vida, h.max)}${chipsHtml(h, Object.keys(h.dados ?? {}).length ? `<span class="eq-chip eq-dado" title="${esc(Object.entries(h.dados).map(([k, n]) => `${n}× ${k.replace('-', ' ')}`).join(' · '))}">🎲 ${Object.values(h.dados).reduce((t, n) => t + n, 0)} dados</span>` : '')}${listaHtml(h) ? `<details class="eq-detalle"><summary>Ver equipo pieza a pieza</summary>${listaHtml(h)}</details>` : ''}${h.maldiciones?.length ? `<span class="jug-sellos" title="${esc(h.maldiciones.map(describirMaldicion).join(' · '))}">${sellos(h)}</span>` : ''}</div></li>`).join('')}</ul>` : '<p class="jug-espera">Aún no se ha unido nadie.</p>'}
+    <div><b>${esc(h.nombre)}${h.mio ? ' (tú)' : ''}</b><small><i class="jug-punto${h.conectado ? ' jug-si' : ''}"></i> ${esc(h.jugador)} · ${esc(h.claseNombre)} nivel ${h.nivel}<br>${esc(h.poderNombre)} · ${esc(h.donNombre)}</small>${barra(h.vida, h.max)}${chipsHtml(h, chipsPociones(h) + (Object.keys(h.dados ?? {}).length ? `<span class="eq-chip eq-dado" title="${esc(Object.entries(h.dados).map(([k, n]) => `${n}× ${k.replace('-', ' ')}`).join(' · '))}">🎲 ${Object.values(h.dados).reduce((t, n) => t + n, 0)} dados</span>` : ''))}${listaHtml(h) ? `<details class="eq-detalle"><summary>Ver equipo pieza a pieza</summary>${listaHtml(h)}</details>` : ''}${h.maldiciones?.length ? `<span class="jug-sellos" title="${esc(h.maldiciones.map(describirMaldicion).join(' · '))}">${sellos(h)}</span>` : ''}</div></li>`).join('')}</ul>` : '<p class="jug-espera">Aún no se ha unido nadie.</p>'}
     ${estado ? `<button type="button" class="jug-salir" data-salir${conectada ? '' : ' disabled'}>${pidiendoSalir ? '¿Seguro? Se libera tu héroe. Toca otra vez' : '<i class="fa-solid fa-right-from-bracket"></i> Salir de la partida'}</button>` : ''}`);
 }
 

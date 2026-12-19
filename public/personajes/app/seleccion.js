@@ -6,7 +6,7 @@ import { activarContador, ajustarEscala } from './carrusel.js?v=9';
 import { reproducirEfecto, temaDe, ponerAmbiente } from './efectos.js';
 import { partida } from './partida.js';
 import { MALDICION, HASTA } from './maldiciones.js';
-import { ACCESORIOS, tieneAccesorio } from './accesorios.js';
+import { ACCESORIOS, tieneAccesorio, POCIONES, nPociones } from './accesorios.js';
 
 // Portada de una opción con niveles (Forma Salvaje, Sanación): retrato + nombre + descripción. Es la primera cara del volteo.
 const portada = (o, cartas = []) => `<article class="carta-p portada"><i class="esquina a"></i><i class="esquina b"></i><i class="esquina c"></i><i class="esquina d"></i>
@@ -231,8 +231,11 @@ export function iniciarSeleccion(contenedor, datos) {
     const pintarAccesorios = (h) => {
       const lista = (h?.accesorios ?? []).filter((k) => ACCESORIOS[k]);
       contenedor.classList.toggle('con-collar', tieneAccesorio(h, 'collar-sanador'));
-      accEl.hidden = !lista.length;
-      accEl.innerHTML = lista.length ? `<h4>💎 Joyas</h4><ul>${lista.map((k) => `<li><span>${ACCESORIOS[k].icono}</span><div><b>${esc(ACCESORIOS[k].nombre)}</b><small>${esc(ACCESORIOS[k].texto)}</small></div></li>`).join('')}</ul>` : '';
+      const pots = Object.entries(POCIONES).filter(([k]) => nPociones(h, k));
+      const filas = [...lista.map((k) => `<li><span>${ACCESORIOS[k].icono}</span><div><b>${esc(ACCESORIOS[k].nombre)}</b><small>${esc(ACCESORIOS[k].texto)}</small></div></li>`),
+        ...pots.map(([k, p]) => `<li><span>${p.icono}</span><div><b>${esc(p.nombre)}${nPociones(h, k) > 1 ? ` ×${nPociones(h, k)}` : ''}</b><small>${esc(p.texto(nPociones(h, k)))}</small></div></li>`)];
+      accEl.hidden = !filas.length;
+      accEl.innerHTML = filas.length ? `<h4>💎 Joyas y pociones</h4><ul>${filas.join('')}</ul>` : '';
     };
     pintarAccesorios(h0);
     refrescar = (h) => { vida = h.vida; tope = h.max; pintarVida(); pintarMaldiciones(h.maldiciones); pintarAccesorios(h); };
