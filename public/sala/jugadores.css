@@ -60,6 +60,8 @@
   .jug-bestias .jug-area p { margin-top: 6px; }
   .jug-bestias .jug-area p b { display: inline-block; min-width: 1.5em; padding: 0 5px; border-radius: 999px; background: #a33a2e; color: #fff; text-align: center; font: 800 .95rem/1.5 system-ui, sans-serif; }
   .jug-bestias .jug-habilidades { padding: 4px 12px 10px; border-radius: 10px; border: 1px solid var(--oro-oscuro); background: #0006; }
+  .jug-bestias .jug-danos > summary small { display: inline; margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: #0008; border: 1px solid var(--oro-oscuro); font-size: .8rem; }
+  .jug-bestias .jug-danos .jug-golpes, .jug-bestias .jug-danos .jug-area { margin-top: 8px; }
   .jug-bestias .jug-habilidades p + p { padding-top: 8px; border-top: 1px dashed var(--oro-oscuro); }
   .jug-bestias .jug-habilidades > summary { display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; padding: 6px 0 0; border: 0; color: var(--oro-claro); }
   .jug-bestias .jug-habilidades > summary::-webkit-details-marker { display: none; }
