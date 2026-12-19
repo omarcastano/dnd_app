@@ -1755,7 +1755,7 @@
     {
       "id": "ogro-machaclavos",
       "nombre": "Ogro Machaclavos",
-      "nivel": 5,
+      "nivel": 4,
       "tipo": "Humanoide",
       "encuadre": "50% 20%",
       "descripcion": "Ogro enorme con armadura de placas abolladas. Carga con las dos manos un bate de madera erizado de clavos y lo descarga sobre quien se le ponga delante.",
@@ -1792,7 +1792,7 @@
     {
       "id": "oso-rastapardo",
       "nombre": "Oso Rastapardo",
-      "nivel": 5,
+      "nivel": 4,
       "tipo": "Humanoide",
       "encuadre": "50% 20%",
       "descripcion": "Oso humanoide de pelaje pardo, con rastas largas y una falda de guerra de cuero. Lleva un hacha en la mano derecha y lucha con una furia que no se apaga.",
@@ -1866,7 +1866,7 @@
     {
       "id": "elfa-dedoslargos",
       "nombre": "Elfa Dedoslargos",
-      "nivel": 5,
+      "nivel": 4,
       "tipo": "Humanoide",
       "encuadre": "50% 20%",
       "descripcion": "Elfa pícara de ojos verdes y larga capa oscura con capucha. Lleva una daga corta en cada mano y se mueve tan callada que nadie nota su mano en el bolsillo.",
@@ -1903,7 +1903,7 @@
     {
       "id": "hiena-lanzarisas",
       "nombre": "Hiena Lanzarisas",
-      "nivel": 5,
+      "nivel": 4,
       "tipo": "Humanoide",
       "encuadre": "50% 20%",
       "descripcion": "Hiena humanoide de pelo manchado, con una lanza en cada mano y armadura de cuero y placas. No para de reírse mientras ataca, y su risa desconcierta a todos.",
