@@ -3,7 +3,7 @@
 // (taberna-pnj.js), así que lo ven el máster y los jugadores.
 import { esc } from './util.js';
 import { MEDALLON } from './cartas.js';
-import { montarFicha, botinHtml, JUGADORES, CLAVE_JUGADORES, ROMANOS } from './combate.js?v=15';
+import { montarFicha, botinHtml, JUGADORES, CLAVE_JUGADORES, ROMANOS } from './combate.js?v=16';
 import { olvidarPelea } from './robo-pnj.js?v=9';
 import { cartaEnemigo, subtituloEnemigo, RAIZ_ENEMIGOS } from '../../enemigos/carta.js';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';

@@ -18,7 +18,7 @@ import { initCipher } from '../tienda/js/puzzles/cifrado.js?v=6';
 import { initHitori } from '../tienda/js/puzzles/hitori.js?v=3';
 import { initPolvora } from '../tienda/js/puzzles/polvora.js?v=2';
 import { botonEnigma, crearEnigmas } from './enigmas.js?v=1';
-import { ICONOS_BOTIN } from '../personajes/app/combate.js?v=15';
+import { ICONOS_BOTIN } from '../personajes/app/combate.js?v=16';
 
 const SITIO = new URL('../', import.meta.url);
 const GRUPO = new URLSearchParams(location.search).get('g') ?? undefined; // cada grupo tiene su enlace
