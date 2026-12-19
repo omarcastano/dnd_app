@@ -1,7 +1,7 @@
 // Pestaña «Bestiario»: lista de enemigos (nivel y nombre) y, al elegir uno, su vista de combate con la carta y el contador de vida.
 // El motor (vida 4/5/6, botín, robo) es el común de personajes/app/combate.js; la carta, la común de enemigos/carta.js (también la usa Mapas).
 // Los números de vida y daño salen de `niveles` en enemigos.json (una sola fila por nivel); cada enemigo solo aporta nombres y textos.
-import { montarCatalogo } from '../personajes/app/combate.js?v=18';
+import { montarCatalogo } from '../personajes/app/combate.js?v=19';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo, cargarEnemigos } from './carta.js?v=13';
 
 export async function initBestiario() {

@@ -47,7 +47,7 @@
   .jug-bestias .jug-botin { grid-column: 1 / -1; padding: 10px 12px; border-radius: 8px; background: #fffaee; color: #1c1005; }
   .jug-bestias .jug-botin h4 { font-family: var(--fuente-encabezado); font-size: 0.8rem; letter-spacing: .12em; text-transform: uppercase; color: #7a5410; margin-bottom: 4px; }
   .jug-bestias .jug-botin b { display: inline; font-family: var(--fuente-texto); color: #1c1005; }
-  .jug-bestias .jug-area, .jug-bestias .jug-habilidades { grid-column: 1 / -1; font-size: 0.92rem; line-height: 1.35; }
+  .jug-bestias .jug-dano, .jug-bestias .jug-area, .jug-bestias .jug-habilidades { grid-column: 1 / -1; font-size: 0.92rem; line-height: 1.35; }
   .jug-bestias .jug-area b { display: inline; }
   .jug-bestias .jug-habilidades > summary { display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--oro-oscuro); color: var(--oro-claro); }
   .jug-bestias .jug-habilidades > summary::-webkit-details-marker { display: none; }

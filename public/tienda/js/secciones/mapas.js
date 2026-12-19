@@ -4,11 +4,11 @@
 import { MEDALLON } from '../../../personajes/app/cartas.js';
 import { atenderNarracion } from '../../../personajes/app/narracion.js?v=2';
 import { abrirEnigmaDeHistoria, cerrarEnigmaDeHistoria, nombreEnigma, existeEnigma } from '../puzzles/api.js?v=7';
-import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=18';
+import { montarFicha, golpesVista, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app/combate.js?v=19';
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=13';
 import { cartaPnj, subtituloPnj, RAIZ_PNJ as RAIZ_CARTA_PNJ } from '../../../pnj/carta.js?v=8';
-import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=10';
-import { montarTaberna, olvidarVisita, registrarPelea, lugaresTaberna } from '../../../personajes/app/taberna-pnj.js?v=28';
+import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=11';
+import { montarTaberna, olvidarVisita, registrarPelea, lugaresTaberna } from '../../../personajes/app/taberna-pnj.js?v=29';
 import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
@@ -20,7 +20,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=132';
+const V = '?v=133';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -752,7 +752,7 @@ export async function initMapas() {
       robo: r?.reg ? vistaRobo(datosRobo, r.q, r.reg) : null,
       // Durante el combate y justo después de ganarlo (para que sigan viendo el botín): vida, botín al caer y, si ya se
       // develó con «Ver qué lleva», lo que carga cada bestia
-      bestias: r?.reg?.estado === 'pillado' ? [vistaPelea(r.q, vidasBestias.get(prefijoPelea(r)))] : s.combate && !regreso ? s.combate.enemigos.map((nombre, i) => {
+      bestias: r?.reg?.estado === 'pillado' ? [vistaPelea(r.q, vidasBestias.get(prefijoPelea(r)), datosRobo)] : s.combate && !regreso ? s.combate.enemigos.map((nombre, i) => {
         const b = bestiario.enemigos.find((x) => x.nombre === nombre);
         const pj = b ? null : listaPnj.find((x) => x.nombre === nombre);
         const v = vidasBestias.get(`${prefijoMesa()}:${sid}:${i}`);
@@ -760,7 +760,7 @@ export async function initMapas() {
         return { nombre, nivel: (b ?? pj)?.nivel ?? null, imagen: b ? `enemigos/imagenes/${b.id}.webp` : pj ? `pnj/imagenes/${pj.id}.webp` : null, vida: v?.vida ?? null, max: v?.maximo ?? null,
           botin: v?.botin ? objeto(v.botin) : null, lleva: v?.robo ? v.robo.map(objeto) : null,
           // Lo que los jugadores deben saber de la bestia: su daño de área (círculo rojo de la carta) y sus habilidades especiales
-          area: b ? bestiario.niveles.find((x) => x.nivel === b.nivel)?.area ?? null : pj?.area ?? null,
+          ...((b ?? pj) ? golpesVista(bestiario.niveles.find((x) => x.nivel === (b ?? pj).nivel), b ? null : pj) : { dano: null, area: null }),
           habilidades: b?.habilidades?.length ? b.habilidades.map((h) => ({ nombre: h.nombre, descripcion: h.descripcion })) : null };
       }) : [],
       enigma: !antesDelCombate && s.enigma ? enigmaJugadores(s.enigma) : null,

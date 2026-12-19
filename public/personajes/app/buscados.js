@@ -3,8 +3,8 @@
 // (taberna-pnj.js), así que lo ven el máster y los jugadores.
 import { esc } from './util.js';
 import { MEDALLON } from './cartas.js';
-import { montarFicha, botinHtml, JUGADORES, CLAVE_JUGADORES, ROMANOS } from './combate.js?v=18';
-import { olvidarPelea } from './robo-pnj.js?v=10';
+import { montarFicha, botinHtml, golpesVista, JUGADORES, CLAVE_JUGADORES, ROMANOS } from './combate.js?v=19';
+import { olvidarPelea } from './robo-pnj.js?v=11';
 import { cartaEnemigo, subtituloEnemigo, RAIZ_ENEMIGOS } from '../../enemigos/carta.js';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 
@@ -175,7 +175,7 @@ export function vistaBuscados(b, enemigos, l, g) {
     caza: x ? { dialogo: dialogoVista(x, st), nombre: nombreDe(enemigos, x), lugar: x.lugar, mapa: imagenMapa(x.mapa), narracion: x.narracion, cazada: Boolean(st.cazadas[x.id]), recompensa: x.recompensa, alCazar: x.al_cazar ?? null,
       bestias: !['sin-dialogo', 'pelear'].includes(tratoDe(x, st)) ? [] : bs.map((e, i) => ({ nombre: e.nombre, nivel: e.nivel, imagen: imagenBestia(e.id), vida: vs[i]?.vida ?? null, max: vs[i]?.maximo ?? null,
         botin: vs[i]?.botin ? objeto(vs[i].botin) : null, lleva: vs[i]?.robo ? vs[i].robo.map(objeto) : null,
-        area: enemigos.niveles.find((n) => n.nivel === e.nivel)?.area ?? null,
+        ...golpesVista(enemigos.niveles.find((n) => n.nivel === e.nivel)),
         habilidades: e.habilidades?.length ? e.habilidades.map((h) => ({ nombre: h.nombre, descripcion: h.descripcion })) : null })) } : null,
   };
 }

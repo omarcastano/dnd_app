@@ -24,6 +24,15 @@ export const rangoD20 = (n, golpe, ficha) => {
 // Daño de un golpe: un número, o una lista [4, 5, 6 jugadores] como la vida
 export const danoDe = (n, golpe, jugadores) => (Array.isArray(n[golpe]) ? n[golpe][JUGADORES.indexOf(jugadores)] : n[golpe]);
 
+// Lo que ven los jugadores de cualquier enemigo en combate: su daño (según cuántos jugadores hay en la mesa) y su daño de área.
+// `ficha` es la del PNJ: solo lleva área si la trae su propia ficha (Elyndra); las bestias usan la del nivel
+export const golpesVista = (n, ficha) => {
+  let cuantos = 4;
+  try { cuantos = Number(JSON.parse(localStorage.getItem(CLAVE_JUGADORES))) || 4; } catch {}
+  if (!JUGADORES.includes(cuantos)) cuantos = 4;
+  return { dano: { basico: danoDe(n, 'basico', cuantos), fuerte: danoDe(n, 'fuerte', cuantos) }, area: (ficha ? ficha.area : n.area) ?? null };
+};
+
 // Fila de ataque del dorso (el número lo actualiza el panel al cambiar de jugadores: data-golpe)
 export const filaAtaque = (a, n, ficha) => `<div class="fila-p fila-enemigo">
   <div class="hex"><span><small>D20</small>${rangoD20(n, a.golpe, ficha)}</span></div>

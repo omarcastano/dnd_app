@@ -5,8 +5,8 @@
 import { esc } from './util.js';
 import { atenderNarracion } from './narracion.js?v=2';
 import { forjaHtml, HERRERA } from './forja.js';
-import { estaCazada, cargarBuscados, buscadosHtml, atenderBuscados, montarCaza, vistaBuscados } from './buscados.js?v=14';
-import { fichaPnj, atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=10';
+import { estaCazada, cargarBuscados, buscadosHtml, atenderBuscados, montarCaza, vistaBuscados } from './buscados.js?v=15';
+import { fichaPnj, atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=11';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 import { hayMaster, grupoActivo, suscribirSala, publicarEnTaberna, visitaEnVivo, PRINCIPAL } from '../../tienda/js/nucleo/sala-master.js?v=6';
 
@@ -127,7 +127,7 @@ function vistaDe(todo, l) {
     hablando: q?.nombre ?? null,
     opciones: reg && !reg.cerrado ? [] : presentes.filter((x) => !estado(l).robos[x.id]?.cerrado).map((x, n) => ({ letra: 'ABCDEFGH'[n], texto: opcionRobar(x) })),
     robo: reg ? vistaRobo(d, q, reg) : null,
-    pelea: reg?.estado === 'pillado' ? vistaPelea(q, peleas.get(prefijo(q.id, l))) : null,
+    pelea: reg?.estado === 'pillado' ? vistaPelea(q, peleas.get(prefijo(q.id, l)), d) : null,
   };
 }
 async function publicar() {

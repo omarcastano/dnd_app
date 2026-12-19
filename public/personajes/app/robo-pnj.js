@@ -4,7 +4,7 @@
 // Datos: d = { niveles (enemigos.json), reglas y pnj (pnj.json) }.
 import { esc } from './util.js';
 import { MEDALLON } from './cartas.js';
-import { montarFicha, botinRobado, botinHtml, JUGADORES, CLAVE_JUGADORES } from './combate.js?v=18';
+import { montarFicha, botinRobado, botinHtml, golpesVista, JUGADORES, CLAVE_JUGADORES } from './combate.js?v=19';
 import { RAIZ_PNJ, cartaPnj, subtituloPnj } from '../../pnj/carta.js?v=8';
 
 export const TEXTOS_ROBO = {
@@ -98,5 +98,5 @@ export const fichaPnj = (d, q, enTaberna = false) => {
 const objeto = (x) => ({ tipo: x.tipo, texto: x.texto, detalle: x.detalle ?? null, robado: Boolean(x.robado) });
 export const vistaRobo = (d, q, registro) => ({ nombre: q.nombre, estado: registro.estado, cifra: cifraRobo(d, q),
   texto: TEXTOS_ROBO[registro.estado] ?? null, objetos: (registro.objetos ?? []).map(objeto) });
-export const vistaPelea = (q, v) => ({ nombre: q.nombre, nivel: q.nivel, imagen: `pnj/imagenes/${q.id}.webp`, vida: v?.vida ?? null, max: v?.maximo ?? null,
+export const vistaPelea = (q, v, d) => ({ ...golpesVista(nivelDe(d, q), q), nombre: q.nombre, nivel: q.nivel, imagen: `pnj/imagenes/${q.id}.webp`, vida: v?.vida ?? null, max: v?.maximo ?? null,
   botin: v?.botin ? objeto(v.botin) : null, lleva: v?.robo ? v.robo.map(objeto) : null });
