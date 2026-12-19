@@ -66,19 +66,59 @@
    "sonido": "public/enemigos/sonidos/samurai-cuernonegro-voz.wav"
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-llama-apagada.mp3",
+   "id": "el-aliento-helado-2-escena-llama-apagada",
+   "texto": "La última runa se apaga. La llama azul se encoge y muere, y el trozo de hielo cae de la rueda, tan frío que humea. Lo envolvéis en una manta. Sobre la caja, el hielo del mapa se derrite y deja ver un valle, un riachuelo, un cristal azul y un camino que sale por el este. Despegáis el mapa de la Hermandad y os lo guardáis. «El de la máscara de calavera es un hechicero de otro mundo», dice Tormund. «Tiene atada a la dragona con hielo azul y, con esta llama, la traía cada noche a la costa para sacarle el aliento y guardarlo en su báculo. A mí me trajo porque de joven cuidé este faro y sé mover la rueda. Y fijaos en el de la cocina, el de piel violeta y cabeza de pulpo: no era de la Hermandad. Vigilaba al de la máscara, y el de la máscara le tenía miedo. Le oí decir que habría que dar cuenta a «los de abajo»». El viejo tose, toma aire y pone el dedo sobre el mapa. «Sin faro ya no puede llamarla: tendrá que montarse en ella. Le han clavado una cubierta sobre el lomo, como a un barco, y esa nave de hueso la cargan al este de este valle. Sus órdenes llegan por el cristal que veis aquí, en runas con números: si un número se repite en una hilera, una runa miente». Desde las montañas llega un rugido, y tras él una carcajada seca que se corta a la mitad, como si alguien la hubiera tragado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-escena-llama-sangre.mp3",
+   "id": "el-aliento-helado-2-escena-llama-sangre",
+   "texto": "Con la última gota se apaga la última runa. Os escuece la palma, pero la llama muere y el trozo de hielo cae de la rueda. Lo envolvéis en una manta. Sobre la caja, el hielo del mapa se derrite y deja ver un valle, un riachuelo, un cristal azul y un camino que sale por el este. Despegáis el mapa de la Hermandad y os lo guardáis. «El de la máscara de calavera es un hechicero de otro mundo», dice Tormund. «Tiene atada a la dragona con hielo azul y, con esta llama, la traía cada noche a la costa para sacarle el aliento y guardarlo en su báculo. A mí me trajo porque de joven cuidé este faro y sé mover la rueda. Y fijaos en el de la cocina, el de piel violeta y cabeza de pulpo: no era de la Hermandad. Vigilaba al de la máscara, y el de la máscara le tenía miedo. Le oí decir que habría que dar cuenta a «los de abajo»». El viejo tose, toma aire y pone el dedo sobre el mapa. «Sin faro ya no puede llamarla: tendrá que montarse en ella. Le han clavado una cubierta sobre el lomo, como a un barco, y esa nave de hueso la cargan al este de este valle. Sus órdenes llegan por el cristal que veis aquí, en runas con números: si un número se repite en una hilera, una runa miente». Desde las montañas llega un rugido, y tras él una carcajada seca que se corta a la mitad, como si alguien la hubiera tragado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-como-sabeis-que-grom-saldra-a-por-aceite-esperarlo-escondidos-bajo-la-lona-azul-junto-a-lo.mp3",
+   "id": "el-aliento-helado-2-opcion-como-sabeis-que-grom-saldra-a-por-aceite-esperarlo-escondidos-bajo-la-lona-azul-junto-a-lo",
+   "texto": "Como sabéis que Grom saldrá a por aceite, esperarlo escondidos bajo la lona azul, junto a los toneles."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-haceros-pasar-por-el-trovador-para-sacarle-informacion-al-enano.mp3",
+   "id": "el-aliento-helado-2-opcion-haceros-pasar-por-el-trovador-para-sacarle-informacion-al-enano",
+   "texto": "Haceros pasar por el trovador para sacarle información al enano."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-saltar-de-la-barca-a-la-cubierta-y-atacar-antes-de-que-el-enano-os-vea-la-cara.mp3",
+   "id": "el-aliento-helado-2-opcion-saltar-de-la-barca-a-la-cubierta-y-atacar-antes-de-que-el-enano-os-vea-la-cara",
+   "texto": "Saltar de la barca a la cubierta y atacar antes de que el enano os vea la cara."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-opcion-saltar-por-las-tablas-que-flotan-hasta-la-proa-para-atacar-por-la-espalda-al-enano-y-al-gu.mp3",
+   "id": "el-aliento-helado-2-opcion-saltar-por-las-tablas-que-flotan-hasta-la-proa-para-atacar-por-la-espalda-al-enano-y-al-gu",
+   "texto": "Saltar por las tablas que flotan hasta la proa para atacar por la espalda al enano y al guerrero."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-pregunta-el-enano-os-toma-por-el-trovador-que-haceis.mp3",
+   "id": "el-aliento-helado-2-pregunta-el-enano-os-toma-por-el-trovador-que-haceis",
+   "texto": "El enano os toma por el trovador. ¿Qué hacéis?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-2-pregunta-teneis-la-contrasena-y-el-enano-no-sabe-que-estais-aqui-que-haceis.mp3",
+   "id": "el-aliento-helado-2-pregunta-teneis-la-contrasena-y-el-enano-no-sabe-que-estais-aqui-que-haceis",
+   "texto": "Tenéis la contraseña y el enano no sabe que estáis aquí. ¿Qué hacéis?"
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-cristal-resuelto.mp3",
    "id": "el-aliento-helado-3-escena-cristal-resuelto",
-   "texto": "La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. En la proa de esa nave viva hay un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos hacia la colina del cementerio». El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído."
+   "texto": "La última runa falsa se apaga y el cristal se vuelve claro como el agua. Dentro veis una imagen de lo que está por venir: una dragona enorme, toda hueso, con alas grises que crujen y una cubierta de barco sobre el lomo, que baja del cielo más allá de la salida del este. En la proa de esa nave viva hay un brujo de túnica larga y máscara de calavera, que alza un báculo de luz roja. Junto a él se tensa una cadena azul. Una voz hueca ordena: «Cargadlo todo. Mañana, al anochecer, partimos hacia la colina del cementerio». Y luego, más bajo, casi en un ruego, a alguien que no se ve: «Decidles que llegaré a tiempo. Decidles que ya casi está». Nadie contesta. El cristal se abre con un chasquido y dos monedas de oro caen en la mano de quien lo ha leído."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-fin.mp3",
    "id": "el-aliento-helado-3-escena-fin",
-   "texto": "Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos y se lo contáis todo a Tormund y a Marena. Al oír «cementerio de la colina», Marena palidece: «Mi abuela hablaba de una puerta bajo la estatua de ese cementerio, la puerta del abismo. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes. Pero si la fuerzan sin ellas, sube todo lo que hay abajo. Dos piedras están en la colina y las otras tres, tras unas puertas que se abren al final de los caminos». El plan está claro: mañana, antes del anochecer, subir a la colina antes que la nave, reunir las cinco piedras y abrir la puerta vosotros."
+   "texto": "Cruzáis la salida del valle. Un poco más allá, desde lo alto del camino, veis un llano donde la Hermandad amontona barriles para la nave de hueso. Todavía no ha bajado. Volvéis a la taberna con el frío metido en los huesos y se lo contáis todo a Tormund y a Marena. Al oír «cementerio de la colina», Marena palidece: «Mi abuela hablaba de una puerta bajo la estatua de ese cementerio, la puerta del abismo. Decía que Velgrima la guarda desde siempre: su aliento helado es el sello que la mantiene cerrada. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes. Pero si rompen el sello con el aliento robado, sube todo lo que hay abajo. Dos piedras están en la colina y las otras tres, tras unas puertas que se abren al final de los caminos». El plan está claro: mañana, antes del anochecer, subir a la colina antes que la nave, reunir las cinco piedras y abrir la puerta vosotros."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-salida-despues.mp3",
    "id": "el-aliento-helado-3-escena-salida-despues",
-   "texto": "El león pliega las alas para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con la calavera con cuernos grabada: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo con el aliento de la dragona y se llevan al cementerio de la colina, donde el amo abrirá la puerta». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás."
+   "texto": "El león pliega las alas para siempre y el ser de los tentáculos se desploma a su lado. De su armadura cae una tablilla con un ojo de pulpo grabado, no la calavera: «Dejad los barriles vacíos en el llano del este. La nave los sube al anochecer sin abrirlos: se llenan a bordo con el aliento de la dragona y se llevan al cementerio de la colina, donde el amo abrirá la puerta. Que no falle: los de abajo no perdonan». El camino queda libre: podéis marcharos ya o volver sobre vuestros pasos a mirar lo que hayáis dejado atrás."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-3-escena-tocon-tocon.mp3",
@@ -88,12 +128,12 @@
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-abismo-despues.mp3",
    "id": "el-aliento-helado-4-escena-abismo-despues",
-   "texto": "Cae el último Devorador y la escalera se hunde con un trueno. El ángel gira de vuelta y las cinco piedras se enfrían y se deshacen en polvo entre vuestros dedos. La puerta del abismo queda cerrada para siempre. Entonces llega sobre la colina la nave de hueso, con el aliento helado de la dragona en sus barriles. Ya no hay nadie que la guíe: la cadena de hielo azul se parte con un chasquido, la cubierta cae hecha astillas y Velgrima, libre, se aleja hacia los glaciares con un rugido que casi suena a gratitud. Entre la ceniza del líder queda la máscara con cuernos del Hechicero Demoníaco. Las campanas dejan de sonar."
+   "texto": "Cae el último Devorador y la escalera se hunde con un trueno. El ángel gira de vuelta y las cinco piedras se enfrían y se deshacen en polvo entre vuestros dedos. La puerta del abismo queda cerrada, pero el sello sigue roto: en el cielo, entre las nubes, se oye un batir de alas enormes. Llega sobre la colina la nave de hueso, con el aliento helado de la dragona en sus barriles. Ya no hay nadie que la guíe: la cadena de hielo azul se parte con un chasquido y la cubierta cae hecha astillas. Velgrima, libre, desciende despacio sobre la estatua del ángel, os mira un instante y suelta su aliento helado sobre la losa. La escarcha cubre el suelo, las campanas se apagan y el sello vuelve a cerrarse, más fuerte que nunca. Entre la ceniza del líder queda la máscara con cuernos del Hechicero Demoníaco. La dragona alza el vuelo hacia los glaciares con un rugido que casi suena a gratitud."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-abismo.mp3",
    "id": "el-aliento-helado-4-escena-abismo",
-   "texto": "Al encajar la última piedra, las cinco se encienden a la vez y el ángel gira despacio sobre su basamento. Donde estaba se hunde el suelo y aparece una escalera negra. De abajo sube un frío que no es de invierno y suben cuatro figuras, solo cuatro: la puerta, abierta por vosotros, no deja pasar a más. Un Devorador flota a un palmo del suelo, con los tentáculos moviéndose sin viento: es el líder. Con él, uno con capucha y un bastón retorcido, otro con capucha y un tentáculo enorme que le sale de la espalda, y otro con una armadura normal. Del cinto del líder cuelga la máscara de calavera del Hechicero. «Vuestro Hechicero nos trajo el aliento», dice sin mover la boca. «Ya no nos servía. Nos lo comimos, y la cadena de la dragona es ahora nuestra.»"
+   "texto": "Al encajar la última piedra, las cinco se encienden a la vez y el ángel gira despacio sobre su basamento. Donde estaba se hunde el suelo y aparece una escalera negra. De abajo sube un frío que no es de invierno y suben cuatro figuras, solo cuatro: la puerta, abierta por vosotros, no deja pasar a más. Un Devorador flota a un palmo del suelo, con los tentáculos moviéndose sin viento: es el líder. Con él, uno con capucha y un bastón retorcido, otro con capucha y un tentáculo enorme que le sale de la espalda, y otro con una armadura normal. Del cinto del líder cuelga la máscara de calavera del Hechicero. «Vuestro Hechicero nos trajo la cadena de la dragona», dice sin mover la boca. «Anoche vino a suplicarnos más plazo, y la puerta se abrió una sola vez, para él. Ya no nos servía. Nos lo comimos. Vosotros nos habéis abierto sin romper el sello, y cuatro nos bastan para romperlo.»"
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-acertijo-2.mp3",
@@ -158,7 +198,7 @@
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-llegada.mp3",
    "id": "el-aliento-helado-4-escena-llegada",
-   "texto": "La tarde cae sobre la colina y subís al cementerio por el camino de piedra del sur, con el tiempo justo: la nave de hueso llegará al anochecer con el aliento de la dragona. La niebla se arrastra entre las lápidas torcidas y, donde se cruzan los caminos, se alza un ángel de piedra con las alas abiertas. Las campanas de una capilla que no veis suenan solas. Al final de los tres caminos que parten hacia el norte, el este y el oeste, el aire tiembla como sobre una hoguera: allí hay algo que no estaba. Como dijo Marena, la puerta del abismo está bajo la estatua y la tenéis que abrir vosotros, con las cinco piedras, antes de que la fuerce la dragona."
+   "texto": "La tarde cae sobre la colina y subís al cementerio por el camino de piedra del sur, con el tiempo justo: la nave de hueso llegará al anochecer con el aliento de la dragona. La niebla se arrastra entre las lápidas torcidas y, donde se cruzan los caminos, se alza un ángel de piedra con las alas abiertas. Las campanas de una capilla que no veis suenan solas. Al final de los tres caminos que parten hacia el norte, el este y el oeste, el aire tiembla como sobre una hoguera: allí hay algo que no estaba. Como dijo Marena, la puerta del abismo está bajo la estatua y la tenéis que abrir vosotros, con las cinco piedras, antes de que el aliento de la dragona rompa el sello."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-4-escena-plaza.mp3",
@@ -401,6 +441,11 @@
    "texto": "¿Qué le contestáis?"
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-entreacto-2-recuento.mp3",
+   "id": "el-aliento-helado-entreacto-2-recuento",
+   "texto": "Antes de seguir, repasemos lo que sabéis. Este invierno no termina: la costa está helada y cada noche bajaba de las montañas un viento con olor a hierro. Velgrima, la vieja dragona de hueso, ha despertado, y Marena la Viajera vio sobre su cuello una figura con máscara de calavera que la guiaba con un báculo de luz roja. Bartolo os encargó seguir el rastro del frío hasta quien lo manda. La última noticia era de Tormund, el viejo pescador, que dio la alarma y desapareció. Fuisteis a su casa y no estaba: encontrasteis su cuaderno, a los esbirros de la Hermandad del Hueso en su almacén y la pista de que lo tenían en el faro. Cruzasteis la niebla en su barca, subisteis el acantilado, derrotasteis a la Parca, rescatasteis a Tormund y apagasteis la llama azul que traía a la dragona hasta la costa. En la cocina vencisteis también a un ser de piel violeta y cabeza de pulpo que no era de la Hermandad: vigilaba al Hechicero, y Tormund oyó que habría que dar cuenta a «los de abajo». Tormund os contó la verdad: el de la máscara es un hechicero de otro mundo que tiene a Velgrima atada con hielo azul y le roba el aliento para guardarlo en su báculo. Sin faro ya no puede llamarla, así que ha convertido a la dragona en su nave de hueso. Y la están cargando al este del valle que marca el mapa de la Hermandad. Allí vais ahora."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-entreacto-3-denuncia.mp3",
    "id": "el-aliento-helado-entreacto-3-denuncia",
    "texto": "Cuando entráis en la taberna, Bartolo golpea la barra con el rodillo de amasar, rojo de rabia y con el delantal torcido. «¡Por fin! Tengo que contaros lo que me han hecho. Anoche, mientras yo estaba en la cocina, me desvalijaron. Se llevaron la caja con todas las monedas, tres hogazas, medio queso, el cordero de hoy y dos barriles de mi mejor cerveza. ¡Y sin pagar ni un cobre!» Resopla y señala la ventana rota. «Los vi escapar por ahí, riéndose. Eran cinco: un ogro con armadura y un bate lleno de clavos, un oso con rastas y un hacha, un samurái con cuernitos, una elfa con capa y una daga en cada mano, y una hiena con dos lanzas. Se hacen llamar la Banda del Fiado Eterno, porque jamás pagan nada. Se han escondido en el viejo campamento bandido, al borde del camino. Veinticuatro monedas os doy a quien me los traiga a cuentas. Ya he clavado el cartel en el tablón de Se busca.»"
@@ -413,7 +458,17 @@
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-entreacto-3-recuento.mp3",
    "id": "el-aliento-helado-entreacto-3-recuento",
-   "texto": "Antes de seguir, repasemos lo que sabéis. Velgrima, la vieja dragona de hueso, está atada con hielo azul por un hechicero de máscara de calavera, que le roba el aliento y la ha convertido en su nave. Tormund, ya a salvo, os contó cómo funciona. Entrasteis al valle del cristal por el oeste y lo cruzasteis hasta la salida del este. En el camino os cerraron el paso la Hermandad del Hueso y sus bestias: los centinelas del acantilado, el Paquidermo del riachuelo, la Dama de Cristal con su Golem y, ya cerca de la salida, el León Alado y el Devorador de Mentes. Por el cristal azul oísteis la voz hueca del hechicero dando órdenes. Desde lo alto del camino visteis el llano donde la Hermandad amontona los barriles para la nave, que todavía no ha bajado. Al volver a la taberna, Marena os contó lo que le decía su abuela: bajo la estatua del cementerio de la colina hay una puerta, la puerta del abismo. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes. Si la fuerzan sin ellas, sube todo lo que hay abajo. Dos piedras están en la colina y las otras tres, tras unas puertas al final de los caminos. Mañana, antes del anochecer, tenéis que llegar antes que la nave."
+   "texto": "Antes de seguir, repasemos lo que sabéis. Velgrima, la vieja dragona de hueso, está atada con hielo azul por un hechicero de máscara de calavera, que le roba el aliento y la ha convertido en su nave. Tormund, ya a salvo, os contó cómo funciona. Entrasteis al valle del cristal por el oeste y lo cruzasteis hasta la salida del este. En el camino os cerraron el paso la Hermandad del Hueso y sus bestias: los centinelas del acantilado, el Paquidermo del riachuelo, la Dama de Cristal con su Golem y, ya cerca de la salida, el León Alado y el Devorador de Mentes. Por el cristal azul oísteis la voz hueca del hechicero dando órdenes y, más bajo, rogando a alguien que no se ve que ya casi estaba. El ser de los tentáculos de la salida llevaba una tablilla con un ojo de pulpo que decía que «los de abajo no perdonan». Desde lo alto del camino visteis el llano donde la Hermandad amontona los barriles para la nave, que todavía no ha bajado. Al volver a la taberna, Marena os contó lo que le decía su abuela: bajo la estatua del cementerio de la colina hay una puerta, la puerta del abismo, que Velgrima guarda desde siempre: su aliento helado es el sello que la mantiene cerrada. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes. Si rompen el sello con el aliento robado, sube todo lo que hay abajo. Dos piedras están en la colina y las otras tres, tras unas puertas al final de los caminos. Mañana, antes del anochecer, tenéis que llegar antes que la nave."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-epilogo.mp3",
+   "id": "el-aliento-helado-epilogo",
+   "texto": "Bajáis de la colina del cementerio, donde la puerta del abismo ha quedado sellada, y volvéis a la taberna, guiados por el humo de las chimeneas. La niebla helada se ha ido y los barcos vuelven a salir del puerto. Tormund os espera con jarras calientes y Bartolo os entrega la bolsa prometida. Colgáis la máscara de calavera del Hechicero sobre la chimenea, donde ya no asusta a nadie. Esa noche cae una nevada suave, la última del invierno, y desde las cumbres llega un rugido lejano que suena casi a gratitud. Velgrima vuelve a dormir bajo sus glaciares, otra vez guardiana de la puerta."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-introduccion.mp3",
+   "id": "el-aliento-helado-introduccion",
+   "texto": "Este invierno no termina. En el puerto nadie se atreve a zarpar y cada noche baja de las montañas un viento que huele a hierro. En la taberna los viejos susurran que Velgrima, la vieja dragona de hueso de los glaciares, ha despertado. Pero Marena la Viajera, que acaba de bajar de las montañas, jura otra cosa: sobre el cuello de la dragona vio de pie una figura de túnica larga y máscara de calavera con cuernos, que la guiaba con un báculo de luz roja como un pastor guía a su rebaño. Y añade en voz baja que su abuela decía que Velgrima no vive en los glaciares por gusto: guarda desde siempre una puerta que nadie debe abrir. Bartolo, el tabernero, deja sobre la mesa la bolsa de monedas que ha juntado el pueblo y un encargo sencillo: seguid el rastro del frío hasta quien lo manda. La última noticia llegó del viejo Tormund, el pescador de la costa norte, que dio la alarma hace tres días y no ha vuelto. El camino empieza en su casa."
   }
  ]
 }

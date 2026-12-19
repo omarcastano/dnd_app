@@ -2,71 +2,15 @@
  "mapas": [
   {
    "id": "el-aliento-helado-4-escena-llegada",
-   "descripcion": "La tarde cae sobre la colina y subís al cementerio por el camino de piedra del sur, con el tiempo justo: la nave de hueso llegará al anochecer con el aliento de la dragona. La niebla se arrastra entre las lápidas torcidas y, donde se cruzan los caminos, se alza un ángel de piedra con las alas abiertas. Las campanas de una capilla que no veis suenan solas. Al final de los tres caminos que parten hacia el norte, el este y el oeste, el aire tiembla como sobre una hoguera: allí hay algo que no estaba. Como dijo Marena, la puerta del abismo está bajo la estatua y la tenéis que abrir vosotros, con las cinco piedras, antes de que la fuerce la dragona."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-plaza",
-   "descripcion": "Volvéis a la plaza donde se cruzan los caminos. La niebla se ha espesado y el sol rojo toca ya las lápidas. El ángel de piedra sigue con las alas abiertas y las campanas siguen sonando solas. El tiempo corre y quedan sitios por ver."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-portal-arco",
-   "descripcion": "Al final del camino del norte, donde acaban las losas, se alza sobre un montón de ruinas un portal que no debería estar ahí: una puerta de madera oscura con la parte de arriba redonda, claveteada de hierro y con una mirilla en lo alto. No hay pared a los lados y se ve la hierba. Pero por la rendija de abajo se cuela una luz de velas y huele a cera fría. Al otro lado hay otro lugar."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-arco-despues",
-   "descripcion": "Cae el último guardián y las velas se apagan una a una. Sobre el altar, entre dos candelabros, la piedra con el rayo palpita caliente; al cogerla, os cosquillea la mano hasta el codo. Detrás de vosotros, la puerta de arriba redonda se abre sola y deja ver otra vez el camino del norte, entre la niebla."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-portal-hidras",
-   "descripcion": "Al final del camino del este, una pared de roca corta el paso. Se abre en una entrada tallada, con una cabeza de hidra de piedra a cada lado, con colmillos del largo de un brazo. De dentro sube un aire húmedo y se oye un goteo lejano. En la frente de una de las cabezas hay un círculo grabado que parece girar cuando lo miráis: un remolino."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-hidras-despues",
-   "descripcion": "El último cae al agua y las pasarelas crujen. El remolino del lago se serena y la piedra, que flotaba en el centro, se acerca sola hasta el borde, como atraída por vuestras manos. La cogéis: tiene un remolino tallado y gotea agua helada. Arriba, entre las dos cabezas de hidra, el túnel os deja volver al camino del este."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-portal-calavera",
-   "descripcion": "Al final del camino del oeste, una entrada de roca negra lleva en lo alto una calavera enorme tallada. Las cuencas son dos agujeros oscuros y la mandíbula abierta es la puerta. Huele a polvo y a hierro viejo. Sobre la frente de la calavera hay grabada una espada, hundida hasta la empuñadura."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-calavera-despues",
-   "descripcion": "Cae el último y la espada de piedra se suelta de las costillas con un chasquido seco. Pesa como una espada de verdad, pero no tiene filo: es una piedra tallada con esa forma. Un viento seco cruza el campo y, a lo lejos, la boca de la calavera se abre para dejaros volver al camino del oeste."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-acertijo",
-   "descripcion": "Ponéis las cinco piedras ante los huecos del ángel. El musgo del basamento se enciende con una luz fría y las letras se leen solas, con una voz hueca que sale de la piedra: «El último guardián de esta puerta vivió una sola noche, y la vivió en este orden. Primero miró, porque quien no vigila no vive. Después subió a lo más firme de la tumba, lo que tiene cuatro caras que acaban en punta. Con el filo en la mano defendió su puesto. Entonces el cielo se enfureció y le cayó encima. Y lo que quedó de él se lo tragó la tierra, dando vueltas. Cinco cosas, cinco huecos: ponedlas como él las vivió.»"
+   "descripcion": "La tarde cae sobre la colina y subís al cementerio por el camino de piedra del sur, con el tiempo justo: la nave de hueso llegará al anochecer con el aliento de la dragona. La niebla se arrastra entre las lápidas torcidas y, donde se cruzan los caminos, se alza un ángel de piedra con las alas abiertas. Las campanas de una capilla que no veis suenan solas. Al final de los tres caminos que parten hacia el norte, el este y el oeste, el aire tiembla como sobre una hoguera: allí hay algo que no estaba. Como dijo Marena, la puerta del abismo está bajo la estatua y la tenéis que abrir vosotros, con las cinco piedras, antes de que el aliento de la dragona rompa el sello."
   },
   {
    "id": "el-aliento-helado-4-escena-abismo",
-   "descripcion": "Al encajar la última piedra, las cinco se encienden a la vez y el ángel gira despacio sobre su basamento. Donde estaba se hunde el suelo y aparece una escalera negra. De abajo sube un frío que no es de invierno y suben cuatro figuras, solo cuatro: la puerta, abierta por vosotros, no deja pasar a más. Un Devorador flota a un palmo del suelo, con los tentáculos moviéndose sin viento: es el líder. Con él, uno con capucha y un bastón retorcido, otro con capucha y un tentáculo enorme que le sale de la espalda, y otro con una armadura normal. Del cinto del líder cuelga la máscara de calavera del Hechicero. «Vuestro Hechicero nos trajo el aliento», dice sin mover la boca. «Ya no nos servía. Nos lo comimos, y la cadena de la dragona es ahora nuestra.»"
+   "descripcion": "Al encajar la última piedra, las cinco se encienden a la vez y el ángel gira despacio sobre su basamento. Donde estaba se hunde el suelo y aparece una escalera negra. De abajo sube un frío que no es de invierno y suben cuatro figuras, solo cuatro: la puerta, abierta por vosotros, no deja pasar a más. Un Devorador flota a un palmo del suelo, con los tentáculos moviéndose sin viento: es el líder. Con él, uno con capucha y un bastón retorcido, otro con capucha y un tentáculo enorme que le sale de la espalda, y otro con una armadura normal. Del cinto del líder cuelga la máscara de calavera del Hechicero. «Vuestro Hechicero nos trajo la cadena de la dragona», dice sin mover la boca. «Anoche vino a suplicarnos más plazo, y la puerta se abrió una sola vez, para él. Ya no nos servía. Nos lo comimos. Vosotros nos habéis abierto sin romper el sello, y cuatro nos bastan para romperlo.»"
   },
   {
    "id": "el-aliento-helado-4-escena-abismo-despues",
-   "descripcion": "Cae el último Devorador y la escalera se hunde con un trueno. El ángel gira de vuelta y las cinco piedras se enfrían y se deshacen en polvo entre vuestros dedos. La puerta del abismo queda cerrada para siempre. Entonces llega sobre la colina la nave de hueso, con el aliento helado de la dragona en sus barriles. Ya no hay nadie que la guíe: la cadena de hielo azul se parte con un chasquido, la cubierta cae hecha astillas y Velgrima, libre, se aleja hacia los glaciares con un rugido que casi suena a gratitud. Entre la ceniza del líder queda la máscara con cuernos del Hechicero Demoníaco. Las campanas dejan de sonar."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-fin",
-   "descripcion": "Recogéis la máscara y bajáis la colina. Detrás de vosotros, la niebla se abre y deja pasar la primera luna sin frío del año."
-  },
-  {
-   "id": "el-aliento-helado-4-escena-centro",
-   "descripcion": "Rodeáis la estatua. El ángel lleva la capucha echada sobre el rostro y las alas abiertas, y a sus pies el basamento es un anillo de piedra fría con cinco huecos redondos. Sobre cada hueco hay un símbolo tallado: una pirámide, un ojo, un rayo, una espada y un remolino. Entre la hierba del anillo, medio enterradas, encontráis dos piedras negras del tamaño de un puño: una con una pirámide y otra con un ojo. Bajo el musgo hay unas letras: «Cinco piedras cierran la puerta. Cinco piedras la abren, y solo dejan pasar a sus guardianes. Quien la fuerce sin ellas dejará salir a todos». Faltan tres."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-ir-al-centro-a-la-estatua-del-angel",
-   "descripcion": "Ir al centro, a la estatua del ángel."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-ir-al-portal-de-madera-de-arriba-redonda-al-final-del-camino-del-norte",
-   "descripcion": "Ir al portal de madera de arriba redonda, al final del camino del norte."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-ir-a-la-entrada-de-roca-con-una-cabeza-de-hidra-a-cada-lado-al-final-del-camino-del-este",
-   "descripcion": "Ir a la entrada de roca con una cabeza de hidra a cada lado, al final del camino del este."
-  },
-  {
-   "id": "el-aliento-helado-4-opcion-ir-a-la-puerta-de-la-calavera-al-final-del-camino-del-oeste",
-   "descripcion": "Ir a la puerta de la calavera, al final del camino del oeste."
+   "descripcion": "Cae el último Devorador y la escalera se hunde con un trueno. El ángel gira de vuelta y las cinco piedras se enfrían y se deshacen en polvo entre vuestros dedos. La puerta del abismo queda cerrada, pero el sello sigue roto: en el cielo, entre las nubes, se oye un batir de alas enormes. Llega sobre la colina la nave de hueso, con el aliento helado de la dragona en sus barriles. Ya no hay nadie que la guíe: la cadena de hielo azul se parte con un chasquido y la cubierta cae hecha astillas. Velgrima, libre, desciende despacio sobre la estatua del ángel, os mira un instante y suelta su aliento helado sobre la losa. La escarcha cubre el suelo, las campanas se apagan y el sello vuelve a cerrarse, más fuerte que nunca. Entre la ceniza del líder queda la máscara con cuernos del Hechicero Demoníaco. La dragona alza el vuelo hacia los glaciares con un rugido que casi suena a gratitud."
   }
  ]
 }

@@ -24,10 +24,10 @@ Una marca existe si se visitó la escena con ese id o si una escena visitada la 
 
 ## Personajes
 
-- **Devorador Soberano** (jefe final (nivel 7)): El líder del grupo: un ilítido de túnica de gala que flota a un palmo del suelo. Cuelga del cinto la máscara del Hechicero. *Cómo interpretarlo:* Habla despacio y con desprecio, sin moverse. *Qué sabe:* Que el Hechicero Demoníaco solo era su criado: lo devoraron cuando ya no les servía. Que la puerta abierta con las cinco piedras solo deja subir a sus cuatro guardianes.
-- **Devorador Hechicero** (nivel 6): Ilítido con capucha y un bastón retorcido. *Cómo interpretarlo:* Susurra conjuros y no deja de mirar a los héroes. *Qué sabe:* Nada que cuente.
-- **Devorador Tentacular** (nivel 6): Ilítido con capucha y un tentáculo enorme que le sale de la espalda. *Cómo interpretarlo:* Silencioso; el tentáculo se mueve solo. *Qué sabe:* Nada que cuente.
-- **Devorador Acorazado** (nivel 6): Ilítido con una armadura normal y una espada. *Cómo interpretarlo:* Directo y frío, como un soldado. *Qué sabe:* Nada que cuente.
+- **Devorador Soberano** (jefe final (nivel 7)): El líder del grupo: un ilítido de túnica de gala que flota a un palmo del suelo. Cuelga del cinto la máscara del Hechicero. *Cómo interpretarlo:* Habla despacio y con desprecio, sin moverse. *Qué sabe:* Que el Hechicero Demoníaco solo era su criado: lo devoraron cuando ya no les servía. Que el aliento de Velgrima es el sello de su prisión y que la puerta abierta con las cinco piedras solo deja subir a sus cuatro guardianes, pero ya pueden romper el sello.
+- **Devorador Hechicero** (nivel 7): Ilítido con capucha y un bastón retorcido. *Cómo interpretarlo:* Susurra conjuros y no deja de mirar a los héroes. *Qué sabe:* Nada que cuente.
+- **Devorador Tentacular** (nivel 7): Ilítido con capucha y un tentáculo enorme que le sale de la espalda. *Cómo interpretarlo:* Silencioso; el tentáculo se mueve solo. *Qué sabe:* Nada que cuente.
+- **Devorador Acorazado** (nivel 7): Ilítido con una armadura normal y una espada. *Cómo interpretarlo:* Directo y frío, como un soldado. *Qué sabe:* Nada que cuente.
 
 ## Diagrama
 
@@ -109,9 +109,9 @@ flowchart TD
 Llegan desde: — (inicio)
 
 **Narración** (leer en voz alta):
-> La tarde cae sobre la colina y subís al cementerio por el camino de piedra del sur, con el tiempo justo: la nave de hueso llegará al anochecer con el aliento de la dragona. La niebla se arrastra entre las lápidas torcidas y, donde se cruzan los caminos, se alza un ángel de piedra con las alas abiertas. Las campanas de una capilla que no veis suenan solas. Al final de los tres caminos que parten hacia el norte, el este y el oeste, el aire tiembla como sobre una hoguera: allí hay algo que no estaba. Como dijo Marena, la puerta del abismo está bajo la estatua y la tenéis que abrir vosotros, con las cinco piedras, antes de que la fuerce la dragona.
+> La tarde cae sobre la colina y subís al cementerio por el camino de piedra del sur, con el tiempo justo: la nave de hueso llegará al anochecer con el aliento de la dragona. La niebla se arrastra entre las lápidas torcidas y, donde se cruzan los caminos, se alza un ángel de piedra con las alas abiertas. Las campanas de una capilla que no veis suenan solas. Al final de los tres caminos que parten hacia el norte, el este y el oeste, el aire tiembla como sobre una hoguera: allí hay algo que no estaba. Como dijo Marena, la puerta del abismo está bajo la estatua y la tenéis que abrir vosotros, con las cinco piedras, antes de que el aliento de la dragona rompa el sello.
 
-**Para el máster:** Capítulo final. Lo que saben por Marena (taberna): la puerta del abismo, bajo la estatua, se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes; si la fuerzan sin ellas (con el aliento de la dragona, al anochecer), sube todo lo que hay abajo. Dos piedras están en el centro; las otras tres, tras los portales del norte, el este y el oeste; cada portal acaba en un combate (una bestia de nivel 6 y dos de nivel 5). Con las cinco, acertijo físico y batalla final contra cuatro Devoradores. Todo en el orden que quieran.
+**Para el máster:** Capítulo final. Lo que saben por Marena (taberna): la puerta del abismo, bajo la estatua, la guarda Velgrima: su aliento helado es el sello que la mantiene cerrada. Se abre con cinco piedras talladas y solo deja subir a sus cuatro guardianes; si rompen el sello (con el aliento robado de la dragona, al anochecer), sube todo lo que hay abajo. Dos piedras están en el centro; las otras tres, tras los portales del norte, el este y el oeste; cada portal acaba en un combate (una bestia de nivel 6 y dos de nivel 5). Con las cinco, acertijo físico y batalla final contra cuatro Devoradores. Todo en el orden que quieran.
 
 **Pregunta:** ¿Por dónde empezáis?
 
@@ -310,14 +310,14 @@ Llegan desde: `acertijo-2`
 Llegan desde: `acertijo-2`, `acertijo-sangre` (sigue), `acertijo`
 
 **Narración** (leer en voz alta):
-> Al encajar la última piedra, las cinco se encienden a la vez y el ángel gira despacio sobre su basamento. Donde estaba se hunde el suelo y aparece una escalera negra. De abajo sube un frío que no es de invierno y suben cuatro figuras, solo cuatro: la puerta, abierta por vosotros, no deja pasar a más. Un Devorador flota a un palmo del suelo, con los tentáculos moviéndose sin viento: es el líder. Con él, uno con capucha y un bastón retorcido, otro con capucha y un tentáculo enorme que le sale de la espalda, y otro con una armadura normal. Del cinto del líder cuelga la máscara de calavera del Hechicero. «Vuestro Hechicero nos trajo el aliento», dice sin mover la boca. «Ya no nos servía. Nos lo comimos, y la cadena de la dragona es ahora nuestra.»
+> Al encajar la última piedra, las cinco se encienden a la vez y el ángel gira despacio sobre su basamento. Donde estaba se hunde el suelo y aparece una escalera negra. De abajo sube un frío que no es de invierno y suben cuatro figuras, solo cuatro: la puerta, abierta por vosotros, no deja pasar a más. Un Devorador flota a un palmo del suelo, con los tentáculos moviéndose sin viento: es el líder. Con él, uno con capucha y un bastón retorcido, otro con capucha y un tentáculo enorme que le sale de la espalda, y otro con una armadura normal. Del cinto del líder cuelga la máscara de calavera del Hechicero. «Vuestro Hechicero nos trajo la cadena de la dragona», dice sin mover la boca. «Anoche vino a suplicarnos más plazo, y la puerta se abrió una sola vez, para él. Ya no nos servía. Nos lo comimos. Vosotros nos habéis abierto sin romper el sello, y cuatro nos bastan para romperlo.»
 
-**Para el máster:** BATALLA FINAL de la campaña: cuatro Devoradores. El líder (nivel 7) flota. Los otros tres son de nivel 6. Ya es de noche; la nave de hueso llega justo después.
+**Para el máster:** BATALLA FINAL de la campaña: cuatro Devoradores. Los cuatro son de nivel 7; el líder flota. Ya es de noche; la nave de hueso llega justo después. Al vencer, léeles el cierre: Velgrima sella ella sola la puerta con su aliento (sin tiradas).
 
 **Combate:** Devorador Soberano + Devorador Hechicero + Devorador Tentacular + Devorador Acorazado. Batalla final. Que el Soberano flote sobre los demás. *Despliegue:* Los Devoradores salen de la escalera abierta bajo la estatua, en el centro de la plaza. Los héroes empiezan en el camino del sur.
 
 **Tras el combate:**
-> Cae el último Devorador y la escalera se hunde con un trueno. El ángel gira de vuelta y las cinco piedras se enfrían y se deshacen en polvo entre vuestros dedos. La puerta del abismo queda cerrada para siempre. Entonces llega sobre la colina la nave de hueso, con el aliento helado de la dragona en sus barriles. Ya no hay nadie que la guíe: la cadena de hielo azul se parte con un chasquido, la cubierta cae hecha astillas y Velgrima, libre, se aleja hacia los glaciares con un rugido que casi suena a gratitud. Entre la ceniza del líder queda la máscara con cuernos del Hechicero Demoníaco. Las campanas dejan de sonar.
+> Cae el último Devorador y la escalera se hunde con un trueno. El ángel gira de vuelta y las cinco piedras se enfrían y se deshacen en polvo entre vuestros dedos. La puerta del abismo queda cerrada, pero el sello sigue roto: en el cielo, entre las nubes, se oye un batir de alas enormes. Llega sobre la colina la nave de hueso, con el aliento helado de la dragona en sus barriles. Ya no hay nadie que la guíe: la cadena de hielo azul se parte con un chasquido y la cubierta cae hecha astillas. Velgrima, libre, desciende despacio sobre la estatua del ángel, os mira un instante y suelta su aliento helado sobre la losa. La escarcha cubre el suelo, las campanas se apagan y el sello vuelve a cerrarse, más fuerte que nunca. Entre la ceniza del líder queda la máscara con cuernos del Hechicero Demoníaco. La dragona alza el vuelo hacia los glaciares con un rugido que casi suena a gratitud.
 
 **Sigue sin elegir →** `fin`
 
