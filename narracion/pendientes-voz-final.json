@@ -426,6 +426,11 @@
    "texto": "Aceptar las condiciones: entregar el libro y prometerlo todos."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-acercaros-al-claro-con-el-libro-del-tronco-cortado-que-llevais.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-acercaros-al-claro-con-el-libro-del-tronco-cortado-que-llevais",
+   "texto": "Acercaros al claro con el libro del tronco cortado que lleváis."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-acercarse-con-el-libro-del-tronco-cortado-en-la-mochila-porque-el-master-decide-que-lo-llevais.mp3",
    "id": "el-aliento-helado-elyndra-opcion-acercarse-con-el-libro-del-tronco-cortado-en-la-mochila-porque-el-master-decide-que-lo-llevais",
    "texto": "Acercarse con el libro del tronco cortado en la mochila, porque el máster decide que lo lleváis."
@@ -479,6 +484,11 @@
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-rechazar-las-condiciones-no-prometer-nada-ni-entregar-el-libro-por-vuestra-voluntad.mp3",
    "id": "el-aliento-helado-elyndra-opcion-rechazar-las-condiciones-no-prometer-nada-ni-entregar-el-libro-por-vuestra-voluntad",
    "texto": "Rechazar las condiciones: no prometer nada ni entregar el libro por vuestra voluntad."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-opcion-si-no-cogisteis-el-libro-acercaros-despacio-con-las-manos-a-la-vista-a-hablar-con-elyndra.mp3",
+   "id": "el-aliento-helado-elyndra-opcion-si-no-cogisteis-el-libro-acercaros-despacio-con-las-manos-a-la-vista-a-hablar-con-elyndra",
+   "texto": "Si no cogisteis el libro, acercaros despacio, con las manos a la vista, a hablar con Elyndra."
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-pregunta-como-contestan.mp3",
