@@ -28,7 +28,7 @@ export const danoDe = (n, golpe, jugadores) => (Array.isArray(n[golpe]) ? n[golp
 export const filaAtaque = (a, n, ficha) => `<div class="fila-p fila-enemigo">
   <div class="hex"><span><small>D20</small>${rangoD20(n, a.golpe, ficha)}</span></div>
   <div class="quien"><div><b>${esc(a.nombre)}</b><em>${esc(a.subtitulo)}</em></div></div>
-  <div class="valor-caja"><div class="valor-p" title="Daño" data-golpe="${a.golpe}">${danoDe(n, a.golpe, 4)}</div>${!ficha && n.area?.[a.golpe] ? `<span class="area-p" title="Daño de área a los demás jugadores (ignora la armadura)">${n.area[a.golpe]}</span>` : ''}</div></div>`;
+  <div class="valor-caja"><div class="valor-p" title="Daño" data-golpe="${a.golpe}">${danoDe(n, a.golpe, 4)}</div>${(ficha ? ficha.area : n.area)?.[a.golpe] ? `<span class="area-p" title="Daño de área a los demás jugadores (ignora la armadura)">${(ficha ? ficha.area : n.area)[a.golpe]}</span>` : ''}</div></div>`;
 
 // Ventana con el texto completo del dorso (cuelga de <body>; sus estilos están en catalogo.css, bajo .visor)
 function abrirVisorTexto(cuerpo) {

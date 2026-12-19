@@ -1286,6 +1286,7 @@
       "nombre": "Elyndra la Hechicera Eterna",
       "nivel": 10,
       "nunca_falla": true,
+      "area": {"basico": 10, "fuerte": 20},
       "oficio": "Hechicera",
       "descripcion": "Elfa rubia de ojos azules, capa plateada y báculo de cristal entre runas flotantes. Ha vivido mil años.",
       "narracion": "narraciones/elyndra-la-hechicera-eterna.mp3",
