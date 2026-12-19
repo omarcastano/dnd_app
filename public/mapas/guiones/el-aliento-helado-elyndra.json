@@ -65,6 +65,16 @@
             "libro-mago"
           ],
           "audio": "narraciones/el-aliento-helado-elyndra-opcion-acercarse-despacio-con-las-manos-a-la-vista-a-hablar-con-elyndra.mp3"
+        },
+        {
+          "opcion": "Nos acercamos con el libro del tronco cortado en la mochila: el máster decide que lo lleváis",
+          "lectura": "Acercarse con el libro del tronco cortado en la mochila, porque el máster decide que lo lleváis.",
+          "va_a": "reconoce",
+          "nota": "Solo si el grupo lo recogió pero la marca no se guardó: es la versión con el libro.",
+          "salvo": [
+            "libro-mago"
+          ],
+          "audio": "narraciones/el-aliento-helado-elyndra-opcion-acercarse-con-el-libro-del-tronco-cortado-en-la-mochila-porque-el-master-decide-que-lo-llevais.mp3"
         }
       ],
       "audio_pregunta": "narraciones/el-aliento-helado-elyndra-pregunta-como-os-acercais.mp3"
@@ -168,7 +178,7 @@
       "lugar": "Árbol grande, al borde del claro",
       "x": 84,
       "y": 24,
-      "narracion": "Elyndra cierra el libro con un gesto y calla un buen rato. «Lo que pide el libro ya os lo ha cobrado: veo la maldición en cada uno de vosotros. Puedo quitarla, a todos». Levanta un dedo. «Pero no es gratis. Primero: me devolveréis mi libro. Es mío y lo recuperaré de todos modos, pero si lo entregáis vosotros será un gesto, no un robo». Levanta otro. «Segundo: no robaréis ni mataréis a quien no sea hostil. Los que viven en paz, los que trabajan, los que solo piden que los dejen tranquilos, no se tocan». Levanta un tercero. «Tercero: no dejaréis que la codicia se apodere de vosotros otra vez, ni por un libro ni por una bolsa de monedas». Su voz baja. «Prometedlo. Y si lo prometéis y lo rompéis, os caerá una maldición peor que esta, y esa no la quitaré yo».",
+      "narracion": "Elyndra cierra el libro con un gesto y calla un buen rato. «Lo que pide el libro ya os lo ha cobrado: veo la maldición en algunos de vosotros. Puedo quitarla, a todos». Levanta un dedo. «Pero no es gratis. Primero: me devolveréis mi libro. Es mío y lo recuperaré de todos modos, pero si lo entregáis vosotros será un gesto, no un robo». Levanta otro. «Segundo: juraréis no volver a robar nunca, ni a matar a gente buena: a los que viven en paz, a los que trabajan, a los que solo piden que los dejen tranquilos». Levanta un tercero. «Tercero: dejaréis la codicia. Ha sido buena parte de vuestra historia y por ella habéis caído y habéis pasado tantos males. No dejaréis que se apodere de vosotros otra vez, ni por un libro ni por una bolsa de monedas». Su voz baja. «Prometedlo. Y si lo prometéis y lo rompéis, os caerá una maldición peor que esta, y esa no la quitaré yo».",
       "master": "LAS TRES CONDICIONES: entregar el libro (pierden el +4 de daño; Elyndra se lo queda igualmente aunque rechacen), no robar ni matar a personajes que no sean hostiles (los PNJ neutrales, por ejemplo) y no dejar que la codicia los domine otra vez. Quien rompa el pacto recibe una maldición peor, que pones tú.",
       "pnj": [
         "elyndra-la-hechicera-eterna"
