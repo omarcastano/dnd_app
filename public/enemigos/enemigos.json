@@ -1561,7 +1561,7 @@
     {
       "id": "devorador-hechicero",
       "nombre": "Devorador Hechicero",
-      "nivel": 6,
+      "nivel": 7,
       "tipo": "Humanoide",
       "encuadre": "50% 30%",
       "descripcion": "Ilítido de piel violeta con capucha gris y un bastón retorcido coronado por un cristal verde. Lanza conjuros con una mano y sujeta el bastón con la otra.",
@@ -1601,7 +1601,7 @@
     {
       "id": "devorador-tentacular",
       "nombre": "Devorador Tentacular",
-      "nivel": 6,
+      "nivel": 7,
       "tipo": "Humanoide",
       "encuadre": "50% 30%",
       "descripcion": "Ilítido de piel violeta con capucha parda y ropa raída, del que sale por la espalda un tentáculo enorme cubierto de ventosas. Con él agarra a su presa.",
@@ -1641,7 +1641,7 @@
     {
       "id": "devorador-acorazado",
       "nombre": "Devorador Acorazado",
-      "nivel": 6,
+      "nivel": 7,
       "tipo": "Humanoide",
       "encuadre": "50% 30%",
       "descripcion": "Ilítido de piel violeta con armadura de acero y capa roja, sin capucha. Blande una espada larga y se cubre con un escudo redondo.",

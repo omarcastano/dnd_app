@@ -12,21 +12,21 @@
     },
     {
       "nombre": "Devorador Hechicero",
-      "rol": "nivel 6",
+      "rol": "nivel 7",
       "quien": "Ilítido con capucha y un bastón retorcido.",
       "como_interpretarlo": "Susurra conjuros y no deja de mirar a los héroes.",
       "que_sabe": "Nada que cuente."
     },
     {
       "nombre": "Devorador Tentacular",
-      "rol": "nivel 6",
+      "rol": "nivel 7",
       "quien": "Ilítido con capucha y un tentáculo enorme que le sale de la espalda.",
       "como_interpretarlo": "Silencioso; el tentáculo se mueve solo.",
       "que_sabe": "Nada que cuente."
     },
     {
       "nombre": "Devorador Acorazado",
-      "rol": "nivel 6",
+      "rol": "nivel 7",
       "quien": "Ilítido con una armadura normal y una espada.",
       "como_interpretarlo": "Directo y frío, como un soldado.",
       "que_sabe": "Nada que cuente."
@@ -366,7 +366,7 @@
       "x": 50,
       "y": 50,
       "narracion": "Al encajar la última piedra, las cinco se encienden a la vez y el ángel gira despacio sobre su basamento. Donde estaba se hunde el suelo y aparece una escalera negra. De abajo sube un frío que no es de invierno y suben cuatro figuras, solo cuatro: la puerta, abierta por vosotros, no deja pasar a más. Un Devorador flota a un palmo del suelo, con los tentáculos moviéndose sin viento: es el líder. Con él, uno con capucha y un bastón retorcido, otro con capucha y un tentáculo enorme que le sale de la espalda, y otro con una armadura normal. Del cinto del líder cuelga la máscara de calavera del Hechicero. «Vuestro Hechicero nos trajo el aliento», dice sin mover la boca. «Ya no nos servía. Nos lo comimos, y la cadena de la dragona es ahora nuestra.»",
-      "master": "BATALLA FINAL de la campaña: cuatro Devoradores. El líder (nivel 7) flota. Los otros tres son de nivel 6. Ya es de noche; la nave de hueso llega justo después.",
+      "master": "BATALLA FINAL de la campaña: cuatro Devoradores. Los cuatro son de nivel 7; el líder flota. Ya es de noche; la nave de hueso llega justo después.",
       "combate": {
         "enemigos": [
           "Devorador Soberano",
