@@ -2,7 +2,7 @@
 // El motor (vida 4/5/6, botín, robo) es el común de personajes/app/combate.js; la carta, la común de enemigos/carta.js (también la usa Mapas).
 // Los números de vida y daño salen de `niveles` en enemigos.json (una sola fila por nivel); cada enemigo solo aporta nombres y textos.
 import { montarCatalogo } from '../personajes/app/combate.js?v=18';
-import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo, cargarEnemigos } from './carta.js?v=12';
+import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo, cargarEnemigos } from './carta.js?v=13';
 
 export async function initBestiario() {
   const raiz = document.querySelector('.bestiario:not(.pnj)');

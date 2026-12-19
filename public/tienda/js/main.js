@@ -6,7 +6,7 @@ import { initCofres } from "./secciones/cofres.js?v=4";
 import { initAdmin } from "./secciones/admin.js?v=5";
 import { initHeroes } from "./secciones/heroes.js?v=9";
 import { initBestiario } from "./secciones/bestiario.js?v=18";
-import { initPnj } from "./secciones/pnj.js?v=12";
+import { initPnj } from "./secciones/pnj.js?v=13";
 import { initMapas } from "./secciones/mapas.js?v=170";
 import { initTabernaPnj } from "./secciones/taberna-pnj.js?v=28";
 import { initTablas } from "./secciones/tablas.js";
