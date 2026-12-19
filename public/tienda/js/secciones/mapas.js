@@ -8,7 +8,7 @@ import { montarFicha, JUGADORES, CLAVE_JUGADORES } from '../../../personajes/app
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=12';
 import { cartaPnj, subtituloPnj, RAIZ_PNJ as RAIZ_CARTA_PNJ } from '../../../pnj/carta.js?v=7';
 import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=10';
-import { montarTaberna, olvidarVisita, registrarPelea, lugaresTaberna } from '../../../personajes/app/taberna-pnj.js?v=27';
+import { montarTaberna, olvidarVisita, registrarPelea, lugaresTaberna } from '../../../personajes/app/taberna-pnj.js?v=28';
 import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
@@ -305,8 +305,8 @@ export async function initMapas() {
   await Promise.all(campanas.flatMap((c) => c.escenarios.filter((e) => e.guion)
     .map((e) => leer(e.guion).then((g) => { const { _acerca, ...resto } = g; Object.assign(e, resto); }).catch(() => {}))));
   // Una visita (`visita` de un entreacto, p. ej. Elyndra) es un mini-capítulo con su guion aparte: se carga igual
-  await Promise.all(campanas.flatMap((c) => Object.values(c.entreactos ?? {}).filter((q) => q.visita?.guion)
-    .map((q) => leer(q.visita.guion).then((g) => { const { _acerca, ...resto } = g; Object.assign(q.visita, resto); }).catch(() => {}))));
+  await Promise.all(campanas.flatMap((c) => Object.values(c.entreactos ?? {}).flatMap((q) => [q.visita, ...(q.visitas ?? [])]).filter((v) => v?.guion)
+    .map((v) => leer(v.guion).then((g) => { const { _acerca, ...resto } = g; Object.assign(v, resto); }).catch(() => {}))));
   campanas.forEach((c) => c.escenarios.forEach(aplanarEventos));
   const mapaDe = Object.fromEntries(mapas.map((m) => [m.id, m]));
   const raiz = zonaLibro.closest('.mapas-zona');
@@ -558,7 +558,16 @@ export async function initMapas() {
   const raizCap = () => `taberna:mapas:${campanas[campana]?.id ?? campana}:${pagina}`;
   const claveTaberna = () => `${raizCap()}:aventura${delGrupo()}:taberna`;
   const claveExcursion = () => `${raizCap()}:aventura${delGrupo()}:excursion`;
-  const enExcursion = () => campana !== null && pagina > 0 && pagina < ultima(campanas[campana]) && leerGuardado(claveExcursion()) === true && Boolean(entreactoDe(campanas[campana], pagina)?.visita?.escenas);
+  // Una visita es una excursión del entreacto (`visita`: Elyndra, desde un botón del hub; `visitas`: cazas del tablón, desde su cartel).
+  // Lo guardado es `true` (la primera) o el id de la visita
+  const visitasDe = (q) => [q?.visita, ...(q?.visitas ?? [])].filter(Boolean);
+  const visitaActiva = () => {
+    if (campana === null || pagina <= 0 || pagina >= ultima(campanas[campana])) return null;
+    const id = leerGuardado(claveExcursion());
+    const vs = visitasDe(entreactoDe(campanas[campana], pagina));
+    return (id === true ? vs[0] : id ? vs.find((v) => v.id === id) : null) ?? null;
+  };
+  const enExcursion = () => Boolean(visitaActiva()?.escenas);
   const enTabernaCap = () => campana !== null && pagina > 0 && pagina < ultima(campanas[campana]) && !enExcursion() && leerGuardado(claveTaberna()) === true;
   const claveAventura = () => `${raizCap()}${enExcursion() ? '-visita' : ''}:aventura${delGrupo()}`;
   const estadoAventura = (e) => {
@@ -1168,9 +1177,37 @@ export async function initMapas() {
     const m = marcasDe(cap, g.pasos);
     return v.hereda.filter((x) => m.has(x));
   };
+  // Al volver de la caza de la banda se anota en el tablón cómo acabó (lo atiende buscados.js): cazada (derrotó a los cinco) o pacto
+  const anotarCaza = () => {
+    const v = visitaActiva();
+    if (!v?.desde_cartel) return;
+    let pasos = [];
+    try { pasos = JSON.parse(localStorage.getItem(claveAventura()))?.pasos ?? []; } catch {}
+    const resultado = pasos.some((x) => x.e === 'victoria') ? 'cazada' : pasos.some((x) => x.e === 'pacto') ? 'aceptar' : null;
+    if (resultado) document.dispatchEvent(new CustomEvent('caza:resultado', { detail: { caza: v.desde_cartel, resultado, grupo: delGrupo() } }));
+  };
+  // El cartel del tablón abre su visita en el libro (si no hay libro delante, nadie lo atiende y el tablón sigue con su versión corta)
+  document.addEventListener('caza:visita', (ev) => {
+    const v = enTabernaCap() && visitasDe(entreactoDe(campanas[campana], pagina)).find((x) => x.desde_cartel === ev.detail.caza);
+    if (!v) return;
+    ev.detail.manejado = true;
+    olvidar(claveSala());
+    guardar(claveExcursion(), v.id);
+    direccion = 'adelante';
+    dibujarLibro();
+    zonaLibro.scrollIntoView({ behavior: sinMovimiento() ? 'auto' : 'smooth', block: 'start' });
+  });
+  // «Volver a poner el cartel»: la visita vuelve a empezar de cero
+  document.addEventListener('caza:reiniciar', (ev) => {
+    if (campana === null) return;
+    const q = entreactoDe(campanas[campana], pagina);
+    if (!visitasDe(q).some((x) => x.desde_cartel === ev.detail.caza)) return;
+    const pre = `${raizCap()}-visita:`;
+    try { Object.keys(localStorage).filter((k) => k.startsWith(pre) && (!delGrupo() || k.includes(delGrupo()))).forEach((k) => localStorage.removeItem(k)); } catch {}
+  });
   const escenarioActual = () => {
     if (!enExcursion()) return campanas[campana]?.escenarios[pagina - 1];
-    const v = entreactoDe(campanas[campana], pagina).visita;
+    const v = visitaActiva();
     v.previas = marcasPrevias(v);
     return v;
   };
@@ -1373,7 +1410,8 @@ export async function initMapas() {
     if (b.dataset.verPaso !== undefined) return verPlano(capaDe(b.dataset.verPaso), b.dataset.verRef);
     if (b.dataset.enigma) return abrirEnigma(b.dataset.enigma, Number(b.dataset.enigmaPaso), b.dataset.enigmaEscena);
     if (b.dataset.avExcursion !== undefined || b.dataset.avExcursionFin !== undefined) {
-      if (b.dataset.avExcursion !== undefined) guardar(claveExcursion(), true); else olvidar(claveExcursion());
+      if (b.dataset.avExcursion !== undefined) guardar(claveExcursion(), true);
+      else { anotarCaza(); olvidar(claveExcursion()); }
       direccion = 'adelante';
       dibujarLibro();
       return zonaLibro.scrollIntoView({ behavior: sinMovimiento() ? 'auto' : 'smooth', block: 'start' });

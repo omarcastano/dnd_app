@@ -1,0 +1,115 @@
+{
+  "_acerca": "Guion de la caza «Banda del Fiado» (cartel de «Se busca»), tras el capítulo III de «El Aliento Helado» (entreacto 3). Es una excursión como la de Elyndra: se abre desde el botón «Ir a cazarla» del cartel y no cuenta para la ruta ni tiene cofres ni eventos. Un único combate (los cinco ladrones, nivel 5) o un pacto de 30 monedas. Al volver a la taberna, el resultado se anota en el tablón (cazada o pacto); cazarla devuelve a Isolda, Brunilda y Tobías.",
+  "objetivo": "Recuperar lo que le robaron a Bartolo y traer de vuelta a Isolda, Brunilda y Tobías, secuestrados por la Banda del Fiado.",
+  "geografia": "Campamento de guerra visto desde arriba. Se entra por el camino de tierra del sureste, junto al puente de tablas. En el centro, entre las tiendas, está la hoguera de piedra, donde la banda reparte el botín y tiene atados a los tres rehenes. A la derecha hay unos establos con caballos. No hay más gente.",
+  "personajes": [
+    {
+      "nombre": "La Banda del Fiado Eterno",
+      "rol": "bandidos (cinco, nivel 5)",
+      "quien": "Un ogro con armadura y un bate de clavos, un oso con rastas y un hacha, un samurái tiefling, una elfa pícara con dos dagas y una hiena con dos lanzas.",
+      "como_interpretarlo": "Burlones y seguros de sí mismos. La elfa lleva la voz cantante, el samurái habla de negocios, la hiena se ríe de todo y el ogro y el oso solo gruñen.",
+      "que_sabe": "Asaltaron la taberna de Bartolo mientras el grupo estaba en el valle. Robaron 60 monedas, comida y bebida y se llevaron a Isolda, Brunilda y Tobías."
+    }
+  ],
+  "cofres": [],
+  "inicio": "llegada",
+  "estados": {
+    "pacto-banda": {
+      "texto": "Aceptaron el trato de la banda: cobraron 30 monedas y dejaron a los rehenes",
+      "icono": "handshake"
+    },
+    "banda-cazada": {
+      "texto": "Derrotaron a la Banda del Fiado y liberaron a los rehenes",
+      "icono": "skull"
+    }
+  },
+  "escenas": {
+    "llegada": {
+      "titulo": "El campamento de guerra",
+      "lugar": "Camino de entrada, al sureste",
+      "x": 78,
+      "y": 80,
+      "narracion": "Llegáis al viejo campamento de guerra al caer la tarde. Hay una hoguera encendida, barriles de Bartolo abiertos, migas de pan por el suelo y sacos de comida y bebida de la taberna entre las tiendas. Atados y amordazados junto al fuego están Isolda, Brunilda Barbacobre y Tobías, que tiembla de pies a cabeza. En círculo, repartiéndose las monedas de la caja, están los cinco: el ogro con su bate de clavos, el oso de las rastas, el samurái de los cuernitos, la elfa de la capa y la hiena, que se ríe sin parar. La hiena os ve primero y ríe más fuerte. «¡Mirad, nos traen la cena!»",
+      "master": "Los cinco bandidos están alrededor de la hoguera y los tres rehenes atados junto al fuego. Todavía no han atacado: esperan a ver qué hace el grupo.",
+      "sigue": "dialogo",
+      "audio": "narraciones/el-aliento-helado-banda-escena-llegada.mp3"
+    },
+    "dialogo": {
+      "titulo": "El trato",
+      "lugar": "Junto a la hoguera",
+      "x": 46,
+      "y": 42,
+      "narracion": "El ogro se pone de pie con el bate al hombro. «¿Quiénes sois vosotros?», gruñe. La elfa se adelanta, sonriendo: «Somos la Banda del Fiado Eterno. Aquí nadie paga nada». Respondéis que venís de parte de Bartolo, el tabernero: que le robaron monedas, comida y bebida, y que venís a recuperar lo robado y a llevaros a los rehenes. La hiena suelta una carcajada, pero el samurái levanta una mano y la hace callar. «Hablemos como gente civilizada», dice. «Lo que le sacamos al tabernero suma sesenta monedas. Os damos treinta, la mitad, solo por dar media vuelta. Decidle a Bartolo que no nos encontrasteis y nadie se enterará. Los rehenes y el resto del botín se quedan con nosotros». El oso asiente con un gruñido. «Es más de lo que os va a pagar Bartolo, os lo aseguro», añade la elfa guiñando un ojo. «Treinta monedas ahora mismo, sin pelear». Junto al fuego, Tobías niega con la cabeza, aterrado.",
+      "master": "Los bandidos proponen un trato: 30 de las 60 monedas robadas a cambio de decirle a Bartolo que no los encontraron. Si aceptan, el grupo cobra 30 monedas, la banda se queda con los rehenes y el botín, y Isolda, Brunilda y Tobías siguen sin volver a la taberna. Si no, empieza el combate con los cinco.",
+      "audio": "narraciones/el-aliento-helado-banda-escena-dialogo.mp3",
+      "pregunta": "¿Qué respondéis?",
+      "audio_pregunta": "narraciones/el-aliento-helado-banda-pregunta-que-respondeis.mp3",
+      "opciones": [
+        {
+          "opcion": "Aceptar las 30 monedas e iros sin los rehenes ni el botín",
+          "lectura": "Aceptar las treinta monedas e iros sin los rehenes ni el botín.",
+          "va_a": "pacto",
+          "nota": "Cobráis 30 monedas, pero los rehenes se quedan con la banda.",
+          "audio": "narraciones/el-aliento-helado-banda-opcion-aceptar-las-treinta-monedas-e-iros-sin-los-rehenes-ni-el-botin.mp3"
+        },
+        {
+          "opcion": "Rechazar el trato y pelear contra los cinco",
+          "lectura": "Rechazar el trato y pelear contra los cinco.",
+          "va_a": "pelea",
+          "nota": "Combate contra los cinco bandidos.",
+          "audio": "narraciones/el-aliento-helado-banda-opcion-rechazar-el-trato-y-pelear-contra-los-cinco.mp3"
+        }
+      ]
+    },
+    "pacto": {
+      "titulo": "El pacto",
+      "lugar": "Junto a la hoguera",
+      "x": 46,
+      "y": 42,
+      "narracion": "Cogéis el saco con las treinta monedas. La hiena os despide entre risas y salís del campamento sin mirar atrás. Isolda, Brunilda y Tobías os siguen con los ojos hasta que os perdéis entre los árboles. A Bartolo le diréis que no encontrasteis a nadie. Los rehenes y el botín se quedan con la banda.",
+      "master": "El grupo cobra 30 monedas entre todos. La banda se queda con los rehenes y con el botín, así que Isolda, Brunilda y Tobías siguen sin volver a la taberna y Bartolo no recupera nada.",
+      "marca": [
+        "pacto-banda"
+      ],
+      "fin": true,
+      "audio": "narraciones/el-aliento-helado-banda-escena-pacto.mp3"
+    },
+    "pelea": {
+      "titulo": "La Banda del Fiado",
+      "lugar": "Alrededor de la hoguera",
+      "x": 46,
+      "y": 44,
+      "narracion": "La elfa chasquea la lengua. «Qué lástima. Entonces nos tocará mataros». El ogro levanta el bate, el oso afila el hacha contra una piedra y la hiena ríe más fuerte. Los cinco se ponen en pie y rodean la hoguera.",
+      "master": "Cinco bandidos de nivel 5 a la vez. Los rehenes siguen atados junto al fuego, fuera del combate.",
+      "combate": {
+        "enemigos": [
+          "Ogro Machaclavos",
+          "Oso Rastapardo",
+          "Samurái Cuernonegro",
+          "Elfa Dedoslargos",
+          "Hiena Lanzarisas"
+        ],
+        "nota": "Cinco enemigos de nivel 5 en un solo combate.",
+        "despliegue": "Los héroes llegan por el camino del sureste. Los bandidos rodean la hoguera, en el centro del campamento."
+      },
+      "despues": "Cae el último de los cinco y el campamento se queda en silencio, roto solo por el crepitar de la hoguera. Desatáis a Isolda, a Brunilda y a Tobías, que se deshace en gracias. Recogéis los sacos de monedas, comida y bebida que le robaron a Bartolo, y ellos tres os siguen camino abajo sin mirar atrás.",
+      "sigue": "victoria",
+      "audio": "narraciones/el-aliento-helado-banda-escena-pelea.mp3",
+      "audio_despues": "narraciones/el-aliento-helado-banda-escena-pelea-despues.mp3",
+      "master_despues": "Los rehenes quedan libres y el grupo recupera lo robado a Bartolo."
+    },
+    "victoria": {
+      "titulo": "De vuelta a la taberna",
+      "lugar": "Camino de entrada, al sureste",
+      "x": 78,
+      "y": 80,
+      "narracion": "Volvéis a la taberna con los tres rehenes y con todo lo que le robaron a Bartolo. Cuando cruzáis la puerta, Isolda corre a la barra, Brunilda se sirve una jarra y Tobías se sienta por fin sin temblar. Bartolo no dice nada: se seca los ojos con el delantal y empieza a servir.",
+      "master": "Cazar a la banda: cobran las 24 monedas del cartel y Isolda, Brunilda y Tobías vuelven a la taberna.",
+      "marca": [
+        "banda-cazada"
+      ],
+      "fin": true,
+      "audio": "narraciones/el-aliento-helado-banda-escena-victoria.mp3"
+    }
+  }
+}

@@ -13,7 +13,7 @@
   {
    "ruta": "public/enemigos/narraciones/buscado-banda-del-fiado-pelea.mp3",
    "id": "buscado-banda-del-fiado-pelea",
-   "texto": "La elfa chasquea la lengua. «Qué lástima. Entonces os quitaremos también esas treinta». El ogro levanta el bate, el oso afila el hacha contra una piedra y la hiena ríe más fuerte. ¡Empieza el combate!"
+   "texto": "La elfa chasquea la lengua. «Qué lástima. Entonces nos tocará mataros». El ogro levanta el bate, el oso afila el hacha contra una piedra y la hiena ríe más fuerte. ¡Empieza el combate!"
   },
   {
    "ruta": "public/enemigos/narraciones/buscado-banda-del-fiado.mp3",
@@ -289,6 +289,51 @@
    "ruta": "public/mapas/narraciones/el-aliento-helado-4-pregunta-por-donde-empezais.mp3",
    "id": "el-aliento-helado-4-pregunta-por-donde-empezais",
    "texto": "¿Por dónde empezáis?"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-escena-dialogo.mp3",
+   "id": "el-aliento-helado-banda-escena-dialogo",
+   "texto": "El ogro se pone de pie con el bate al hombro. «¿Quiénes sois vosotros?», gruñe. La elfa se adelanta, sonriendo: «Somos la Banda del Fiado Eterno. Aquí nadie paga nada». Respondéis que venís de parte de Bartolo, el tabernero: que le robaron monedas, comida y bebida, y que venís a recuperar lo robado y a llevaros a los rehenes. La hiena suelta una carcajada, pero el samurái levanta una mano y la hace callar. «Hablemos como gente civilizada», dice. «Lo que le sacamos al tabernero suma sesenta monedas. Os damos treinta, la mitad, solo por dar media vuelta. Decidle a Bartolo que no nos encontrasteis y nadie se enterará. Los rehenes y el resto del botín se quedan con nosotros». El oso asiente con un gruñido. «Es más de lo que os va a pagar Bartolo, os lo aseguro», añade la elfa guiñando un ojo. «Treinta monedas ahora mismo, sin pelear». Junto al fuego, Tobías niega con la cabeza, aterrado."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-escena-llegada.mp3",
+   "id": "el-aliento-helado-banda-escena-llegada",
+   "texto": "Llegáis al viejo campamento de guerra al caer la tarde. Hay una hoguera encendida, barriles de Bartolo abiertos, migas de pan por el suelo y sacos de comida y bebida de la taberna entre las tiendas. Atados y amordazados junto al fuego están Isolda, Brunilda Barbacobre y Tobías, que tiembla de pies a cabeza. En círculo, repartiéndose las monedas de la caja, están los cinco: el ogro con su bate de clavos, el oso de las rastas, el samurái de los cuernitos, la elfa de la capa y la hiena, que se ríe sin parar. La hiena os ve primero y ríe más fuerte. «¡Mirad, nos traen la cena!»"
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-escena-pacto.mp3",
+   "id": "el-aliento-helado-banda-escena-pacto",
+   "texto": "Cogéis el saco con las treinta monedas. La hiena os despide entre risas y salís del campamento sin mirar atrás. Isolda, Brunilda y Tobías os siguen con los ojos hasta que os perdéis entre los árboles. A Bartolo le diréis que no encontrasteis a nadie. Los rehenes y el botín se quedan con la banda."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-escena-pelea-despues.mp3",
+   "id": "el-aliento-helado-banda-escena-pelea-despues",
+   "texto": "Cae el último de los cinco y el campamento se queda en silencio, roto solo por el crepitar de la hoguera. Desatáis a Isolda, a Brunilda y a Tobías, que se deshace en gracias. Recogéis los sacos de monedas, comida y bebida que le robaron a Bartolo, y ellos tres os siguen camino abajo sin mirar atrás."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-escena-pelea.mp3",
+   "id": "el-aliento-helado-banda-escena-pelea",
+   "texto": "La elfa chasquea la lengua. «Qué lástima. Entonces nos tocará mataros». El ogro levanta el bate, el oso afila el hacha contra una piedra y la hiena ríe más fuerte. Los cinco se ponen en pie y rodean la hoguera."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-escena-victoria.mp3",
+   "id": "el-aliento-helado-banda-escena-victoria",
+   "texto": "Volvéis a la taberna con los tres rehenes y con todo lo que le robaron a Bartolo. Cuando cruzáis la puerta, Isolda corre a la barra, Brunilda se sirve una jarra y Tobías se sienta por fin sin temblar. Bartolo no dice nada: se seca los ojos con el delantal y empieza a servir."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-opcion-aceptar-las-treinta-monedas-e-iros-sin-los-rehenes-ni-el-botin.mp3",
+   "id": "el-aliento-helado-banda-opcion-aceptar-las-treinta-monedas-e-iros-sin-los-rehenes-ni-el-botin",
+   "texto": "Aceptar las treinta monedas e iros sin los rehenes ni el botín."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-opcion-rechazar-el-trato-y-pelear-contra-los-cinco.mp3",
+   "id": "el-aliento-helado-banda-opcion-rechazar-el-trato-y-pelear-contra-los-cinco",
+   "texto": "Rechazar el trato y pelear contra los cinco."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-pregunta-que-respondeis.mp3",
+   "id": "el-aliento-helado-banda-pregunta-que-respondeis",
+   "texto": "¿Qué respondéis?"
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-elyndra-escena-bendicion.mp3",

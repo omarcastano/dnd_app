@@ -11,6 +11,15 @@ import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 const leerJson = async (r) => (await fetch(new URL(r, import.meta.url), { cache: 'no-cache' })).json();
 /** ¿Está cazada esa caza en este grupo? */
 export const estaCazada = (id, g) => Boolean(estado(g).cazadas[id]);
+// Al volver de la visita del libro (mapas.js) se anota cómo acabó la caza: cazada o pacto. `grupo`: sufijo del grupo en la sala
+document.addEventListener('caza:resultado', (ev) => {
+  const { caza, resultado, grupo = '' } = ev.detail;
+  const st = estado(grupo);
+  if (resultado === 'cazada') st.cazadas[caza] = true; else st.tratos[caza] = resultado;
+  st.activa = null;
+  guardar(grupo, st);
+  document.dispatchEvent(new CustomEvent('caza:cambio'));
+});
 export const cargarBuscados = () => leerJson('../../enemigos/buscados.json').catch(() => null);
 
 const imagenBestia = (id) => `enemigos/imagenes/${id}.webp`;
@@ -70,7 +79,7 @@ export function buscadosHtml(b, enemigos, l, g) {
       <p class="buscado-pago">${monedas(x.recompensa)}</p>
       ${st.tratos[x.id] === 'aceptar' && !cazada ? '<em class="buscado-pacto">Pacto</em>' : ''}
       ${x.pendiente || !bestia ? '' : cazada ? `<em>Cazada</em><button type="button" data-caza-reponer="${esc(x.id)}">Volver a poner el cartel</button>`
-        : `<button type="button" data-caza-ir="${esc(x.id)}">${activa?.id === x.id ? 'Dejar la caza' : 'Ir a cazarla'}</button><button type="button" data-caza-marcar="${esc(x.id)}">Marcar cazada</button>`}</li>`;
+        : `<button type="button" data-caza-ir="${esc(x.id)}"${x.dialogo ? ' data-caza-visita="1"' : ''}>${activa?.id === x.id ? 'Dejar la caza' : 'Ir a cazarla'}</button><button type="button" data-caza-marcar="${esc(x.id)}">Marcar cazada</button>`}</li>`;
   };
   const caza = activa ? `<div class="buscado-caza"><h4>${esc(activa.lugar)}</h4>
     <img class="buscado-mapa" src="${sitio(imagenMapa(activa.mapa))}" alt="Mapa: ${esc(activa.lugar)}">
@@ -87,11 +96,19 @@ export function buscadosHtml(b, enemigos, l, g) {
 export function atenderBuscados(boton, g) {
   const st = estado(g);
   const { cazaIr, cazaMarcar, cazaReponer, cazaTrato } = boton.dataset;
-  if (cazaIr) st.activa = st.activa === cazaIr ? null : cazaIr; // otro toque la deja
+  if (cazaIr) {
+    // Las cazas con diálogo se juegan como un capítulo en el libro (mapas.js); sin libro delante, esta versión corta del tablón
+    if (boton.dataset.cazaVisita && st.activa !== cazaIr) {
+      const d = { caza: cazaIr, manejado: false };
+      document.dispatchEvent(new CustomEvent('caza:visita', { detail: d }));
+      if (d.manejado) return false;
+    }
+    st.activa = st.activa === cazaIr ? null : cazaIr; // otro toque la deja
+  }
   else if (cazaTrato !== undefined) { const [id, op] = cazaTrato.split(':'); if (op) st.tratos[id] = op; else { delete st.tratos[id]; olvidarPelea(prefijo(id, g)); vidas.delete(prefijo(id, g)); } }
   else if (cazaMarcar) { st.cazadas[cazaMarcar] = true; if (st.activa === cazaMarcar) st.activa = null; }
   else if (boton.dataset.cazaSalir !== undefined) st.activa = null;
-  else if (cazaReponer) { delete st.cazadas[cazaReponer]; delete st.tratos[cazaReponer]; olvidarPelea(prefijo(cazaReponer, g)); vidas.delete(prefijo(cazaReponer, g)); }
+  else if (cazaReponer) { delete st.cazadas[cazaReponer]; delete st.tratos[cazaReponer]; document.dispatchEvent(new CustomEvent('caza:reiniciar', { detail: { caza: cazaReponer } })); olvidarPelea(prefijo(cazaReponer, g)); vidas.delete(prefijo(cazaReponer, g)); }
   else return false;
   guardar(g, st);
   return true;
