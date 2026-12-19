@@ -1,6 +1,6 @@
 {
   "reglas": {
-    "area": "Del nivel 4 en adelante, los golpes de las bestias, básicos y fuertes, además de dañar al objetivo hacen daño de área a los demás jugadores, fijo y que ignora la armadura (el círculo pequeño junto al daño de cada ataque): siempre 1 en el básico y 2 en el fuerte (niveles 5 a 8) o siempre 1 en ambos (nivel 4), sin escalar con el nivel. El objetivo recibe el golpe con su armadura; así la armadura reduce el daño, pero nunca lo anula del todo para el grupo.",
+    "area": "Del nivel 3 en adelante, los golpes de las bestias, además de dañar al objetivo hacen daño de área a los demás jugadores, fijo y que ignora la armadura (el círculo pequeño junto al daño de cada ataque): siempre 1 en el básico y 2 en el fuerte (niveles 5 a 8) siempre 1 en ambos (nivel 4) o solo 1 en el fuerte y nada en el básico (nivel 3), sin escalar con el nivel. El objetivo recibe el golpe con su armadura; así la armadura reduce el daño, pero nunca lo anula del todo para el grupo.",
     "d20": "Cada enemigo tira un d20 en su turno: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (con su habilidad). Del nivel 5 en adelante el fuerte sale con 11+ (el básico, 3-10); del nivel 7 en adelante nunca fallan (básico desde 1): el fuerte sale con 11+ (básico 1-10).",
     "ataques_por_ronda": [
       "4 jugadores: 1 ataque por ronda.",
@@ -107,6 +107,9 @@
       ],
       "basico": 4,
       "fuerte": 6,
+      "area": {
+        "fuerte": 1
+      },
       "habilidades": 1,
       "efecto": 2,
       "botin": {
@@ -765,7 +768,11 @@
           "nombre": "Golpe aturdidor",
           "descripcion": "Si la habilidad Mazazo sombrío acierta, la víctima queda aturdida y pierde su siguiente turno. No se acumula. Los taurent son inmunes."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Esquirlas de la maza",
+        "descripcion": "Cada mazazo y cada embestida del escudo arranca esquirlas de piedra y hierro que salen despedidas y se cuelan entre las juntas de la armadura."
+      }
     },
     {
       "id": "humano-corrompido",
@@ -802,7 +809,11 @@
           "nombre": "Filo corrupto",
           "descripcion": "Si la habilidad Hachazo corrupto acierta, ignora 3 puntos de la armadura de la víctima, que recibe ese daño extra aunque la armadura lo reduzca. No se acumula."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Filo que silba",
+        "descripcion": "Las hachas giran tan rápido que cortan el aire en ráfagas afiladas que alcanzan a todos y se meten por las rendijas de la armadura."
+      }
     },
     {
       "id": "coloso-calvo",
@@ -839,7 +850,11 @@
           "nombre": "Golpe atronador",
           "descripcion": "Si la habilidad Mazazo aplastante acierta, la víctima queda aturdida y pierde su siguiente turno. No se acumula. Los taurent son inmunes."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Onda del mazazo",
+        "descripcion": "Cada golpe de la maza hace retumbar el suelo y lanza una onda que sacude a todos por dentro, por muy blindados que vayan."
+      }
     },
     {
       "id": "engendro-del-abismo",
@@ -1118,7 +1133,11 @@
           "nombre": "Hora marcada",
           "descripcion": "Si la habilidad Siega final acierta, la víctima queda con la hora marcada: si en su siguiente turno no ataca a La Parca, pierde 3 de vida al terminarlo. La armadura no reduce este daño y la marca no se acumula."
         }
-      ]
+      ],
+      "area_causa": {
+        "nombre": "Frío de ultratumba",
+        "descripcion": "Cada siega deja un aliento helado de ultratumba que cala hasta los huesos de todos; la armadura no lo detiene."
+      }
     },
     {
       "id": "golem-de-piedra",

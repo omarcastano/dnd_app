@@ -31,7 +31,7 @@ export const habilidadesVista = (f) => {
   return l.length ? l.map((h) => ({ nombre: h.nombre, descripcion: h.descripcion })) : null;
 };
 // La regla del daño de área, dicha una vez junto al nombre de la habilidad que lo causa
-export const reglaArea = (area) => `Cada golpe básico hace además ${area.basico} y cada golpe fuerte ${area.fuerte} de daño a todos los demás jugadores, y la armadura no lo reduce.`;
+export const reglaArea = (area) => `${area.basico && area.fuerte ? `Cada golpe básico hace además ${area.basico} y cada golpe fuerte ${area.fuerte}` : `Solo los golpes fuertes hacen además ${area.fuerte}`} de daño a todos los demás jugadores, y la armadura no lo reduce.`;
 export const golpesVista = (n, ficha, e = ficha) => {
   let cuantos = 4;
   try { cuantos = Number(JSON.parse(localStorage.getItem(CLAVE_JUGADORES))) || 4; } catch {}
