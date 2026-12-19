@@ -119,18 +119,21 @@ export function vistaBuscados(b, enemigos, l, g) {
   const x = activaDe(b, enemigos, g);
   const bs = x ? bestiasDe(enemigos, x) : [];
   const vs = bs.map((_e, i) => vidas.get(bs.length > 1 ? `${prefijo(x.id, g)}:${i}` : prefijo(x.id, g)));
-  const v = vs[0];
+  const objeto = (o) => ({ tipo: o.tipo, texto: o.texto, detalle: o.detalle ?? null, robado: Boolean(o.robado) });
   return {
     carteles: visibles(b, l).map((y) => ({ texto: y.cartel, activa: x?.id === y.id, dificultad: y.nivel - 3, nombre: completa(enemigos, y) ? nombreDe(enemigos, y) : 'Por anunciar', nivel: ROMANOS[y.nivel], imagenes: completa(enemigos, y) ? bestiasDe(enemigos, y).map((e) => imagenBestia(e.id)) : [],
       recompensa: y.recompensa, cazada: Boolean(st.cazadas[y.id]) })),
+    // Cada bestia con la misma forma que en los combates del mapa: así los jugadores la ven igual (vida, área, habilidades, botín)
     caza: x ? { nombre: nombreDe(enemigos, x), lugar: x.lugar, mapa: imagenMapa(x.mapa), narracion: x.narracion, cazada: Boolean(st.cazadas[x.id]), recompensa: x.recompensa,
-      vida: v?.vida ?? null, max: v?.maximo ?? null, botin: v?.botin ? { texto: v.botin.texto, detalle: v.botin.detalle ?? null } : null,
-      banda: bs.length > 1 ? bs.map((e, i) => ({ nombre: e.nombre, vida: vs[i]?.vida ?? null, max: vs[i]?.maximo ?? null })) : null } : null,
+      bestias: bs.map((e, i) => ({ nombre: e.nombre, nivel: e.nivel, imagen: imagenBestia(e.id), vida: vs[i]?.vida ?? null, max: vs[i]?.maximo ?? null,
+        botin: vs[i]?.botin ? objeto(vs[i].botin) : null, lleva: vs[i]?.robo ? vs[i].robo.map(objeto) : null,
+        area: enemigos.niveles.find((n) => n.nivel === e.nivel)?.area ?? null,
+        habilidades: e.habilidades?.length ? e.habilidades.map((h) => ({ nombre: h.nombre, descripcion: h.descripcion })) : null })) } : null,
   };
 }
 
 /** El tablón de los jugadores: un muro de misiones con los carteles clavados (sin botones) */
-export function buscadosJugadoresHtml(t, url) {
+export function buscadosJugadoresHtml(t, url, bestia) {
   if (!t) return '';
   const c = t.caza;
   const cartel = (x) => `<li class="buscado-hoja${x.cazada ? ' buscado-hoja-cazada' : ''}${x.activa && !x.cazada ? ' buscado-hoja-activa' : ''}">
@@ -147,7 +150,6 @@ export function buscadosJugadoresHtml(t, url) {
     <ul>${t.carteles.map(cartel).join('')}</ul>
     ${c ? `<div class="buscado-caza"><h4>${esc(c.lugar)}: ${esc(c.nombre)}</h4><img class="buscado-mapa" src="${url(c.mapa)}" alt="Mapa: ${esc(c.lugar)}">
       <div class="buscado-lectura"><p>${esc(c.narracion)}</p></div>
-      ${c.banda ? c.banda.filter((e) => e.vida !== null).map((e) => `<p class="buscado-vida">${esc(e.nombre)}: ❤ ${e.vida} / ${e.max}</p>`).join('') : c.vida === null ? '' : `<p class="buscado-vida">❤ ${c.vida} / ${c.max}</p>`}
-      ${c.botin && !c.banda ? `<p>Botín: ${esc(c.botin.texto)}${c.botin.detalle ? ` · ${esc(c.botin.detalle)}` : ''}</p>` : ''}
+      <ul class="jug-bestias">${c.bestias.map(bestia).join('')}</ul>
       ${c.cazada ? `<p class="buscado-premio">💰 ¡Cazada! Cobráis ${c.recompensa} monedas entre todos.</p>` : ''}</div>` : ''}</section>`;
 }

@@ -3,7 +3,7 @@
 import { chipsHtml, listaHtml } from '../personajes/app/equipo.js';
 import { chipsPociones } from '../personajes/app/accesorios.js';
 import { forjaHtml } from '../personajes/app/forja.js';
-import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=10';
+import { buscadosJugadoresHtml } from '../personajes/app/buscados.js?v=11';
 import { cargarPartes } from '../tienda/js/nucleo/partes.js?v=3';
 import { initAmbiente } from '../tienda/js/nucleo/ambiente.js';
 import { initNavegacion } from '../tienda/js/nucleo/navegacion.js?v=6';
@@ -69,7 +69,7 @@ const lugarJugHtml = (id, t) => {
     ${decisionJug('En la taberna, ¿qué hacéis?', t.opciones)}${roboJug(t.robo)}
     ${t.pelea ? `<ul class="jug-bestias">${bestia(t.pelea)}</ul>` : ''}${(t.muertos ?? []).map((n) => `<p>💀 <b>${esc(n)}</b> ha muerto.</p>`).join('')}</div>`;
   if (id === 'forja') return `<div class="jug-gente">${cabeza}${forjaHtml()}</div>`;
-  if (id === 'buscados') return `<div class="jug-gente">${cabeza}${buscadosJugadoresHtml(t.buscados, url)}</div>`;
+  if (id === 'buscados') return `<div class="jug-gente">${cabeza}${buscadosJugadoresHtml(t.buscados, url, bestia)}</div>`;
   return cabeza;
 };
 const gente = () => {
