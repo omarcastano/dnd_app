@@ -8,7 +8,7 @@ import { initHeroes } from "./secciones/heroes.js?v=9";
 import { initBestiario } from "./secciones/bestiario.js?v=18";
 import { initPnj } from "./secciones/pnj.js?v=12";
 import { initMapas } from "./secciones/mapas.js?v=165";
-import { initTabernaPnj } from "./secciones/taberna-pnj.js?v=26";
+import { initTabernaPnj } from "./secciones/taberna-pnj.js?v=27";
 import { initTablas } from "./secciones/tablas.js";
 import { initSala } from "./secciones/sala.js?v=23";
 import { initMenu } from "./puzzles/menu.js?v=5";

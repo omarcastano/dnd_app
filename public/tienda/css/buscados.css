@@ -24,6 +24,13 @@
   .buscado-caza { margin-top: 14px; }
   .buscado-mapa { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--oro-oscuro); }
   .buscado-lectura { margin: 10px 0; padding: 10px 12px; border-radius: 8px; background: #fffaee; color: #1c1005; }
+  .buscado-nota { margin: 8px 0; font-size: .85rem; font-style: italic; color: var(--oro-claro); }
+  .buscado-opciones { list-style: none; display: grid; gap: 8px; padding: 0; margin: 10px 0; }
+  .buscado-opciones li { display: flex; gap: 8px; align-items: baseline; }
+  .buscado-opciones li > b, .buscado-opciones button > b { display: inline-grid; place-items: center; min-width: 26px; height: 26px; margin-right: 6px; border-radius: 50%; background: var(--oro); color: var(--noche); font-family: var(--fuente-encabezado); }
+  .buscado-opciones button { width: 100%; text-align: left; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--oro-oscuro); background: #2a1a08; color: var(--oro-claro); font: inherit; cursor: pointer; }
+  .buscado-cambiar { margin: 4px 0 10px; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--oro-oscuro); background: transparent; color: var(--oro-claro); font: inherit; cursor: pointer; }
+  .buscado-pacto { color: #8b1a10; font-style: normal; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .75rem; }
   .buscado-premio { margin: 10px 0; color: var(--oro-claro); font-size: 1.05rem; }
   .buscado-vida { font-size: 1.2rem; color: #fff; }
 }

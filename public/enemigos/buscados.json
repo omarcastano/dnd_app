@@ -65,7 +65,27 @@
       "cartel": "Robaron la taberna y secuestraron a tres.",
       "narracion": "Llegáis al viejo campamento de guerra al caer la tarde. Hay una hoguera encendida, barriles de Bartolo abiertos, migas de pan por el suelo y sacos de comida y bebida de la taberna entre las tiendas. Atados y amordazados junto al fuego están Isolda, Brunilda Barbacobre y Tobías, que tiembla de pies a cabeza. En círculo, repartiéndose las monedas de la caja, están los cinco: el ogro con su bate de clavos, el oso de las rastas, el samurái de los cuernitos, la elfa de la capa y la hiena, que se ríe sin parar. La hiena os ve primero y ríe más fuerte. «¡Mirad, nos traen la cena!»",
       "audio": "narraciones/buscado-banda-del-fiado.mp3",
-      "al_cazar": "Isolda, Brunilda y Tobías vuelven a la taberna y Bartolo recupera lo que le robaron."
+      "al_cazar": "Isolda, Brunilda y Tobías vuelven a la taberna y Bartolo recupera lo que le robaron.",
+      "dialogo": {
+        "narracion": "El ogro se pone de pie con el bate al hombro. «¿Quiénes sois vosotros?», gruñe. La elfa se adelanta, sonriendo: «Somos la Banda del Fiado Eterno. Aquí nadie paga nada». Respondéis que venís de parte de Bartolo, el tabernero: que le robaron monedas, comida y bebida, y que venís a recuperar lo robado y a llevaros a los rehenes. La hiena suelta una carcajada, pero el samurái levanta una mano y la hace callar. «Hablemos como gente civilizada», dice. «Lo que le sacamos al tabernero suma sesenta monedas. Os damos treinta, la mitad, solo por dar media vuelta. Decidle a Bartolo que no nos encontrasteis y nadie se enterará. Los rehenes y el resto del botín se quedan con nosotros». El oso asiente con un gruñido. «Es más de lo que os va a pagar Bartolo, os lo aseguro», añade la elfa guiñando un ojo. «Treinta monedas ahora mismo, sin pelear». Junto al fuego, Tobías niega con la cabeza, aterrado.",
+        "audio": "narraciones/buscado-banda-del-fiado-dialogo.mp3",
+        "master": "Los bandidos proponen un trato: 30 de las 60 monedas robadas a cambio de decirle a Bartolo que no los encontraron. Si aceptan, el grupo cobra 30 monedas, la banda se queda con los rehenes y el botín, y Isolda, Brunilda y Tobías siguen sin volver a la taberna. Si no, empieza el combate con los cinco.",
+        "opciones": [
+          {
+            "id": "aceptar",
+            "opcion": "Aceptar las 30 monedas e iros sin los rehenes ni el botín",
+            "pago": 30,
+            "resultado": "Cogéis el saco con las treinta monedas. La hiena os despide entre risas y salís del campamento sin mirar atrás. Isolda, Brunilda y Tobías os siguen con los ojos hasta que os perdéis entre los árboles. A Bartolo le diréis que no encontrasteis a nadie. Los rehenes y el botín se quedan con la banda.",
+            "audio": "narraciones/buscado-banda-del-fiado-pacto.mp3"
+          },
+          {
+            "id": "pelear",
+            "opcion": "Rechazar el trato y pelear contra los cinco",
+            "resultado": "La elfa chasquea la lengua. «Qué lástima. Entonces os quitaremos también esas treinta». El ogro levanta el bate, el oso afila el hacha contra una piedra y la hiena ríe más fuerte. ¡Empieza el combate!",
+            "audio": "narraciones/buscado-banda-del-fiado-pelea.mp3"
+          }
+        ]
+      }
     }
   ]
 }

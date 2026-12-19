@@ -19,7 +19,7 @@ const sitio = (ruta) => new URL(`../../${ruta}`, import.meta.url).href;
 
 const clave = (g) => `taberna:tienda:caza${g}`;
 const prefijo = (id, g) => `taberna:tienda:cazando${g}:${id}`;
-const estado = (g) => { let e = null; try { e = JSON.parse(guardado.leer(clave(g))); } catch {} return { activa: e?.activa ?? null, cazadas: e?.cazadas ?? {} }; };
+const estado = (g) => { let e = null; try { e = JSON.parse(guardado.leer(clave(g))); } catch {} return { activa: e?.activa ?? null, cazadas: e?.cazadas ?? {}, tratos: e?.tratos ?? {} }; };
 const guardar = (g, st) => guardado.escribir(clave(g), JSON.stringify(st));
 const vidas = new Map(); // prefijo → lo último que pintó la ficha (para los jugadores)
 
@@ -36,7 +36,25 @@ const pagina = (l) => Number(/^.+:(\d+)/.exec(l ?? '')?.[1] ?? -1);
 const visibles = (b, l) => b.buscados.filter((x) => pagina(l) >= (x.desde_pagina ?? b.desde_pagina));
 const imagenes = (enemigos, x, url, cls) => { const bs = bestiasDe(enemigos, x); return bs.length > 1 ? `<span class="buscado-banda">${bs.map((e) => `<img src="${url(imagenBestia(e.id))}" alt="${esc(e.nombre)}">`).join('')}</span>` : bs[0] ? `<img src="${url(imagenBestia(bs[0].id))}" alt="${esc(bs[0].nombre)}">` : '<div class="buscado-incognita">?</div>'; };
 const activaDe = (b, enemigos, g) => { const x = b.buscados.find((y) => y.id === estado(g).activa && !y.pendiente); return x && completa(enemigos, x) ? x : null; };
+// Algunas cazas empiezan con un diálogo (`dialogo` del cartel): hasta que el máster elige, no hay combate. `st.tratos[id]` = id de la opción elegida
+const tratoDe = (x, st) => (x?.dialogo ? st.tratos[x.id] ?? null : 'sin-dialogo');
+const opcionDe = (x, id) => x.dialogo?.opciones.find((o) => o.id === id);
+const LETRAS = 'ABCDE';
 const monedas = (n) => `${n} <i class="fa-solid fa-coins" aria-hidden="true"></i>`;
+
+// El diálogo de la caza: lo que dicen los bandidos, las opciones A/B y, ya elegida una, su resultado
+const dialogoHtml = (x, st) => {
+  const d = x.dialogo;
+  if (!d) return '';
+  const elegido = st.tratos[x.id];
+  const o = elegido && opcionDe(x, elegido);
+  if (!o) return `<div class="buscado-lectura"><p>${esc(d.narracion)}</p>${MEDALLON(sitio(`enemigos/${d.audio}`))}</div>
+    <p class="buscado-nota">${esc(d.master)}</p>
+    <ul class="buscado-opciones">${d.opciones.map((q, i) => `<li><button type="button" data-caza-trato="${esc(x.id)}:${esc(q.id)}"><b>${LETRAS[i]}</b> ${esc(q.opcion)}</button></li>`).join('')}</ul>`;
+  return `<div class="buscado-lectura"><p>${esc(o.resultado)}</p>${MEDALLON(sitio(`enemigos/${o.audio}`))}</div>
+    ${o.pago ? `<p class="buscado-premio">💰 Cobrad <b>${o.pago} monedas</b> entre todos. Los rehenes siguen con la banda.</p>` : ''}
+    <button type="button" class="buscado-cambiar" data-caza-trato="${esc(x.id)}:">↶ Cambiar la decisión</button>`;
+};
 
 export function buscadosHtml(b, enemigos, l, g) {
   if (!abierto(b, l)) return '';
@@ -50,14 +68,16 @@ export function buscadosHtml(b, enemigos, l, g) {
       ${bestia ? imagenes(enemigos, x, sitio) : '<div class="buscado-incognita">?</div>'}
       <b>${esc(bestia ? nombreDe(enemigos, x) : 'Por anunciar')}</b><small>Nivel ${ROMANOS[x.nivel]}</small><p>${esc(x.cartel)}</p>
       <p class="buscado-pago">${monedas(x.recompensa)}</p>
+      ${st.tratos[x.id] === 'aceptar' && !cazada ? '<em class="buscado-pacto">Pacto</em>' : ''}
       ${x.pendiente || !bestia ? '' : cazada ? `<em>Cazada</em><button type="button" data-caza-reponer="${esc(x.id)}">Volver a poner el cartel</button>`
         : `<button type="button" data-caza-ir="${esc(x.id)}">${activa?.id === x.id ? 'Dejar la caza' : 'Ir a cazarla'}</button><button type="button" data-caza-marcar="${esc(x.id)}">Marcar cazada</button>`}</li>`;
   };
   const caza = activa ? `<div class="buscado-caza"><h4>${esc(activa.lugar)}</h4>
     <img class="buscado-mapa" src="${sitio(imagenMapa(activa.mapa))}" alt="Mapa: ${esc(activa.lugar)}">
     <div class="buscado-lectura"><p>${esc(activa.narracion)}</p>${MEDALLON(sitio(`enemigos/${activa.audio}`))}</div>
+    ${dialogoHtml(activa, st)}
     ${st.cazadas[activa.id] ? `<p class="buscado-premio">💰 ¡Cazada! Cobrad <b>${activa.recompensa} monedas</b> entre todos.${activa.al_cazar ? ` ${esc(activa.al_cazar)}` : ''}</p>` : ''}
-    <div data-caza-mesa></div>
+    ${tratoDe(activa, st) === 'sin-dialogo' || tratoDe(activa, st) === 'pelear' ? '<div data-caza-mesa></div>' : ''}
     <button type="button" data-caza-salir><i class="fa-solid fa-beer-mug-empty"></i> Volver a la taberna</button></div>` : '';
   return `<section class="buscado-tablon"><h3><i class="fa-solid fa-scroll"></i> Se busca</h3>
     <ul>${visibles(b, l).map(cartel).join('')}</ul>${caza}</section>`;
@@ -66,11 +86,12 @@ export function buscadosHtml(b, enemigos, l, g) {
 /** Atiende los botones del tablón; devuelve true si hay que repintar */
 export function atenderBuscados(boton, g) {
   const st = estado(g);
-  const { cazaIr, cazaMarcar, cazaReponer } = boton.dataset;
+  const { cazaIr, cazaMarcar, cazaReponer, cazaTrato } = boton.dataset;
   if (cazaIr) st.activa = st.activa === cazaIr ? null : cazaIr; // otro toque la deja
+  else if (cazaTrato !== undefined) { const [id, op] = cazaTrato.split(':'); if (op) st.tratos[id] = op; else { delete st.tratos[id]; olvidarPelea(prefijo(id, g)); vidas.delete(prefijo(id, g)); } }
   else if (cazaMarcar) { st.cazadas[cazaMarcar] = true; if (st.activa === cazaMarcar) st.activa = null; }
   else if (boton.dataset.cazaSalir !== undefined) st.activa = null;
-  else if (cazaReponer) { delete st.cazadas[cazaReponer]; olvidarPelea(prefijo(cazaReponer, g)); vidas.delete(prefijo(cazaReponer, g)); }
+  else if (cazaReponer) { delete st.cazadas[cazaReponer]; delete st.tratos[cazaReponer]; olvidarPelea(prefijo(cazaReponer, g)); vidas.delete(prefijo(cazaReponer, g)); }
   else return false;
   guardar(g, st);
   return true;
@@ -115,6 +136,14 @@ export function montarCaza(zona, b, enemigos, g, { alCambiar, alCazar }) {
 }
 
 /** Lo que ven los jugadores */
+// Lo que ven los jugadores del diálogo: nunca la nota del máster; las opciones solo con letra
+const dialogoVista = (x, st) => {
+  const d = x.dialogo;
+  if (!d) return null;
+  const o = st.tratos[x.id] && opcionDe(x, st.tratos[x.id]);
+  return o ? { texto: o.resultado, opciones: null, pago: o.pago ?? null } : { texto: d.narracion, opciones: d.opciones.map((q, i) => ({ letra: LETRAS[i], texto: q.opcion })), pago: null };
+};
+
 export function vistaBuscados(b, enemigos, l, g) {
   if (!abierto(b, l)) return null;
   const st = estado(g);
@@ -126,8 +155,8 @@ export function vistaBuscados(b, enemigos, l, g) {
     carteles: visibles(b, l).map((y) => ({ texto: y.cartel, activa: x?.id === y.id, dificultad: y.nivel - 3, nombre: completa(enemigos, y) ? nombreDe(enemigos, y) : 'Por anunciar', nivel: ROMANOS[y.nivel], imagenes: completa(enemigos, y) ? bestiasDe(enemigos, y).map((e) => imagenBestia(e.id)) : [],
       recompensa: y.recompensa, cazada: Boolean(st.cazadas[y.id]) })),
     // Cada bestia con la misma forma que en los combates del mapa: así los jugadores la ven igual (vida, área, habilidades, botín)
-    caza: x ? { nombre: nombreDe(enemigos, x), lugar: x.lugar, mapa: imagenMapa(x.mapa), narracion: x.narracion, cazada: Boolean(st.cazadas[x.id]), recompensa: x.recompensa, alCazar: x.al_cazar ?? null,
-      bestias: bs.map((e, i) => ({ nombre: e.nombre, nivel: e.nivel, imagen: imagenBestia(e.id), vida: vs[i]?.vida ?? null, max: vs[i]?.maximo ?? null,
+    caza: x ? { dialogo: dialogoVista(x, st), nombre: nombreDe(enemigos, x), lugar: x.lugar, mapa: imagenMapa(x.mapa), narracion: x.narracion, cazada: Boolean(st.cazadas[x.id]), recompensa: x.recompensa, alCazar: x.al_cazar ?? null,
+      bestias: !['sin-dialogo', 'pelear'].includes(tratoDe(x, st)) ? [] : bs.map((e, i) => ({ nombre: e.nombre, nivel: e.nivel, imagen: imagenBestia(e.id), vida: vs[i]?.vida ?? null, max: vs[i]?.maximo ?? null,
         botin: vs[i]?.botin ? objeto(vs[i].botin) : null, lleva: vs[i]?.robo ? vs[i].robo.map(objeto) : null,
         area: enemigos.niveles.find((n) => n.nivel === e.nivel)?.area ?? null,
         habilidades: e.habilidades?.length ? e.habilidades.map((h) => ({ nombre: h.nombre, descripcion: h.descripcion })) : null })) } : null,
@@ -152,6 +181,7 @@ export function buscadosJugadoresHtml(t, url, bestia) {
     <ul>${t.carteles.map(cartel).join('')}</ul>
     ${c ? `<div class="buscado-caza"><h4>${esc(c.lugar)}: ${esc(c.nombre)}</h4><img class="buscado-mapa" src="${url(c.mapa)}" alt="Mapa: ${esc(c.lugar)}">
       <div class="buscado-lectura"><p>${esc(c.narracion)}</p></div>
-      <ul class="jug-bestias">${c.bestias.map(bestia).join('')}</ul>
+      ${c.dialogo ? `<div class="buscado-lectura"><p>${esc(c.dialogo.texto)}</p></div>${c.dialogo.opciones ? `<ul class="buscado-opciones">${c.dialogo.opciones.map((q) => `<li><b>${q.letra}</b> ${esc(q.texto)}</li>`).join('')}</ul>` : ''}${c.dialogo.pago ? `<p class="buscado-premio">💰 Cobráis ${c.dialogo.pago} monedas entre todos. Los rehenes siguen con la banda.</p>` : ''}` : ''}
+      ${c.bestias.length ? `<ul class="jug-bestias">${c.bestias.map(bestia).join('')}</ul>` : ''}
       ${c.cazada ? `<p class="buscado-premio">💰 ¡Cazada! Cobráis ${c.recompensa} monedas entre todos.${c.alCazar ? ` ${esc(c.alCazar)}` : ''}</p>` : ''}</div>` : ''}</section>`;
 }
