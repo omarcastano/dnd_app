@@ -747,7 +747,10 @@ export async function initMapas() {
         const v = vidasBestias.get(`${prefijoMesa()}:${sid}:${i}`);
         const objeto = (x) => ({ tipo: x.tipo, texto: x.texto, detalle: x.detalle ?? null, robado: Boolean(x.robado) });
         return { nombre, nivel: (b ?? pj)?.nivel ?? null, imagen: b ? `enemigos/imagenes/${b.id}.webp` : pj ? `pnj/imagenes/${pj.id}.webp` : null, vida: v?.vida ?? null, max: v?.maximo ?? null,
-          botin: v?.botin ? objeto(v.botin) : null, lleva: v?.robo ? v.robo.map(objeto) : null };
+          botin: v?.botin ? objeto(v.botin) : null, lleva: v?.robo ? v.robo.map(objeto) : null,
+          // Lo que los jugadores deben saber de la bestia: su daño de área (círculo rojo de la carta) y sus habilidades especiales
+          area: b ? bestiario.niveles.find((x) => x.nivel === b.nivel)?.area ?? null : null,
+          habilidades: b?.habilidades?.length ? b.habilidades.map((h) => ({ nombre: h.nombre, descripcion: h.descripcion })) : null };
       }) : [],
       enigma: !antesDelCombate && s.enigma ? enigmaJugadores(s.enigma) : null,
       fin: Boolean(s.fin),
