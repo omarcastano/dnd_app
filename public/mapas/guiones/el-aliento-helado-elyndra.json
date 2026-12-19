@@ -146,7 +146,7 @@
       "lugar": "Árbol grande, al borde del claro",
       "x": 84,
       "y": 24,
-      "narracion": "Elyndra cierra el libro con un gesto y calla un buen rato. «Lo que pide el libro ya os lo ha cobrado: veo la maldición en algunos de vosotros. Puedo quitarla, a todos». Levanta un dedo. «Pero no es gratis. Primero: me devolveréis mi libro. Es mío y lo recuperaré de todos modos, pero si lo entregáis vosotros será un gesto, no un robo». Levanta otro. «Segundo: juraréis no volver a robar nunca, ni a matar a gente buena: a los que viven en paz, a los que trabajan, a los que solo piden que los dejen tranquilos». Levanta un tercero. «Tercero: dejaréis la codicia. Ha sido buena parte de vuestra historia y por ella habéis caído y habéis pasado tantos males. No dejaréis que se apodere de vosotros otra vez, ni por un libro ni por una bolsa de monedas». Su voz baja. «Prometedlo. Y si lo prometéis y lo rompéis, os caerá una maldición peor que esta, y esa no la quitaré yo».",
+      "narracion": "Elyndra cierra el libro con un gesto y calla un buen rato. «Lo que pide el libro ya os lo ha cobrado: veo su maldición en algunos de vosotros, y en otros veo maldiciones de otras causas. Puedo quitar todas: las del libro y las demás, las que lleváis por cualquier razón, también las de para siempre». Levanta un dedo. «Pero no es gratis. Primero: me devolveréis mi libro. Es mío y lo recuperaré de todos modos, pero si lo entregáis vosotros será un gesto, no un robo». Levanta otro. «Segundo: juraréis no volver a robar nunca, ni a matar a gente buena: a los que viven en paz, a los que trabajan, a los que solo piden que los dejen tranquilos». Levanta un tercero. «Tercero: dejaréis la codicia. Ha sido buena parte de vuestra historia y por ella habéis caído y habéis pasado tantos males. No dejaréis que se apodere de vosotros otra vez, ni por un libro ni por una bolsa de monedas». Su voz baja. «Prometedlo. Y si lo prometéis y lo rompéis, os caerá una maldición peor que esta, y esa no la quitaré yo».",
       "master": "LAS TRES CONDICIONES: entregar el libro (pierden el +4 de daño; Elyndra se lo queda igualmente aunque rechacen), no robar ni matar a personajes que no sean hostiles (los PNJ neutrales, por ejemplo) y no dejar que la codicia los domine otra vez. Quien rompa el pacto recibe una maldición peor, que pones tú.",
       "pnj": [
         "elyndra-la-hechicera-eterna"
@@ -158,7 +158,7 @@
           "opcion": "Aceptamos las condiciones: entregamos el libro y todos prometemos",
           "lectura": "Aceptar las condiciones: entregar el libro y prometerlo todos.",
           "va_a": "pacto",
-          "nota": "Se quitan las maldiciones y Elyndra les da un cofre café de nivel 5, pero pierden el libro (+4 de daño) y el pacto ata: romperlo trae una maldición peor.",
+          "nota": "Se quitan todas las maldiciones, las del libro y las demás y Elyndra les da un cofre café de nivel 5, pero pierden el libro (+4 de daño) y el pacto ata: romperlo trae una maldición peor.",
           "audio": "narraciones/el-aliento-helado-elyndra-opcion-aceptar-las-condiciones-entregar-el-libro-y-prometerlo-todos.mp3"
         },
         {
@@ -176,7 +176,7 @@
       "lugar": "Árbol grande, al borde del claro",
       "x": 84,
       "y": 24,
-      "narracion": "Quien lleva el libro se lo tiende y ella lo recoge con las dos manos, como a algo vivo. Uno por uno, juráis. Elyndra os toca la frente y el aire se vuelve tibio. Las raíces se aflojan y se deshacen. Algo que no sabíais que pesaba se va de vuestro pecho. «Recordad lo que habéis prometido», dice, y su voz ya no es fría. «Yo lo sabré». Mete la mano bajo la capa y deja a vuestros pies un cofre de madera oscura, de tapa curva. «Esto es por la promesa. Que os ayude a cumplirla».",
+      "narracion": "Quien lleva el libro se lo tiende y ella lo recoge con las dos manos, como a algo vivo. Uno por uno, juráis. Elyndra os toca la frente y el aire se vuelve tibio. Las raíces se aflojan y se deshacen. Todas las maldiciones que cargabais, las del libro y las demás, se van de vuestro pecho como un peso que no sabíais que llevabais. «Recordad lo que habéis prometido», dice, y su voz ya no es fría. «Yo lo sabré». Mete la mano bajo la capa y deja a vuestros pies un cofre de madera oscura, de tapa curva. «Esto es por la promesa. Que os ayude a cumplirla».",
       "master": "El libro vuelve a Elyndra: el héroe que lo llevaba pierde el +4 de daño. Levanta todas las maldiciones del grupo, también las de «para siempre» (panel Mesa, ficha de cada héroe). Les da un cofre café de nivel 5: abridlo ahora en la pestaña Cofres. Anota el PACTO DE ELYNDRA: si algún héroe roba o mata a un personaje que no sea hostil, o se deja dominar por la codicia, cae sobre él una maldición peor.",
       "marca": [
         "pacto-elyndra",
