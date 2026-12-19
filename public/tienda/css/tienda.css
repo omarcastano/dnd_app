@@ -1,4 +1,6 @@
 /* Tarjetas de la taberna: cuero oscuro con filo dorado */
+/* En el libro de Mapas (.mapas-zona) `--texto` es una tipografía (cartas.css): sin esto el texto de la barra heredaba la tinta oscura */
+:where([data-barra]) { --texto: #e6d3a8; }
 :where(#tab-shop, [data-barra]) {
   .tienda-escena { display: block; width: 100%; height: auto; margin-bottom: 16px; border: 2px solid var(--oro-oscuro); border-radius: 10px; box-shadow: var(--sombra-carta); }
 
