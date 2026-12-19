@@ -1,6 +1,6 @@
 {
   "reglas": {
-    "area": "Del nivel 5 en adelante, los golpes de las bestias, básicos y fuertes, además de dañar al objetivo hacen daño de área a los demás jugadores, fijo y que ignora la armadura (el círculo pequeño junto al daño de cada ataque): siempre 1 en el básico y 2 en el fuerte, sin escalar con el nivel (niveles 5 a 8). El objetivo recibe el golpe con su armadura; así la armadura reduce el daño, pero nunca lo anula del todo para el grupo.",
+    "area": "Del nivel 4 en adelante, los golpes de las bestias, básicos y fuertes, además de dañar al objetivo hacen daño de área a los demás jugadores, fijo y que ignora la armadura (el círculo pequeño junto al daño de cada ataque): siempre 1 en el básico y 2 en el fuerte (niveles 5 a 8) o siempre 1 en ambos (nivel 4), sin escalar con el nivel. El objetivo recibe el golpe con su armadura; así la armadura reduce el daño, pero nunca lo anula del todo para el grupo.",
     "d20": "Cada enemigo tira un d20 en su turno: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (con su habilidad). Del nivel 5 en adelante el fuerte sale con 11+ (el básico, 3-10); del nivel 7 en adelante nunca fallan (básico desde 1): el fuerte sale con 11+ (básico 1-10).",
     "ataques_por_ronda": [
       "4 jugadores: 1 ataque por ronda.",
@@ -150,6 +150,10 @@
       ],
       "basico": 7,
       "fuerte": 10,
+      "area": {
+        "basico": 1,
+        "fuerte": 1
+      },
       "habilidades": 1,
       "efecto": 2,
       "botin": {
