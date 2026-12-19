@@ -1,5 +1,6 @@
 {
   "reglas": {
+    "area": "Del nivel 5 en adelante, cuando el golpe fuerte acierta, todos los demás jugadores (no la víctima) sufren además un daño de área fijo que ignora la armadura: 3 (nivel 5), 4 (nivel 6), 5 (nivel 7) y 6 (nivel 8). La víctima recibe el golpe con su armadura; así la armadura reduce el daño, pero nunca lo anula del todo para el grupo.",
     "d20": "Cada enemigo tira un d20 en su turno: 1-2 falla; 3-13 golpe básico; 14+ golpe fuerte (con su habilidad). Del nivel 5 en adelante el fuerte sale con 11+ (el básico, 3-10); del nivel 7 en adelante nunca fallan (básico desde 1): el fuerte sale con 11+ (básico 1-10).",
     "ataques_por_ronda": [
       "4 jugadores: 1 ataque por ronda.",
@@ -193,7 +194,8 @@
       ],
       "basico": 11,
       "fuerte": 14,
-      "habilidades": 2,
+      "area": 3,
+      "habilidades": 1,
       "efecto": 2,
       "botin": {
         "pesos": {
@@ -237,7 +239,8 @@
       ],
       "basico": 15,
       "fuerte": 18,
-      "habilidades": 3,
+      "area": 4,
+      "habilidades": 2,
       "botin": {
         "pesos": {
           "nada": 38,
@@ -279,7 +282,8 @@
       ],
       "basico": 20,
       "fuerte": 23,
-      "habilidades": 4,
+      "area": 5,
+      "habilidades": 3,
       "botin": {
         "pesos": {
           "nada": 40,
@@ -321,7 +325,8 @@
       ],
       "basico": 25,
       "fuerte": 28,
-      "habilidades": 5,
+      "area": 6,
+      "habilidades": 4,
       "botin": {
         "pesos": {
           "nada": 40,
@@ -494,10 +499,6 @@
         {
           "nombre": "Terror del bosque",
           "descripcion": "Si la Mirada vacía acierta, la víctima sufre miedo: tiene −2 a sus tiradas de ataque durante sus 2 siguientes turnos. La armadura no reduce este efecto y el miedo no se acumula. El Aliento Purificador lo limpia."
-        },
-        {
-          "nombre": "Grito del bosque",
-          "descripcion": "Si la Mirada vacía acierta, el grito del Wendigo recorre la niebla: todos los demás jugadores sufren 3 de daño que ignora la armadura."
         }
       ],
       "robo": {
@@ -1100,10 +1101,6 @@
         {
           "nombre": "Piedra rebotante",
           "descripcion": "Si la Runa de eco acierta, las runas del Golem se encienden hasta el inicio de su siguiente turno: el primer ataque que le acierte rebota y hace 4 de daño al atacante, que la armadura no reduce. Solo se activa una vez y no se acumula."
-        },
-        {
-          "nombre": "Temblor de runas",
-          "descripcion": "Si la Runa de eco acierta, la onda de las runas sacude el suelo: todos los demás jugadores sufren 3 de daño que ignora la armadura."
         }
       ]
     },
@@ -1141,10 +1138,6 @@
         {
           "nombre": "Mecha encendida",
           "descripcion": "Si el Cañonazo acierta, la víctima queda con una mecha encendida. Al inicio del siguiente turno del Soldado, la mecha estalla: la víctima sufre 4 de daño que la armadura no reduce y otro jugador que elige el enemigo sufre 4 más. Cualquier jugador puede apagarla antes renunciando a su ataque en su turno. No se acumula."
-        },
-        {
-          "nombre": "Esquirlas",
-          "descripcion": "Si el Cañonazo acierta, la explosión lanza esquirlas por todas partes: todos los demás jugadores sufren 3 de daño que ignora la armadura."
         }
       ]
     },
@@ -1182,10 +1175,6 @@
         {
           "nombre": "Huevo guardián",
           "descripcion": "Si el Graznido ensordecedor acierta, el Pajarón pone un huevo gigante delante de él. El siguiente ataque de un jugador contra el Pajarón golpea al huevo: el huevo se rompe y ese ataque no le quita vida. Solo puede haber un huevo a la vez y no se acumula."
-        },
-        {
-          "nombre": "Lluvia de plumas",
-          "descripcion": "Si el Graznido ensordecedor acierta, el Pajarón sacude las alas y suelta plumas afiladas: todos los demás jugadores sufren 3 de daño que ignora la armadura."
         }
       ]
     },
@@ -1246,10 +1235,6 @@
         {
           "nombre": "Cuellos furiosos",
           "descripcion": "Bajo la mitad: regenera 2 cabezas/turno."
-        },
-        {
-          "nombre": "Marea coral",
-          "descripcion": "Golpe fuerte: las demás cabezas escupen veneno de coral sobre el grupo: todos los demás jugadores (además del mordido) sufren 6 de daño sin armadura."
         }
       ]
     },
@@ -1290,10 +1275,6 @@
         {
           "nombre": "Escudo en alto",
           "descripcion": "Si su d20 falla (1-2), alza el escudo: hasta su siguiente turno recibe 3 menos de daño por ataque (mínimo 1). No se acumula."
-        },
-        {
-          "nombre": "Onda del mazazo",
-          "descripcion": "Si el Mazazo quebrantador acierta, el golpe sacude el suelo: todos los demás jugadores sufren 4 de daño que ignora la armadura."
         }
       ]
     },
@@ -1334,10 +1315,6 @@
         {
           "nombre": "Espectro devoto",
           "descripcion": "Al empezar invoca un espectro: el siguiente golpe que reciba el Hechicero lo absorbe el espectro (0 de daño). Si su d20 falla (1-2), invoca otro. Solo hay uno a la vez."
-        },
-        {
-          "nombre": "Chispas infernales",
-          "descripcion": "Si el Rayo infernal acierta, el rayo suelta chispas rojas que saltan al grupo: todos los demás jugadores sufren 4 de daño que ignora la armadura."
         }
       ]
     },
@@ -1378,10 +1355,6 @@
         {
           "nombre": "Panza hambrienta",
           "descripcion": "Cada vez que la Lengua del vientre acierta, recupera 5 de vida (sin superar su máximo), haya robado arma o no."
-        },
-        {
-          "nombre": "Eructo ácido",
-          "descripcion": "Si la Lengua del vientre acierta, el Glotón suelta un eructo de jugos amargos: todos los demás jugadores sufren 4 de daño que ignora la armadura."
         }
       ]
     },
@@ -1422,10 +1395,6 @@
         {
           "nombre": "Vuelo rasante",
           "descripcion": "Tras un golpe fuerte (d20 12+) la Gárgola vuela hasta su siguiente turno: los ataques cuerpo a cuerpo contra ella fallan. Los ataques a distancia y los conjuros sí la alcanzan."
-        },
-        {
-          "nombre": "Lluvia de gravilla",
-          "descripcion": "Si la Presa en picado acierta, el aleteo suelta una lluvia de gravilla de su piel de roca: todos los demás jugadores sufren 4 de daño que ignora la armadura."
         }
       ]
     },
@@ -1466,10 +1435,6 @@
         {
           "nombre": "Calor acumulado",
           "descripcion": "Cada golpe básico (d20 de 3-11) del Señor suma 1 de calor. Al llegar a 3, estalla: 4 de daño a todos los jugadores que ignora la armadura y el calor vuelve a 0."
-        },
-        {
-          "nombre": "Lluvia de ascuas",
-          "descripcion": "Si el Pilar de llamas acierta, la columna salpica ascuas por toda la zona: todos los demás jugadores sufren 4 de daño que ignora la armadura."
         }
       ]
     },
@@ -1510,10 +1475,6 @@
         {
           "nombre": "Maza giratoria",
           "descripcion": "Con menos de la mitad de vida, su golpe básico da además 7 de daño a otro jugador. La armadura lo reduce."
-        },
-        {
-          "nombre": "Lascas de suelo",
-          "descripcion": "Si el Batazo volador acierta, la maza arranca lascas de tierra y piedra: todos los demás jugadores sufren 4 de daño que ignora la armadura."
         }
       ]
     },
@@ -1551,10 +1512,6 @@
         {
           "nombre": "Vendaval de alas",
           "descripcion": "Si la Caída del rey acierta, el León bate las alas: hasta su siguiente turno nadie puede curar, comer ni beber. No se acumula."
-        },
-        {
-          "nombre": "Ráfaga cortante",
-          "descripcion": "Si la Caída del rey acierta, el vendaval levanta piedras y ramas: todos los demás jugadores sufren 3 de daño que ignora la armadura."
         }
       ]
     },
@@ -1603,10 +1560,6 @@
         {
           "nombre": "Furia del abismo",
           "descripcion": "Cuando baja de la mitad de su vida, su Latigazo mental hace 5 de daño más hasta el final del combate."
-        },
-        {
-          "nombre": "Eco mental",
-          "descripcion": "Si la Mirada vacía acierta, el vacío se extiende por la mente del grupo: todos los demás jugadores sufren 5 de daño que ignora la armadura."
         }
       ]
     },
@@ -1642,7 +1595,7 @@
       "habilidades": [
         {
           "nombre": "Salto de la descarga",
-          "descripcion": "Si la Descarga encadenada acierta, la descarga salta a todos los demás jugadores: cada uno sufre 5 de daño que ignora la armadura."
+          "descripcion": "Si la Descarga encadenada acierta, otro jugador (a elección del enemigo) sufre también 5 de daño que ignora la armadura."
         },
         {
           "nombre": "Silencio mental",
@@ -1687,10 +1640,6 @@
         {
           "nombre": "Carne que se cierra",
           "descripcion": "Al empezar su turno recupera 3 de vida (sin superar su máximo)."
-        },
-        {
-          "nombre": "Latigazo de ventosas",
-          "descripcion": "Si el Tentáculo aferrado acierta, el tentáculo azota a todo el grupo al retirarse: todos los demás jugadores sufren 5 de daño que ignora la armadura."
         }
       ]
     },
@@ -1731,10 +1680,6 @@
         {
           "nombre": "Armadura de acero",
           "descripcion": "Resta 3 al daño de cada ataque que recibe (un golpe acertado hace siempre al menos 1)."
-        },
-        {
-          "nombre": "Onda del escudo",
-          "descripcion": "Si la Embestida de escudo acierta, el choque lanza una onda por el suelo: todos los demás jugadores sufren 5 de daño que ignora la armadura."
         }
       ]
     },
@@ -1775,10 +1720,6 @@
         {
           "nombre": "Furia de simio",
           "descripcion": "Cuando baja de la mitad de su vida, se golpea el pecho y ruge: hasta el final del combate su Puñetazo aplastante hace 4 de daño más."
-        },
-        {
-          "nombre": "Rugido estremecedor",
-          "descripcion": "Si la Embestida de cuernos acierta, el gorila ruge tan fuerte que retumba el pecho de todos: todos los demás jugadores sufren 4 de daño que ignora la armadura."
         }
       ]
     }
