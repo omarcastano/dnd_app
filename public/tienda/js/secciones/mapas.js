@@ -8,7 +8,7 @@ import { montarFicha, golpesVista, habilidadesVista, JUGADORES, CLAVE_JUGADORES 
 import { RAIZ_ENEMIGOS, cartaEnemigo, subtituloEnemigo } from '../../../enemigos/carta.js?v=16';
 import { cartaPnj, subtituloPnj, RAIZ_PNJ as RAIZ_CARTA_PNJ } from '../../../pnj/carta.js?v=11';
 import { fichaPnj, atenderRobo, roboHtml, lecturaRobo, montarPelea, olvidarPelea, opcionRobar, vistaRobo, vistaPelea, TEXTOS_ROBO } from '../../../personajes/app/robo-pnj.js?v=14';
-import { montarTaberna, olvidarVisita, registrarPelea, lugaresTaberna } from '../../../personajes/app/taberna-pnj.js?v=32';
+import { montarTaberna, olvidarVisita, registrarPelea, lugaresTaberna } from '../../../personajes/app/taberna-pnj.js?v=33';
 import { hayMaster, capituloEnMesa, ponerEnMesa, publicarVista, suscribirSala, grupoActivo, PRINCIPAL } from '../nucleo/sala-master.js?v=6';
 
 // Modo historia: intentos del equipo por enigma y aspecto (tema) del tablero según lo que representa
@@ -20,7 +20,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=137';
+const V = '?v=138';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -1183,7 +1183,7 @@ export async function initMapas() {
     if (!v?.desde_cartel) return;
     let pasos = [];
     try { pasos = JSON.parse(localStorage.getItem(claveAventura()))?.pasos ?? []; } catch {}
-    const resultado = pasos.some((x) => x.e === 'victoria') ? 'cazada' : pasos.some((x) => x.e === 'pacto') ? 'aceptar' : null;
+    const resultado = pasos.some((x) => x.e === 'liberados') ? 'cazada' : pasos.some((x) => x.e === 'abandonados') ? 'cazada-sin-liberar' : pasos.some((x) => x.e === 'pacto') ? 'aceptar' : null;
     if (resultado) document.dispatchEvent(new CustomEvent('caza:resultado', { detail: { caza: v.desde_cartel, resultado, grupo: delGrupo() } }));
   };
   // El cartel del tablón abre su visita en el libro (si no hay libro delante, nadie lo atiende y el tablón sigue con su versión corta)

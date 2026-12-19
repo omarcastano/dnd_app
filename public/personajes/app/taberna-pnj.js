@@ -5,7 +5,7 @@
 import { esc } from './util.js';
 import { atenderNarracion } from './narracion.js?v=2';
 import { forjaHtml, HERRERA } from './forja.js';
-import { estaCazada, cargarBuscados, buscadosHtml, atenderBuscados, montarCaza, vistaBuscados } from './buscados.js?v=18';
+import { rehenesLibres, cargarBuscados, buscadosHtml, atenderBuscados, montarCaza, vistaBuscados } from './buscados.js?v=19';
 import { fichaPnj, atenderRobo, roboHtml, montarPelea, olvidarPelea, retratoPnj, opcionRobar, vistaRobo, vistaPelea } from './robo-pnj.js?v=14';
 import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 import { hayMaster, grupoActivo, suscribirSala, publicarEnTaberna, visitaEnVivo, PRINCIPAL } from '../../tienda/js/nucleo/sala-master.js?v=6';
@@ -37,7 +37,7 @@ function quedadosEn(desde = {}, l) {
 // `secuestrados`: quien no está en la taberna desde una página porque se lo llevó una banda, hasta que el grupo la caza (Se busca)
 function secuestrado(lista = {}, id, l) {
   const m = /^(.+):(\d+)(?::taberna)?$/.exec(l ?? '');
-  return Boolean(m) && Object.entries(lista).some(([caza, s]) => s.ids.includes(id) && s.campana === m[1] && Number(m[2]) >= s.pagina && !estaCazada(caza, delGrupo()));
+  return Boolean(m) && Object.entries(lista).some(([caza, s]) => s.ids.includes(id) && s.campana === m[1] && Number(m[2]) >= s.pagina && !rehenesLibres(caza, delGrupo()));
 }
 // Quienes encontraron por el camino y acabaron bien (los guarda el libro por capítulo): están en la taberna tras ese capítulo
 // y en el epílogo. `l` = «campaña:página[:taberna]»; en el prólogo no hay nadie todavía

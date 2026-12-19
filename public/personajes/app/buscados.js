@@ -11,11 +11,15 @@ import { guardado } from '../../tienda/js/nucleo/sala.js?v=2';
 const leerJson = async (r) => (await fetch(new URL(r, import.meta.url), { cache: 'no-cache' })).json();
 /** ¿Está cazada esa caza en este grupo? */
 export const estaCazada = (id, g) => Boolean(estado(g).cazadas[id]);
+/** ¿Quedaron libres los rehenes de esa caza? (cazada y no los dejaron atados) */
+export const rehenesLibres = (id, g) => { const st = estado(g); return Boolean(st.cazadas[id]) && st.tratos[id] !== 'sin-liberar'; };
 // Al volver de la visita del libro (mapas.js) se anota cómo acabó la caza: cazada o pacto. `grupo`: sufijo del grupo en la sala
 document.addEventListener('caza:resultado', (ev) => {
   const { caza, resultado, grupo = '' } = ev.detail;
   const st = estado(grupo);
-  if (resultado === 'cazada') st.cazadas[caza] = true; else st.tratos[caza] = resultado;
+  // «cazada-sin-liberar»: derrotaron a la banda pero dejaron atados a los rehenes (no vuelven a la taberna)
+  if (resultado === 'cazada' || resultado === 'cazada-sin-liberar') { st.cazadas[caza] = true; if (resultado === 'cazada') delete st.tratos[caza]; else st.tratos[caza] = 'sin-liberar'; }
+  else st.tratos[caza] = resultado;
   st.activa = null;
   guardar(grupo, st);
   document.dispatchEvent(new CustomEvent('caza:cambio'));
@@ -56,6 +60,7 @@ const dialogoHtml = (x, st) => {
   const d = x.dialogo;
   if (!d) return '';
   const elegido = st.tratos[x.id];
+  if (elegido === 'sin-liberar') return '<p class="buscado-premio">Derrotasteis a la banda, pero dejasteis atados a los rehenes.</p>';
   const o = elegido && opcionDe(x, elegido);
   if (!o) return `<div class="buscado-lectura"><p>${esc(d.narracion)}</p>${MEDALLON(sitio(`enemigos/${d.audio}`))}</div>
     <p class="buscado-nota">${esc(d.master)}</p>
@@ -77,7 +82,7 @@ export function buscadosHtml(b, enemigos, l, g) {
       ${bestia ? imagenes(enemigos, x, sitio) : '<div class="buscado-incognita">?</div>'}
       <b>${esc(bestia ? nombreDe(enemigos, x) : 'Por anunciar')}</b><small>Nivel ${ROMANOS[x.nivel]}</small><p>${esc(x.cartel)}</p>
       <p class="buscado-pago">${monedas(x.recompensa)}</p>
-      ${st.tratos[x.id] === 'aceptar' && !cazada ? '<em class="buscado-pacto">Pacto</em>' : ''}
+      ${st.tratos[x.id] === 'aceptar' && !cazada ? '<em class="buscado-pacto">Pacto</em>' : ''}${st.tratos[x.id] === 'sin-liberar' ? '<small class="buscado-pacto">Rehenes sin liberar</small>' : ''}
       ${x.pendiente || !bestia ? '' : cazada ? `<em>Cazada</em><button type="button" data-caza-reponer="${esc(x.id)}">Volver a poner el cartel</button>`
         : `<button type="button" data-caza-ir="${esc(x.id)}"${x.dialogo ? ' data-caza-visita="1"' : ''}>${activa?.id === x.id ? 'Dejar la caza' : 'Ir a cazarla'}</button><button type="button" data-caza-marcar="${esc(x.id)}">Marcar cazada</button>`}</li>`;
   };
@@ -157,6 +162,7 @@ export function montarCaza(zona, b, enemigos, g, { alCambiar, alCazar }) {
 const dialogoVista = (x, st) => {
   const d = x.dialogo;
   if (!d) return null;
+  if (st.tratos[x.id] === 'sin-liberar') return null;
   const o = st.tratos[x.id] && opcionDe(x, st.tratos[x.id]);
   return o ? { texto: o.resultado, opciones: null, pago: o.pago ?? null } : { texto: d.narracion, opciones: d.opciones.map((q, i) => ({ letra: LETRAS[i], texto: q.opcion })), pago: null };
 };
