@@ -1,0 +1,20 @@
+{
+  "mapas": [
+    {
+      "id": "buscado-brujas-del-molino",
+      "descripcion": "Las aspas del molino abandonado giran solas, aunque no hay viento. En el camino hay cráneos clavados en estacas y, entre la hierba, cristales dorados que brotan del suelo. Junto a la puerta, una bruja de capa rasgada levanta una calavera y canta en voz baja. A su lado la tierra se abre y sale una mujer con falda de cristal. Las dos os miran y sonríen."
+    },
+    {
+      "id": "buscado-paquidermo-y-lamia",
+      "descripcion": "En el puerto los barcos llevan días sin salir. Al final del muelle hay una caseta de cobro hecha con cajas, y en ella se apila el oro de los pescadores. Delante, un guerrero con cabeza de elefante y armadura pesada golpea el suelo con su maza. Detrás, una lamia de collar dorado se enrosca sobre un montón de monedas. «El peaje», sisea, «es todo lo que lleváis»."
+    },
+    {
+      "id": "buscado-canon-y-golem",
+      "descripcion": "El campamento bandido parece vacío, con las tiendas rotas y las hogueras apagadas. Entonces el suelo retumba. Un coloso de piedra con runas azules en el pecho se levanta entre las tiendas. A su lado, un soldado enorme de casco de hierro apoya un cañón en el hombro y apunta a vuestras caras. El humo de la mecha ya sube."
+    },
+    {
+      "id": "buscado-wendigo-y-pajaron",
+      "descripcion": "En la granja no queda ni una vaca y las puertas del establo cuelgan arrancadas. Una niebla baja desde el bosque y, dentro de ella, algo encorvado de piel de corteza os observa con astas de rama y sin rostro. En el tejado del granero, un pajarón rojo de barriga rolliza abre el pico y lanza un graznido que os zumba en los oídos."
+    }
+  ]
+}

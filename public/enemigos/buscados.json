@@ -86,6 +86,66 @@
           }
         ]
       }
+    },
+    {
+      "id": "brujas-del-molino",
+      "nombre": "Las Brujas del Molino",
+      "enemigos": [
+        "bruja-cazacraneos",
+        "dama-de-cristal"
+      ],
+      "nivel": 4,
+      "recompensa": 6,
+      "mapa": "molino-abandonado",
+      "lugar": "Molino abandonado",
+      "cartel": "Dos mujeres se han instalado en el molino y dejan cráneos y cristales en el camino.",
+      "narracion": "Las aspas del molino abandonado giran solas, aunque no hay viento. En el camino hay cráneos clavados en estacas y, entre la hierba, cristales dorados que brotan del suelo. Junto a la puerta, una bruja de capa rasgada levanta una calavera y canta en voz baja. A su lado la tierra se abre y sale una mujer con falda de cristal. Las dos os miran y sonríen.",
+      "audio": "narraciones/buscado-brujas-del-molino.mp3"
+    },
+    {
+      "id": "paquidermo-y-lamia",
+      "nombre": "El Guardián y la Lamia",
+      "enemigos": [
+        "paquidermo-acorazado",
+        "lamia-dorada"
+      ],
+      "nivel": 4,
+      "recompensa": 6,
+      "mapa": "puerto",
+      "lugar": "Puerto",
+      "cartel": "Una lamia con un guardaespaldas acorazado cobra peaje en los muelles del puerto.",
+      "narracion": "En el puerto los barcos llevan días sin salir. Al final del muelle hay una caseta de cobro hecha con cajas, y en ella se apila el oro de los pescadores. Delante, un guerrero con cabeza de elefante y armadura pesada golpea el suelo con su maza. Detrás, una lamia de collar dorado se enrosca sobre un montón de monedas. «El peaje», sisea, «es todo lo que lleváis».",
+      "audio": "narraciones/buscado-paquidermo-y-lamia.mp3"
+    },
+    {
+      "id": "canon-y-golem",
+      "nombre": "El Cañón y el Golem",
+      "enemigos": [
+        "soldado-canonero",
+        "golem-de-piedra"
+      ],
+      "nivel": 5,
+      "recompensa": 12,
+      "mapa": "campamento-bandido",
+      "lugar": "Campamento bandido",
+      "cartel": "Un cañonero y un golem de piedra defienden un campamento y disparan a quien se acerque.",
+      "narracion": "El campamento bandido parece vacío, con las tiendas rotas y las hogueras apagadas. Entonces el suelo retumba. Un coloso de piedra con runas azules en el pecho se levanta entre las tiendas. A su lado, un soldado enorme de casco de hierro apoya un cañón en el hombro y apunta a vuestras caras. El humo de la mecha ya sube.",
+      "audio": "narraciones/buscado-canon-y-golem.mp3"
+    },
+    {
+      "id": "wendigo-y-pajaron",
+      "nombre": "El Wendigo y el Pajarón",
+      "enemigos": [
+        "wendigo-del-musgo",
+        "pajaron-coloso"
+      ],
+      "nivel": 5,
+      "recompensa": 12,
+      "mapa": "granja",
+      "lugar": "Granja",
+      "cartel": "Las vacas desaparecen y los graznidos no dejan dormir a la granja.",
+      "narracion": "En la granja no queda ni una vaca y las puertas del establo cuelgan arrancadas. Una niebla baja desde el bosque y, dentro de ella, algo encorvado de piel de corteza os observa con astas de rama y sin rostro. En el tejado del granero, un pajarón rojo de barriga rolliza abre el pico y lanza un graznido que os zumba en los oídos.",
+      "audio": "narraciones/buscado-wendigo-y-pajaron.mp3"
     }
   ]
 }
