@@ -39,7 +39,7 @@ export const ACCESORIOS = {
   },
   'lupa-rastreador': {
     icono: '🔍', nombre: 'Lupa del Rastreador',
-    texto: 'En cada enigma, el equipo gana 1 intento extra',
+    texto: 'Una vez por enigma, el máster te da una pista',
   },
 };
 export const tieneAccesorio = (h, clave) => Boolean(h?.accesorios?.includes(clave));
