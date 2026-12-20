@@ -119,19 +119,19 @@
       "audio": "narraciones/buscado-dos-paquidermos.mp3"
     },
     {
-      "id": "canon-y-golem",
-      "nombre": "El Cañón y el Golem",
+      "id": "dos-golems",
+      "nombre": "Los Dos Golems",
       "enemigos": [
-        "soldado-canonero",
+        "golem-de-piedra",
         "golem-de-piedra"
       ],
       "nivel": 5,
       "recompensa": 12,
       "mapa": "campamento-bandido",
       "lugar": "Campamento bandido",
-      "cartel": "Un cañonero y un golem de piedra defienden un campamento y disparan a quien se acerque.",
-      "narracion": "El campamento bandido parece vacío, con las tiendas rotas y las hogueras apagadas. Entonces el suelo retumba. Un coloso de piedra con runas azules en el pecho se levanta entre las tiendas. A su lado, un soldado enorme de casco de hierro apoya un cañón en el hombro y apunta a vuestras caras. El humo de la mecha ya sube.",
-      "audio": "narraciones/buscado-canon-y-golem.mp3"
+      "cartel": "Dos golems de piedra custodian un campamento y aplastan a quien se acerque.",
+      "narracion": "El campamento bandido parece vacío, con las tiendas rotas y las hogueras apagadas. Entonces el suelo retumba. Un coloso de piedra con runas azules en el pecho se levanta entre las tiendas. Detrás, otro igual se pone en pie y las runas de sus puños se encienden. Los dos caminan hacia vosotros, despacio y sin prisa, y la tierra tiembla a cada paso.",
+      "audio": "narraciones/buscado-dos-golems.mp3"
     },
     {
       "id": "wendigo-y-pajaron",

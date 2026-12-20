@@ -26,9 +26,9 @@
    "texto": "Las aspas del molino abandonado giran solas, aunque no hay viento. En el camino hay cráneos clavados en estacas y, entre la hierba, cristales dorados que brotan del suelo. Junto a la puerta, una bruja de capa rasgada levanta una calavera y canta en voz baja. A su lado la tierra se abre y sale una mujer con falda de cristal. Las dos os miran y sonríen."
   },
   {
-   "ruta": "public/enemigos/narraciones/buscado-canon-y-golem.mp3",
-   "id": "buscado-canon-y-golem",
-   "texto": "El campamento bandido parece vacío, con las tiendas rotas y las hogueras apagadas. Entonces el suelo retumba. Un coloso de piedra con runas azules en el pecho se levanta entre las tiendas. A su lado, un soldado enorme de casco de hierro apoya un cañón en el hombro y apunta a vuestras caras. El humo de la mecha ya sube."
+   "ruta": "public/enemigos/narraciones/buscado-dos-golems.mp3",
+   "id": "buscado-dos-golems",
+   "texto": "El campamento bandido parece vacío, con las tiendas rotas y las hogueras apagadas. Entonces el suelo retumba. Un coloso de piedra con runas azules en el pecho se levanta entre las tiendas. Detrás, otro igual se pone en pie y las runas de sus puños se encienden. Los dos caminan hacia vosotros, despacio y sin prisa, y la tierra tiembla a cada paso."
   },
   {
    "ruta": "public/enemigos/narraciones/buscado-dos-paquidermos.mp3",
