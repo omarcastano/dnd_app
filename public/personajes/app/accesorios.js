@@ -15,7 +15,7 @@ export const ACCESORIOS = {
   },
   'pluma-baluarte': {
     icono: '🪶', nombre: 'Pluma del Baluarte',
-    texto: 'Solo el tanque: recupera 2 de vida al inicio de cada uno de sus turnos',
+    texto: 'Recupera 2 de vida al inicio de cada uno de sus turnos',
   },
   'corona-caido': {
     icono: '👑', nombre: 'Corona del Rey Caído',
