@@ -927,7 +927,7 @@ export async function initMapas() {
             ${extrasHtml(extras.filter(([o]) => o.recordado), 'clock-rotate-left', 'Lugares que dejasteis pendientes (podéis volver)')}
             ${ofrecerRobo ? `<div class="aventura-opciones aventura-robar">${botonRobar(robo, letraRobo)}</div>` : ''}`;
       cuerpo = `${regreso ? `<p class="aventura-tras"><i class="fa-solid fa-rotate-left"></i> Estáis de vuelta aquí. ¿Qué hacéis ahora?</p>`
-        : s.combate ? `<p class="aventura-tras"><i class="fa-solid fa-${s.combate.derrota ? 'bed' : 'trophy'}"></i> ${s.combate.derrota ? 'Todos caídos' : 'Tras el combate'}</p>${lectura(s.despues, s.audio_despues)}${nota(s.master_despues)}`
+        : s.combate ? `<p class="aventura-tras"><i class="fa-solid fa-${s.combate.derrota ? 'bed' : 'trophy'}"></i> ${s.combate.derrota ? 'Todos caídos' : 'Tras el combate'}</p>${lectura(s.despues, s.audio_despues)}${botinHtml(e, s)}${nota(s.master_despues)}`
         : `${lectura(s.narracion, s.audio)}${pnjHtml(s)}${botinHtml(e, s)}${nota(s.master)}`}
         ${s.enigma ? `<div class="aventura-enigma"><p><i class="fa-solid fa-puzzle-piece"></i> <b>Enigma${s.enigma.opcional ? ' opcional' : ''}: ${esc(s.enigma.titulo ?? nombreEnigma(s.enigma.id))}</b> <small>(${esc(nombreEnigma(s.enigma.id) || s.enigma.id)})</small></p>
           ${botonEnigma(s.enigma.id, `data-enigma-escena="${esc(sid)}"`)}</div>` : ''}

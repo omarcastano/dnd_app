@@ -173,7 +173,7 @@ Llegan desde: `portal-arco` (sigue)
 **Combate:** Gárgola Alabardera + Golem de Piedra + León Alado. Los tres guardan el altar; la gárgola es la de nivel 6. *Despliegue:* Los héroes entran por la puerta del oeste, a la izquierda. La gárgola espera sobre la alfombra roja, el golem entre los bancos del norte y el león entre los del sur.
 
 **Tras el combate:**
-> Cae el último guardián y las velas se apagan una a una. Sobre el altar, entre dos candelabros, la piedra con el rayo palpita caliente; al cogerla, os cosquillea la mano hasta el codo. Detrás de vosotros, la puerta de arriba redonda se abre sola y deja ver otra vez el camino del norte, entre la niebla.
+> Cae el último guardián y las velas se apagan una a una. Sobre el altar, entre dos candelabros, la piedra con el rayo palpita caliente; al cogerla, os cosquillea la mano hasta el codo. Tras los candelabros, al pie del altar, asoman dos grandes cofres de hierro negro que los guardianes custodiaban. Detrás de vosotros, la puerta de arriba redonda se abre sola y deja ver otra vez el camino del norte, entre la niebla.
 
 **Para el máster (tras el combate):** Piedra del RAYO conseguida.
 
@@ -204,7 +204,7 @@ Llegan desde: `portal-hidras` (sigue)
 **Combate:** Ogro de la Maza + Wendigo del Musgo + Pajarón Coloso. El ogro es el de nivel 6. Cuidado con el agua: nadie quiere caer al lago. *Despliegue:* Los héroes llegan por la pasarela del norte. El ogro bloquea la plataforma central, el wendigo sube por la escalera del oeste y el pajarón salta desde el saliente del sur, sobre el lago.
 
 **Tras el combate:**
-> El último cae al agua y las pasarelas crujen. El remolino del lago se serena y la piedra, que flotaba en el centro, se acerca sola hasta el borde, como atraída por vuestras manos. La cogéis: tiene un remolino tallado y gotea agua helada. Arriba, entre las dos cabezas de hidra, el túnel os deja volver al camino del este.
+> El último cae al agua y las pasarelas crujen. El remolino del lago se serena y la piedra, que flotaba en el centro, se acerca sola hasta el borde, como atraída por vuestras manos. La cogéis: tiene un remolino tallado y gotea agua helada. Sobre la plataforma de madera, donde cayeron los guardianes, quedan dos grandes cofres atados con cadenas, empapados de agua verde. Arriba, entre las dos cabezas de hidra, el túnel os deja volver al camino del este.
 
 **Para el máster (tras el combate):** Piedra del REMOLINO conseguida.
 
@@ -235,7 +235,7 @@ Llegan desde: `portal-calavera` (sigue)
 **Combate:** Guerrero del Inframundo + Soldado Cañonero + Golem de Piedra. El guerrero es el de nivel 6. El soldado dispara desde lejos. *Despliegue:* Los héroes salen por la boca de la calavera, en una esquina del campo. El guerrero avanza por el sendero de barro, el soldado se planta junto a la mano del esqueleto y el golem se alza entre los surcos.
 
 **Tras el combate:**
-> Cae el último y la espada de piedra se suelta de las costillas con un chasquido seco. Pesa como una espada de verdad, pero no tiene filo: es una piedra tallada con esa forma. Un viento seco cruza el campo y, a lo lejos, la boca de la calavera se abre para dejaros volver al camino del oeste.
+> Cae el último y la espada de piedra se suelta de las costillas con un chasquido seco. Pesa como una espada de verdad, pero no tiene filo: es una piedra tallada con esa forma. Entre las costillas del gigante, junto a los surcos, asoman dos grandes cofres de piedra negra que el soldado vigilaba. Un viento seco cruza el campo y, a lo lejos, la boca de la calavera se abre para dejaros volver al camino del oeste.
 
 **Para el máster (tras el combate):** Piedra de la ESPADA conseguida.
 

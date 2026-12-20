@@ -314,7 +314,7 @@
           "guion": "guiones/el-aliento-helado-4.json",
           "final": true,
           "combates": 3,
-          "ficha_combates": "3 portales, cada uno con una bestia de nivel 6 y dos de nivel 5",
+          "ficha_combates": "3 portales, cada uno con una bestia de nivel 6 y dos de nivel 5 y, al vencerlas, 2 cofres grandes (nivel 5) cada vez",
           "plano": {
             "entrada": {
               "x": 49,

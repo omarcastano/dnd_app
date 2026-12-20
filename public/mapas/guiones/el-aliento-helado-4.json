@@ -209,12 +209,13 @@
         "nota": "Los tres guardan el altar; la gárgola es la de nivel 6.",
         "despliegue": "Los héroes entran por la puerta del oeste, a la izquierda. La gárgola espera sobre la alfombra roja, el golem entre los bancos del norte y el león entre los del sur."
       },
-      "despues": "Cae el último guardián y las velas se apagan una a una. Sobre el altar, entre dos candelabros, la piedra con el rayo palpita caliente; al cogerla, os cosquillea la mano hasta el codo. Detrás de vosotros, la puerta de arriba redonda se abre sola y deja ver otra vez el camino del norte, entre la niebla.",
+      "despues": "Cae el último guardián y las velas se apagan una a una. Sobre el altar, entre dos candelabros, la piedra con el rayo palpita caliente; al cogerla, os cosquillea la mano hasta el codo. Tras los candelabros, al pie del altar, asoman dos grandes cofres de hierro negro que los guardianes custodiaban. Detrás de vosotros, la puerta de arriba redonda se abre sola y deja ver otra vez el camino del norte, entre la niebla.",
       "master_despues": "Piedra del RAYO conseguida.",
       "sigue": "plaza",
       "mapa": "iglesia",
       "audio": "narraciones/el-aliento-helado-4-escena-arco.mp3",
-      "audio_despues": "narraciones/el-aliento-helado-4-escena-arco-despues.mp3"
+      "audio_despues": "narraciones/el-aliento-helado-4-escena-arco-despues.mp3",
+      "cofre": "cofres-arco"
     },
     "portal-hidras": {
       "titulo": "La entrada de las hidras",
@@ -244,12 +245,13 @@
         "nota": "El ogro es el de nivel 6. Cuidado con el agua: nadie quiere caer al lago.",
         "despliegue": "Los héroes llegan por la pasarela del norte. El ogro bloquea la plataforma central, el wendigo sube por la escalera del oeste y el pajarón salta desde el saliente del sur, sobre el lago."
       },
-      "despues": "El último cae al agua y las pasarelas crujen. El remolino del lago se serena y la piedra, que flotaba en el centro, se acerca sola hasta el borde, como atraída por vuestras manos. La cogéis: tiene un remolino tallado y gotea agua helada. Arriba, entre las dos cabezas de hidra, el túnel os deja volver al camino del este.",
+      "despues": "El último cae al agua y las pasarelas crujen. El remolino del lago se serena y la piedra, que flotaba en el centro, se acerca sola hasta el borde, como atraída por vuestras manos. La cogéis: tiene un remolino tallado y gotea agua helada. Sobre la plataforma de madera, donde cayeron los guardianes, quedan dos grandes cofres atados con cadenas, empapados de agua verde. Arriba, entre las dos cabezas de hidra, el túnel os deja volver al camino del este.",
       "master_despues": "Piedra del REMOLINO conseguida.",
       "sigue": "plaza",
       "mapa": "cueva",
       "audio": "narraciones/el-aliento-helado-4-escena-hidras.mp3",
-      "audio_despues": "narraciones/el-aliento-helado-4-escena-hidras-despues.mp3"
+      "audio_despues": "narraciones/el-aliento-helado-4-escena-hidras-despues.mp3",
+      "cofre": "cofres-hidras"
     },
     "portal-calavera": {
       "titulo": "La puerta de la calavera",
@@ -279,12 +281,13 @@
         "nota": "El guerrero es el de nivel 6. El soldado dispara desde lejos.",
         "despliegue": "Los héroes salen por la boca de la calavera, en una esquina del campo. El guerrero avanza por el sendero de barro, el soldado se planta junto a la mano del esqueleto y el golem se alza entre los surcos."
       },
-      "despues": "Cae el último y la espada de piedra se suelta de las costillas con un chasquido seco. Pesa como una espada de verdad, pero no tiene filo: es una piedra tallada con esa forma. Un viento seco cruza el campo y, a lo lejos, la boca de la calavera se abre para dejaros volver al camino del oeste.",
+      "despues": "Cae el último y la espada de piedra se suelta de las costillas con un chasquido seco. Pesa como una espada de verdad, pero no tiene filo: es una piedra tallada con esa forma. Entre las costillas del gigante, junto a los surcos, asoman dos grandes cofres de piedra negra que el soldado vigilaba. Un viento seco cruza el campo y, a lo lejos, la boca de la calavera se abre para dejaros volver al camino del oeste.",
       "master_despues": "Piedra de la ESPADA conseguida.",
       "sigue": "plaza",
       "mapa": "campo-de-esqueletos",
       "audio": "narraciones/el-aliento-helado-4-escena-calavera.mp3",
-      "audio_despues": "narraciones/el-aliento-helado-4-escena-calavera-despues.mp3"
+      "audio_despues": "narraciones/el-aliento-helado-4-escena-calavera-despues.mp3",
+      "cofre": "cofres-calavera"
     },
     "acertijo": {
       "titulo": "El acertijo de la estatua",
@@ -412,5 +415,28 @@
       "audio": "narraciones/el-aliento-helado-4-escena-centro.mp3",
       "audio_pregunta": "narraciones/el-aliento-helado-4-pregunta-adonde-vais-ahora.mp3"
     }
-  }
+  },
+  "cofres": [
+    {
+      "id": "cofres-arco",
+      "nivel": 5,
+      "cantidad": 2,
+      "visible": true,
+      "texto": "Dos cofres grandes junto al altar de la iglesia, tras los candelabros (se abren al vencer a los tres guardianes)"
+    },
+    {
+      "id": "cofres-hidras",
+      "nivel": 5,
+      "cantidad": 2,
+      "visible": true,
+      "texto": "Dos cofres grandes sobre la plataforma de madera del lago (se abren al vencer a los tres guardianes)"
+    },
+    {
+      "id": "cofres-calavera",
+      "nivel": 5,
+      "cantidad": 2,
+      "visible": true,
+      "texto": "Dos cofres grandes entre las costillas del esqueleto gigante (se abren al vencer a los tres guardianes)"
+    }
+  ]
 }
