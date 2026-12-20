@@ -1,12 +1,12 @@
 {
-  "_acerca": "Guion de la caza «Banda del Fiado» (cartel de «Se busca»), tras el capítulo III de «El Aliento Helado» (entreacto 3). Es una excursión como la de Elyndra: se abre desde el botón «Ir a cazarla» del cartel y no cuenta para la ruta ni tiene cofres ni eventos. Un único combate (los cinco ladrones: cuatro de nivel 4 y el líder, de nivel 5) o un pacto de 30 monedas. Al volver a la taberna, el resultado se anota en el tablón (cazada o pacto); cazarla devuelve a Isolda, Brunilda y Tobías.",
+  "_acerca": "Guion de la caza «Banda del Fiado» (cartel de «Se busca»), tras el capítulo III de «El Aliento Helado» (entreacto 3). Es una excursión como la de Elyndra: se abre desde el botón «Ir a cazarla» del cartel y no cuenta para la ruta ni tiene cofres ni eventos. Un único combate (los cinco ladrones: el líder de nivel 5, dos de nivel 4 y dos de nivel 3) o un pacto de 30 monedas. Al volver a la taberna, el resultado se anota en el tablón (cazada o pacto); cazarla devuelve a Isolda, Brunilda y Tobías.",
   "objetivo": "Recuperar las 60 monedas que le robaron a Bartolo y traer de vuelta a Isolda, Brunilda y Tobías, secuestrados por la Banda del Fiado.",
   "geografia": "Campamento de guerra visto desde arriba. Se entra por el camino de tierra del sureste, junto al puente de tablas. En el centro, entre las tiendas, está la hoguera de piedra, donde la banda reparte el botín y tiene atados a los tres rehenes. A la derecha hay unos establos con caballos. No hay más gente.",
   "personajes": [
     {
       "nombre": "La Banda del Fiado Eterno",
-      "rol": "bandidos (cuatro de nivel 4 y su líder, de nivel 5)",
-      "quien": "Un ogro con armadura y un bate de clavos, un oso con rastas y un hacha, una elfa pícara con dos dagas y una hiena con dos lanzas (los cuatro de nivel 4), y el samurái tiefling, que es el líder (nivel 5).",
+      "rol": "bandidos (el líder, de nivel 5; dos de nivel 4 y dos de nivel 3)",
+      "quien": "Un ogro con armadura y un bate de clavos, una elfa pícara con dos dagas (nivel 4), un oso con rastas y un hacha y una hiena con dos lanzas (nivel 3), y el samurái tiefling, que es el líder (nivel 5).",
       "como_interpretarlo": "Burlones y seguros de sí mismos. La elfa lleva la voz cantante, el samurái habla de negocios, la hiena se ríe de todo y el ogro y el oso solo gruñen.",
       "que_sabe": "Asaltaron la taberna de Bartolo mientras el grupo estaba en el valle. Robaron 60 monedas y se llevaron a Isolda, Brunilda y Tobías."
     }
@@ -88,7 +88,7 @@
       "x": 46,
       "y": 44,
       "narracion": "La elfa chasquea la lengua. «Qué lástima. Entonces nos tocará mataros». El ogro levanta el bate, el oso afila el hacha contra una piedra y la hiena ríe más fuerte. Los cinco se ponen en pie y rodean la hoguera.",
-      "master": "Cinco bandidos a la vez: cuatro de nivel 4 y el samurái, que es el líder, de nivel 5. Los rehenes siguen atados junto al fuego, fuera del combate.",
+      "master": "Cinco bandidos a la vez: el samurái (líder), de nivel 5; el ogro y la elfa, de nivel 4; el oso y la hiena, de nivel 3. Los rehenes siguen atados junto al fuego, fuera del combate.",
       "combate": {
         "enemigos": [
           "Ogro Machaclavos",
@@ -97,7 +97,7 @@
           "Elfa Dedoslargos",
           "Hiena Lanzarisas"
         ],
-        "nota": "Cinco enemigos en un solo combate: cuatro de nivel 4 y el líder (el Samurái Cuernonegro) de nivel 5.",
+        "nota": "Cinco enemigos en un solo combate: el líder (Samurái Cuernonegro) de nivel 5, el Ogro y la Elfa de nivel 4, el Oso y la Hiena de nivel 3.",
         "despliegue": "Los héroes llegan por el camino del sureste. Los bandidos rodean la hoguera, en el centro del campamento."
       },
       "despues": "Cae el último de los cinco y el campamento se queda en silencio, roto solo por el crepitar de la hoguera. Junto al fuego, Isolda, Brunilda y Tobías os miran atados y amordazados.",

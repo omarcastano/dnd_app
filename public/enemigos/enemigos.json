@@ -1903,7 +1903,7 @@
     {
       "id": "oso-rastapardo",
       "nombre": "Oso Rastapardo",
-      "nivel": 4,
+      "nivel": 3,
       "tipo": "Humanoide",
       "encuadre": "50% 20%",
       "descripcion": "Oso humanoide de pelaje pardo, con rastas largas y una falda de guerra de cuero. Lleva un hacha en la mano derecha y lucha con una furia que no se apaga.",
@@ -2026,7 +2026,7 @@
     {
       "id": "hiena-lanzarisas",
       "nombre": "Hiena Lanzarisas",
-      "nivel": 4,
+      "nivel": 3,
       "tipo": "Humanoide",
       "encuadre": "50% 20%",
       "descripcion": "Hiena humanoide de pelo manchado, con una lanza en cada mano y armadura de cuero y placas. No para de reírse mientras ataca, y su risa desconcierta a todos.",
