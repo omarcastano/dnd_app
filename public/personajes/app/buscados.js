@@ -12,13 +12,14 @@ const leerJson = async (r) => (await fetch(new URL(r, import.meta.url), { cache:
 /** ¿Está cazada esa caza en este grupo? */
 export const estaCazada = (id, g) => Boolean(estado(g).cazadas[id]);
 /** ¿Quedaron libres los rehenes de esa caza? (cazada y no los dejaron atados) */
-export const rehenesLibres = (id, g) => { const st = estado(g); return Boolean(st.cazadas[id]) && st.tratos[id] !== 'sin-liberar'; };
+export const rehenesLibres = (id, g) => { const st = estado(g); return Boolean(st.cazadas[id]) && !['sin-liberar', 'con-monedas'].includes(st.tratos[id]); };
 // Al volver de la visita del libro (mapas.js) se anota cómo acabó la caza: cazada o pacto. `grupo`: sufijo del grupo en la sala
 document.addEventListener('caza:resultado', (ev) => {
   const { caza, resultado, grupo = '' } = ev.detail;
   const st = estado(grupo);
   // «cazada-sin-liberar»: derrotaron a la banda pero dejaron atados a los rehenes (no vuelven a la taberna)
-  if (resultado === 'cazada' || resultado === 'cazada-sin-liberar') { st.cazadas[caza] = true; if (resultado === 'cazada') delete st.tratos[caza]; else st.tratos[caza] = 'sin-liberar'; }
+  // «cazada-con-monedas»: además se quedaron las 60 monedas y no avisaron a Bartolo (no cobran el cartel)
+  if (resultado.startsWith('cazada')) { st.cazadas[caza] = true; if (resultado === 'cazada') delete st.tratos[caza]; else st.tratos[caza] = resultado === 'cazada-con-monedas' ? 'con-monedas' : 'sin-liberar'; }
   else st.tratos[caza] = resultado;
   st.activa = null;
   guardar(grupo, st);
@@ -61,6 +62,7 @@ const dialogoHtml = (x, st) => {
   if (!d) return '';
   const elegido = st.tratos[x.id];
   if (elegido === 'sin-liberar') return '<p class="buscado-premio">Derrotasteis a la banda, pero dejasteis atados a los rehenes.</p>';
+  if (elegido === 'con-monedas') return '<p class="buscado-premio">Derrotasteis a la banda, dejasteis atados a los rehenes y os quedasteis las 60 monedas.</p>';
   const o = elegido && opcionDe(x, elegido);
   if (!o) return `<div class="buscado-lectura"><p>${esc(d.narracion)}</p>${MEDALLON(sitio(`enemigos/${d.audio}`))}</div>
     <p class="buscado-nota">${esc(d.master)}</p>
@@ -82,7 +84,7 @@ export function buscadosHtml(b, enemigos, l, g) {
       ${bestia ? imagenes(enemigos, x, sitio) : '<div class="buscado-incognita">?</div>'}
       <b>${esc(bestia ? nombreDe(enemigos, x) : 'Por anunciar')}</b><small>Nivel ${ROMANOS[x.nivel]}</small><p>${esc(x.cartel)}</p>
       <p class="buscado-pago">${monedas(x.recompensa)}</p>
-      ${st.tratos[x.id] === 'aceptar' && !cazada ? '<em class="buscado-pacto">Pacto</em>' : ''}${st.tratos[x.id] === 'sin-liberar' ? '<small class="buscado-pacto">Rehenes sin liberar</small>' : ''}
+      ${st.tratos[x.id] === 'aceptar' && !cazada ? '<em class="buscado-pacto">Pacto</em>' : ''}${st.tratos[x.id] === 'sin-liberar' ? '<small class="buscado-pacto">Rehenes sin liberar</small>' : ''}${st.tratos[x.id] === 'con-monedas' ? '<small class="buscado-pacto">Os quedasteis las monedas</small>' : ''}
       ${x.pendiente || !bestia ? '' : cazada ? `<em>Cazada</em><button type="button" data-caza-reponer="${esc(x.id)}">Volver a poner el cartel</button>`
         : `<button type="button" data-caza-ir="${esc(x.id)}"${x.dialogo ? ' data-caza-visita="1"' : ''}>${activa?.id === x.id ? 'Dejar la caza' : 'Ir a cazarla'}</button><button type="button" data-caza-marcar="${esc(x.id)}">Marcar cazada</button>`}</li>`;
   };
@@ -90,7 +92,7 @@ export function buscadosHtml(b, enemigos, l, g) {
     <img class="buscado-mapa" src="${sitio(imagenMapa(activa.mapa))}" alt="Mapa: ${esc(activa.lugar)}">
     <div class="buscado-lectura"><p>${esc(activa.narracion)}</p>${MEDALLON(sitio(`enemigos/${activa.audio}`))}</div>
     ${dialogoHtml(activa, st)}
-    ${st.cazadas[activa.id] ? `<p class="buscado-premio">💰 ¡Cazada! Cobrad <b>${activa.recompensa} monedas</b> entre todos.${activa.al_cazar ? ` ${esc(activa.al_cazar)}` : ''}</p>` : ''}
+    ${st.cazadas[activa.id] && st.tratos[activa.id] !== 'con-monedas' ? `<p class="buscado-premio">💰 ¡Cazada! Cobrad <b>${activa.recompensa} monedas</b> entre todos.${activa.al_cazar ? ` ${esc(activa.al_cazar)}` : ''}</p>` : ''}
     ${tratoDe(activa, st) === 'sin-dialogo' || tratoDe(activa, st) === 'pelear' ? '<div data-caza-mesa></div>' : ''}
     <button type="button" data-caza-salir><i class="fa-solid fa-beer-mug-empty"></i> Volver a la taberna</button></div>` : '';
   return `<section class="buscado-tablon"><h3><i class="fa-solid fa-scroll"></i> Se busca</h3>
@@ -162,7 +164,7 @@ export function montarCaza(zona, b, enemigos, g, { alCambiar, alCazar }) {
 const dialogoVista = (x, st) => {
   const d = x.dialogo;
   if (!d) return null;
-  if (st.tratos[x.id] === 'sin-liberar') return null;
+  if (['sin-liberar', 'con-monedas'].includes(st.tratos[x.id])) return null;
   const o = st.tratos[x.id] && opcionDe(x, st.tratos[x.id]);
   return o ? { texto: o.resultado, opciones: null, pago: o.pago ?? null } : { texto: d.narracion, opciones: d.opciones.map((q, i) => ({ letra: LETRAS[i], texto: q.opcion })), pago: null };
 };
@@ -179,7 +181,7 @@ export function vistaBuscados(b, enemigos, l, g) {
       nombre: completa(enemigos, y) ? nombreDe(enemigos, y) : 'Por anunciar', nivel: ROMANOS[y.nivel], imagenes: completa(enemigos, y) ? bestiasDe(enemigos, y).map((e) => imagenBestia(e.id)) : [],
       recompensa: y.recompensa, cazada: Boolean(st.cazadas[y.id]) })),
     // Cada bestia con la misma forma que en los combates del mapa: así los jugadores la ven igual (vida, área, habilidades, botín)
-    caza: x ? { dialogo: dialogoVista(x, st), nombre: nombreDe(enemigos, x), lugar: x.lugar, mapa: imagenMapa(x.mapa), narracion: x.narracion, cazada: Boolean(st.cazadas[x.id]), recompensa: x.recompensa, alCazar: x.al_cazar ?? null,
+    caza: x ? { dialogo: dialogoVista(x, st), nombre: nombreDe(enemigos, x), lugar: x.lugar, mapa: imagenMapa(x.mapa), narracion: x.narracion, cazada: Boolean(st.cazadas[x.id]) && st.tratos[x.id] !== 'con-monedas', recompensa: x.recompensa, alCazar: x.al_cazar ?? null,
       bestias: !['sin-dialogo', 'pelear'].includes(tratoDe(x, st)) ? [] : bs.map((e, i) => ({ nombre: e.nombre, nivel: e.nivel, imagen: imagenBestia(e.id), vida: vs[i]?.vida ?? null, max: vs[i]?.maximo ?? null,
         botin: vs[i]?.botin ? objeto(vs[i].botin) : null, lleva: vs[i]?.robo ? vs[i].robo.map(objeto) : null,
         ...golpesVista(enemigos.niveles.find((n) => n.nivel === e.nivel), null, e),

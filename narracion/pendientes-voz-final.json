@@ -346,6 +346,11 @@
    "texto": "La elfa chasquea la lengua. «Qué lástima. Entonces nos tocará mataros». El ogro levanta el bate, el oso afila el hacha contra una piedra y la hiena ríe más fuerte. Los cinco se ponen en pie y rodean la hoguera."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-escena-quedarse.mp3",
+   "id": "el-aliento-helado-banda-escena-quedarse",
+   "texto": "Cogéis el saco y salís del campamento sin cortar ni una cuerda. Detrás de vosotros, los tres rehenes gritan tras sus mordazas hasta que os perdéis entre los árboles. En el camino de vuelta lo acordáis: a Bartolo le diréis que no encontrasteis a nadie, y las sesenta monedas serán vuestras."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-banda-escena-rehenes.mp3",
    "id": "el-aliento-helado-banda-escena-rehenes",
    "texto": "Recogéis el saco con las sesenta monedas de Bartolo. Detrás de las tiendas, los bandidos tenían escondidos tres cofres grises grandes. Los tres rehenes os siguen con la mirada, con los ojos muy abiertos: Isolda asiente despacio, Brunilda forcejea con la mordaza y Tobías, pálido, apenas respira. Solo tenéis que cortar las cuerdas."
@@ -366,6 +371,16 @@
    "texto": "Aceptar las treinta monedas e iros sin los rehenes."
   },
   {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-opcion-dejarlos-atados-quedaros-con-las-sesenta-monedas-y-decirle-a-bartolo-que-no-enco.mp3",
+   "id": "el-aliento-helado-banda-opcion-dejarlos-atados-quedaros-con-las-sesenta-monedas-y-decirle-a-bartolo-que-no-enco",
+   "texto": "Dejarlos atados, quedaros con las sesenta monedas y decirle a Bartolo que no encontrasteis a nadie."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-opcion-dejarlos-atados-y-marcharos-devolviendo-las-monedas-a-bartolo.mp3",
+   "id": "el-aliento-helado-banda-opcion-dejarlos-atados-y-marcharos-devolviendo-las-monedas-a-bartolo",
+   "texto": "Dejarlos atados y marcharos, devolviendo las monedas a Bartolo."
+  },
+  {
    "ruta": "public/mapas/narraciones/el-aliento-helado-banda-opcion-dejarlos-atados-y-marcharos.mp3",
    "id": "el-aliento-helado-banda-opcion-dejarlos-atados-y-marcharos",
    "texto": "Dejarlos atados y marcharos."
@@ -379,6 +394,11 @@
    "ruta": "public/mapas/narraciones/el-aliento-helado-banda-opcion-rechazar-el-trato-y-pelear-contra-los-cinco.mp3",
    "id": "el-aliento-helado-banda-opcion-rechazar-el-trato-y-pelear-contra-los-cinco",
    "texto": "Rechazar el trato y pelear contra los cinco."
+  },
+  {
+   "ruta": "public/mapas/narraciones/el-aliento-helado-banda-pregunta-que-haceis-con-los-rehenes-y-con-las-monedas.mp3",
+   "id": "el-aliento-helado-banda-pregunta-que-haceis-con-los-rehenes-y-con-las-monedas",
+   "texto": "¿Qué hacéis con los rehenes y con las monedas?"
   },
   {
    "ruta": "public/mapas/narraciones/el-aliento-helado-banda-pregunta-que-haceis-con-los-rehenes.mp3",

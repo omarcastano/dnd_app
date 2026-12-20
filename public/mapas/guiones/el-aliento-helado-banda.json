@@ -36,6 +36,10 @@
     "rehenes-abandonados": {
       "texto": "Dejaron atados a Isolda, Brunilda y Tobías",
       "icono": "lock"
+    },
+    "monedas-propias": {
+      "texto": "Se quedaron las 60 monedas de Bartolo y le dijeron que no encontraron a la banda",
+      "icono": "coins"
     }
   },
   "escenas": {
@@ -119,24 +123,31 @@
       "x": 46,
       "y": 40,
       "narracion": "Recogéis el saco con las sesenta monedas de Bartolo. Detrás de las tiendas, los bandidos tenían escondidos tres cofres grises grandes. Los tres rehenes os siguen con la mirada, con los ojos muy abiertos: Isolda asiente despacio, Brunilda forcejea con la mordaza y Tobías, pálido, apenas respira. Solo tenéis que cortar las cuerdas.",
-      "master": "Los cinco bandidos están derrotados. El saco con las 60 monedas de Bartolo y 3 cofres grises grandes (nivel 3) para abrir en la pestaña Cofres. El grupo decide qué hace con los tres rehenes.",
+      "master": "Los cinco bandidos están derrotados. Hay un saco con las 60 monedas de Bartolo y 3 cofres grises grandes (nivel 3) para abrir en la pestaña Cofres. El grupo decide qué hace con los tres rehenes y con las monedas: liberarlos y devolver las monedas; dejarlos y devolver las monedas; o dejarlos, quedarse las 60 monedas y decirle a Bartolo que no encontraron a nadie.",
       "audio": "narraciones/el-aliento-helado-banda-escena-rehenes.mp3",
-      "pregunta": "¿Qué hacéis con los rehenes?",
-      "audio_pregunta": "narraciones/el-aliento-helado-banda-pregunta-que-haceis-con-los-rehenes.mp3",
+      "pregunta": "¿Qué hacéis con los rehenes y con las monedas?",
+      "audio_pregunta": "narraciones/el-aliento-helado-banda-pregunta-que-haceis-con-los-rehenes-y-con-las-monedas.mp3",
       "opciones": [
         {
           "opcion": "Liberar a Isolda, Brunilda y Tobías",
           "lectura": "Liberar a Isolda, a Brunilda y a Tobías.",
           "va_a": "liberados",
-          "nota": "Vuelven con vosotros a la taberna.",
+          "nota": "Vuelven con vosotros a la taberna y Bartolo recupera sus monedas.",
           "audio": "narraciones/el-aliento-helado-banda-opcion-liberar-a-isolda-a-brunilda-y-a-tobias.mp3"
         },
         {
-          "opcion": "Dejarlos atados y marcharos",
-          "lectura": "Dejarlos atados y marcharos.",
+          "opcion": "Dejarlos atados y marcharos, devolviendo las monedas a Bartolo",
+          "lectura": "Dejarlos atados y marcharos, devolviendo las monedas a Bartolo.",
           "va_a": "abandonados",
-          "nota": "No vuelven a la taberna.",
-          "audio": "narraciones/el-aliento-helado-banda-opcion-dejarlos-atados-y-marcharos.mp3"
+          "nota": "Bartolo recupera sus monedas, pero los rehenes no vuelven.",
+          "audio": "narraciones/el-aliento-helado-banda-opcion-dejarlos-atados-y-marcharos-devolviendo-las-monedas-a-bartolo.mp3"
+        },
+        {
+          "opcion": "Dejarlos atados, quedaros con las 60 monedas y decirle a Bartolo que no encontrasteis a nadie",
+          "lectura": "Dejarlos atados, quedaros con las sesenta monedas y decirle a Bartolo que no encontrasteis a nadie.",
+          "va_a": "quedarse",
+          "nota": "Os quedáis las 60 monedas: no cobráis el cartel y Bartolo no sabe nada.",
+          "audio": "narraciones/el-aliento-helado-banda-opcion-dejarlos-atados-quedaros-con-las-sesenta-monedas-y-decirle-a-bartolo-que-no-enco.mp3"
         }
       ],
       "cofre": "banda"
@@ -168,6 +179,20 @@
       ],
       "fin": true,
       "audio": "narraciones/el-aliento-helado-banda-escena-abandonados.mp3"
+    },
+    "quedarse": {
+      "titulo": "Las monedas son vuestras",
+      "lugar": "Camino de entrada, al sureste",
+      "x": 78,
+      "y": 80,
+      "narracion": "Cogéis el saco y salís del campamento sin cortar ni una cuerda. Detrás de vosotros, los tres rehenes gritan tras sus mordazas hasta que os perdéis entre los árboles. En el camino de vuelta lo acordáis: a Bartolo le diréis que no encontrasteis a nadie, y las sesenta monedas serán vuestras.",
+      "master": "El grupo se queda las 60 monedas (repartidlas como quieran). No cobran las 24 del cartel, Bartolo no recupera nada y no sabe lo que pasó, y Isolda, Brunilda y Tobías siguen sin volver a la taberna.",
+      "marca": [
+        "banda-cazada",
+        "monedas-propias"
+      ],
+      "fin": true,
+      "audio": "narraciones/el-aliento-helado-banda-escena-quedarse.mp3"
     }
   }
 }
