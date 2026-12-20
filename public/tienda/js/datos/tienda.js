@@ -106,11 +106,13 @@ export const groups = [
     reglas: [
       { icono: "hourglass-half", titulo: "Un solo uso", texto: "Cada poción o pergamino se gasta al usarlo." },
       { icono: "bolt", titulo: "En cualquier momento", texto: "La poción de curación y el pergamino de resurrección se usan en cualquier instante y <b>no gastan tu turno</b>." },
+      { icono: "dice-d20", titulo: "Antes de atacar", texto: "La <b>poción de furia</b> se bebe antes de un ataque: tira el dado (0 a 9) y ese valor se <b>suma al daño</b> de ese ataque." },
       { icono: "infinity", titulo: "Permanentes", tono: "aviso", texto: "Las pociones de <b>vida máxima</b> y de <b>daño</b> duran para siempre: el máster anota en tu héroe que te la tomaste." }
     ],
     headers: ["Consumible", "Unidades", "Precio", "Efecto"],
     table: [
       ['<i class="fa-solid fa-flask" style="color:var(--rubi)"></i> Poción de curación <span class="tienda-nuevo">NUEVO</span>', 11, 6, "Cura de 0 a 8 de vida, según la suerte del dado"],
+      ['<i class="fa-solid fa-fire-flame-curved" style="color:var(--sangre)"></i> Poción de furia <span class="tienda-nuevo">NUEVO</span>', 5, 9, "Te la bebes antes de atacar: suma de 0 a 9 de daño a ese ataque, según la suerte del dado"],
       ['<i class="fa-solid fa-scroll" style="color:var(--oro)"></i> Pergamino de resurrección <span class="tienda-nuevo">NUEVO</span>', 2, 10, "Revive a un aliado caído con 3 de vida"],
       ['<i class="fa-solid fa-heart-circle-plus" style="color:var(--sangre)"></i> Poción de vida máxima extendida <span class="tienda-nuevo">NUEVO</span>', 1, 15, "+10 de vida máxima, para siempre"],
       ['<i class="fa-solid fa-hand-fist" style="color:var(--rubi)"></i> Poción de daño <span class="tienda-nuevo">NUEVO</span>', 1, 15, "+2 de daño en todas tus habilidades, para siempre"]
