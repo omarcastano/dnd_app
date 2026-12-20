@@ -20,7 +20,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=141';
+const V = '?v=142';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -423,7 +423,7 @@ export async function initMapas() {
       ${q.cobro ? `${lectura(q.cobro.narracion, q.cobro.audio, 'Lo que toca ahora')}<p class="aventura-nota"><i class="fa-solid fa-coins"></i> ${esc(q.cobro.master)}</p>` : ''}`;
     if (id === 'denuncia') return `${cabeza}${lectura(q.denuncia.narracion, q.denuncia.audio, 'Lo que cuenta Bartolo')}<p class="aventura-nota"><i class="fa-solid fa-user-ninja"></i> ${esc(q.denuncia.master)}</p>`;
     if (id === 'encuentro') return `${cabeza}${lectura(q.encuentro.narracion, q.encuentro.audio, 'Lo que cuenta Tormund')}<p class="aventura-nota"><i class="fa-solid fa-wand-sparkles"></i> ${esc(q.encuentro.master)}</p>`;
-    if (id === 'barra') return `${cabeza}<p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> ${esc(resumenTaberna())}</p><div data-barra></div><div data-taberna-pnj data-tpnj-seccion="barra"></div>`;
+    if (id === 'barra') return `${cabeza}${resumenTaberna() ? `<p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> ${esc(resumenTaberna())}</p>` : ''}<div data-barra></div><div data-taberna-pnj data-tpnj-seccion="barra"></div>`;
     return `${cabeza}<div data-taberna-pnj data-tpnj-seccion="${id}"></div>`;
   };
   // El tablón y la forja solo salen cuando existen en ese momento de la campaña
@@ -1105,7 +1105,13 @@ export async function initMapas() {
     <div class="aventura-fin"><button type="button" class="aventura-ganado" data-pagina="${pagina + 1}"><i class="fa-solid fa-book-open"></i> Ir al capítulo ${ROMANOS[pagina]}</button>
       <button type="button" class="aventura-boton" data-av-sin-taberna><i class="fa-solid fa-arrow-left"></i> Volver al capítulo</button></div>`}</section>`;
   };
-  const epilogo = (c) => `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">Epílogo</h3><div data-en-vivo>${paginaEnVivo()}</div>${lectura(c.epilogo, c.audio_epilogo)}${HUECO_TABERNA}</section>`;
+  // El epílogo acaba en la taberna: el texto y el mismo menú de lugares que los entreactos (sin «La historia hasta aquí»)
+  const epilogo = (c) => {
+    const sala = lugaresDe(null).includes(salaActual()) ? salaActual() : null;
+    return `<section class="capitulo-seccion"><h3 class="libro-titulo-pagina">${sala ? '<i class="fa-solid fa-beer-mug-empty"></i> La taberna' : 'Epílogo'}</h3><div data-en-vivo>${paginaEnVivo()}</div>
+    ${sala ? lugarHtml(sala, null) : `${lectura(c.epilogo, c.audio_epilogo)}
+    <p class="aventura-nota"><i class="fa-solid fa-beer-mug-empty"></i> <b>De vuelta en la taberna.</b> La aventura ha terminado: elegid a dónde vais.</p>${menuTaberna(null)}`}</section>`;
+  };
 
   const etiquetaPagina = (c, i) => (i === 0 ? 'Prólogo' : i === ultima(c) ? 'Epílogo' : c.final ? 'Gran final' : `Capítulo ${ROMANOS[i - 1]}`);
 
