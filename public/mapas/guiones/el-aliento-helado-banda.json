@@ -11,7 +11,14 @@
       "que_sabe": "Asaltaron la taberna de Bartolo mientras el grupo estaba en el valle. Robaron 60 monedas y se llevaron a Isolda, Brunilda y Tobías."
     }
   ],
-  "cofres": [],
+  "cofres": [
+    {
+      "id": "banda",
+      "nivel": 3,
+      "cantidad": 3,
+      "texto": "Tres cofres grises grandes que esconden los bandidos"
+    }
+  ],
   "inicio": "llegada",
   "estados": {
     "pacto-banda": {
@@ -111,8 +118,8 @@
       "lugar": "Junto a la hoguera",
       "x": 46,
       "y": 40,
-      "narracion": "Recogéis el saco con las sesenta monedas de Bartolo. Los tres rehenes os siguen con la mirada, con los ojos muy abiertos: Isolda asiente despacio, Brunilda forcejea con la mordaza y Tobías, pálido, apenas respira. Solo tenéis que cortar las cuerdas.",
-      "master": "Las 60 monedas robadas están en el saco y los cinco bandidos están derrotados. El grupo decide qué hace con los tres rehenes.",
+      "narracion": "Recogéis el saco con las sesenta monedas de Bartolo. Detrás de las tiendas, los bandidos tenían escondidos tres cofres grises grandes. Los tres rehenes os siguen con la mirada, con los ojos muy abiertos: Isolda asiente despacio, Brunilda forcejea con la mordaza y Tobías, pálido, apenas respira. Solo tenéis que cortar las cuerdas.",
+      "master": "Los cinco bandidos están derrotados. El saco con las 60 monedas de Bartolo y 3 cofres grises grandes (nivel 3) para abrir en la pestaña Cofres. El grupo decide qué hace con los tres rehenes.",
       "audio": "narraciones/el-aliento-helado-banda-escena-rehenes.mp3",
       "pregunta": "¿Qué hacéis con los rehenes?",
       "audio_pregunta": "narraciones/el-aliento-helado-banda-pregunta-que-haceis-con-los-rehenes.mp3",
@@ -131,7 +138,8 @@
           "nota": "No vuelven a la taberna.",
           "audio": "narraciones/el-aliento-helado-banda-opcion-dejarlos-atados-y-marcharos.mp3"
         }
-      ]
+      ],
+      "cofre": "banda"
     },
     "liberados": {
       "titulo": "De vuelta a la taberna",

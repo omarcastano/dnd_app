@@ -20,7 +20,7 @@ const botonEnigma = (id, datos) => (existeEnigma(id)
   : '<span class="boton-enigma pendiente" title="Este enigma aún no está construido"><i class="fa-solid fa-hammer"></i> Enigma por construir</span>');
 
 const RAIZ = new URL('../../../mapas/', import.meta.url);
-const V = '?v=139';
+const V = '?v=140';
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
 const MONEDAS_EVENTOS = [5, 10, 15, 30];
 const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -968,7 +968,7 @@ export async function initMapas() {
   const botinHtml = (e, s) => {
     const c = (e.cofres ?? []).find((x) => x.id === s.cofre);
     return `${s.monedas ? `<p class="aventura-cambio ${s.monedas > 0 ? 'gana' : 'pierde'}">🪙 ${s.monedas > 0 ? 'Ganáis' : 'Perdéis'} ${Math.abs(s.monedas)} ${Math.abs(s.monedas) === 1 ? 'moneda' : 'monedas'}</p>` : ''}
-      ${c ? `<p class="aventura-cambio gana">🧰 Cofre de nivel ${esc(c.nivel)}: abridlo ahora en la pestaña Cofres</p>` : ''}`;
+      ${c ? `<p class="aventura-cambio gana">🧰 ${c.cantidad > 1 ? `${c.cantidad} cofres de nivel ${esc(c.nivel)}: abridlos ahora` : `Cofre de nivel ${esc(c.nivel)}: abridlo ahora`} en la pestaña Cofres</p>` : ''}`;
   };
 
   // Guía del máster: todas las escenas, para preparar la sesión
