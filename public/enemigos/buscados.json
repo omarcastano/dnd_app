@@ -96,12 +96,13 @@
         "dama-de-cristal"
       ],
       "nivel": 4,
-      "recompensa": 6,
+      "recompensa": 8,
       "mapa": "molino-abandonado",
       "lugar": "Molino abandonado",
       "cartel": "Dos mujeres se han instalado en el molino y dejan cráneos y cristales en el camino.",
       "narracion": "Las aspas del molino abandonado giran solas, aunque no hay viento. En el camino hay cráneos clavados en estacas y, entre la hierba, cristales dorados que brotan del suelo. Junto a la puerta, una bruja de capa rasgada levanta una calavera y canta en voz baja. A su lado la tierra se abre y sale una mujer con falda de cristal. Las dos os miran y sonríen.",
-      "audio": "narraciones/buscado-brujas-del-molino.mp3"
+      "audio": "narraciones/buscado-brujas-del-molino.mp3",
+      "dificultad": 2
     },
     {
       "id": "dos-paquidermos",
@@ -111,12 +112,13 @@
         "paquidermo-acorazado"
       ],
       "nivel": 4,
-      "recompensa": 6,
+      "recompensa": 8,
       "mapa": "puerto",
       "lugar": "Puerto",
       "cartel": "Dos guerreros elefante cierran el muelle y nadie sale del puerto sin pagarles.",
       "narracion": "En el puerto los barcos llevan días sin salir. Los marineros miran al suelo y no hablan. Al final del muelle, dos guerreros con cabeza de elefante y armadura pesada bloquean el paso, hombro con hombro. Cada uno golpea el suelo con su maza y las tablas del muelle tiemblan. «El muelle es nuestro», dice uno, con la trompa levantada. «Para pasar, pagad».",
-      "audio": "narraciones/buscado-dos-paquidermos.mp3"
+      "audio": "narraciones/buscado-dos-paquidermos.mp3",
+      "dificultad": 2
     },
     {
       "id": "dos-golems",
@@ -126,12 +128,13 @@
         "golem-de-piedra"
       ],
       "nivel": 5,
-      "recompensa": 12,
+      "recompensa": 14,
       "mapa": "campamento-bandido",
       "lugar": "Campamento bandido",
       "cartel": "Dos golems de piedra custodian un campamento y aplastan a quien se acerque.",
       "narracion": "El campamento bandido parece vacío, con las tiendas rotas y las hogueras apagadas. Entonces el suelo retumba. Un coloso de piedra con runas azules en el pecho se levanta entre las tiendas. Detrás, otro igual se pone en pie y las runas de sus puños se encienden. Los dos caminan hacia vosotros, despacio y sin prisa, y la tierra tiembla a cada paso.",
-      "audio": "narraciones/buscado-dos-golems.mp3"
+      "audio": "narraciones/buscado-dos-golems.mp3",
+      "dificultad": 3
     },
     {
       "id": "wendigo-y-pajaron",
@@ -141,12 +144,13 @@
         "pajaron-coloso"
       ],
       "nivel": 5,
-      "recompensa": 12,
+      "recompensa": 14,
       "mapa": "granja",
       "lugar": "Granja",
       "cartel": "Las vacas desaparecen y los graznidos no dejan dormir a la granja.",
       "narracion": "En la granja no queda ni una vaca y las puertas del establo cuelgan arrancadas. Una niebla baja desde el bosque y, dentro de ella, algo encorvado de piel de corteza os observa con astas de rama y sin rostro. En el tejado del granero, un pajarón rojo de barriga rolliza abre el pico y lanza un graznido que os zumba en los oídos.",
-      "audio": "narraciones/buscado-wendigo-y-pajaron.mp3"
+      "audio": "narraciones/buscado-wendigo-y-pajaron.mp3",
+      "dificultad": 3
     }
   ]
 }
