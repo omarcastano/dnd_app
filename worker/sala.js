@@ -17,7 +17,7 @@ const MAX_ARMAS = 4;
 const MAX_ARMADURAS = 4;
 // Dados que lleva cada héroe (solo registro): cuántos de cada tipo
 const DADOS = ['ataque-d4', 'ataque-d6', 'sanacion-d4', 'sanacion-d6', 'destreza-d4', 'destreza-d6'];
-const ACCESORIOS = ['collar-sanador']; // joyas de la tienda que el máster anota en cada héroe
+const ACCESORIOS = ['collar-sanador', 'ojo-alado', 'ojo-arcano', 'pluma-baluarte', 'corona-caido', 'mano-ladrona', 'tablilla-sol', 'murcielago', 'linterna-vigia', 'lupa-rastreador']; // joyas de la tienda que el máster anota en cada héroe
 const POCIONES = { vida: 10, dano: 2 }; // pociones permanentes: lo que suma cada una
 const MAX_POCIONES = 5;
 const MAX_DADOS = 9; // el máster solo registra lo que lleva cada héroe: no cambia ninguna cifra

@@ -3,6 +3,7 @@
 // (personajes/app/combate.js) y el simulador (simulacion/simular.py), así que cada fila mantiene
 // su forma: [nombre, unidades, precio, valor, (manos)].
 // `lema` es la frase de entrada y `reglas` las normas, cada una con su icono y un título corto.
+const joya = (d) => `<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">${d}</svg>`;
 export const groups = [
   {
     name: "Comida",
@@ -90,11 +91,21 @@ export const groups = [
     lema: "Collares, anillos, aretes y abalorios: objetos que no pegan ni protegen, pero cambian cómo funcionan tus habilidades.",
     reglas: [
       { icono: "ring", titulo: "Se llevan puestos", texto: "Una joya funciona mientras la lleves puesta. La compras en la barra y el máster la anota en tu héroe." },
-      { icono: "heart-pulse", titulo: "Solo sanadores", tono: "aviso", texto: "El collar solo sirve a quien tiene habilidades de sanación en su carta (druida, paladín, chamana)." }
+      { icono: "heart-pulse", titulo: "Solo sanadores", tono: "aviso", texto: "El collar y la tablilla solo sirven a quien tiene habilidades de sanación en su carta (druida, paladín, chamana)." },
+      { icono: "shield-halved", titulo: "Solo el tanque", tono: "aviso", texto: "La pluma solo la aprovecha quien hace de tanque del grupo." }
     ],
     headers: ["Joya", "Unidades", "Precio", "Efecto"],
     table: [
-      ['<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><path d="M32 56C12 42 6 32 6 22a13 13 0 0 1 26-4 13 13 0 0 1 26 4c0 10-6 20-26 34z" fill="none" stroke="#2f9e6b" stroke-width="4" stroke-linejoin="round"/><path d="M18 30q14-14 28 0q-14 14-28 0z" fill="none" stroke="#c9a24b" stroke-width="3"/><circle cx="32" cy="30" r="4.5" fill="#2f9e6b"/></svg> Collar del Ojo Sanador <span class="tienda-nuevo">NUEVO</span>', 2, 6, "Puede curar en área"]
+      ['<svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><path d="M32 56C12 42 6 32 6 22a13 13 0 0 1 26-4 13 13 0 0 1 26 4c0 10-6 20-26 34z" fill="none" stroke="#2f9e6b" stroke-width="4" stroke-linejoin="round"/><path d="M18 30q14-14 28 0q-14 14-28 0z" fill="none" stroke="#c9a24b" stroke-width="3"/><circle cx="32" cy="30" r="4.5" fill="#2f9e6b"/></svg> Collar del Ojo Sanador <span class="tienda-nuevo">NUEVO</span>', 2, 6, "Puede curar en área"],
+      [`${joya('<path d="M20 32q12-12 24 0q-12 12-24 0z" fill="none" stroke="#c9a24b" stroke-width="3"/><circle cx="32" cy="32" r="5" fill="#c0392b"/><path d="M18 32q-8-4-12-14q10 2 14 8M46 32q8-4 12-14q-10 2-14 8" fill="none" stroke="#e8dcc0" stroke-width="3" stroke-linecap="round"/>')} Abalorio del Ojo Alado <span class="tienda-nuevo">NUEVO</span>`, 2, 12, "+2 de daño en todos tus ataques físicos"],
+      [`${joya('<path d="M32 8L58 54H6z" fill="none" stroke="#8e5bd1" stroke-width="4" stroke-linejoin="round"/><path d="M22 38q10-9 20 0q-10 9-20 0z" fill="none" stroke="#c9a24b" stroke-width="3"/><circle cx="32" cy="38" r="3.5" fill="#8e5bd1"/>')} Colgante del Ojo Arcano <span class="tienda-nuevo">NUEVO</span>`, 2, 12, "+2 de daño en todos tus ataques mágicos"],
+      [`${joya('<path d="M50 8C24 10 12 28 14 50c10-2 28-8 36-42z" fill="#3498db" fill-opacity=".35" stroke="#3498db" stroke-width="3" stroke-linejoin="round"/><path d="M12 60L40 26" stroke="#e8dcc0" stroke-width="3" fill="none"/>')} Pluma del Baluarte <span class="tienda-nuevo">NUEVO</span>`, 1, 10, "Solo el tanque: recupera 2 de vida al inicio de cada uno de sus turnos"],
+      [`${joya('<path d="M8 48L12 18l14 14 6-18 6 18 14-14 4 30z" fill="#c9a24b" fill-opacity=".4" stroke="#c9a24b" stroke-width="3" stroke-linejoin="round"/><path d="M8 55h48" stroke="#c9a24b" stroke-width="4"/>')} Corona del Rey Caído <span class="tienda-nuevo">NUEVO</span>`, 1, 14, "Una vez por combate, repite una tirada de d20 propia y te quedas con la mejor"],
+      [`${joya('<path d="M18 40V26M26 40V10M34 40V8M42 40V14M50 40V28" stroke="#d6b88a" stroke-width="5" stroke-linecap="round"/><rect x="14" y="32" width="40" height="26" rx="8" fill="#2a2018" stroke="#d6b88a" stroke-width="3"/><path d="M24 45q10-8 20 0q-10 8-20 0z" fill="none" stroke="#c9a24b" stroke-width="3"/><circle cx="34" cy="45" r="3" fill="#c9a24b"/>')} Mano del Ojo Ladrón <span class="tienda-nuevo">NUEVO</span>`, 2, 6, "+2 a la tirada al robar a una bestia o a un PNJ"],
+      [`${joya('<rect x="14" y="6" width="36" height="52" rx="6" fill="none" stroke="#d6b88a" stroke-width="3"/><circle cx="32" cy="24" r="7" fill="#f2b632"/><path d="M32 11v-3M32 40v-3M19 24h-3M48 24h-3M23 15l-2-2M41 15l2-2" stroke="#f2b632" stroke-width="2.5" stroke-linecap="round"/><path d="M20 52q6-9 12-3q6-6 12 3" stroke="#d6b88a" stroke-width="3" fill="none" stroke-linecap="round"/>')} Tablilla del Sol Dador <span class="tienda-nuevo">NUEVO</span>`, 1, 10, "Solo sanadores: cada cura que haces da 2 de vida más"],
+      [`${joya('<path d="M32 20L28 12 26 22 14 12 4 18 8 28 10 34 16 30 20 38 26 34 32 40 38 34 44 38 48 30 54 34 56 28 60 18 50 12 38 22 36 12z" fill="#6b4a8a" fill-opacity=".5" stroke="#8e6bb0" stroke-width="2" stroke-linejoin="round"/><circle cx="29" cy="26" r="1.5" fill="#fff"/><circle cx="35" cy="26" r="1.5" fill="#fff"/>')} Abalorio del Murciélago Sediento <span class="tienda-nuevo">NUEVO</span>`, 2, 12, "Cada ataque tuyo que quite vida a un enemigo te cura 1"],
+      [`${joya('<path d="M24 16h16M32 8v8" stroke="#d6b88a" stroke-width="3" stroke-linecap="round"/><rect x="20" y="16" width="24" height="34" rx="6" fill="#f2b632" fill-opacity=".3" stroke="#d6b88a" stroke-width="3"/><path d="M26 50h12v7H26z" fill="#d6b88a"/><path d="M32 22q-5 8 0 16q5-8 0-16z" fill="#f2b632"/>')} Linterna del Vigía <span class="tienda-nuevo">NUEVO</span>`, 2, 5, "Antes de elegir, el máster te dice si una opción esconde una trampa o una maldición"],
+      [`${joya('<circle cx="26" cy="26" r="16" fill="#9ad0e8" fill-opacity=".3" stroke="#d6b88a" stroke-width="4"/><path d="M38 38L56 56" stroke="#8a5a2b" stroke-width="6" stroke-linecap="round"/>')} Lupa del Rastreador <span class="tienda-nuevo">NUEVO</span>`, 1, 8, "En cada enigma, el equipo gana 1 intento extra"]
     ],
     items: []
   },
