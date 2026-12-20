@@ -31,9 +31,9 @@
    "texto": "El campamento bandido parece vacío, con las tiendas rotas y las hogueras apagadas. Entonces el suelo retumba. Un coloso de piedra con runas azules en el pecho se levanta entre las tiendas. A su lado, un soldado enorme de casco de hierro apoya un cañón en el hombro y apunta a vuestras caras. El humo de la mecha ya sube."
   },
   {
-   "ruta": "public/enemigos/narraciones/buscado-paquidermo-y-ilitido.mp3",
-   "id": "buscado-paquidermo-y-ilitido",
-   "texto": "En el puerto los barcos llevan días sin salir. Los marineros miran al suelo y no hablan. Al final del muelle, un guerrero con cabeza de elefante y armadura pesada golpea el suelo con su maza, con los ojos vacíos. Detrás de él, entre las cajas, una criatura de piel violeta y cabeza de pulpo mueve los dedos como si tirara de hilos. Los tentáculos se agitan y oís una voz dentro de la cabeza: «Pagad»."
+   "ruta": "public/enemigos/narraciones/buscado-paquidermo-y-ogro.mp3",
+   "id": "buscado-paquidermo-y-ogro",
+   "texto": "En el puerto los barcos llevan días sin salir. Los marineros miran al suelo y no hablan. Al final del muelle, dos gigantes bloquean el paso. Uno tiene cabeza de elefante, armadura pesada y una maza enorme que golpea contra el suelo. El otro es un ogro de piel grisácea que descansa sobre el hombro un bate lleno de clavos. «El muelle es nuestro», gruñe el ogro. «Para pasar, pagad»."
   },
   {
    "ruta": "public/enemigos/narraciones/buscado-wendigo-y-pajaron.mp3",
