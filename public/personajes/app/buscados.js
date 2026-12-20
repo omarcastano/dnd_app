@@ -175,7 +175,8 @@ export function vistaBuscados(b, enemigos, l, g) {
   const vs = bs.map((_e, i) => vidas.get(bs.length > 1 ? `${prefijo(x.id, g)}:${i}` : prefijo(x.id, g)));
   const objeto = (o) => ({ tipo: o.tipo, texto: o.texto, detalle: o.detalle ?? null, robado: Boolean(o.robado) });
   return {
-    carteles: visibles(b, l).map((y) => ({ texto: y.cartel, activa: x?.id === y.id, dificultad: y.nivel - 3, nombre: completa(enemigos, y) ? nombreDe(enemigos, y) : 'Por anunciar', nivel: ROMANOS[y.nivel], imagenes: completa(enemigos, y) ? bestiasDe(enemigos, y).map((e) => imagenBestia(e.id)) : [],
+    carteles: visibles(b, l).map((y) => ({ texto: y.cartel, activa: x?.id === y.id, dificultad: y.dificultad ?? y.nivel - 3, // calaveras: por defecto nivel − 3; un cartel puede fijarlas con `dificultad` (1-5)
+      nombre: completa(enemigos, y) ? nombreDe(enemigos, y) : 'Por anunciar', nivel: ROMANOS[y.nivel], imagenes: completa(enemigos, y) ? bestiasDe(enemigos, y).map((e) => imagenBestia(e.id)) : [],
       recompensa: y.recompensa, cazada: Boolean(st.cazadas[y.id]) })),
     // Cada bestia con la misma forma que en los combates del mapa: así los jugadores la ven igual (vida, área, habilidades, botín)
     caza: x ? { dialogo: dialogoVista(x, st), nombre: nombreDe(enemigos, x), lugar: x.lugar, mapa: imagenMapa(x.mapa), narracion: x.narracion, cazada: Boolean(st.cazadas[x.id]), recompensa: x.recompensa, alCazar: x.al_cazar ?? null,

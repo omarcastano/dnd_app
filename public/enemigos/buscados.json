@@ -49,6 +49,7 @@
     },
     {
       "id": "banda-del-fiado",
+      "dificultad": 5,
       "nombre": "Banda del Fiado",
       "enemigos": [
         "ogro-machaclavos",
